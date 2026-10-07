@@ -271,7 +271,7 @@ function Booking() {
                   <label className="block text-sm font-medium text-gray-700 mb-1">Card Number *</label>
                   <input value={paymentData.cardNumber} onChange={(e) => updatePayment('cardNumber', e.target.value)} className="w-full px-3 py-2 border border-gray-300 rounded-lg" placeholder="1234 5678 9012 3456" />
                 </div>
-                <div className="flex gap-4 mb-4">
+                <div className="grid grid-cols-3 gap-2 sm:gap-4 mb-4 [&>div]:min-w-0">
                   <div>
                     <label className="block text-sm font-medium text-gray-700 mb-1">Expiry Month</label>
                     <select value={paymentData.expiryMonth} onChange={(e) => updatePayment('expiryMonth', e.target.value)} className="w-full px-3 py-2 border border-gray-300 rounded-lg">

@@ -11,11 +11,45 @@ html {
   scroll-behavior: smooth;
 }
 
-/* Consistent section spacing */
+/* Prevent sideways scrolling on mobile (iOS Safari needs it on html too) */
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+@supports (overflow: clip) {
+  html,
+  body {
+    overflow-x: clip;
+  }
+}
+
 body {
   margin: 0;
   padding: 0;
-  overflow-x: hidden;
+}
+
+/* Media never wider than its container */
+img,
+video,
+svg {
+  max-width: 100%;
+}
+
+/* iOS Safari: native date inputs have an intrinsic width that won't shrink,
+   and collapse to zero height when empty */
+input[type="date"] {
+  -webkit-appearance: none;
+  appearance: none;
+  display: block;
+  min-width: 0;
+  max-width: 100%;
+  min-height: 2.25rem;
+}
+
+input[type="date"]::-webkit-date-and-time-value {
+  text-align: left;
 }
 
 .section-spacing {

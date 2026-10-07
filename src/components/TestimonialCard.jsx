@@ -6,7 +6,7 @@ import { FALLBACK_IMAGE } from '../utils/images';
  */
 function TestimonialCard({ name, role, image, quote, rating = 5 }) {
   return (
-    <div className="bg-white rounded-lg shadow-md p-6 border border-gray-100 min-w-[300px] max-w-md">
+    <div className="bg-white rounded-lg shadow-md p-6 border border-gray-100 w-full max-w-md">
       <div className="flex items-center gap-1 mb-4">
         {[...Array(rating)].map((_, i) => (
           <svg

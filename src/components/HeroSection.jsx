@@ -43,7 +43,7 @@ function HeroSection({ contentOnly = false }) {
     setFormData((prev) => ({ ...prev, [name]: value }));
   };
 
-  const inputClass = 'w-full min-w-0 px-3 py-2 bg-transparent focus:ring-0 focus:outline-none border-none text-sm';
+  const inputClass = 'block w-full max-w-full min-w-0 px-3 py-2 bg-transparent focus:ring-0 focus:outline-none border-none text-sm';
   const boxClass = 'flex flex-col flex-1 min-w-0 rounded';
 
   const content = (
@@ -147,12 +147,11 @@ function HeroSection({ contentOnly = false }) {
 
   return (
     <section
-      className="relative min-h-screen flex items-center justify-center w-full"
+      className="relative min-h-svh flex items-center justify-center w-full"
       style={{
         backgroundImage: `url(${HERO_IMAGE})`,
         backgroundSize: 'cover',
         backgroundPosition: 'center',
-        minHeight: '100vh',
       }}
     >
       {/* Dark overlay for text readability */}

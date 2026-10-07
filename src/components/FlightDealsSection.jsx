@@ -22,7 +22,7 @@ const INTERNATIONAL_DEALS = [
 
 function DealRow({ from, fromCode, to, toCode, price, date, image, alt, onBook }) {
   return (
-    <div className="flex flex-wrap sm:flex-nowrap items-center gap-4 py-4 px-4 rounded-lg transition-colors border-b border-gray-100 last:border-b-0 hover:bg-gray-50">
+    <div className="flex flex-wrap sm:flex-nowrap items-center gap-x-4 gap-y-2 py-4 px-3 sm:px-4 rounded-lg transition-colors border-b border-gray-100 last:border-b-0 hover:bg-gray-50">
       <img
         src={image}
         alt={alt}
@@ -30,7 +30,7 @@ function DealRow({ from, fromCode, to, toCode, price, date, image, alt, onBook }
         loading="lazy"
         onError={(e) => { e.target.src = FALLBACK_IMAGE; }}
       />
-      <div className="flex-1 min-w-[140px]">
+      <div className="flex-1 min-w-0 basis-[calc(100%-4.5rem)] sm:basis-auto">
         <p className="font-medium text-gray-800">
           {from} to {to}
         </p>
@@ -64,11 +64,11 @@ function FlightDealsSection() {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Tabs + View All */}
         <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-6">
-          <div className="flex gap-2">
+          <div className="grid grid-cols-2 sm:flex gap-2">
             <button
               type="button"
               onClick={() => setActiveTab('domestic')}
-              className={`px-5 py-2.5 rounded-xl font-medium text-sm transition-all ${
+              className={`px-3 sm:px-5 py-2.5 rounded-xl font-medium text-xs sm:text-sm leading-tight transition-all ${
                 activeTab === 'domestic'
                   ? 'bg-blue-600 text-white shadow-md'
                   : 'bg-white border border-gray-200 text-gray-600 hover:border-gray-300'
@@ -79,7 +79,7 @@ function FlightDealsSection() {
             <button
               type="button"
               onClick={() => setActiveTab('international')}
-              className={`px-5 py-2.5 rounded-xl font-medium text-sm transition-all ${
+              className={`px-3 sm:px-5 py-2.5 rounded-xl font-medium text-xs sm:text-sm leading-tight transition-all ${
                 activeTab === 'international'
                   ? 'bg-blue-600 text-white shadow-md'
                   : 'bg-white border border-gray-200 text-gray-600 hover:border-gray-300'

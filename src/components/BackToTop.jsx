@@ -24,7 +24,7 @@ function BackToTop() {
     <button
       type="button"
       onClick={scrollToTop}
-      className="fixed bottom-20 right-6 z-50 p-3 bg-[#FF6B35] hover:bg-[#e55a28] text-white rounded-full shadow-lg transition-all hover:scale-110"
+      className="fixed bottom-20 right-4 sm:right-6 z-50 p-3 bg-[#FF6B35] hover:bg-[#e55a28] text-white rounded-full shadow-lg transition-all hover:scale-110"
       aria-label="Back to top"
     >
       <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">

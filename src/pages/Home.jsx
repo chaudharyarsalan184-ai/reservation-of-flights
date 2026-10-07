@@ -59,12 +59,11 @@ function Home() {
       />
       {/* Hero full size - 100vh */}
       <section
-        className="relative min-h-screen flex flex-col w-full m-0 p-0"
+        className="relative min-h-svh flex flex-col w-full m-0 p-0"
         style={{
           backgroundImage: `url(${HERO_IMAGE})`,
           backgroundSize: 'cover',
           backgroundPosition: 'center',
-          minHeight: '100vh',
         }}
       >
         <div className="absolute inset-0 bg-black/40" aria-hidden="true" />
