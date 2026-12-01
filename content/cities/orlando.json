@@ -3,23 +3,87 @@
   "slug": "orlando",
   "updated": "2026-12-01",
   "summary": "Orlando is best visited from late January to early March or from late April to May, when the weather is warm but not sweltering and theme-park crowds are often lighter. Most visitors fly into Orlando International Airport (MCO), then rent a car or use shuttles and ride-shares to reach the parks and hotels.",
+  "image": {
+    "src": "/images/destinations/orlando/walt-disney-world-resort-orlando.webp",
+    "alt": "Walt Disney World Resort in Orlando"
+  },
   "overview": "Orlando is the theme-park capital of the world. **Walt Disney World**, **Universal Orlando Resort** and **SeaWorld** draw families and adults alike, and the area has a huge range of hotels, from budget motels to deluxe on-site resorts.\n\nThere is more to the region than rides: natural springs where manatees gather in winter, the leafy town of Winter Park, and Kennedy Space Center on the Atlantic coast. Most visitors need at least five days to do a couple of parks without exhausting themselves.",
   "bestTimeToVisit": "**Crowds matter more than weather in Orlando.** The quietest periods are often mid-January to early February, late April to May (outside spring break), and September to early November when children are back in school.\n\n**Summer (June to August)** is hot and humid, in the low 90s °F, with near-daily afternoon thunderstorms and peak family crowds. **Holiday weeks**, spring break in March and the weeks around Easter are the busiest and most expensive.\n\n**Winter** is mild, with highs in the low 70s °F, though cold snaps occasionally bring chilly mornings. Hurricane season runs from June 1 to November 30.",
   "climate": {
     "source": "Approximate averages based on NOAA 1991–2020 climate normals for Orlando International Airport",
     "months": [
-      { "month": "Jan", "highF": 72, "lowF": 50, "rainyDays": 6 },
-      { "month": "Feb", "highF": 75, "lowF": 53, "rainyDays": 6 },
-      { "month": "Mar", "highF": 79, "lowF": 57, "rainyDays": 7 },
-      { "month": "Apr", "highF": 84, "lowF": 62, "rainyDays": 5 },
-      { "month": "May", "highF": 89, "lowF": 67, "rainyDays": 7 },
-      { "month": "Jun", "highF": 91, "lowF": 72, "rainyDays": 14 },
-      { "month": "Jul", "highF": 92, "lowF": 74, "rainyDays": 17 },
-      { "month": "Aug", "highF": 92, "lowF": 74, "rainyDays": 17 },
-      { "month": "Sep", "highF": 90, "lowF": 73, "rainyDays": 14 },
-      { "month": "Oct", "highF": 85, "lowF": 66, "rainyDays": 8 },
-      { "month": "Nov", "highF": 79, "lowF": 58, "rainyDays": 5 },
-      { "month": "Dec", "highF": 74, "lowF": 53, "rainyDays": 6 }
+      {
+        "month": "Jan",
+        "highF": 72,
+        "lowF": 50,
+        "rainyDays": 6
+      },
+      {
+        "month": "Feb",
+        "highF": 75,
+        "lowF": 53,
+        "rainyDays": 6
+      },
+      {
+        "month": "Mar",
+        "highF": 79,
+        "lowF": 57,
+        "rainyDays": 7
+      },
+      {
+        "month": "Apr",
+        "highF": 84,
+        "lowF": 62,
+        "rainyDays": 5
+      },
+      {
+        "month": "May",
+        "highF": 89,
+        "lowF": 67,
+        "rainyDays": 7
+      },
+      {
+        "month": "Jun",
+        "highF": 91,
+        "lowF": 72,
+        "rainyDays": 14
+      },
+      {
+        "month": "Jul",
+        "highF": 92,
+        "lowF": 74,
+        "rainyDays": 17
+      },
+      {
+        "month": "Aug",
+        "highF": 92,
+        "lowF": 74,
+        "rainyDays": 17
+      },
+      {
+        "month": "Sep",
+        "highF": 90,
+        "lowF": 73,
+        "rainyDays": 14
+      },
+      {
+        "month": "Oct",
+        "highF": 85,
+        "lowF": 66,
+        "rainyDays": 8
+      },
+      {
+        "month": "Nov",
+        "highF": 79,
+        "lowF": 58,
+        "rainyDays": 5
+      },
+      {
+        "month": "Dec",
+        "highF": 74,
+        "lowF": 53,
+        "rainyDays": 6
+      }
     ]
   },
   "attractions": [
@@ -58,10 +122,22 @@
       "item": "One-day, one-park theme park ticket",
       "cost": "Roughly $120–200+, depending on park and date"
     },
-    { "item": "Theme park parking, per day", "cost": "Roughly $30–35" },
-    { "item": "Quick-service meal inside a park", "cost": "About $15–25" },
-    { "item": "Mid-range hotel near the parks, per night", "cost": "About $150–300" },
-    { "item": "Rental car, per day (before fuel)", "cost": "Roughly $45–90, varies by season" }
+    {
+      "item": "Theme park parking, per day",
+      "cost": "Roughly $30–35"
+    },
+    {
+      "item": "Quick-service meal inside a park",
+      "cost": "About $15–25"
+    },
+    {
+      "item": "Mid-range hotel near the parks, per night",
+      "cost": "About $150–300"
+    },
+    {
+      "item": "Rental car, per day (before fuel)",
+      "cost": "Roughly $45–90, varies by season"
+    }
   ],
   "tips": [
     "Buy theme-park tickets in advance online; prices often vary by date and are usually higher at the gate.",

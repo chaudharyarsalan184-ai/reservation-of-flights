@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import {
@@ -14,6 +15,7 @@ import { Badge } from '@/components/ui/primitives';
 import { CITIES, ROUTES, routeLabel, urls } from '@/lib/catalog';
 import { content, getAuthor } from '@/lib/content/load.server';
 import { pageMetadata } from '@/lib/seo/metadata';
+import { resolveImage } from '@/lib/images.server';
 import { JsonLd } from '@/components/seo/json-ld';
 import { articleLd, howToLd } from '@/lib/seo/schema';
 import { TOPIC_LABELS } from '@/lib/content/topics';
@@ -53,6 +55,7 @@ export default async function GuidePage({ params }: Props) {
   const g = content.guide((await params).slug);
   if (!g) notFound();
   const author = getAuthor(g.author);
+  const cover = resolveImage(g.image);
   const words = [g.summary, ...g.sections.map((s) => s.body)].join(' ').split(/\s+/).length;
   const minutes = Math.max(3, Math.round(words / 230));
   const related = [
@@ -81,6 +84,7 @@ export default async function GuidePage({ params }: Props) {
             url: urls.guide(g.slug),
             published: g.published,
             updated: g.updated,
+            ...(cover ? { image: cover.src } : {}),
             author: {
               name: author?.name ?? 'Editorial team',
               confirmed: author?.confirmed ?? false,
@@ -115,6 +119,26 @@ export default async function GuidePage({ params }: Props) {
           </div>
         </div>
       </header>
+
+      {cover ? (
+        <figure className="container-prose pt-8">
+          <Image
+            src={cover.src}
+            alt={cover.alt}
+            width={cover.width}
+            height={cover.height}
+            priority
+            fetchPriority="high"
+            sizes="(min-width: 768px) 72ch, 92vw"
+            placeholder="blur"
+            blurDataURL={cover.blurDataURL}
+            className="h-auto w-full rounded-[var(--radius-card)]"
+          />
+          {cover.credit ? (
+            <figcaption className="pt-2 text-xs text-fg-subtle">{cover.credit}</figcaption>
+          ) : null}
+        </figure>
+      ) : null}
 
       <div className="container-prose flex flex-col gap-12 py-[clamp(2.5rem,2rem+3vw,4.5rem)]">
         <nav

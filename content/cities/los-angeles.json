@@ -3,23 +3,87 @@
   "slug": "los-angeles",
   "updated": "2026-12-01",
   "summary": "Los Angeles is pleasant year-round, but late spring and September to November bring warm, sunny days with fewer coastal clouds and smaller crowds. Most visitors fly into LAX, near the beach cities, and rent a car or combine Metro trains, ride-shares and buses, because attractions are spread across a huge area.",
+  "image": {
+    "src": "/images/destinations/los-angeles/griffith-observatory-los-angeles.webp",
+    "alt": "Griffith Observatory in Los Angeles"
+  },
   "overview": "Los Angeles is a sprawling collection of neighborhoods and separate cities rather than one compact center. Hollywood, Santa Monica, Venice, Downtown, Beverly Hills and Pasadena each feel distinct, so it pays to group sightseeing by area.\n\nThe draw is variety: world-class museums, beaches, hiking in the Santa Monica Mountains, a huge food scene shaped by Mexican, Korean and many other communities, and the film industry. Allow at least four or five days, and expect to spend some of that time in traffic.",
   "bestTimeToVisit": "**September to November** is often the best overall window, with warm, clear days, ocean water at its warmest and fewer summer crowds. Hot, dry Santa Ana winds can occasionally raise wildfire risk in fall.\n\n**March to May** brings green hills and mild temperatures. **May and June** are known for \"May Gray\" and \"June Gloom,\" when morning marine clouds can linger near the coast. **July and August** are warm and busy, with inland valleys much hotter than the beaches.\n\n**Winter (December to February)** is mild, in the upper 60s °F, and when most of the year's limited rain falls.",
   "climate": {
     "source": "Approximate averages based on NOAA 1991–2020 climate normals for Downtown Los Angeles (USC)",
     "months": [
-      { "month": "Jan", "highF": 68, "lowF": 49, "rainyDays": 6 },
-      { "month": "Feb", "highF": 69, "lowF": 50, "rainyDays": 6 },
-      { "month": "Mar", "highF": 70, "lowF": 52, "rainyDays": 5 },
-      { "month": "Apr", "highF": 73, "lowF": 55, "rainyDays": 3 },
-      { "month": "May", "highF": 75, "lowF": 58, "rainyDays": 1 },
-      { "month": "Jun", "highF": 79, "lowF": 62, "rainyDays": 0 },
-      { "month": "Jul", "highF": 84, "lowF": 65, "rainyDays": 0 },
-      { "month": "Aug", "highF": 85, "lowF": 66, "rainyDays": 0 },
-      { "month": "Sep", "highF": 83, "lowF": 65, "rainyDays": 1 },
-      { "month": "Oct", "highF": 79, "lowF": 60, "rainyDays": 2 },
-      { "month": "Nov", "highF": 73, "lowF": 53, "rainyDays": 3 },
-      { "month": "Dec", "highF": 68, "lowF": 48, "rainyDays": 5 }
+      {
+        "month": "Jan",
+        "highF": 68,
+        "lowF": 49,
+        "rainyDays": 6
+      },
+      {
+        "month": "Feb",
+        "highF": 69,
+        "lowF": 50,
+        "rainyDays": 6
+      },
+      {
+        "month": "Mar",
+        "highF": 70,
+        "lowF": 52,
+        "rainyDays": 5
+      },
+      {
+        "month": "Apr",
+        "highF": 73,
+        "lowF": 55,
+        "rainyDays": 3
+      },
+      {
+        "month": "May",
+        "highF": 75,
+        "lowF": 58,
+        "rainyDays": 1
+      },
+      {
+        "month": "Jun",
+        "highF": 79,
+        "lowF": 62,
+        "rainyDays": 0
+      },
+      {
+        "month": "Jul",
+        "highF": 84,
+        "lowF": 65,
+        "rainyDays": 0
+      },
+      {
+        "month": "Aug",
+        "highF": 85,
+        "lowF": 66,
+        "rainyDays": 0
+      },
+      {
+        "month": "Sep",
+        "highF": 83,
+        "lowF": 65,
+        "rainyDays": 1
+      },
+      {
+        "month": "Oct",
+        "highF": 79,
+        "lowF": 60,
+        "rainyDays": 2
+      },
+      {
+        "month": "Nov",
+        "highF": 73,
+        "lowF": 53,
+        "rainyDays": 3
+      },
+      {
+        "month": "Dec",
+        "highF": 68,
+        "lowF": 48,
+        "rainyDays": 5
+      }
     ]
   },
   "attractions": [
@@ -54,10 +118,22 @@
   ],
   "gettingAround": "Most visitors find a **rental car** the most practical option, though traffic is heavy at peak hours. If you base yourself in one area, you can manage with **Metro** rail and buses plus **ride-shares**.\n\n- **From LAX:** taxis and ride-shares pick up at the LAX-it lot, reached by a free shuttle from the terminals. The FlyAway bus runs to Union Station in Downtown, and free shuttles connect to the LAX/Metro Transit Center for light-rail connections. See our [LAX airport guide](/airports/los-angeles-international-airport-lax/).\n- **Metro Rail** covers Downtown, Hollywood, Pasadena, Long Beach and Santa Monica. Pay with a TAP card or the TAP app.\n- **Ride-shares** are widely used for evenings out and trips between neighborhoods.\n- Allow extra time: a 15-mile trip can take over an hour at rush hour.",
   "costs": [
-    { "item": "Metro rail or bus ride (TAP)", "cost": "About $1.75" },
-    { "item": "Coffee in a café", "cost": "About $5–7" },
-    { "item": "Mid-range dinner for one (before tip)", "cost": "About $35–65" },
-    { "item": "Mid-range hotel, per night", "cost": "About $200–350" },
+    {
+      "item": "Metro rail or bus ride (TAP)",
+      "cost": "About $1.75"
+    },
+    {
+      "item": "Coffee in a café",
+      "cost": "About $5–7"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $35–65"
+    },
+    {
+      "item": "Mid-range hotel, per night",
+      "cost": "About $200–350"
+    },
     {
       "item": "Rental car, per day (before fuel and parking)",
       "cost": "Roughly $50–100, varies by season"

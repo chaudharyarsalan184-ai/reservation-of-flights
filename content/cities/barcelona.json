@@ -3,23 +3,87 @@
   "slug": "barcelona",
   "updated": "2026-12-01",
   "summary": "Barcelona is best visited from May to June and September to October, when highs are in the 70s °F and the sea is warm enough for swimming without peak-summer crowds. Flights arrive at Barcelona–El Prat Airport (BCN), linked to the center by Aerobús, Metro and train, and the Metro and walking cover most sights.",
+  "image": {
+    "src": "/images/destinations/barcelona/sagrada-familia-barcelona.webp",
+    "alt": "Sagrada Família in Barcelona"
+  },
   "overview": "Barcelona, the capital of Catalonia in northeastern Spain, combines a medieval old town, a long city beach and the extraordinary Modernista architecture of **Antoni Gaudí**, including the Sagrada Família.\n\nBoth Catalan and Spanish are official languages, and you will see Catalan on most signs. The city is famous for tapas, seafood, late dinners and a lively street life. Plan four days to see the Gaudí highlights, the Gothic Quarter and a museum or two, with time for the beach.",
   "bestTimeToVisit": "**May, June, September and early October** are the best months: warm, sunny days, a swimmable sea from about June, and fewer crowds than midsummer. La Mercè, the city's largest street festival, takes place in late September.\n\n**July and August** are hot and humid, with very busy beaches and sights. Many locals take vacations in August.\n\n**November to March** is mild, with highs in the upper 50s to low 60s °F. It is too cool for the beach, but good for museums and architecture with shorter lines.",
   "climate": {
     "source": "Approximate averages based on Spanish State Meteorological Agency (AEMET) 1991–2020 climate normals for Barcelona",
     "months": [
-      { "month": "Jan", "highF": 58, "lowF": 43, "rainyDays": 4 },
-      { "month": "Feb", "highF": 59, "lowF": 44, "rainyDays": 4 },
-      { "month": "Mar", "highF": 62, "lowF": 48, "rainyDays": 4 },
-      { "month": "Apr", "highF": 66, "lowF": 52, "rainyDays": 6 },
-      { "month": "May", "highF": 72, "lowF": 58, "rainyDays": 5 },
-      { "month": "Jun", "highF": 79, "lowF": 65, "rainyDays": 4 },
-      { "month": "Jul", "highF": 84, "lowF": 71, "rainyDays": 2 },
-      { "month": "Aug", "highF": 84, "lowF": 71, "rainyDays": 4 },
-      { "month": "Sep", "highF": 79, "lowF": 66, "rainyDays": 5 },
-      { "month": "Oct", "highF": 72, "lowF": 59, "rainyDays": 6 },
-      { "month": "Nov", "highF": 64, "lowF": 50, "rainyDays": 5 },
-      { "month": "Dec", "highF": 59, "lowF": 45, "rainyDays": 5 }
+      {
+        "month": "Jan",
+        "highF": 58,
+        "lowF": 43,
+        "rainyDays": 4
+      },
+      {
+        "month": "Feb",
+        "highF": 59,
+        "lowF": 44,
+        "rainyDays": 4
+      },
+      {
+        "month": "Mar",
+        "highF": 62,
+        "lowF": 48,
+        "rainyDays": 4
+      },
+      {
+        "month": "Apr",
+        "highF": 66,
+        "lowF": 52,
+        "rainyDays": 6
+      },
+      {
+        "month": "May",
+        "highF": 72,
+        "lowF": 58,
+        "rainyDays": 5
+      },
+      {
+        "month": "Jun",
+        "highF": 79,
+        "lowF": 65,
+        "rainyDays": 4
+      },
+      {
+        "month": "Jul",
+        "highF": 84,
+        "lowF": 71,
+        "rainyDays": 2
+      },
+      {
+        "month": "Aug",
+        "highF": 84,
+        "lowF": 71,
+        "rainyDays": 4
+      },
+      {
+        "month": "Sep",
+        "highF": 79,
+        "lowF": 66,
+        "rainyDays": 5
+      },
+      {
+        "month": "Oct",
+        "highF": 72,
+        "lowF": 59,
+        "rainyDays": 6
+      },
+      {
+        "month": "Nov",
+        "highF": 64,
+        "lowF": 50,
+        "rainyDays": 5
+      },
+      {
+        "month": "Dec",
+        "highF": 59,
+        "lowF": 45,
+        "rainyDays": 5
+      }
     ]
   },
   "attractions": [
@@ -58,14 +122,26 @@
   ],
   "gettingAround": "The **Metro** is fast and covers most of the city; buses and trams fill the gaps. Multi-trip cards such as the **T-casual** (10 journeys) are much cheaper per ride than single tickets.\n\n- **From BCN:** the Aerobús runs frequently to Plaça de Catalunya in about 35 minutes. Metro Line L9 Sud serves both terminals but requires a special airport ticket, and R2 Nord trains run from Terminal 2. Taxis to the center typically take 25–35 minutes.\n- **Walking** is the best way to explore the Gothic Quarter, El Born and the Eixample grid.\n- **Bicycles and e-scooter rentals** are common, with many bike lanes along the waterfront and in the Eixample.\n- **Taxis** are black and yellow and can be hailed on the street.",
   "costs": [
-    { "item": "T-casual card (10 Metro/bus journeys)", "cost": "About €12–13 ($13–14)" },
-    { "item": "Café con leche", "cost": "About €2–3 ($2–3.50)" },
-    { "item": "Tapas dinner for one with a drink", "cost": "About €25–45 ($27–50)" },
+    {
+      "item": "T-casual card (10 Metro/bus journeys)",
+      "cost": "About €12–13 ($13–14)"
+    },
+    {
+      "item": "Café con leche",
+      "cost": "About €2–3 ($2–3.50)"
+    },
+    {
+      "item": "Tapas dinner for one with a drink",
+      "cost": "About €25–45 ($27–50)"
+    },
     {
       "item": "Mid-range hotel, per night",
       "cost": "About €140–280 ($155–310), plus city tourist tax"
     },
-    { "item": "Sagrada Família basic ticket", "cost": "Roughly €26–36 ($28–40)" }
+    {
+      "item": "Sagrada Família basic ticket",
+      "cost": "Roughly €26–36 ($28–40)"
+    }
   ],
   "tips": [
     "Barcelona has a reputation for pickpocketing, especially on La Rambla, the Metro and beaches; keep phones and wallets secure.",

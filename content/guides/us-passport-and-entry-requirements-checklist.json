@@ -8,6 +8,10 @@
   "author": "editorial-team",
   "topic": "travel-documents",
   "summary": "Before any trip, US travelers should confirm that their passport is valid for long enough, check whether the destination needs a visa or electronic travel authorization such as the UK ETA, and use a REAL ID or passport for domestic flights. Entry rules change, so always confirm with official government websites before you book.",
+  "image": {
+    "src": "/images/guides/us-passport-and-entry-requirements-checklist/us-passport-and-boarding-pass.webp",
+    "alt": "US passport and boarding pass ready for an international flight"
+  },
   "sections": [
     {
       "heading": "Is your passport valid for long enough?",
@@ -102,7 +106,10 @@
       "label": "US Department of State: International travel country information",
       "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages.html"
     },
-    { "label": "TSA: REAL ID", "url": "https://www.tsa.gov/real-id" },
+    {
+      "label": "TSA: REAL ID",
+      "url": "https://www.tsa.gov/real-id"
+    },
     {
       "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
       "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
@@ -111,12 +118,18 @@
       "label": "European Union: Entry/Exit System (EES)",
       "url": "https://travel-europe.europa.eu/ees_en"
     },
-    { "label": "European Union: ETIAS", "url": "https://travel-europe.europa.eu/etias_en" },
+    {
+      "label": "European Union: ETIAS",
+      "url": "https://travel-europe.europa.eu/etias_en"
+    },
     {
       "label": "Australian Department of Home Affairs: Electronic Travel Authority (subclass 601)",
       "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
     },
-    { "label": "Government of India: e-Visa", "url": "https://indianvisaonline.gov.in/evisa/" },
+    {
+      "label": "Government of India: e-Visa",
+      "url": "https://indianvisaonline.gov.in/evisa/"
+    },
     {
       "label": "US Department of State: Smart Traveler Enrollment Program (STEP)",
       "url": "https://step.state.gov/"

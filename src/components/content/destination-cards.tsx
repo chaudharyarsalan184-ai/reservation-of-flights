@@ -15,7 +15,7 @@ export function CityCards({ cities }: { cities: readonly City[] }) {
           <li key={city.slug}>
             <Card interactive className="relative flex h-full flex-col overflow-hidden">
               <CityVisual
-                image={city.image}
+                image={content.city(city.slug)?.image}
                 label={city.name}
                 index={i}
                 className="aspect-[16/10]"

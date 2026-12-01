@@ -3,6 +3,10 @@
   "iata": "JFK",
   "updated": "2026-12-01",
   "summary": "John F. Kennedy International Airport (JFK) is New York City's main international airport, in Queens about 15 miles southeast of Midtown Manhattan. It handles flights to more than 200 destinations, is a hub for Delta, American and JetBlue, and connects to the city by AirTrain, subway, Long Island Rail Road and taxi.",
+  "image": {
+    "src": "/images/airports/jfk/john-f-kennedy-international-airport-terminal.webp",
+    "alt": "Passenger terminal at John F. Kennedy International Airport (JFK)"
+  },
   "overview": "JFK is the busiest international gateway in the United States and the airport most New Yorkers use for long-haul flights to Europe, Asia, the Middle East, Africa and Latin America. It is run by the Port Authority of New York and New Jersey.\n\nThe airport is in the middle of a major redevelopment. Two large new terminals, **New Terminal One** and a new **Terminal 6**, are opening in phases, and some airlines are moving between terminals as a result. **Always check your terminal on your airline's website or app shortly before you fly.**",
   "address": "Queens, NY 11430, United States",
   "website": "https://www.jfkairport.com/",
@@ -133,7 +137,10 @@
       "label": "Official JFK Airport website (Port Authority of NY & NJ)",
       "url": "https://www.jfkairport.com/"
     },
-    { "label": "JFK Airport redevelopment program", "url": "https://www.anewjfk.com/" }
+    {
+      "label": "JFK Airport redevelopment program",
+      "url": "https://www.anewjfk.com/"
+    }
   ],
   "todo": [
     "TODO-VERIFY: terminal assignments (Terminal 4/5/8 airline lists, opening status of New Terminal One and Terminal 6) on jfkairport.com shortly before launch.",

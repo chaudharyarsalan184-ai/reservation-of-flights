@@ -1,6 +1,6 @@
 import 'server-only';
-import { existsSync } from 'node:fs';
-import { join } from 'node:path';
+import { content } from './content/load.server';
+import { resolveImage } from './images.server';
 import type { IconName } from '@/components/ui/icon';
 import {
   AIRLINES,
@@ -41,7 +41,8 @@ export interface NavTile {
   label: string;
   href: string;
   meta: string;
-  image: { src: string; alt: string } | null;
+  /** Real photo once supplied (npm run images); null shows a placeholder tile. */
+  image: { src: string; alt: string; blurDataURL: string } | null;
 }
 
 export interface MegaMenu {
@@ -51,12 +52,6 @@ export interface MegaMenu {
   groups: NavGroup[];
   tiles?: NavTile[];
   footerLinks?: NavLink[];
-}
-
-/** Uses the final image only once the file exists; otherwise the UI shows a placeholder. */
-function imageIfPresent(image?: { src: string; alt: string }) {
-  if (!image) return null;
-  return existsSync(join(process.cwd(), 'public', image.src)) ? image : null;
 }
 
 const REGION_LABELS: Record<AirportRegion, string> = {
@@ -159,7 +154,7 @@ export function getMegaMenus(): MegaMenu[] {
       label: c.name,
       href: urls.city(c.slug),
       meta: getCountry(c.country)?.name ?? '',
-      image: imageIfPresent(c.image),
+      image: resolveImage(content.city(c.slug)?.image),
     })),
   };
 

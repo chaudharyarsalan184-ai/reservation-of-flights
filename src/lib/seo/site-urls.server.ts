@@ -13,6 +13,7 @@ import {
 } from '@/lib/catalog';
 import { content } from '@/lib/content/load.server';
 import { PAGE_SLUGS } from '@/lib/content/schema';
+import { resolveImage } from '@/lib/images.server';
 
 /**
  * Every indexable URL, grouped by sitemap. Single source for /sitemap.xml, the per-type
@@ -131,4 +132,16 @@ export function siteUrls(type: SitemapType): SiteUrl[] {
 
 export function allSiteUrls(): SiteUrl[] {
   return SITEMAP_TYPES.flatMap((t) => siteUrls(t));
+}
+
+/** Supplied photos per page path, for <image:image> entries in the sitemaps. */
+export function pageImages(): Map<string, { src: string; alt: string }[]> {
+  const out = new Map<string, { src: string; alt: string }[]>();
+  const add = (path: string, img: ReturnType<typeof resolveImage>) => {
+    if (img) out.set(path, [...(out.get(path) ?? []), { src: img.src, alt: img.alt }]);
+  };
+  for (const c of CITIES) add(urls.city(c.slug), resolveImage(content.city(c.slug)?.image));
+  for (const a of AIRPORTS) add(urls.airport(a.slug), resolveImage(content.airport(a.iata)?.image));
+  for (const g of content.guides()) add(urls.guide(g.slug), resolveImage(g.image));
+  return out;
 }

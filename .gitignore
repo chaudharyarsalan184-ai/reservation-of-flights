@@ -35,3 +35,7 @@ scripts/screenshots/
 
 # Runtime data (fare snapshots)
 .data
+
+# Original photos (large); only the optimised WebP output in public/images is committed
+images-src/*
+!images-src/README.md

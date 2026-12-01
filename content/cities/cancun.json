@@ -3,23 +3,75 @@
   "slug": "cancun",
   "updated": "2026-12-01",
   "summary": "Cancún is best visited from December to April, the dry season, when highs are in the low to mid 80s °F and humidity is lower. Flights land at Cancún International Airport (CUN), roughly 20 minutes from the Hotel Zone, and visitors get around by pre-booked transfer, taxi and inexpensive local buses.",
+  "image": {
+    "src": "/images/destinations/cancun/caribbean-beach-cancun.webp",
+    "alt": "Turquoise Caribbean beach in Cancún"
+  },
   "overview": "Cancún, on Mexico's Caribbean coast in the state of Quintana Roo, is one of the most popular beach destinations for US travelers. Most resorts sit along the **Hotel Zone**, a narrow strip of land between the turquoise sea and the Nichupté Lagoon. Downtown Cancún, on the mainland, is where locals live and eat, and it is cheaper and more authentically Mexican.\n\nCancún is also the gateway to the **Riviera Maya**: Playa del Carmen, Tulum, Mayan ruins such as Chichén Itzá, and hundreds of freshwater cenotes.",
   "bestTimeToVisit": "**December to April** is the dry season and peak time to visit, with sunny days, calmer seas and the highest hotel prices, especially around Christmas, New Year and US spring break in March.\n\n**May and November** are good shoulder months with fewer crowds. **June to October** is hotter, more humid and rainier, and falls in the Atlantic hurricane season (June 1 to November 30), with the highest risk typically from August to October.\n\nSince the mid-2010s, **sargassum seaweed** has washed onto Caribbean beaches in varying amounts, often most between roughly spring and late summer. Conditions change week to week, so check recent reports before you go.",
   "climate": {
     "source": "Approximate averages based on Mexico's National Meteorological Service (SMN) climate normals for Cancún",
     "months": [
-      { "month": "Jan", "highF": 83, "lowF": 67 },
-      { "month": "Feb", "highF": 84, "lowF": 68 },
-      { "month": "Mar", "highF": 86, "lowF": 70 },
-      { "month": "Apr", "highF": 88, "lowF": 73 },
-      { "month": "May", "highF": 90, "lowF": 76 },
-      { "month": "Jun", "highF": 90, "lowF": 77 },
-      { "month": "Jul", "highF": 91, "lowF": 77 },
-      { "month": "Aug", "highF": 91, "lowF": 77 },
-      { "month": "Sep", "highF": 90, "lowF": 76 },
-      { "month": "Oct", "highF": 88, "lowF": 74 },
-      { "month": "Nov", "highF": 86, "lowF": 71 },
-      { "month": "Dec", "highF": 84, "lowF": 68 }
+      {
+        "month": "Jan",
+        "highF": 83,
+        "lowF": 67
+      },
+      {
+        "month": "Feb",
+        "highF": 84,
+        "lowF": 68
+      },
+      {
+        "month": "Mar",
+        "highF": 86,
+        "lowF": 70
+      },
+      {
+        "month": "Apr",
+        "highF": 88,
+        "lowF": 73
+      },
+      {
+        "month": "May",
+        "highF": 90,
+        "lowF": 76
+      },
+      {
+        "month": "Jun",
+        "highF": 90,
+        "lowF": 77
+      },
+      {
+        "month": "Jul",
+        "highF": 91,
+        "lowF": 77
+      },
+      {
+        "month": "Aug",
+        "highF": 91,
+        "lowF": 77
+      },
+      {
+        "month": "Sep",
+        "highF": 90,
+        "lowF": 76
+      },
+      {
+        "month": "Oct",
+        "highF": 88,
+        "lowF": 74
+      },
+      {
+        "month": "Nov",
+        "highF": 86,
+        "lowF": 71
+      },
+      {
+        "month": "Dec",
+        "highF": 84,
+        "lowF": 68
+      }
     ]
   },
   "attractions": [
@@ -54,9 +106,18 @@
   ],
   "gettingAround": "Most visitors book a **private or shared transfer** from the airport to their hotel. Within the Hotel Zone, **local buses** (often marked R-1 or R-2) run frequently along Kukulcán Boulevard and are very cheap.\n\n- **From CUN:** pre-booked transfers, official airport taxis, rental cars and ADO buses to downtown Cancún and Playa del Carmen are all available. Ignore unofficial touts in the arrivals hall. See our [Cancún airport guide](/airports/cancun-international-airport-cun/).\n- **Taxis** do not use meters; agree on the fare before getting in.\n- **ADO buses** are comfortable and reliable for trips to Playa del Carmen, Tulum and Chichén Itzá.\n- **A rental car** is practical for exploring cenotes and ruins at your own pace.",
   "costs": [
-    { "item": "Hotel Zone local bus ride", "cost": "About MXN 12–15 (under $1)" },
-    { "item": "Street tacos in downtown Cancún", "cost": "About MXN 20–40 each ($1–2)" },
-    { "item": "Mid-range dinner for one in the Hotel Zone", "cost": "About MXN 500–900 ($25–50)" },
+    {
+      "item": "Hotel Zone local bus ride",
+      "cost": "About MXN 12–15 (under $1)"
+    },
+    {
+      "item": "Street tacos in downtown Cancún",
+      "cost": "About MXN 20–40 each ($1–2)"
+    },
+    {
+      "item": "Mid-range dinner for one in the Hotel Zone",
+      "cost": "About MXN 500–900 ($25–50)"
+    },
     {
       "item": "Mid-range Hotel Zone hotel, per night",
       "cost": "Roughly $150–300; all-inclusives are usually higher"

@@ -79,6 +79,8 @@ function DestinationTile({ tile, index }: { tile: NavTile; index: number }) {
             src={tile.image.src}
             alt={tile.image.alt}
             fill
+            placeholder="blur"
+            blurDataURL={tile.image.blurDataURL}
             sizes="(min-width: 1920px) 260px, (min-width: 1280px) 200px, 170px"
             className="object-cover transition-transform duration-500 group-hover/tile:scale-105"
           />

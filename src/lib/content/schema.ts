@@ -51,6 +51,22 @@ const meta = {
 };
 
 const faqs = z.array(faq).min(4).max(10);
+
+/**
+ * Image slot. `src` is the final public path (WebP, descriptive name); the page shows a branded
+ * placeholder until `npm run images` has produced that file from images-src/.
+ * Only owned or properly licensed photos; put the license/photographer in `credit`.
+ */
+const imageSlot = z.object({
+  src: z
+    .string()
+    .regex(
+      /^\/images\/(destinations|airports|airlines|deals|guides|home)\/[a-z0-9/-]+\.webp$/,
+      'Use /images/<section>/<folder>/<descriptive-name>.webp',
+    ),
+  alt: z.string().min(10).max(150).describe('Describe what the photo shows; no keyword stuffing'),
+  credit: z.string().min(3).optional().describe('e.g. "Photo: Jane Doe, licensed via Unsplash"'),
+});
 const months = [
   'Jan',
   'Feb',
@@ -96,6 +112,8 @@ export const routeContentSchema = z.object({
 export const airportContentSchema = z.object({
   ...meta,
   iata: z.string().length(3),
+  /** Terminal or airport photo. */
+  image: imageSlot.optional(),
   summary,
   overview: md,
   address: z.string().min(10),
@@ -139,6 +157,8 @@ export const cityContentSchema = z.object({
   slug: z.string(),
   summary,
   overview: md,
+  /** Hero photo (city guides, destination cards, mega-menu). */
+  image: imageSlot.optional(),
   bestTimeToVisit: md,
   climate: z.object({
     source: z.string().min(5).describe('Where the climate normals come from'),
@@ -226,6 +246,8 @@ export const guideContentSchema = z.object({
   description: z.string().min(70).max(160),
   published: isoDate,
   author: z.string().describe('Key in content/authors.json'),
+  /** Cover photo (also the BlogPosting image). */
+  image: imageSlot.optional(),
   topic: z.enum(['booking-tips', 'airports', 'destinations', 'travel-documents', 'money-saving']),
   summary,
   sections: z.array(section).min(3).max(12),
@@ -338,3 +360,4 @@ export type PageContent = z.infer<typeof pageContentSchema>;
 export type FaqItem = z.infer<typeof faq>;
 export type Section = z.infer<typeof section>;
 export type SourceLink = z.infer<typeof source>;
+export type ImageSlot = z.infer<typeof imageSlot>;

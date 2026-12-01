@@ -24,6 +24,27 @@
       "minLength": 3,
       "maxLength": 3
     },
+    "image": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "type": "string",
+          "pattern": "^\\/images\\/(destinations|airports|airlines|deals|guides|home)\\/[a-z0-9/-]+\\.webp$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 150,
+          "description": "Describe what the photo shows; no keyword stuffing"
+        },
+        "credit": {
+          "description": "e.g. \"Photo: Jane Doe, licensed via Unsplash\"",
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "required": ["src", "alt"]
+    },
     "summary": {
       "type": "string",
       "description": "40–60 word direct answer to the main question of the page"

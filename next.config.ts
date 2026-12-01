@@ -18,7 +18,7 @@ const nextConfig: NextConfig = {
   trailingSlash: true,
   skipTrailingSlashRedirect: true,
   // Content JSON is read at request time too (live deal lists), so ship it with the server.
-  outputFileTracingIncludes: { '/**': ['./content/**/*.json'] },
+  outputFileTracingIncludes: { '/**': ['./content/**/*.json', './assets/fonts/*.woff'] },
   cacheComponents: true,
   partialPrefetching: true,
   // The home folder above this repo has its own lockfile; pin the workspace root here.

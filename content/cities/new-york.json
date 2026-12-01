@@ -3,23 +3,87 @@
   "slug": "new-york",
   "updated": "2026-12-01",
   "summary": "New York is most pleasant from April to early June and September to early November, when highs sit in the 60s and 70s °F. Most international travelers arrive at JFK, with Newark and LaGuardia as alternatives. Getting around is easiest by subway, which runs 24 hours, plus walking and the occasional taxi.",
+  "image": {
+    "src": "/images/destinations/new-york/manhattan-skyline-new-york.webp",
+    "alt": "Manhattan skyline in New York City"
+  },
   "overview": "New York City is the largest city in the United States and a global center for art, finance, food and theater. Its five boroughs are Manhattan, Brooklyn, Queens, the Bronx and Staten Island, but most first-time visitors spend nearly all their time in Manhattan and nearby parts of Brooklyn.\n\nThe city rewards walking. Neighborhoods change character every few blocks, from the skyscrapers of Midtown to the brownstones of the West Village. Plan on at least four days to see the major landmarks, a Broadway show and a couple of museums without rushing.",
   "bestTimeToVisit": "**Spring (April to early June)** and **fall (September to early November)** are the sweet spots: comfortable temperatures, blooming or turning trees in Central Park and plenty of outdoor events.\n\n**Summer (late June to August)** is hot and humid, often in the mid-80s °F with occasional thunderstorms, but it brings free outdoor concerts and Shakespeare in the Park. **The holiday season (late November to December)** is festive, with the Rockefeller Center tree and window displays, and also very crowded and expensive.\n\n**January to early March** is cold, with highs around 40 °F and the chance of snow, but hotel rates are usually at their lowest of the year.",
   "climate": {
     "source": "Approximate averages based on NOAA 1991–2020 climate normals for Central Park, New York",
     "months": [
-      { "month": "Jan", "highF": 39, "lowF": 27, "rainyDays": 11 },
-      { "month": "Feb", "highF": 42, "lowF": 29, "rainyDays": 10 },
-      { "month": "Mar", "highF": 50, "lowF": 35, "rainyDays": 11 },
-      { "month": "Apr", "highF": 62, "lowF": 45, "rainyDays": 11 },
-      { "month": "May", "highF": 72, "lowF": 55, "rainyDays": 11 },
-      { "month": "Jun", "highF": 80, "lowF": 64, "rainyDays": 10 },
-      { "month": "Jul", "highF": 85, "lowF": 70, "rainyDays": 10 },
-      { "month": "Aug", "highF": 83, "lowF": 69, "rainyDays": 10 },
-      { "month": "Sep", "highF": 76, "lowF": 62, "rainyDays": 9 },
-      { "month": "Oct", "highF": 65, "lowF": 51, "rainyDays": 9 },
-      { "month": "Nov", "highF": 54, "lowF": 42, "rainyDays": 9 },
-      { "month": "Dec", "highF": 44, "lowF": 33, "rainyDays": 11 }
+      {
+        "month": "Jan",
+        "highF": 39,
+        "lowF": 27,
+        "rainyDays": 11
+      },
+      {
+        "month": "Feb",
+        "highF": 42,
+        "lowF": 29,
+        "rainyDays": 10
+      },
+      {
+        "month": "Mar",
+        "highF": 50,
+        "lowF": 35,
+        "rainyDays": 11
+      },
+      {
+        "month": "Apr",
+        "highF": 62,
+        "lowF": 45,
+        "rainyDays": 11
+      },
+      {
+        "month": "May",
+        "highF": 72,
+        "lowF": 55,
+        "rainyDays": 11
+      },
+      {
+        "month": "Jun",
+        "highF": 80,
+        "lowF": 64,
+        "rainyDays": 10
+      },
+      {
+        "month": "Jul",
+        "highF": 85,
+        "lowF": 70,
+        "rainyDays": 10
+      },
+      {
+        "month": "Aug",
+        "highF": 83,
+        "lowF": 69,
+        "rainyDays": 10
+      },
+      {
+        "month": "Sep",
+        "highF": 76,
+        "lowF": 62,
+        "rainyDays": 9
+      },
+      {
+        "month": "Oct",
+        "highF": 65,
+        "lowF": 51,
+        "rainyDays": 9
+      },
+      {
+        "month": "Nov",
+        "highF": 54,
+        "lowF": 42,
+        "rainyDays": 9
+      },
+      {
+        "month": "Dec",
+        "highF": 44,
+        "lowF": 33,
+        "rainyDays": 11
+      }
     ]
   },
   "attractions": [
@@ -58,14 +122,26 @@
   ],
   "gettingAround": "The **subway** runs 24 hours and reaches nearly every neighborhood visitors are likely to see. Tap a contactless bank card or phone at the turnstile using the OMNY system; after a set number of paid rides in a seven-day period, further rides that week are free.\n\n- **From JFK:** take the AirTrain to Jamaica (for the E subway or the faster Long Island Rail Road) or Howard Beach (A subway). Taxis charge a flat fare to Manhattan plus surcharges and tolls. See our [JFK airport guide](/airports/john-f-kennedy-international-airport-jfk/).\n- **From Newark (EWR):** the AirTrain connects to NJ Transit and Amtrak trains to Penn Station in Midtown, roughly 30 minutes.\n- **From LaGuardia (LGA):** the free Q70 LaGuardia Link bus connects to several subway lines in Queens; taxis and ride-shares are also common.\n- **Yellow cabs** can be hailed on the street in Manhattan; ride-share apps work everywhere.\n- **Walking** is often fastest for short hops in Midtown, where traffic is slow.",
   "costs": [
-    { "item": "Subway or bus ride (OMNY contactless)", "cost": "About $3" },
-    { "item": "Coffee in a café", "cost": "About $4–7" },
-    { "item": "Mid-range dinner for one (before tip)", "cost": "About $40–75" },
+    {
+      "item": "Subway or bus ride (OMNY contactless)",
+      "cost": "About $3"
+    },
+    {
+      "item": "Coffee in a café",
+      "cost": "About $4–7"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $40–75"
+    },
     {
       "item": "Mid-range Manhattan hotel, per night",
       "cost": "About $250–450, higher in December"
     },
-    { "item": "Broadway ticket", "cost": "Roughly $80–250+, depending on the show and seat" }
+    {
+      "item": "Broadway ticket",
+      "cost": "Roughly $80–250+, depending on the show and seat"
+    }
   ],
   "tips": [
     "Tip 18–20% at sit-down restaurants and add a few dollars per drink at bars; New York sales tax of roughly 8.875% is added on top of menu prices.",

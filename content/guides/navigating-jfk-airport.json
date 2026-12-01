@@ -8,6 +8,10 @@
   "author": "editorial-team",
   "topic": "airports",
   "summary": "To navigate JFK smoothly, confirm your terminal with your airline shortly before you fly, because terminals are changing during the airport's redevelopment. Use the AirTrain to reach the subway or Long Island Rail Road, arrive about three hours early for international flights, and allow extra time if you need to change terminals.",
+  "image": {
+    "src": "/images/guides/navigating-jfk-airport/jfk-airport-departures-hall.webp",
+    "alt": "Departures hall at JFK Airport in New York"
+  },
   "sections": [
     {
       "heading": "Why can JFK feel confusing?",
@@ -69,7 +73,10 @@
       "label": "Official JFK Airport website (Port Authority of NY & NJ)",
       "url": "https://www.jfkairport.com/"
     },
-    { "label": "JFK Airport redevelopment program", "url": "https://www.anewjfk.com/" },
+    {
+      "label": "JFK Airport redevelopment program",
+      "url": "https://www.anewjfk.com/"
+    },
     {
       "label": "TSA: Liquids, aerosols and gels rule",
       "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"

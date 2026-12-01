@@ -3,23 +3,87 @@
   "slug": "dubai",
   "updated": "2026-12-01",
   "summary": "Dubai is best visited from November to March, when highs are in the mid-70s to mid-80s °F and beaches, desert trips and outdoor dining are comfortable. Flights arrive at Dubai International Airport (DXB), connected to Downtown by the Dubai Metro Red Line in about 20–30 minutes, and taxis and ride-hailing apps fill the gaps.",
+  "image": {
+    "src": "/images/destinations/dubai/dubai-skyline-burj-khalifa.webp",
+    "alt": "Dubai skyline with the Burj Khalifa"
+  },
   "overview": "Dubai is the best-known of the seven emirates that make up the United Arab Emirates. In a few decades it grew from a trading port on Dubai Creek into a city of record-breaking skyscrapers, vast malls, beach resorts and artificial islands.\n\nThe city stretches along the coast. **Downtown**, with the Burj Khalifa and Dubai Mall, and **Dubai Marina** are modern hubs, while the **Al Fahidi** and **Deira** areas around the Creek preserve older souks and wind-tower houses. Three to four days covers the highlights, plus a desert excursion.",
   "bestTimeToVisit": "**November to March** is the best time to visit, with warm, sunny days and pleasant evenings. It is also peak season, with major events, outdoor markets and higher hotel rates, especially around Christmas and New Year.\n\n**April and October** are hot but manageable, with highs in the 90s °F. **May to September** is extremely hot and humid, with highs often above 100 °F; life moves indoors to malls and air-conditioned attractions, and hotel deals are common.\n\nThe dates of **Ramadan** move about 11 days earlier each year. Visitors are welcome during the holy month, but expect shorter business hours and be respectful by not eating or drinking in public during daylight.",
   "climate": {
     "source": "Approximate averages based on UAE National Center of Meteorology climate data for Dubai International Airport",
     "months": [
-      { "month": "Jan", "highF": 75, "lowF": 58, "rainyDays": 2 },
-      { "month": "Feb", "highF": 78, "lowF": 60, "rainyDays": 2 },
-      { "month": "Mar", "highF": 84, "lowF": 65, "rainyDays": 2 },
-      { "month": "Apr", "highF": 92, "lowF": 71, "rainyDays": 1 },
-      { "month": "May", "highF": 101, "lowF": 79, "rainyDays": 0 },
-      { "month": "Jun", "highF": 104, "lowF": 83, "rainyDays": 0 },
-      { "month": "Jul", "highF": 106, "lowF": 86, "rainyDays": 0 },
-      { "month": "Aug", "highF": 106, "lowF": 87, "rainyDays": 0 },
-      { "month": "Sep", "highF": 103, "lowF": 82, "rainyDays": 0 },
-      { "month": "Oct", "highF": 96, "lowF": 75, "rainyDays": 0 },
-      { "month": "Nov", "highF": 86, "lowF": 67, "rainyDays": 1 },
-      { "month": "Dec", "highF": 78, "lowF": 61, "rainyDays": 2 }
+      {
+        "month": "Jan",
+        "highF": 75,
+        "lowF": 58,
+        "rainyDays": 2
+      },
+      {
+        "month": "Feb",
+        "highF": 78,
+        "lowF": 60,
+        "rainyDays": 2
+      },
+      {
+        "month": "Mar",
+        "highF": 84,
+        "lowF": 65,
+        "rainyDays": 2
+      },
+      {
+        "month": "Apr",
+        "highF": 92,
+        "lowF": 71,
+        "rainyDays": 1
+      },
+      {
+        "month": "May",
+        "highF": 101,
+        "lowF": 79,
+        "rainyDays": 0
+      },
+      {
+        "month": "Jun",
+        "highF": 104,
+        "lowF": 83,
+        "rainyDays": 0
+      },
+      {
+        "month": "Jul",
+        "highF": 106,
+        "lowF": 86,
+        "rainyDays": 0
+      },
+      {
+        "month": "Aug",
+        "highF": 106,
+        "lowF": 87,
+        "rainyDays": 0
+      },
+      {
+        "month": "Sep",
+        "highF": 103,
+        "lowF": 82,
+        "rainyDays": 0
+      },
+      {
+        "month": "Oct",
+        "highF": 96,
+        "lowF": 75,
+        "rainyDays": 0
+      },
+      {
+        "month": "Nov",
+        "highF": 86,
+        "lowF": 67,
+        "rainyDays": 1
+      },
+      {
+        "month": "Dec",
+        "highF": 78,
+        "lowF": 61,
+        "rainyDays": 2
+      }
     ]
   },
   "attractions": [
@@ -58,9 +122,18 @@
   ],
   "gettingAround": "The **Dubai Metro** is clean, driverless and inexpensive, with Red and Green lines covering the airport, Downtown, Dubai Marina and the Creek. Pay with a rechargeable **Nol card**; the Gold Class carriage costs more, and some carriages are reserved for women and children.\n\n- **From DXB:** the Red Line stops at Terminals 1 and 3, reaching the Burj Khalifa/Dubai Mall station in roughly 20–30 minutes. Taxis wait outside arrivals and are metered. Terminal 2 has no metro station. See our [Dubai airport guide](/airports/dubai-international-airport-dxb/).\n- **Taxis and ride-hailing apps** (such as Careem and Uber) are reasonably priced and widely used.\n- **The Dubai Tram** runs along Dubai Marina and JBR, linking to the Palm Monorail.\n- **Walking** is pleasant in cooler months but impractical between areas in the heat.",
   "costs": [
-    { "item": "Metro ride (Nol card, standard class)", "cost": "About AED 3–8.50 ($1–2.30)" },
-    { "item": "Coffee in a café", "cost": "About AED 18–25 ($5–7)" },
-    { "item": "Mid-range dinner for one", "cost": "About AED 100–200 ($27–55)" },
+    {
+      "item": "Metro ride (Nol card, standard class)",
+      "cost": "About AED 3–8.50 ($1–2.30)"
+    },
+    {
+      "item": "Coffee in a café",
+      "cost": "About AED 18–25 ($5–7)"
+    },
+    {
+      "item": "Mid-range dinner for one",
+      "cost": "About AED 100–200 ($27–55)"
+    },
     {
       "item": "Mid-range hotel, per night (winter)",
       "cost": "About AED 600–1,200 ($165–330), plus tourism dirham fee"

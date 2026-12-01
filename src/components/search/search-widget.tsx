@@ -151,6 +151,8 @@ export function SearchWidget({
       aria-label={title ?? 'Search flights'}
       className={clsx(
         'rounded-[var(--radius-card)] bg-surface text-fg shadow-raised',
+        // Layout responds to the widget's own width (hero card, sidebar or full-width bar).
+        '@container',
         bar ? 'p-4 sm:p-5' : 'p-5 sm:p-6',
         className,
       )}
@@ -203,15 +205,15 @@ export function SearchWidget({
             className={clsx(
               'mt-4 grid gap-4',
               bar
-                ? 'sm:grid-cols-2 2xl:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_minmax(0,1.7fr)_minmax(0,1.15fr)_auto] 2xl:items-start'
-                : 'sm:grid-cols-2',
+                ? '@md:grid-cols-2 @[90rem]:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_minmax(0,1.7fr)_minmax(0,1.15fr)_auto] @[90rem]:items-start'
+                : '@md:grid-cols-2',
             )}
           >
             <div
               className={clsx(
-                'relative grid gap-4 sm:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] sm:items-end',
+                'relative grid gap-4 @md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] @md:items-end',
                 // In the wide bar layout the From/swap/To fields join the parent grid directly.
-                bar ? 'sm:col-span-2 2xl:col-span-1 2xl:contents' : 'sm:col-span-2',
+                bar ? '@md:col-span-2 @[90rem]:col-span-1 @[90rem]:contents' : '@md:col-span-2',
               )}
             >
               <AirportCombobox
@@ -227,11 +229,11 @@ export function SearchWidget({
                 aria-label="Swap origin and destination"
                 className={clsx(
                   'grid size-11 place-items-center self-end justify-self-center rounded-full border border-border-strong bg-surface text-fg-muted hover:border-primary hover:text-primary',
-                  bar && '2xl:mt-7',
-                  !bar && 'sm:mb-0.5',
+                  bar && '@[90rem]:mt-7',
+                  !bar && '@md:mb-0.5',
                 )}
               >
-                <Icon name="swap" size={18} className="rotate-90 sm:rotate-0" />
+                <Icon name="swap" size={18} className="rotate-90 @md:rotate-0" />
               </button>
               <AirportCombobox
                 label="To"
@@ -241,7 +243,7 @@ export function SearchWidget({
                 error={errors.to}
               />
             </div>
-            <div className={clsx(!bar && 'sm:col-span-2')}>
+            <div className={clsx(!bar && '@md:col-span-2')}>
               <DateRangePicker
                 trip={trip}
                 depart={depart}
@@ -254,7 +256,7 @@ export function SearchWidget({
                 errors={{ depart: errors.depart, ret: errors.ret }}
               />
             </div>
-            <div className={clsx(!bar && 'sm:col-span-2')}>
+            <div className={clsx(!bar && '@md:col-span-2')}>
               <TravelersPicker value={travelers} onChange={setTravelers} />
             </div>
             <button
@@ -265,7 +267,9 @@ export function SearchWidget({
                 'lg',
                 clsx(
                   'w-full',
-                  bar ? 'sm:col-span-2 2xl:col-span-1 2xl:mt-7 2xl:w-auto' : 'sm:col-span-2',
+                  bar
+                    ? '@md:col-span-2 @[90rem]:col-span-1 @[90rem]:mt-7 @[90rem]:w-auto'
+                    : '@md:col-span-2',
                 ),
               )}
             >

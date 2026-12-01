@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { cn } from '@/lib/cn';
-import { imageIfPresent } from '@/lib/images.server';
+import type { ImageSlot } from '@/lib/content/schema';
+import { resolveImage } from '@/lib/images.server';
 
 const GRADIENTS = [
   'from-sky-400 to-navy-700',
@@ -10,8 +11,9 @@ const GRADIENTS = [
 ];
 
 /**
- * City photo when supplied (Phase 6), otherwise a branded gradient placeholder.
- * `priority` for above-the-fold (LCP) usage only.
+ * Photo for a content image slot, or a branded gradient placeholder (decorative, aria-hidden)
+ * until the photo is supplied. The container's aspect ratio reserves the space (no layout shift);
+ * `priority` only for the above-the-fold (LCP) image, everything else lazy-loads.
  */
 export function CityVisual({
   image,
@@ -20,26 +22,38 @@ export function CityVisual({
   sizes,
   priority,
   className,
+  showCredit,
 }: {
-  image?: { src: string; alt: string } | null;
+  image?: ImageSlot | null;
   label: string;
   index?: number;
   sizes: string;
   priority?: boolean;
   className?: string;
+  showCredit?: boolean;
 }) {
-  const img = imageIfPresent(image);
+  const img = resolveImage(image);
   return (
     <div className={cn('relative overflow-hidden bg-navy-800', className)}>
       {img ? (
-        <Image
-          src={img.src}
-          alt={img.alt}
-          fill
-          sizes={sizes}
-          priority={priority}
-          className="object-cover"
-        />
+        <>
+          <Image
+            src={img.src}
+            alt={img.alt}
+            fill
+            sizes={sizes}
+            priority={priority}
+            fetchPriority={priority ? 'high' : undefined}
+            placeholder="blur"
+            blurDataURL={img.blurDataURL}
+            className="object-cover"
+          />
+          {showCredit && img.credit ? (
+            <span className="absolute right-2 bottom-2 rounded bg-navy-950/60 px-1.5 py-0.5 text-[0.6875rem] text-white">
+              {img.credit}
+            </span>
+          ) : null}
+        </>
       ) : (
         <div
           aria-hidden

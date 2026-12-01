@@ -158,7 +158,8 @@ export default async function CityPage({ params }: Props) {
         updated={c.updated}
         aside={
           <CityVisual
-            image={city.image}
+            image={c.image}
+            showCredit
             label={city.name}
             priority
             className="aspect-[4/3] rounded-[var(--radius-card)] shadow-raised"

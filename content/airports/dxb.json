@@ -3,6 +3,10 @@
   "iata": "DXB",
   "updated": "2026-12-01",
   "summary": "Dubai International Airport (DXB) is Dubai's main airport, in the Al Garhoud area about 3 miles from Deira and roughly 9 miles from Downtown Dubai. It is the home hub of Emirates and flydubai and one of the world's busiest airports for international passengers. Dubai Metro, taxis and ride-hailing connect it to the city.",
+  "image": {
+    "src": "/images/airports/dxb/dubai-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Dubai International Airport (DXB)"
+  },
   "overview": "DXB is one of the world's great connecting airports, linking Europe, Asia, Africa and Australia, and many US travelers pass through it on [Emirates](/airlines/emirates/) on the way to India, Southeast Asia or Africa. It is run by **Dubai Airports**, a government-owned company.\n\nThe airport has three passenger terminals. **Terminal 3** is used only by Emirates and is one of the largest airport buildings in the world, with Concourses A and B; **Terminal 1** serves most other international airlines from Concourse D; **Terminal 2** is mainly used by flydubai and some regional airlines. Dubai is planning to move flights over time to the much larger **Al Maktoum International Airport (DWC)** at Dubai World Central, but DXB remains the main airport for now. See our [Dubai guide](/destinations/asia/united-arab-emirates/dubai/).",
   "address": "Dubai International Airport, Al Garhoud, Dubai, United Arab Emirates",
   "website": "https://www.dubaiairports.ae/",

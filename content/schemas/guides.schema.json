@@ -43,6 +43,27 @@
       "type": "string",
       "description": "Key in content/authors.json"
     },
+    "image": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "type": "string",
+          "pattern": "^\\/images\\/(destinations|airports|airlines|deals|guides|home)\\/[a-z0-9/-]+\\.webp$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 150,
+          "description": "Describe what the photo shows; no keyword stuffing"
+        },
+        "credit": {
+          "description": "e.g. \"Photo: Jane Doe, licensed via Unsplash\"",
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "required": ["src", "alt"]
+    },
     "topic": {
       "type": "string",
       "enum": ["booking-tips", "airports", "destinations", "travel-documents", "money-saving"]

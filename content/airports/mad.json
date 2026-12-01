@@ -3,6 +3,10 @@
   "iata": "MAD",
   "updated": "2026-12-01",
   "summary": "Adolfo Suárez Madrid-Barajas Airport (MAD) is Spain's busiest airport, about 8 miles northeast of central Madrid. It is the main hub for Iberia and Air Europa and Europe's leading gateway to Latin America. Metro Line 8, Cercanías trains, a 24-hour express bus and flat-fare taxis connect it to the city.",
+  "image": {
+    "src": "/images/airports/mad/adolfo-suarez-madrid-barajas-airport-terminal.webp",
+    "alt": "Passenger terminal at Adolfo Suárez Madrid-Barajas Airport (MAD)"
+  },
   "overview": "Madrid-Barajas is one of Europe's largest airports and the main European connecting point for flights to and from Latin America. It is run by **Aena**, Spain's state airport operator. Iberia and its oneworld partners use the striking **Terminal 4**, with its wavy bamboo-lined roof, while most other airlines use Terminals 1, 2 and 3.\n\nThe two groups of terminals are about 2 miles apart. A **free shuttle bus** runs between them around the clock, and Metro Line 8 also stops at both. Terminal 4 has a satellite building, **T4S**, used for most non-Schengen flights, including to the US; it is reached by an underground airside train. See our [Madrid guide](/destinations/europe/spain/madrid/).",
   "address": "Avenida de la Hispanidad, s/n, 28042 Madrid, Spain",
   "website": "https://www.aena.es/en/adolfo-suarez-madrid-barajas.html",
@@ -134,7 +138,10 @@
       "label": "Official Madrid-Barajas Airport website (Aena)",
       "url": "https://www.aena.es/en/adolfo-suarez-madrid-barajas.html"
     },
-    { "label": "Metro de Madrid", "url": "https://www.metromadrid.es/en" },
+    {
+      "label": "Metro de Madrid",
+      "url": "https://www.metromadrid.es/en"
+    },
     {
       "label": "Renfe Cercanías Madrid",
       "url": "https://www.renfe.com/es/en/suburban/suburban-madrid"

@@ -8,6 +8,10 @@
   "author": "editorial-team",
   "topic": "booking-tips",
   "summary": "To get through a long-haul flight comfortably, choose your flight and seat carefully, pack a small comfort kit, drink water, move around regularly to reduce the risk of blood clots, and shift your sleep toward your destination's time zone. Plan your first day so you stay awake until local bedtime.",
+  "image": {
+    "src": "/images/guides/how-to-survive-a-long-haul-flight/passenger-resting-on-long-haul-flight.webp",
+    "alt": "Passenger resting with a neck pillow on a long-haul flight"
+  },
   "sections": [
     {
       "heading": "How do you choose the right long-haul flight?",
@@ -57,7 +61,10 @@
     }
   ],
   "sources": [
-    { "label": "CDC: Travelers' Health", "url": "https://wwwnc.cdc.gov/travel" },
+    {
+      "label": "CDC: Travelers' Health",
+      "url": "https://wwwnc.cdc.gov/travel"
+    },
     {
       "label": "TSA: Liquids, aerosols and gels rule",
       "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"

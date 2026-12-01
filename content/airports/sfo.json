@@ -3,6 +3,10 @@
   "iata": "SFO",
   "updated": "2026-12-01",
   "summary": "San Francisco International Airport (SFO) is the Bay Area's largest airport, on the shore of San Francisco Bay about 13 miles south of downtown San Francisco. It is a major hub for United Airlines and a base for Alaska Airlines, and connects to the city by BART train, taxi, ride-share and shuttle.",
+  "image": {
+    "src": "/images/airports/sfo/san-francisco-international-airport-terminal.webp",
+    "alt": "Passenger terminal at San Francisco International Airport (SFO)"
+  },
   "overview": "SFO is the main international gateway for Northern California and Silicon Valley, with many nonstop flights to Asia, Europe and Australia. It is owned by the City and County of San Francisco, although it sits in San Mateo County. [United Airlines](/airlines/united-airlines/) runs one of its largest hubs here.\n\nThe airport has four terminals around a central parking garage: **Harvey Milk Terminal 1**, **Terminal 2**, **Terminal 3** and the **International Terminal** (Boarding Areas A and G). A free **AirTrain** links them with the BART station, the rental car center and hotels. Most terminals are connected airside, so you can often walk between them without clearing security again. Fog on summer mornings can cause delays because it limits how many planes can land at once.",
   "address": "San Francisco International Airport, San Francisco, CA 94128, United States",
   "website": "https://www.flysfo.com/",
@@ -138,7 +142,10 @@
       "label": "Official San Francisco International Airport website",
       "url": "https://www.flysfo.com/"
     },
-    { "label": "BART (Bay Area Rapid Transit)", "url": "https://www.bart.gov/" }
+    {
+      "label": "BART (Bay Area Rapid Transit)",
+      "url": "https://www.bart.gov/"
+    }
   ],
   "todo": [
     "TODO-VERIFY: terminal assignments (Terminal 1 vs Terminal 2 for Alaska, American, Delta, JetBlue and Southwest).",

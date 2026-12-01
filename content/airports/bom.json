@@ -3,6 +3,10 @@
   "iata": "BOM",
   "updated": "2026-12-01",
   "summary": "Chhatrapati Shivaji Maharaj International Airport (BOM) is Mumbai's main airport, in the suburbs of Santacruz and Sahar about 15 miles north of South Mumbai. It is a major hub for Air India and IndiGo. Prepaid taxis, app cabs and Mumbai Metro lines connect it to the city, though traffic can be heavy.",
+  "image": {
+    "src": "/images/airports/bom/chhatrapati-shivaji-maharaj-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Chhatrapati Shivaji Maharaj International Airport (BOM)"
+  },
   "overview": "Mumbai's airport is one of India's two busiest and the main gateway to western India, including Goa and Pune. It is run by **Mumbai International Airport Limited**, part of the Adani Group. The airport is squeezed between dense neighborhoods, so its runways and terminals are crowded at peak times.\n\nIt has two terminals on opposite sides of the airfield. **Terminal 2**, opened in 2014, handles all international flights and many domestic ones, and is known for its four-story art wall, the **Jaya He** museum, displaying thousands of works of Indian art. **Terminal 1** handles domestic flights. Mumbai's second airport, **Navi Mumbai International Airport**, has begun operations across the harbor, and some airlines are moving flights there. See our [Mumbai guide](/destinations/asia/india/mumbai/).",
   "address": "Chhatrapati Shivaji Maharaj International Airport, Sahar Road, Andheri East, Mumbai, Maharashtra 400099, India",
   "website": "https://www.csmia.adaniairports.com/",
@@ -118,7 +122,10 @@
       "label": "Official Mumbai Airport website (Adani Airports)",
       "url": "https://www.csmia.adaniairports.com/"
     },
-    { "label": "Mumbai Metro Rail Corporation (Line 3)", "url": "https://mmrcl.com/" }
+    {
+      "label": "Mumbai Metro Rail Corporation (Line 3)",
+      "url": "https://mmrcl.com/"
+    }
   ],
   "todo": [
     "TODO-VERIFY: Metro Line 3 (Aqua Line) stations at both terminals and journey time to South Mumbai.",

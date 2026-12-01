@@ -3,6 +3,10 @@
   "iata": "LHR",
   "updated": "2026-12-01",
   "summary": "London Heathrow Airport (LHR) is the UK's largest airport, about 15 miles west of central London. It is the main hub for British Airways and Virgin Atlantic and is served by nearly every major US airline. The Elizabeth line, Heathrow Express, Piccadilly line, buses and taxis connect it to the city.",
+  "image": {
+    "src": "/images/airports/lhr/london-heathrow-airport-terminal.webp",
+    "alt": "Passenger terminal at London Heathrow Airport (LHR)"
+  },
   "overview": "Heathrow is the busiest airport in Europe and the main transatlantic gateway between the US and the UK. It is the home base of [British Airways](/airlines/british-airways/) and Virgin Atlantic, and nearly every major US airline flies here.\n\nHeathrow has four passenger terminals: **2, 3, 4 and 5**. Airlines are largely grouped by alliance, but there are exceptions, so check your terminal. Terminals 2 and 3 share a central area with a train station; Terminals 4 and 5 have their own stations. US citizens now need a **UK Electronic Travel Authorisation (ETA)** before flying to the UK, including to connect at Heathrow in some cases. See our [London guide](/destinations/europe/united-kingdom/london/).",
   "address": "Longford, Hounslow TW6, United Kingdom",
   "website": "https://www.heathrow.com/",
@@ -152,8 +156,14 @@
     }
   ],
   "sources": [
-    { "label": "Official Heathrow Airport website", "url": "https://www.heathrow.com/" },
-    { "label": "Transport for London (TfL)", "url": "https://tfl.gov.uk/" },
+    {
+      "label": "Official Heathrow Airport website",
+      "url": "https://www.heathrow.com/"
+    },
+    {
+      "label": "Transport for London (TfL)",
+      "url": "https://tfl.gov.uk/"
+    },
     {
       "label": "UK government: Electronic Travel Authorisation (ETA)",
       "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"

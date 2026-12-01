@@ -3,23 +3,87 @@
   "slug": "chicago",
   "updated": "2026-12-01",
   "summary": "Chicago is best visited from late May to early October, when highs reach the 70s and 80s °F and the lakefront, festivals and river cruises are in full swing. Most travelers fly into O'Hare (ORD) or Midway (MDW), both linked to downtown by CTA 'L' trains, which also cover most neighborhoods.",
+  "image": {
+    "src": "/images/destinations/chicago/millennium-park-and-cloud-gate-chicago.webp",
+    "alt": "Millennium Park and Cloud Gate in Chicago"
+  },
   "overview": "Chicago sits on the southwestern shore of Lake Michigan and is famous for its architecture, museums, blues and jazz, and food, from deep-dish pizza to Italian beef and an acclaimed fine-dining scene.\n\nThe compact downtown area, known as **the Loop**, holds many of the main sights, and the lakefront trail runs for miles along beaches and parks. Three to four days is enough for a first visit.",
   "bestTimeToVisit": "**Late May to early October** is peak season. Summer brings festivals in Grant Park, beach days on the lakefront, Cubs games at Wrigley Field and architecture boat tours on the river. July and August can be humid, with occasional thunderstorms.\n\n**September and early October** are often the sweet spot, with mild days and fewer crowds. **Winter (December to February)** is cold, with highs near freezing, wind off the lake and regular snow, but hotels are cheaper and holiday markets add atmosphere in December.",
   "climate": {
     "source": "Approximate averages based on NOAA 1991–2020 climate normals for Chicago O'Hare International Airport",
     "months": [
-      { "month": "Jan", "highF": 32, "lowF": 18, "rainyDays": 11 },
-      { "month": "Feb", "highF": 36, "lowF": 21, "rainyDays": 9 },
-      { "month": "Mar", "highF": 47, "lowF": 30, "rainyDays": 11 },
-      { "month": "Apr", "highF": 59, "lowF": 40, "rainyDays": 12 },
-      { "month": "May", "highF": 70, "lowF": 50, "rainyDays": 12 },
-      { "month": "Jun", "highF": 80, "lowF": 60, "rainyDays": 11 },
-      { "month": "Jul", "highF": 84, "lowF": 66, "rainyDays": 10 },
-      { "month": "Aug", "highF": 82, "lowF": 65, "rainyDays": 9 },
-      { "month": "Sep", "highF": 75, "lowF": 56, "rainyDays": 9 },
-      { "month": "Oct", "highF": 62, "lowF": 44, "rainyDays": 10 },
-      { "month": "Nov", "highF": 48, "lowF": 33, "rainyDays": 10 },
-      { "month": "Dec", "highF": 36, "lowF": 23, "rainyDays": 11 }
+      {
+        "month": "Jan",
+        "highF": 32,
+        "lowF": 18,
+        "rainyDays": 11
+      },
+      {
+        "month": "Feb",
+        "highF": 36,
+        "lowF": 21,
+        "rainyDays": 9
+      },
+      {
+        "month": "Mar",
+        "highF": 47,
+        "lowF": 30,
+        "rainyDays": 11
+      },
+      {
+        "month": "Apr",
+        "highF": 59,
+        "lowF": 40,
+        "rainyDays": 12
+      },
+      {
+        "month": "May",
+        "highF": 70,
+        "lowF": 50,
+        "rainyDays": 12
+      },
+      {
+        "month": "Jun",
+        "highF": 80,
+        "lowF": 60,
+        "rainyDays": 11
+      },
+      {
+        "month": "Jul",
+        "highF": 84,
+        "lowF": 66,
+        "rainyDays": 10
+      },
+      {
+        "month": "Aug",
+        "highF": 82,
+        "lowF": 65,
+        "rainyDays": 9
+      },
+      {
+        "month": "Sep",
+        "highF": 75,
+        "lowF": 56,
+        "rainyDays": 9
+      },
+      {
+        "month": "Oct",
+        "highF": 62,
+        "lowF": 44,
+        "rainyDays": 10
+      },
+      {
+        "month": "Nov",
+        "highF": 48,
+        "lowF": 33,
+        "rainyDays": 10
+      },
+      {
+        "month": "Dec",
+        "highF": 36,
+        "lowF": 23,
+        "rainyDays": 11
+      }
     ]
   },
   "attractions": [
@@ -58,13 +122,22 @@
       "item": "CTA train or bus ride",
       "cost": "About $2.25–2.50 (higher when boarding at O'Hare)"
     },
-    { "item": "Deep-dish pizza for two", "cost": "About $30–45" },
-    { "item": "Mid-range dinner for one (before tip)", "cost": "About $35–60" },
+    {
+      "item": "Deep-dish pizza for two",
+      "cost": "About $30–45"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $35–60"
+    },
     {
       "item": "Mid-range downtown hotel, per night",
       "cost": "About $180–320, higher during big conventions"
     },
-    { "item": "Architecture river cruise", "cost": "Roughly $50–65" }
+    {
+      "item": "Architecture river cruise",
+      "cost": "Roughly $50–65"
+    }
   ],
   "tips": [
     "Check the convention calendar before booking; large trade shows at McCormick Place can push hotel prices sharply higher.",

@@ -29,8 +29,6 @@ export interface City {
   airports: string[];
   /** Shown with an image in the Destinations mega-menu. */
   featured?: boolean;
-  /** Final image path (WebP). Placeholder gradient is shown until the file exists (Phase 6). */
-  image?: { src: string; alt: string };
 }
 
 export type AirportRegion = 'north-america' | 'latin-america' | 'europe' | 'asia' | 'middle-east';
@@ -98,11 +96,6 @@ export const COUNTRIES: readonly Country[] = [
   { slug: 'australia', name: 'Australia', continent: 'oceania', kind: 'country' },
 ];
 
-const img = (city: string, file: string, alt: string) => ({
-  src: `/images/destinations/${city}/${file}.webp`,
-  alt,
-});
-
 export const CITIES: readonly City[] = [
   {
     slug: 'new-york',
@@ -110,7 +103,6 @@ export const CITIES: readonly City[] = [
     country: 'united-states',
     airports: ['JFK', 'EWR', 'LGA'],
     featured: true,
-    image: img('new-york', 'manhattan-skyline-new-york', 'Manhattan skyline in New York City'),
   },
   { slug: 'los-angeles', name: 'Los Angeles', country: 'united-states', airports: ['LAX'] },
   { slug: 'chicago', name: 'Chicago', country: 'united-states', airports: ['ORD', 'MDW'] },
@@ -123,7 +115,6 @@ export const CITIES: readonly City[] = [
     country: 'mexico',
     airports: ['CUN'],
     featured: true,
-    image: img('cancun', 'caribbean-beach-cancun', 'Turquoise Caribbean beach in Cancún'),
   },
   { slug: 'mexico-city', name: 'Mexico City', country: 'mexico', airports: ['MEX'] },
   { slug: 'san-juan', name: 'San Juan', country: 'puerto-rico', airports: ['SJU'] },
@@ -133,7 +124,6 @@ export const CITIES: readonly City[] = [
     country: 'united-kingdom',
     airports: ['LHR', 'LGW', 'STN'],
     featured: true,
-    image: img('london', 'tower-bridge-london', 'Tower Bridge over the River Thames in London'),
   },
   {
     slug: 'paris',
@@ -141,7 +131,6 @@ export const CITIES: readonly City[] = [
     country: 'france',
     airports: ['CDG', 'ORY'],
     featured: true,
-    image: img('paris', 'eiffel-tower-paris', 'The Eiffel Tower in Paris'),
   },
   {
     slug: 'rome',
@@ -149,7 +138,6 @@ export const CITIES: readonly City[] = [
     country: 'italy',
     airports: ['FCO'],
     featured: true,
-    image: img('rome', 'colosseum-rome', 'The Colosseum in Rome'),
   },
   { slug: 'barcelona', name: 'Barcelona', country: 'spain', airports: ['BCN'] },
   { slug: 'madrid', name: 'Madrid', country: 'spain', airports: ['MAD'] },
@@ -159,7 +147,6 @@ export const CITIES: readonly City[] = [
     country: 'japan',
     airports: ['HND', 'NRT'],
     featured: true,
-    image: img('tokyo', 'shibuya-crossing-tokyo', 'Shibuya Crossing in Tokyo at night'),
   },
   { slug: 'delhi', name: 'Delhi', country: 'india', airports: ['DEL'] },
   { slug: 'mumbai', name: 'Mumbai', country: 'india', airports: ['BOM'] },
@@ -169,7 +156,6 @@ export const CITIES: readonly City[] = [
     country: 'united-arab-emirates',
     airports: ['DXB'],
     featured: true,
-    image: img('dubai', 'dubai-skyline-burj-khalifa', 'Dubai skyline with the Burj Khalifa'),
   },
   { slug: 'rio-de-janeiro', name: 'Rio de Janeiro', country: 'brazil', airports: ['GIG'] },
   {
@@ -178,7 +164,6 @@ export const CITIES: readonly City[] = [
     country: 'australia',
     airports: ['SYD'],
     featured: true,
-    image: img('sydney', 'sydney-opera-house', 'Sydney Opera House and Harbour'),
   },
 ];
 

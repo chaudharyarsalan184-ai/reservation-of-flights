@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { AIRPORT_GEO } from '@content/airport-geo';
@@ -22,6 +23,7 @@ import { routesForAirport, airlineByIata } from '@/lib/routes-data';
 import { JsonLd } from '@/components/seo/json-ld';
 import { airportLd, withContext } from '@/lib/seo/schema';
 import { pageMetadata } from '@/lib/seo/metadata';
+import { resolveImage } from '@/lib/images.server';
 
 export function generateStaticParams() {
   return AIRPORTS.map((a) => ({ slug: a.slug }));
@@ -82,6 +84,7 @@ export default async function AirportPage({ params }: Props) {
   if (!c) notFound();
 
   const geo = AIRPORT_GEO[a.iata];
+  const photo = resolveImage(c.image);
   const city = getCity(a.city);
   const cityLabel = airportCityName(a.iata);
   const routes = routesForAirport(a.iata);
@@ -169,6 +172,23 @@ export default async function AirportPage({ params }: Props) {
         <section aria-labelledby="overview">
           <SectionTitle id="overview">About {a.name}</SectionTitle>
           <Markdown text={c.overview} className="mt-4 max-w-[72ch]" />
+          {photo ? (
+            <figure className="mt-6 overflow-hidden rounded-[var(--radius-card)]">
+              <Image
+                src={photo.src}
+                alt={photo.alt}
+                width={photo.width}
+                height={photo.height}
+                sizes="(min-width: 1280px) 900px, (min-width: 1024px) 60vw, 92vw"
+                placeholder="blur"
+                blurDataURL={photo.blurDataURL}
+                className="h-auto w-full"
+              />
+              {photo.credit ? (
+                <figcaption className="px-1 pt-2 text-xs text-fg-subtle">{photo.credit}</figcaption>
+              ) : null}
+            </figure>
+          ) : null}
           <div className="mt-6">
             <MapEmbed iata={a.iata} name={a.name} />
           </div>

@@ -3,6 +3,10 @@
   "iata": "DEL",
   "updated": "2026-12-01",
   "summary": "Indira Gandhi International Airport (DEL) is Delhi's main airport and India's busiest, about 10 miles southwest of Connaught Place in central New Delhi. It is the main hub for Air India and a major base for IndiGo. The Delhi Metro Airport Express line, prepaid taxis and app cabs connect it to the city.",
+  "image": {
+    "src": "/images/airports/del/indira-gandhi-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Indira Gandhi International Airport (DEL)"
+  },
   "overview": "Delhi's airport is India's largest gateway and the main arrival point for US travelers visiting northern India, including Agra and the Taj Mahal, Jaipur and the Himalayas. It is run by **Delhi International Airport Limited (DIAL)**, a GMR Group company, in partnership with the Airports Authority of India. [Air India](/airlines/air-india/) operates its nonstop flights to the US from here.\n\nThe airport has two main terminal areas. **Terminal 3**, one of the largest terminal buildings in the world, handles all international flights and many domestic ones. **Terminal 1** handles domestic flights for low-cost airlines and was rebuilt and expanded in recent years. **Terminal 2** has been used for domestic flights but has been closed at times for upgrades. Only ticketed passengers may enter terminal buildings, and security staff check your ticket and ID at the door. See our [Delhi guide](/destinations/asia/india/delhi/).",
   "address": "Indira Gandhi International Airport, New Delhi, Delhi 110037, India",
   "website": "https://www.newdelhiairport.in/",
@@ -124,8 +128,14 @@
     }
   ],
   "sources": [
-    { "label": "Official Delhi Airport website (DIAL)", "url": "https://www.newdelhiairport.in/" },
-    { "label": "Delhi Metro Rail Corporation", "url": "https://www.delhimetrorail.com/" },
+    {
+      "label": "Official Delhi Airport website (DIAL)",
+      "url": "https://www.newdelhiairport.in/"
+    },
+    {
+      "label": "Delhi Metro Rail Corporation",
+      "url": "https://www.delhimetrorail.com/"
+    },
     {
       "label": "Government of India e-Visa portal",
       "url": "https://indianvisaonline.gov.in/evisa/"

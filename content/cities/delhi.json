@@ -3,23 +3,87 @@
   "slug": "delhi",
   "updated": "2026-12-01",
   "summary": "Delhi is best visited from October to March, when days are dry and warm, with highs from the upper 60s to the 80s °F. International flights arrive at Indira Gandhi International Airport (DEL), linked to the center by the Airport Express metro line, and the Delhi Metro, ride-hailing apps and auto-rickshaws cover the city.",
+  "image": {
+    "src": "/images/destinations/delhi/red-fort-delhi.webp",
+    "alt": "Red Fort in Delhi"
+  },
   "overview": "Delhi, India's capital region, is a city of two faces. **Old Delhi**, built as Shahjahanabad by the Mughal emperor Shah Jahan, is a dense tangle of bazaars around the Red Fort and Jama Masjid. **New Delhi**, laid out by the British in the early 20th century, has wide avenues, government buildings and green spaces.\n\nAcross the city are monuments from many dynasties, from Qutub Minar to Humayun's Tomb, along with excellent street food and markets. Delhi is also the usual starting point for the **Golden Triangle** route to Agra (for the Taj Mahal) and Jaipur.",
   "bestTimeToVisit": "**October to March** is the best time to visit, with warm, dry days and cool evenings. **December and January** can be chilly at night, sometimes in the 40s °F, and dense fog occasionally disrupts flights and trains.\n\nAir quality is often very poor from roughly **late October to January**, when crop burning, weather patterns and traffic combine. Travelers with respiratory conditions should check pollution forecasts and consider masks.\n\n**April to June** is extremely hot, frequently above 100 °F. The **monsoon (roughly July to September)** brings humidity and heavy downpours.",
   "climate": {
     "source": "Approximate averages based on India Meteorological Department (IMD) climate normals for New Delhi (Safdarjung)",
     "months": [
-      { "month": "Jan", "highF": 69, "lowF": 46, "rainyDays": 2 },
-      { "month": "Feb", "highF": 75, "lowF": 51, "rainyDays": 2 },
-      { "month": "Mar", "highF": 86, "lowF": 59, "rainyDays": 2 },
-      { "month": "Apr", "highF": 97, "lowF": 69, "rainyDays": 1 },
-      { "month": "May", "highF": 103, "lowF": 78, "rainyDays": 2 },
-      { "month": "Jun", "highF": 102, "lowF": 82, "rainyDays": 4 },
-      { "month": "Jul", "highF": 95, "lowF": 81, "rainyDays": 10 },
-      { "month": "Aug", "highF": 93, "lowF": 80, "rainyDays": 10 },
-      { "month": "Sep", "highF": 93, "lowF": 77, "rainyDays": 5 },
-      { "month": "Oct", "highF": 91, "lowF": 67, "rainyDays": 1 },
-      { "month": "Nov", "highF": 82, "lowF": 55, "rainyDays": 0 },
-      { "month": "Dec", "highF": 72, "lowF": 47, "rainyDays": 1 }
+      {
+        "month": "Jan",
+        "highF": 69,
+        "lowF": 46,
+        "rainyDays": 2
+      },
+      {
+        "month": "Feb",
+        "highF": 75,
+        "lowF": 51,
+        "rainyDays": 2
+      },
+      {
+        "month": "Mar",
+        "highF": 86,
+        "lowF": 59,
+        "rainyDays": 2
+      },
+      {
+        "month": "Apr",
+        "highF": 97,
+        "lowF": 69,
+        "rainyDays": 1
+      },
+      {
+        "month": "May",
+        "highF": 103,
+        "lowF": 78,
+        "rainyDays": 2
+      },
+      {
+        "month": "Jun",
+        "highF": 102,
+        "lowF": 82,
+        "rainyDays": 4
+      },
+      {
+        "month": "Jul",
+        "highF": 95,
+        "lowF": 81,
+        "rainyDays": 10
+      },
+      {
+        "month": "Aug",
+        "highF": 93,
+        "lowF": 80,
+        "rainyDays": 10
+      },
+      {
+        "month": "Sep",
+        "highF": 93,
+        "lowF": 77,
+        "rainyDays": 5
+      },
+      {
+        "month": "Oct",
+        "highF": 91,
+        "lowF": 67,
+        "rainyDays": 1
+      },
+      {
+        "month": "Nov",
+        "highF": 82,
+        "lowF": 55,
+        "rainyDays": 0
+      },
+      {
+        "month": "Dec",
+        "highF": 72,
+        "lowF": 47,
+        "rainyDays": 1
+      }
     ]
   },
   "attractions": [
@@ -58,10 +122,22 @@
   ],
   "gettingAround": "The **Delhi Metro** is clean, air-conditioned, inexpensive and the easiest way to avoid traffic. Each train has a coach reserved for women. **Ride-hailing apps** such as Uber and Ola are widely used and avoid fare negotiations.\n\n- **From DEL:** the Airport Express (Orange) Line runs from Terminal 3 to New Delhi railway station in about 20 minutes. Prepaid taxi counters and ride-hailing pickup points are inside arrivals. See our [Delhi airport guide](/airports/indira-gandhi-international-airport-del/).\n- **Auto-rickshaws** are good for short trips; agree on a fare first or book through an app.\n- **Cycle-rickshaws** are useful in Old Delhi's narrow lanes.\n- **Traffic** is heavy, so allow extra time for road journeys.",
   "costs": [
-    { "item": "Delhi Metro ride", "cost": "About ₹10–60 (under $1)" },
-    { "item": "Street food snack (chaat, paratha)", "cost": "About ₹50–150 ($0.60–1.80)" },
-    { "item": "Mid-range dinner for one", "cost": "About ₹800–2,000 ($10–24)" },
-    { "item": "Mid-range hotel, per night", "cost": "About ₹5,000–10,000 ($60–120)" },
+    {
+      "item": "Delhi Metro ride",
+      "cost": "About ₹10–60 (under $1)"
+    },
+    {
+      "item": "Street food snack (chaat, paratha)",
+      "cost": "About ₹50–150 ($0.60–1.80)"
+    },
+    {
+      "item": "Mid-range dinner for one",
+      "cost": "About ₹800–2,000 ($10–24)"
+    },
+    {
+      "item": "Mid-range hotel, per night",
+      "cost": "About ₹5,000–10,000 ($60–120)"
+    },
     {
       "item": "Foreign-visitor ticket at major monuments (e.g., Humayun's Tomb)",
       "cost": "Roughly ₹550–600 ($6.50–7), less if bought online"

@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { ImageResponse } from 'next/og';
 import sharp from 'sharp';
 import { OG_SIZE } from '@/lib/seo/og';
@@ -8,6 +10,17 @@ import { ogDataFor, type OgData } from '@/lib/seo/og-data.server';
  * Rendered with next/og, converted to JPEG with sharp, memoised per path.
  */
 const cache = new Map<string, Buffer>();
+
+// Brand font (Plus Jakarta Sans, SIL OFL), read once. WOFF because next/og cannot read WOFF2.
+const font = (weight: 500 | 700 | 800) =>
+  readFileSync(
+    join(process.cwd(), 'assets', 'fonts', `plus-jakarta-sans-latin-${weight}-normal.woff`),
+  );
+const FONTS = [
+  { name: 'Jakarta', data: font(500), weight: 500 as const, style: 'normal' as const },
+  { name: 'Jakarta', data: font(700), weight: 700 as const, style: 'normal' as const },
+  { name: 'Jakarta', data: font(800), weight: 800 as const, style: 'normal' as const },
+];
 
 function Card({ data }: { data: OgData }) {
   const titleSize = data.title.length > 48 ? 62 : data.title.length > 32 ? 72 : 84;
@@ -23,6 +36,8 @@ function Card({ data }: { data: OgData }) {
         background: 'linear-gradient(135deg, #0b1b33 0%, #122745 55%, #1a345c 100%)',
         color: '#ffffff',
         position: 'relative',
+        fontFamily: 'Jakarta',
+        fontWeight: 500,
       }}
     >
       <div
@@ -94,7 +109,9 @@ export async function GET(_req: Request, { params }: { params: Promise<{ path: s
   if (!jpg) {
     const data = ogDataFor(segments);
     if (!data) return new Response('Not found', { status: 404 });
-    const png = Buffer.from(await new ImageResponse(<Card data={data} />, OG_SIZE).arrayBuffer());
+    const png = Buffer.from(
+      await new ImageResponse(<Card data={data} />, { ...OG_SIZE, fonts: FONTS }).arrayBuffer(),
+    );
     jpg = await sharp(png).jpeg({ quality: 82, mozjpeg: true }).toBuffer();
     if (cache.size > 500) cache.clear();
     cache.set(key, jpg);

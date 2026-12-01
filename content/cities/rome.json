@@ -3,23 +3,87 @@
   "slug": "rome",
   "updated": "2026-12-01",
   "summary": "Rome is best visited from April to June and September to October, when highs range from the upper 60s to low 80s °F and sightseeing is comfortable. Most US flights land at Fiumicino (FCO), linked to Termini station by the Leonardo Express, and the compact historic center is best explored on foot.",
+  "image": {
+    "src": "/images/destinations/rome/colosseum-rome.webp",
+    "alt": "The Colosseum in Rome"
+  },
   "overview": "Rome, Italy's capital, has been inhabited for nearly 3,000 years, and its layers are visible everywhere: ancient ruins, early Christian churches, Renaissance palaces and Baroque fountains often stand side by side.\n\nThe historic center is compact, and many highlights, from the Pantheon to the Trevi Fountain and Piazza Navona, are within a 20-minute walk of each other. **Vatican City**, an independent state, sits across the Tiber River. Plan at least four days for a first visit.",
   "bestTimeToVisit": "**April to June** and **September to October** are ideal, with warm, sunny days that suit long walks. They are also busy, especially around Easter, so book major sights early.\n\n**July and August** are hot, often in the upper 80s °F, and crowded with tour groups. Around the **Ferragosto** holiday on August 15, many locals leave and some family-run restaurants close.\n\n**November to February** is mild and quieter, with highs in the mid-50s °F, though rain is more frequent. It is a good time for museums and lower hotel rates, outside the Christmas and New Year period.",
   "climate": {
     "source": "Approximate averages based on Italian Air Force Meteorological Service (Aeronautica Militare) climate normals for Rome",
     "months": [
-      { "month": "Jan", "highF": 55, "lowF": 38, "rainyDays": 7 },
-      { "month": "Feb", "highF": 57, "lowF": 39, "rainyDays": 7 },
-      { "month": "Mar", "highF": 62, "lowF": 43, "rainyDays": 7 },
-      { "month": "Apr", "highF": 67, "lowF": 47, "rainyDays": 7 },
-      { "month": "May", "highF": 75, "lowF": 54, "rainyDays": 5 },
-      { "month": "Jun", "highF": 83, "lowF": 61, "rainyDays": 3 },
-      { "month": "Jul", "highF": 88, "lowF": 65, "rainyDays": 2 },
-      { "month": "Aug", "highF": 89, "lowF": 66, "rainyDays": 3 },
-      { "month": "Sep", "highF": 81, "lowF": 60, "rainyDays": 5 },
-      { "month": "Oct", "highF": 72, "lowF": 53, "rainyDays": 7 },
-      { "month": "Nov", "highF": 63, "lowF": 45, "rainyDays": 9 },
-      { "month": "Dec", "highF": 56, "lowF": 40, "rainyDays": 8 }
+      {
+        "month": "Jan",
+        "highF": 55,
+        "lowF": 38,
+        "rainyDays": 7
+      },
+      {
+        "month": "Feb",
+        "highF": 57,
+        "lowF": 39,
+        "rainyDays": 7
+      },
+      {
+        "month": "Mar",
+        "highF": 62,
+        "lowF": 43,
+        "rainyDays": 7
+      },
+      {
+        "month": "Apr",
+        "highF": 67,
+        "lowF": 47,
+        "rainyDays": 7
+      },
+      {
+        "month": "May",
+        "highF": 75,
+        "lowF": 54,
+        "rainyDays": 5
+      },
+      {
+        "month": "Jun",
+        "highF": 83,
+        "lowF": 61,
+        "rainyDays": 3
+      },
+      {
+        "month": "Jul",
+        "highF": 88,
+        "lowF": 65,
+        "rainyDays": 2
+      },
+      {
+        "month": "Aug",
+        "highF": 89,
+        "lowF": 66,
+        "rainyDays": 3
+      },
+      {
+        "month": "Sep",
+        "highF": 81,
+        "lowF": 60,
+        "rainyDays": 5
+      },
+      {
+        "month": "Oct",
+        "highF": 72,
+        "lowF": 53,
+        "rainyDays": 7
+      },
+      {
+        "month": "Nov",
+        "highF": 63,
+        "lowF": 45,
+        "rainyDays": 9
+      },
+      {
+        "month": "Dec",
+        "highF": 56,
+        "lowF": 40,
+        "rainyDays": 8
+      }
     ]
   },
   "attractions": [
@@ -58,8 +122,14 @@
   ],
   "gettingAround": "**Walking** is the best way to see central Rome; many streets are narrow and cobbled, so wear comfortable shoes. Rome has only a few Metro lines, which skirt rather than cross the historic center, so buses and trams fill the gaps.\n\n- **From FCO:** the Leonardo Express train runs nonstop to Roma Termini in about 32 minutes. Cheaper regional FL1 trains serve Trastevere and other stations. Taxis charge a fixed fare to destinations inside the Aurelian Walls. See our [Fiumicino airport guide](/airports/rome-fiumicino-airport-fco/).\n- **Metro Lines A and B** are useful for the Vatican area (Ottaviano), the Spanish Steps and the Colosseum.\n- **Buses and trams** use the same tickets as the Metro; contactless bank cards work at Metro gates and on many vehicles.\n- **Taxis** must be taken from official ranks or booked by phone or app; they are not usually hailed on the street.",
   "costs": [
-    { "item": "Metro, bus or tram ticket (100 minutes)", "cost": "About €1.50 (under $2)" },
-    { "item": "Espresso standing at the bar", "cost": "About €1.20–2 ($1.30–2.20)" },
+    {
+      "item": "Metro, bus or tram ticket (100 minutes)",
+      "cost": "About €1.50 (under $2)"
+    },
+    {
+      "item": "Espresso standing at the bar",
+      "cost": "About €1.20–2 ($1.30–2.20)"
+    },
     {
       "item": "Trattoria dinner for one (pasta, main, house wine)",
       "cost": "About €25–45 ($27–50)"
@@ -68,7 +138,10 @@
       "item": "Mid-range hotel in the center, per night",
       "cost": "About €150–280 ($165–310), plus city tourist tax"
     },
-    { "item": "Colosseum, Forum and Palatine combined ticket", "cost": "Roughly €18–24 ($20–27)" }
+    {
+      "item": "Colosseum, Forum and Palatine combined ticket",
+      "cost": "Roughly €18–24 ($20–27)"
+    }
   ],
   "tips": [
     "Book the Colosseum, Vatican Museums and Galleria Borghese online as early as possible; tickets for popular slots sell out.",

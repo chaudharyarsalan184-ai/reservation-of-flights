@@ -22,14 +22,27 @@ const browserPath = [
 if (!browserPath) throw new Error('No browser found; set BROWSER_PATH');
 
 const port = 9800 + Math.floor(Math.random() * 150);
-const browser = spawn(browserPath, ['--headless=new', `--remote-debugging-port=${port}`, `--user-data-dir=${join(tmpdir(), `rof-e2e-${port}`)}`, '--no-first-run', 'about:blank'], { stdio: 'ignore' });
+const browser = spawn(
+  browserPath,
+  [
+    '--headless=new',
+    `--remote-debugging-port=${port}`,
+    `--user-data-dir=${join(tmpdir(), `rof-e2e-${port}`)}`,
+    '--no-first-run',
+    'about:blank',
+  ],
+  { stdio: 'ignore' },
+);
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 let wsUrl: string | undefined;
 for (let i = 0; i < 60 && !wsUrl; i++) {
   await sleep(200);
   try {
-    const list = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()) as { type: string; webSocketDebuggerUrl: string }[];
+    const list = (await (await fetch(`http://127.0.0.1:${port}/json`)).json()) as {
+      type: string;
+      webSocketDebuggerUrl: string;
+    }[];
     wsUrl = list.find((t) => t.type === 'page')?.webSocketDebuggerUrl;
   } catch {
     /* starting */
@@ -53,7 +66,13 @@ const send = <T = Record<string, unknown>>(method: string, params: object = {}) 
     ws.send(JSON.stringify({ id, method, params }));
   });
 const evaluate = async <T = unknown>(expression: string): Promise<T> =>
-  ((await send<{ result: { value: T } }>('Runtime.evaluate', { expression: `(async () => { ${expression} })()`, awaitPromise: true, returnByValue: true })).result?.value as T);
+  (
+    await send<{ result: { value: T } }>('Runtime.evaluate', {
+      expression: `(async () => { ${expression} })()`,
+      awaitPromise: true,
+      returnByValue: true,
+    })
+  ).result?.value as T;
 
 let failures = 0;
 function check(ok: boolean, label: string) {
@@ -74,12 +93,23 @@ async function shot(name: string) {
 }
 async function key(k: string, code: string, vk: number) {
   const text = k === 'Enter' ? String.fromCharCode(13) : undefined;
-  await send('Input.dispatchKeyEvent', { type: text ? 'keyDown' : 'rawKeyDown', key: k, code, windowsVirtualKeyCode: vk, text });
+  await send('Input.dispatchKeyEvent', {
+    type: text ? 'keyDown' : 'rawKeyDown',
+    key: k,
+    code,
+    windowsVirtualKeyCode: vk,
+    text,
+  });
   await send('Input.dispatchKeyEvent', { type: 'keyUp', key: k, code, windowsVirtualKeyCode: vk });
   await sleep(150);
 }
 async function viewport(width: number, height: number) {
-  await send('Emulation.setDeviceMetricsOverride', { width, height, deviceScaleFactor: 1, mobile: width < 768 });
+  await send('Emulation.setDeviceMetricsOverride', {
+    width,
+    height,
+    deviceScaleFactor: 1,
+    mobile: width < 768,
+  });
 }
 async function go(path: string) {
   await send('Page.navigate', { url: base + path });
@@ -116,35 +146,76 @@ const ret = iso(47);
 await viewport(1440, 1000);
 await go('/');
 await evaluate(HELPERS);
-await evaluate(`document.querySelector('#flight-search input[role=combobox]').focus(); return true;`);
+await evaluate(
+  `document.querySelector('#flight-search input[role=combobox]').focus(); return true;`,
+);
 await send('Input.insertText', { text: 'lond' });
-check(await waitFor(`document.querySelector('[role=listbox] [role=option]')`, 5000), 'autocomplete shows suggestions for "lond"');
+check(
+  await waitFor(`document.querySelector('[role=listbox] [role=option]')`, 5000),
+  'autocomplete shows suggestions for "lond"',
+);
 await key('Enter', 'Enter', 13);
-const fromValue = await evaluate<string>(`return document.querySelector('#flight-search input[role=combobox]').value;`);
-check(/\(LHR\)|\(LGW\)|\(STN\)/.test(fromValue), `keyboard Enter selects an airport ("${fromValue}")`);
+const fromValue = await evaluate<string>(
+  `return document.querySelector('#flight-search input[role=combobox]').value;`,
+);
+check(
+  /\(LHR\)|\(LGW\)|\(STN\)/.test(fromValue),
+  `keyboard Enter selects an airport ("${fromValue}")`,
+);
 
 /* 2. Results */
-await go(`/search/?trip=round&from=JFK&to=LHR&depart=${depart}&return=${ret}&adults=1&children=1&cabin=economy`);
+await go(
+  `/search/?trip=round&from=JFK&to=LHR&depart=${depart}&return=${ret}&adults=1&children=1&cabin=economy`,
+);
 await evaluate(HELPERS);
-check(await waitFor(`document.querySelector('[aria-busy=true]')`, 5000), 'results show a loading state first');
-check(await waitFor(`document.querySelectorAll('article').length >= 5`, 60_000), 'flight results render');
-const count = await evaluate<string>(`return document.querySelector('[aria-live=polite]')?.textContent ?? '';`);
+check(
+  await waitFor(`document.querySelector('[aria-busy=true]')`, 5000),
+  'results show a loading state first',
+);
+check(
+  await waitFor(`document.querySelectorAll('article').length >= 5`, 60_000),
+  'flight results render',
+);
+const count = await evaluate<string>(
+  `return document.querySelector('[aria-live=polite]')?.textContent ?? '';`,
+);
 console.log(`      ${count.trim()}`);
-await evaluate(`const s = document.getElementById('sort'); window.__set(s, 'cheapest'); return true;`);
+await evaluate(
+  `const s = document.getElementById('sort'); window.__set(s, 'cheapest'); return true;`,
+);
 await sleep(300);
-const prices = await evaluate<number[]>(`return [...document.querySelectorAll('article')].slice(0, 5).map((a) => Number(a.textContent.match(/\\$([\\d,]+)/)[1].replace(/,/g, '')));`);
-check(prices.every((p, i) => i === 0 || p >= prices[i - 1]!), `sort by cheapest orders prices (${prices.join(', ')})`);
-await evaluate(`[...document.querySelectorAll('aside[aria-label=Filters] label')].find((l) => l.textContent.startsWith('Nonstop'))?.querySelector('input')?.click(); return true;`);
+const prices = await evaluate<number[]>(
+  `return [...document.querySelectorAll('article')].slice(0, 5).map((a) => Number(a.textContent.match(/\\$([\\d,]+)/)[1].replace(/,/g, '')));`,
+);
+check(
+  prices.every((p, i) => i === 0 || p >= prices[i - 1]!),
+  `sort by cheapest orders prices (${prices.join(', ')})`,
+);
+await evaluate(
+  `[...document.querySelectorAll('aside[aria-label=Filters] label')].find((l) => l.textContent.startsWith('Nonstop'))?.querySelector('input')?.click(); return true;`,
+);
 await sleep(300);
-const stops = await evaluate<string[]>(`return [...document.querySelectorAll('article')].slice(0, 10).map((a) => a.textContent.includes('stop ·') ? 'stops' : 'nonstop');`);
-check(stops.length > 0 && stops.every((s) => s === 'nonstop'), 'Nonstop filter leaves only nonstop flights');
+const stops = await evaluate<string[]>(
+  `return [...document.querySelectorAll('article')].slice(0, 10).map((a) => a.textContent.includes('stop ·') ? 'stops' : 'nonstop');`,
+);
+check(
+  stops.length > 0 && stops.every((s) => s === 'nonstop'),
+  'Nonstop filter leaves only nonstop flights',
+);
 await evaluate(`window.__click('Flight details'); return true;`);
 await sleep(300);
-check(await evaluate<boolean>(`return [...document.querySelectorAll('[id]')].some((e) => !e.hidden && e.textContent.includes('Price breakdown'));`), 'flight details expand with price breakdown');
+check(
+  await evaluate<boolean>(
+    `return [...document.querySelectorAll('[id]')].some((e) => !e.hidden && e.textContent.includes('Price breakdown'));`,
+  ),
+  'flight details expand with price breakdown',
+);
 await shot('results-1440');
 
 /* 3. Select -> booking */
-await evaluate(`[...document.querySelectorAll('article button')].find((b) => b.textContent.trim() === 'Select')?.click(); return true;`);
+await evaluate(
+  `[...document.querySelectorAll('article button')].find((b) => b.textContent.trim() === 'Select')?.click(); return true;`,
+);
 check(
   await waitFor(
     `location.pathname.startsWith('/booking/') && [...document.querySelectorAll('fieldset legend')].some((l) => l.textContent.includes('Traveler 1'))`,
@@ -170,33 +241,62 @@ const fill = await evaluate<string>(`try {
 if (fill !== 'ok') console.log(`      fill error: ${fill}`);
 await evaluate(`window.__click('Continue to contact details'); return true;`);
 await sleep(400);
-check(await evaluate<boolean>(`return [...document.querySelectorAll('[role=alert]')].some((e) => e.textContent.includes('Child must be'));`), 'child age is validated inline');
+check(
+  await evaluate<boolean>(
+    `return [...document.querySelectorAll('[role=alert]')].some((e) => e.textContent.includes('Child must be'));`,
+  ),
+  'child age is validated inline',
+);
 await shot('booking-error-1440');
 await evaluate(`window.__set(window.__byLabel('Date of birth', 1), '2017-06-01'); return true;`);
 await evaluate(`window.__click('Continue to contact details'); return true;`);
-check(await waitFor(`document.querySelector('h2')?.textContent.includes('How can we reach you')`, 5000), 'travelers step completes');
+check(
+  await waitFor(`document.querySelector('h2')?.textContent.includes('How can we reach you')`, 5000),
+  'travelers step completes',
+);
 
 /* 5. Contact + review + submit */
 await evaluate(HELPERS);
-await evaluate(`window.__set(window.__byLabel('Email'), 'e2e@example.com'); window.__set(window.__byLabel('Mobile phone'), '5551234567'); return true;`);
+await evaluate(
+  `window.__set(window.__byLabel('Email'), 'e2e@example.com'); window.__set(window.__byLabel('Mobile phone'), '5551234567'); return true;`,
+);
 await evaluate(`window.__click('Review your request'); return true;`);
-check(await waitFor(`document.querySelector('h2')?.textContent.includes('Review and send')`, 5000), 'contact step completes');
+check(
+  await waitFor(`document.querySelector('h2')?.textContent.includes('Review and send')`, 5000),
+  'contact step completes',
+);
 await evaluate(`window.__click('Send booking request'); return true;`);
-check(await evaluate<boolean>(`return [...document.querySelectorAll('[role=alert]')].some((e) => e.textContent.includes('accept the terms'));`), 'submit requires consent');
+check(
+  await evaluate<boolean>(
+    `return [...document.querySelectorAll('[role=alert]')].some((e) => e.textContent.includes('accept the terms'));`,
+  ),
+  'submit requires consent',
+);
 const consentState = await evaluate<string>(
   `const boxes = [...document.querySelectorAll('input[type=checkbox]')].filter((b) => b.offsetParent !== null); const box = boxes.at(-1); box?.click(); await new Promise((r) => setTimeout(r, 200)); return boxes.length + ' checkbox(es), checked=' + box?.checked;`,
 );
 console.log(`      consent: ${consentState}`);
 await shot('booking-review-1440');
 await evaluate(`window.__click('Send booking request'); return true;`);
-check(await waitFor(`location.pathname.endsWith('/confirmation/') && document.body.textContent.includes('TEST-')`, 20_000), 'confirmation shows a booking reference');
+check(
+  await waitFor(
+    `location.pathname.endsWith('/confirmation/') && document.body.textContent.includes('TEST-')`,
+    20_000,
+  ),
+  'confirmation shows a booking reference',
+);
 await shot('confirmation-1440');
 
 /* 6. Mobile: results + filter drawer */
 await viewport(390, 844);
-await go(`/search/?trip=round&from=JFK&to=LHR&depart=${depart}&return=${ret}&adults=1&children=1&cabin=economy`);
+await go(
+  `/search/?trip=round&from=JFK&to=LHR&depart=${depart}&return=${ret}&adults=1&children=1&cabin=economy`,
+);
 await evaluate(HELPERS);
-check(await waitFor(`document.querySelectorAll('article').length >= 3`, 60_000), 'mobile results render');
+check(
+  await waitFor(`document.querySelectorAll('article').length >= 3`, 60_000),
+  'mobile results render',
+);
 const overflow = await evaluate<boolean>(`return document.documentElement.scrollWidth > 390;`);
 check(!overflow, 'mobile results page has no horizontal overflow');
 await shot('results-390');

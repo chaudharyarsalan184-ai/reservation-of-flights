@@ -3,23 +3,87 @@
   "slug": "mexico-city",
   "updated": "2026-12-01",
   "summary": "Mexico City is best visited from March to May and in October and November, when days are dry and mild, with highs in the 70s °F. Most international flights arrive at Benito Juárez International Airport (MEX), close to the center, and visitors get around by ride-share, Metro, Metrobús and on foot in walkable neighborhoods.",
+  "image": {
+    "src": "/images/destinations/mexico-city/zocalo-and-the-centro-historico-mexico-city.webp",
+    "alt": "Zócalo and the Centro Histórico in Mexico City"
+  },
   "overview": "Mexico City (Ciudad de México, or CDMX) is one of the largest cities in the Americas and the country's capital. Built on the ruins of the Aztec capital Tenochtitlan, it layers pre-Hispanic temples, colonial churches and modern architecture within a few blocks.\n\nThe city sits at about **7,350 feet (2,240 meters)** above sea level, so take it easy on your first day. Visitors usually base themselves in the **Centro Histórico**, or in leafy **Roma** and **Condesa**, known for cafés, parks and some of the best food in the country.",
   "bestTimeToVisit": "**March to May** is warm and dry, and jacaranda trees bloom purple across the city in early spring. April and May are the warmest months, with highs around 80 °F.\n\n**October and November** are mild and include **Día de Muertos** (Day of the Dead) around November 1–2, with altars, parades and marigolds everywhere.\n\n**June to September** is the rainy season, with frequent afternoon and evening downpours, though mornings are often clear. **December to February** is dry and sunny but chilly at night, sometimes in the low 40s °F.",
   "climate": {
     "source": "Approximate averages based on Mexico's National Meteorological Service (SMN) climate normals for Mexico City (Tacubaya)",
     "months": [
-      { "month": "Jan", "highF": 72, "lowF": 43, "rainyDays": 2 },
-      { "month": "Feb", "highF": 75, "lowF": 45, "rainyDays": 2 },
-      { "month": "Mar", "highF": 79, "lowF": 48, "rainyDays": 3 },
-      { "month": "Apr", "highF": 80, "lowF": 51, "rainyDays": 6 },
-      { "month": "May", "highF": 80, "lowF": 53, "rainyDays": 10 },
-      { "month": "Jun", "highF": 77, "lowF": 54, "rainyDays": 17 },
-      { "month": "Jul", "highF": 74, "lowF": 53, "rainyDays": 21 },
-      { "month": "Aug", "highF": 75, "lowF": 53, "rainyDays": 20 },
-      { "month": "Sep", "highF": 73, "lowF": 53, "rainyDays": 17 },
-      { "month": "Oct", "highF": 73, "lowF": 50, "rainyDays": 9 },
-      { "month": "Nov", "highF": 73, "lowF": 46, "rainyDays": 3 },
-      { "month": "Dec", "highF": 72, "lowF": 44, "rainyDays": 2 }
+      {
+        "month": "Jan",
+        "highF": 72,
+        "lowF": 43,
+        "rainyDays": 2
+      },
+      {
+        "month": "Feb",
+        "highF": 75,
+        "lowF": 45,
+        "rainyDays": 2
+      },
+      {
+        "month": "Mar",
+        "highF": 79,
+        "lowF": 48,
+        "rainyDays": 3
+      },
+      {
+        "month": "Apr",
+        "highF": 80,
+        "lowF": 51,
+        "rainyDays": 6
+      },
+      {
+        "month": "May",
+        "highF": 80,
+        "lowF": 53,
+        "rainyDays": 10
+      },
+      {
+        "month": "Jun",
+        "highF": 77,
+        "lowF": 54,
+        "rainyDays": 17
+      },
+      {
+        "month": "Jul",
+        "highF": 74,
+        "lowF": 53,
+        "rainyDays": 21
+      },
+      {
+        "month": "Aug",
+        "highF": 75,
+        "lowF": 53,
+        "rainyDays": 20
+      },
+      {
+        "month": "Sep",
+        "highF": 73,
+        "lowF": 53,
+        "rainyDays": 17
+      },
+      {
+        "month": "Oct",
+        "highF": 73,
+        "lowF": 50,
+        "rainyDays": 9
+      },
+      {
+        "month": "Nov",
+        "highF": 73,
+        "lowF": 46,
+        "rainyDays": 3
+      },
+      {
+        "month": "Dec",
+        "highF": 72,
+        "lowF": 44,
+        "rainyDays": 2
+      }
     ]
   },
   "attractions": [
@@ -58,11 +122,26 @@
   ],
   "gettingAround": "**Ride-share apps** are widely used, inexpensive and convenient, especially at night. The **Metro** is very cheap and extensive but extremely crowded at rush hour.\n\n- **From MEX:** use authorized taxis from the pre-paid booths inside the terminal, or a ride-share. Metrobús Line 4 connects both terminals with the Centro Histórico, and the Metro's Terminal Aérea station serves Terminal 1. The drive to Roma or the Centro is often 20–40 minutes, longer at peak times.\n- **Metro and Metrobús** use a rechargeable Mexico City mobility card.\n- **Walking** is the best way to explore Centro, Roma, Condesa and Coyoacán.\n- **Ecobici** bike share and the car-free Paseo de la Reforma on Sunday mornings are popular with locals.",
   "costs": [
-    { "item": "Metro ride", "cost": "About MXN 5 (well under $1)" },
-    { "item": "Tacos al pastor at a street stand", "cost": "About MXN 15–30 each ($1–2)" },
-    { "item": "Mid-range dinner for one", "cost": "About MXN 400–800 ($20–45)" },
-    { "item": "Mid-range hotel in Roma or Condesa, per night", "cost": "Roughly $90–180" },
-    { "item": "National Museum of Anthropology entry", "cost": "Roughly MXN 100–110 ($5–6)" }
+    {
+      "item": "Metro ride",
+      "cost": "About MXN 5 (well under $1)"
+    },
+    {
+      "item": "Tacos al pastor at a street stand",
+      "cost": "About MXN 15–30 each ($1–2)"
+    },
+    {
+      "item": "Mid-range dinner for one",
+      "cost": "About MXN 400–800 ($20–45)"
+    },
+    {
+      "item": "Mid-range hotel in Roma or Condesa, per night",
+      "cost": "Roughly $90–180"
+    },
+    {
+      "item": "National Museum of Anthropology entry",
+      "cost": "Roughly MXN 100–110 ($5–6)"
+    }
   ],
   "tips": [
     "Drink bottled or filtered water; tap water is not considered safe to drink.",

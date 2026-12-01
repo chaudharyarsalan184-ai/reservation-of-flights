@@ -8,6 +8,10 @@
   "author": "editorial-team",
   "topic": "money-saving",
   "summary": "The most reliable way to find cheap flights is to stay flexible: compare several travel dates, check nearby airports, book international trips a few months ahead and avoid peak holiday weeks. Always compare the total price, including bags and seat fees, and read the fare rules before you commit.",
+  "image": {
+    "src": "/images/guides/how-to-find-cheap-flights/traveler-comparing-flight-prices-on-laptop.webp",
+    "alt": "Traveler comparing flight prices on a laptop"
+  },
   "sections": [
     {
       "heading": "Why do flight prices change so often?",
