@@ -1,0 +1,195 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+      "description": "Last substantive update, shown as \"Last updated\""
+    },
+    "todo": {
+      "default": [],
+      "description": "Internal notes, never rendered. Use \"TODO-VERIFY: ...\"",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "slug": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "string",
+      "description": "40–60 word direct answer to the main question of the page"
+    },
+    "overview": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+    },
+    "image": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "type": "string",
+          "pattern": "^\\/images\\/(destinations|airports|airlines|deals|guides|home)\\/[a-z0-9/-]+\\.webp$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 150,
+          "description": "Describe what the photo shows; no keyword stuffing"
+        },
+        "credit": {
+          "description": "e.g. \"Photo: Jane Doe, licensed via Unsplash\"",
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "required": ["src", "alt"]
+    },
+    "bestTimeToVisit": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+    },
+    "climate": {
+      "type": "object",
+      "properties": {
+        "source": {
+          "type": "string",
+          "minLength": 5,
+          "description": "Where the climate normals come from"
+        },
+        "months": {
+          "minItems": 12,
+          "maxItems": 12,
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "month": {
+                "type": "string",
+                "enum": [
+                  "Jan",
+                  "Feb",
+                  "Mar",
+                  "Apr",
+                  "May",
+                  "Jun",
+                  "Jul",
+                  "Aug",
+                  "Sep",
+                  "Oct",
+                  "Nov",
+                  "Dec"
+                ]
+              },
+              "highF": {
+                "type": "number"
+              },
+              "lowF": {
+                "type": "number"
+              },
+              "rainyDays": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 31
+              }
+            },
+            "required": ["month", "highF", "lowF"]
+          }
+        }
+      },
+      "required": ["source", "months"]
+    },
+    "attractions": {
+      "minItems": 5,
+      "maxItems": 12,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string",
+            "minLength": 30
+          }
+        },
+        "required": ["name", "description"]
+      }
+    },
+    "gettingAround": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+    },
+    "costs": {
+      "minItems": 4,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "item": {
+            "type": "string"
+          },
+          "cost": {
+            "type": "string"
+          }
+        },
+        "required": ["item", "cost"]
+      },
+      "description": "Typical prices, labelled as estimates"
+    },
+    "tips": {
+      "minItems": 3,
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 20
+      }
+    },
+    "faqs": {
+      "minItems": 4,
+      "maxItems": 10,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "minLength": 10,
+            "format": "ends_with",
+            "pattern": ".*\\?$"
+          },
+          "a": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+          }
+        },
+        "required": ["q", "a"]
+      }
+    }
+  },
+  "required": [
+    "updated",
+    "slug",
+    "summary",
+    "overview",
+    "bestTimeToVisit",
+    "climate",
+    "attractions",
+    "gettingAround",
+    "costs",
+    "tips",
+    "faqs"
+  ]
+}

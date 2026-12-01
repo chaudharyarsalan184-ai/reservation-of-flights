@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "lufthansa",
+  "updated": "2026-12-01",
+  "summary": "Lufthansa is Germany's flag carrier and a founding member of Star Alliance. Its hubs are Frankfurt and Munich, with nonstop flights from many US cities. It is a convenient one-stop option from the US to Europe, India and the Middle East, and partners with United on transatlantic routes. Its loyalty program is Miles & More.",
+  "overview": "Lufthansa (LH) is the largest airline in the Lufthansa Group, which also includes SWISS, Austrian Airlines, Brussels Airlines, Eurowings and, more recently, a stake in ITA Airways. For US travelers, its main appeal is connections: fly to Frankfurt or Munich, then continue to hundreds of destinations across Europe and beyond.\n\nLufthansa runs a transatlantic joint venture with [United Airlines](/airlines/united-airlines/) and Air Canada, so schedules and fares are coordinated and you can mix flights on the three airlines.",
+  "facts": {
+    "iata": "LH",
+    "icao": "DLH",
+    "alliance": "Star Alliance",
+    "hubs": ["FRA", "MUC"],
+    "headquarters": "Cologne, Germany (main operations base at Frankfurt Airport)",
+    "loyaltyProgram": "Miles & More",
+    "website": "https://www.lufthansa.com/"
+  },
+  "cabins": [
+    {
+      "name": "Economy",
+      "description": "Long-haul economy includes meals, drinks and seatback entertainment. Short-haul European flights use a lighter service with a snack or purchase options, depending on the fare."
+    },
+    {
+      "name": "Premium Economy",
+      "description": "A separate long-haul cabin with wider seats, more legroom and enhanced meals."
+    },
+    {
+      "name": "Business",
+      "description": "Lie-flat beds on long-haul aircraft. Lufthansa's newer Allegris cabin, rolling out across the fleet, offers several seat types including private suites."
+    },
+    {
+      "name": "First",
+      "description": "Lufthansa's top cabin on selected long-haul aircraft, with access to the First Class Terminal in Frankfurt and First lounges."
+    }
+  ],
+  "baggage": {
+    "summary": "Long-haul economy fares from the US usually include at least one checked bag, while some light fares within Europe are carry-on only. Allowances depend on route, cabin, fare and Miles & More status. Check the Lufthansa baggage page for your specific booking.",
+    "source": "https://www.lufthansa.com/us/en/baggage-overview"
+  },
+  "sections": [
+    {
+      "heading": "Where does Lufthansa fly from the US?",
+      "body": "Lufthansa flies nonstop to Frankfurt or Munich from many US cities, including New York, Newark, Boston, Washington, Chicago, Atlanta, Miami, Houston, Denver, Los Angeles and San Francisco. From there, one-stop connections reach cities such as [Rome](/destinations/europe/italy/rome/), [Delhi](/destinations/asia/india/delhi/), [Mumbai](/destinations/asia/india/mumbai/) and [Dubai](/destinations/asia/united-arab-emirates/dubai/)."
+    },
+    {
+      "heading": "Can I use United miles on Lufthansa?",
+      "body": "Yes. As Star Alliance and joint-venture partners, Lufthansa flights can earn and be booked with United MileagePlus miles, and United flights can earn Miles & More miles. Award availability varies, particularly in premium cabins."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What alliance is Lufthansa in?",
+      "a": "Lufthansa is a founding member of Star Alliance, together with United Airlines, Air Canada and others."
+    },
+    {
+      "q": "What is Lufthansa Allegris?",
+      "a": "Allegris is Lufthansa's new long-haul cabin design, being introduced across economy, premium economy, business and first. Not every aircraft has it yet."
+    },
+    {
+      "q": "Is Frankfurt or Munich better for connections?",
+      "a": "Both work well. Munich is often considered more compact and easier to navigate, while Frankfurt has more destinations. Check minimum connection times when booking separate tickets."
+    },
+    {
+      "q": "What is the Lufthansa airline code?",
+      "a": "Lufthansa's IATA code is LH and its ICAO code is DLH."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: US gateway list (incl. ATL, MIA, DEN) for Lufthansa mainline.",
+    "TODO-VERIFY: Allegris rollout status and First class availability.",
+    "TODO-VERIFY: Lufthansa Group/ITA Airways stake status; HQ wording (Cologne registered, Frankfurt base).",
+    "TODO-VERIFY: baggage URL; short-haul economy service wording."
+  ]
+}

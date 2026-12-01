@@ -1,0 +1,48 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "cookie-policy",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "Cookie Policy",
+  "metaTitle": "Cookie Policy | Reservation of Flights",
+  "description": "Our website sets no analytics or advertising cookies and uses only strictly necessary storage. Read what we use and how you can control it.",
+  "summary": "Reservation of Flights currently sets no analytics or advertising cookies. We use only strictly necessary storage that the website needs to work, such as keeping your search or form working and protecting the site from abuse. We will update this policy before adding any analytics or advertising tools, and tell you how to manage them.",
+  "sections": [
+    {
+      "heading": "What are cookies and similar technologies?",
+      "body": "Cookies are small text files a website stores in your browser. Similar technologies, such as local storage and session storage, also let a website save small amounts of information on your device. In this policy, \"cookies\" covers all of these."
+    },
+    {
+      "heading": "Which cookies do we use?",
+      "body": "We use **only strictly necessary storage**: items the website needs to provide the features you ask for, for example keeping your flight search or booking form working as you move between pages, and security measures that protect the site from abuse. These items do not track you across other websites.\n\n[STRICTLY NECESSARY COOKIE LIST]"
+    },
+    {
+      "heading": "Do we use analytics or advertising cookies?",
+      "body": "**No.** The website currently sets **no analytics cookies and no advertising cookies**, and we do not allow third parties to place tracking cookies through our site.\n\nIf we decide to add analytics or advertising tools in the future, we will **update this policy before they are added**, describe what they do, and explain the choices available to you."
+    },
+    {
+      "heading": "What about server logs?",
+      "body": "Separately from cookies, our servers record your IP address and browser user agent when you visit, for security and rate limiting. See our [privacy policy](/privacy-policy/) for how we handle this information."
+    },
+    {
+      "heading": "How can you control cookies?",
+      "body": "You can block or delete cookies and other stored data in your browser settings. Because we only use strictly necessary storage, blocking it may stop some features, such as the search or booking form, from working properly."
+    },
+    {
+      "heading": "Changes to this policy",
+      "body": "This policy is a **draft pending legal review**. We will update it, and the Last updated date above, whenever the cookies or similar technologies we use change."
+    },
+    {
+      "heading": "Contact us about this policy",
+      "body": "Email **[PRIVACY EMAIL]**, call **[SUPPORT PHONE]** during [SUPPORT HOURS], or use our [contact page](/contact-us/)."
+    }
+  ],
+  "faqGroups": [],
+  "todo": [
+    "TODO-OWNER: legal review required before launch",
+    "TODO-OWNER: developers to provide [STRICTLY NECESSARY COOKIE LIST] (name, purpose, duration of each cookie/storage item actually set, e.g. by the search, booking form or bot protection).",
+    "TODO-OWNER: update this policy (and add a consent mechanism if legally required) before adding any analytics or advertising tools.",
+    "TODO-OWNER: provide [PRIVACY EMAIL], [SUPPORT PHONE] and [SUPPORT HOURS].",
+    "TODO-VERIFY: confirm the site truly sets no analytics/advertising cookies and no third-party embeds (fonts, maps, chat widgets) that set cookies."
+  ]
+}

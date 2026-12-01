@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "japan",
+  "updated": "2026-12-01",
+  "summary": "Japan pairs ultra-modern Tokyo with temples in Kyoto, mountain onsen towns and fast, punctual bullet trains. Nonstop flights from the West Coast take about 11 to 12 hours to Tokyo, landing at Haneda or Narita. US citizens can visit visa-free for short tourist stays. The currency is the Japanese yen.",
+  "overview": "Most trips start in [Tokyo](/destinations/asia/japan/tokyo/), then continue by shinkansen (bullet train) to Kyoto and Osaka, which are roughly two and a half hours away. Hiroshima, Nara, Hakone and the Japanese Alps are other popular stops.\n\nJapan is very safe, clean and efficient, but it is still largely a cash-friendly country outside big chains, and English signage is good in cities but limited in rural areas.",
+  "essentials": {
+    "currency": "Japanese yen (JPY, ¥)",
+    "languages": "Japanese; English signage is common on public transit in major cities",
+    "plugTypes": "Types A and B, 100 V (50 Hz in eastern Japan including Tokyo, 60 Hz in the west)",
+    "timeZones": "Japan Standard Time (UTC+9), with no daylight saving time. Tokyo is 13 or 14 hours ahead of New York and 16 or 17 hours ahead of Los Angeles"
+  },
+  "entry": {
+    "summary": "US citizens can enter Japan **without a visa for tourist stays of up to 90 days** with a valid passport and an onward or return ticket. Your passport must be valid for the length of your stay. You can complete immigration and customs forms in advance through the government's **Visit Japan Web** service to speed up arrival. Japan has announced plans for a pre-travel authorization system (JESTA), so check the official sources before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Japan travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html"
+      },
+      {
+        "label": "Ministry of Foreign Affairs of Japan: visa exemptions",
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+      },
+      {
+        "label": "Digital Agency of Japan: Visit Japan Web",
+        "url": "https://www.vjw.digital.go.jp/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Should I fly into Tokyo Haneda or Narita?",
+      "body": "[Tokyo Haneda (HND)](/airports/tokyo-haneda-airport-hnd/) is much closer to central Tokyo, often around 30 minutes by train or monorail. Narita (NRT) is roughly an hour or more away but sometimes has cheaper fares. Both have nonstop service from the US. See [Los Angeles to Tokyo](/flights/los-angeles-to-tokyo/) or all [flights to Tokyo](/flights/to-tokyo/)."
+    },
+    {
+      "heading": "When is the best time to visit Japan?",
+      "body": "**Late March to early April** (cherry blossoms) and **October to November** (autumn leaves) are the most beautiful and the busiest. Summer is hot and humid, with a rainy season in June and early July and typhoon risk from about August to October. Avoid **Golden Week** (late April to early May) and the New Year period if you want lower prices and fewer crowds."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Japan?",
+      "a": "No, not for tourist stays of up to 90 days. You need a valid passport and should carry proof of onward or return travel."
+    },
+    {
+      "q": "How long is the flight from Los Angeles to Tokyo?",
+      "a": "About 11.5 to 12 hours westbound and roughly 10 hours back to Los Angeles, flying nonstop."
+    },
+    {
+      "q": "Do I need a plug adapter in Japan?",
+      "a": "Usually not. Japan uses Type A and B plugs like the US, though the voltage is lower (100 V). Some older outlets accept only two-prong plugs."
+    },
+    {
+      "q": "Is cash still needed in Japan?",
+      "a": "Cards are widely accepted in cities, but some small restaurants, shrines and rural businesses take cash only. ATMs at convenience stores and post offices generally accept US cards."
+    },
+    {
+      "q": "What is Visit Japan Web?",
+      "a": "It is the Japanese government's online service for completing immigration and customs declarations before you land. You show a QR code at the airport instead of paper forms."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: 90-day visa-free rule and passport validity for US citizens on mofa.go.jp and travel.state.gov.",
+    "TODO-VERIFY: JESTA launch timeline (announced, not yet in force as of late 2025).",
+    "TODO-VERIFY: LAX-HND block times, HND/NRT transfer times to central Tokyo.",
+    "TODO-VERIFY: Tokyo-Kyoto shinkansen time."
+  ]
+}

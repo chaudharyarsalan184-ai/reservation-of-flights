@@ -1,0 +1,153 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "ATL",
+  "updated": "2026-12-01",
+  "summary": "Hartsfield-Jackson Atlanta International Airport (ATL) is Atlanta's main airport, about 10 miles south of downtown. It is Delta Air Lines' largest hub and one of the world's busiest airports by passengers. MARTA trains run from the Domestic Terminal to downtown in about 20 minutes, and taxis and ride-shares are also available.",
+  "image": {
+    "src": "/images/airports/atl/hartsfield-jackson-atlanta-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Hartsfield-Jackson Atlanta International Airport (ATL)",
+    "credit": "Photo: Harrison Keely (CC BY 4.0), via Wikimedia Commons"
+  },
+  "overview": "Hartsfield-Jackson is built around a simple, efficient layout: a **Domestic Terminal** and the **Maynard H. Jackson Jr. International Terminal** at either end, with seven parallel concourses (T, A, B, C, D, E and F) in between. An underground train, the **Plane Train**, links them all, and there is also a walkway with moving sidewalks. The airport is owned and run by the City of Atlanta.\n\nBecause [Delta Air Lines](/airlines/delta-air-lines/) is based in Atlanta, a large share of passengers are connecting rather than starting or ending their trip here. Many travelers from smaller US cities connect in Atlanta on the way to Europe, Latin America and the Caribbean.",
+  "address": "6000 N Terminal Pkwy, Atlanta, GA 30320, United States",
+  "website": "https://www.atl.com/",
+  "terminals": [
+    {
+      "name": "Domestic Terminal (South)",
+      "airlines": ["Delta Air Lines"],
+      "notes": "Delta check-in for domestic flights. The MARTA station sits between the North and South sides of the Domestic Terminal."
+    },
+    {
+      "name": "Domestic Terminal (North)",
+      "airlines": [
+        "Southwest Airlines",
+        "American Airlines",
+        "United Airlines",
+        "Other domestic airlines"
+      ],
+      "notes": "Check-in for most non-Delta domestic flights. Gates are spread across the concourses, often on Concourses T, C and D."
+    },
+    {
+      "name": "International Terminal (Concourses E and F)",
+      "airlines": [
+        "Delta Air Lines international flights",
+        "Air France",
+        "KLM",
+        "Korean Air",
+        "Other foreign airlines"
+      ],
+      "notes": "Check-in and arrivals for most international flights. It has its own parking and road access from I-75, so tell your driver which terminal you need."
+    }
+  ],
+  "airlines": ["DL", "WN", "AA", "UA", "F9", "B6", "AS", "AF", "KL", "KE", "VS", "LH", "TK", "QR"],
+  "topDestinations": [
+    "New York",
+    "Orlando",
+    "Fort Lauderdale",
+    "Los Angeles",
+    "Dallas",
+    "Washington, DC",
+    "Cancún",
+    "London",
+    "Paris",
+    "Amsterdam",
+    "Mexico City",
+    "Seoul"
+  ],
+  "transport": [
+    {
+      "mode": "MARTA train",
+      "details": "The **Airport** station is at the end of the Red and Gold lines, inside the Domestic Terminal near baggage claim. Trains go to downtown (Five Points), Midtown and Buckhead. From the International Terminal, take the free airport shuttle bus or the Plane Train to the Domestic Terminal first.",
+      "time": "About 20 minutes to downtown",
+      "cost": "Standard MARTA fare (the cheapest option)"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Taxis wait at the Ground Transportation area of the Domestic Terminal and outside the International Terminal. There is a set fare from the airport to downtown and Buckhead zones.",
+      "time": "About 20–45 minutes to downtown depending on traffic",
+      "cost": "Zone-based flat fare"
+    },
+    {
+      "mode": "Ride-share",
+      "details": "Uber and Lyft pick up at the marked ride-share areas in the Domestic Terminal's North and South sides and at the International Terminal.",
+      "time": "About 20–45 minutes"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Plane Train linking all concourses airside, about every 2 minutes",
+    "TSA PreCheck and CLEAR lanes",
+    "Art exhibits and an art walk in the tunnel between Concourses B and C",
+    "Nursing rooms and pet relief areas",
+    "Rental car center reached by the free ATL SkyTrain",
+    "Currency exchange in the international concourses"
+  ],
+  "lounges": [
+    {
+      "name": "Delta Sky Club",
+      "location": "Multiple locations on most concourses",
+      "access": "Delta Sky Club members and eligible Delta and partner passengers"
+    },
+    {
+      "name": "Centurion Lounge",
+      "location": "Concourse E",
+      "access": "Eligible American Express card members"
+    },
+    {
+      "name": "The Club ATL",
+      "location": "Concourse F",
+      "access": "Paid entry and some lounge memberships such as Priority Pass"
+    },
+    {
+      "name": "Admirals Club and United Club",
+      "location": "Concourse T",
+      "access": "Members and eligible American or United passengers"
+    }
+  ],
+  "tips": [
+    "Connections are easier than the airport's size suggests: the Plane Train reaches any concourse in a few minutes.",
+    "Security lines can be very long on Monday mornings and holiday weekends; arrive 2 hours before domestic flights and 3 hours before international ones.",
+    "If you fly internationally, check whether to go to the International Terminal or the Domestic Terminal; they are on opposite sides of the airfield.",
+    "MARTA is usually faster than driving into downtown at rush hour, and it avoids airport parking fees.",
+    "Thunderstorms on summer afternoons can delay flights across Delta's network; morning departures are generally more reliable."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Atlanta airport from downtown Atlanta?",
+      "a": "Hartsfield-Jackson is about 10 miles south of downtown Atlanta. MARTA trains take about 20 minutes, and a taxi or ride-share takes about 20 to 45 minutes depending on traffic."
+    },
+    {
+      "q": "Is Atlanta the busiest airport in the world?",
+      "a": "Hartsfield-Jackson has been ranked the world's busiest airport by passenger numbers in most recent years, according to Airports Council International rankings. Its position can change from year to year."
+    },
+    {
+      "q": "How long does it take to connect at Atlanta airport?",
+      "a": "Most domestic connections work in about 45 to 60 minutes because the Plane Train links all concourses airside. If you arrive on an international flight, allow more time to clear US immigration and customs and recheck your bags."
+    },
+    {
+      "q": "Which terminal does Delta use at ATL?",
+      "a": "Delta uses the South side of the Domestic Terminal for domestic check-in and the International Terminal for most international flights. Its gates are on almost every concourse."
+    },
+    {
+      "q": "What is Atlanta airport's code?",
+      "a": "Hartsfield-Jackson Atlanta International Airport's IATA code is ATL and its ICAO code is KATL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Hartsfield-Jackson Atlanta International Airport website",
+      "url": "https://www.atl.com/"
+    },
+    {
+      "label": "MARTA (Metropolitan Atlanta Rapid Transit Authority)",
+      "url": "https://www.itsmarta.com/"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: 'world's busiest airport' wording against the latest ACI World passenger ranking.",
+    "TODO-VERIFY: North/South Domestic Terminal airline check-in assignments.",
+    "TODO-VERIFY: Centurion Lounge location (Concourse E) and The Club ATL access rules.",
+    "TODO-VERIFY: taxi flat-fare zones are still in effect.",
+    "TODO-VERIFY: MARTA journey time and Red/Gold line service to the Airport station."
+  ]
+}

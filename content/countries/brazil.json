@@ -1,0 +1,59 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "brazil",
+  "updated": "2026-12-01",
+  "summary": "Brazil is South America's largest country, famous for Rio de Janeiro's beaches, the Amazon and Iguaçu Falls. Nonstop flights from Miami to Rio take about eight and a half hours. Since April 2025, US citizens again need a visa, usually an electronic visa obtained online before travel. The currency is the Brazilian real.",
+  "overview": "[Rio de Janeiro](/destinations/south-america/brazil/rio-de-janeiro/) is the classic first stop, with Copacabana and Ipanema beaches, Sugarloaf Mountain and the Christ the Redeemer statue. São Paulo, Brazil's biggest city, is the main business and dining hub, and the country's largest international gateway.\n\nBrazil is about the size of the continental US, so plan long-distance legs as domestic flights rather than overland trips.",
+  "essentials": {
+    "currency": "Brazilian real (BRL, R$)",
+    "languages": "Portuguese; English is less widely spoken than in many tourist destinations, so a translation app helps",
+    "plugTypes": "Type N (Type C plugs also fit). Voltage varies by city: 127 V in Rio de Janeiro and São Paulo, 220 V in some other cities",
+    "timeZones": "Four time zones; Rio and São Paulo use Brasília Time (UTC-3) with no daylight saving time. That is one or two hours ahead of New York, depending on the season"
+  },
+  "entry": {
+    "summary": "**US citizens need a visa to visit Brazil.** Brazil reinstated its visa requirement for US citizens on **April 10, 2025**. Tourists and short-term business visitors can apply online for an **electronic visa (e-visa)** through Brazil's official e-visa service before traveling. Allow enough time for processing, and make sure your passport is valid for your whole stay. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Brazil travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Brazil.html"
+      },
+      {
+        "label": "Ministry of Foreign Affairs of Brazil (Itamaraty)",
+        "url": "https://www.gov.br/mre/en"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Brazilian airports have flights from the US?",
+      "body": "São Paulo Guarulhos (GRU) has the most US nonstops, from cities including Miami, New York, Atlanta, Houston and Dallas. Rio de Janeiro Galeão (GIG) has nonstop service from a smaller number of US hubs. Compare [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/) or all [flights to Rio de Janeiro](/flights/to-rio-de-janeiro/)."
+    },
+    {
+      "heading": "When is the best time to visit Brazil?",
+      "body": "Brazil's seasons are the reverse of the US. Rio is hot and humid from **December to March**, which is beach season and includes **Carnival** (February or March), when fares and hotel prices peak. **April to June** and **August to October** are drier and milder, with better value."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Brazil?",
+      "a": "Yes. Since April 10, 2025, US citizens need a visa. Most tourists apply online for an e-visa before travel."
+    },
+    {
+      "q": "How long is the flight from Miami to Rio de Janeiro?",
+      "a": "Nonstop flights take about 8.5 hours southbound and around 8.5 to 9 hours back to Miami."
+    },
+    {
+      "q": "Is there jet lag flying to Brazil?",
+      "a": "Very little. Rio is only one or two hours ahead of the US East Coast, though flights are usually overnight."
+    },
+    {
+      "q": "What plug adapter do I need for Brazil?",
+      "a": "Brazil uses Type N sockets, which also accept Type C plugs. Some outlets accept US plugs, but bring an adapter. Check the voltage, since it varies by city."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: e-visa reinstatement date (April 10, 2025), official e-visa portal URL, processing time and validity for US citizens.",
+    "TODO-VERIFY: US nonstop gateways to GRU and GIG; MIA-GIG block times.",
+    "TODO-VERIFY: Brazilian time zones and voltage by city."
+  ]
+}

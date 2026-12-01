@@ -1,0 +1,179 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "las-vegas",
+  "updated": "2026-12-01",
+  "summary": "Las Vegas is most comfortable from March to May and September to November, when highs range from the 70s to the 90s °F. Flights land at Harry Reid International Airport (LAS), just a few miles from the Strip, and visitors get around by walking, taxis, ride-shares, the Monorail and the Deuce bus.",
+  "image": {
+    "src": "/images/destinations/las-vegas/the-las-vegas-strip.webp",
+    "alt": "The Las Vegas Strip",
+    "credit": "Photo: Marek Ślusarczyk (Tupungato) Photo portfolio (CC BY 3.0), via Wikimedia Commons"
+  },
+  "overview": "Las Vegas is a desert resort city built around **the Strip**, a roughly four-mile stretch of Las Vegas Boulevard lined with giant casino resorts, shows, restaurants and nightclubs. Downtown, centered on Fremont Street, is the older casino district and has a more retro feel.\n\nBeyond the casinos, the city is a base for spectacular desert scenery: Red Rock Canyon is on the edge of town, Hoover Dam is under an hour away, and Zion and the Grand Canyon are within a long day's drive.",
+  "bestTimeToVisit": "**Spring (March to May)** and **fall (September to November)** bring warm, dry days ideal for pool time and hiking at Red Rock Canyon.\n\n**Summer (June to August)** is extremely hot, often above 100 °F and sometimes well beyond, so outdoor activities are best at dawn. Hotel rates can drop midweek in summer. **Winter** is mild by day but chilly at night, with highs in the upper 50s °F.\n\nMore important than the season is the **event calendar**: major conventions, big boxing or UFC nights, Formula 1 and holiday weekends can push room rates to several times their normal level. Sunday to Thursday stays are usually far cheaper than weekends.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Harry Reid International Airport, Las Vegas",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 58,
+        "lowF": 40,
+        "rainyDays": 3
+      },
+      {
+        "month": "Feb",
+        "highF": 62,
+        "lowF": 43,
+        "rainyDays": 4
+      },
+      {
+        "month": "Mar",
+        "highF": 71,
+        "lowF": 50,
+        "rainyDays": 3
+      },
+      {
+        "month": "Apr",
+        "highF": 79,
+        "lowF": 57,
+        "rainyDays": 2
+      },
+      {
+        "month": "May",
+        "highF": 89,
+        "lowF": 66,
+        "rainyDays": 1
+      },
+      {
+        "month": "Jun",
+        "highF": 99,
+        "lowF": 75,
+        "rainyDays": 1
+      },
+      {
+        "month": "Jul",
+        "highF": 105,
+        "lowF": 82,
+        "rainyDays": 2
+      },
+      {
+        "month": "Aug",
+        "highF": 103,
+        "lowF": 80,
+        "rainyDays": 2
+      },
+      {
+        "month": "Sep",
+        "highF": 95,
+        "lowF": 72,
+        "rainyDays": 2
+      },
+      {
+        "month": "Oct",
+        "highF": 81,
+        "lowF": 58,
+        "rainyDays": 2
+      },
+      {
+        "month": "Nov",
+        "highF": 67,
+        "lowF": 46,
+        "rainyDays": 2
+      },
+      {
+        "month": "Dec",
+        "highF": 57,
+        "lowF": 39,
+        "rainyDays": 3
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "The Las Vegas Strip",
+      "description": "Walk between themed resorts such as the Bellagio, Caesars Palace and The Venetian. Free sights include the Bellagio fountain shows and the Bellagio Conservatory."
+    },
+    {
+      "name": "Fremont Street Experience",
+      "description": "A pedestrian mall in Downtown Las Vegas under a huge LED canopy with nightly light shows, live music and classic casinos."
+    },
+    {
+      "name": "Red Rock Canyon National Conservation Area",
+      "description": "Red sandstone cliffs and hiking trails about 30 minutes west of the Strip. A scenic loop drive requires a timed-entry reservation during busy months."
+    },
+    {
+      "name": "Hoover Dam",
+      "description": "The 1930s concrete arch dam on the Colorado River, roughly 35 miles southeast of the city. Walk across the top or join a guided tour inside."
+    },
+    {
+      "name": "Sphere",
+      "description": "A spherical entertainment venue near the Strip, covered in a giant LED exterior and hosting immersive films and concerts on a wraparound screen inside."
+    },
+    {
+      "name": "The Neon Museum",
+      "description": "A collection of restored and retired neon signs from old casinos and businesses, best visited on an evening guided tour."
+    },
+    {
+      "name": "Grand Canyon day trips",
+      "description": "Grand Canyon West, with its Skywalk, is about a 2.5-hour drive; the South Rim is roughly 4.5 hours away. Helicopter and bus tours depart from Las Vegas."
+    }
+  ],
+  "gettingAround": "Distances on the Strip look short but are deceptive, because resorts are enormous. Wear comfortable shoes and use transit for longer hops.\n\n- **From LAS:** the airport is only a few miles from the south end of the Strip, roughly a 10–20 minute ride. Taxis, ride-shares and shuttle vans pick up outside baggage claim. There is no rail link.\n- **Las Vegas Monorail** runs along the east side of the Strip between the MGM Grand and the Sahara.\n- **The Deuce** double-decker bus runs along the Strip to Downtown around the clock.\n- **Free trams** link some neighboring resorts, such as Mandalay Bay, Luxor and Excalibur.\n- **A rental car** is useful for Red Rock Canyon, Hoover Dam and national parks.",
+  "costs": [
+    {
+      "item": "Deuce bus 24-hour pass",
+      "cost": "Roughly $8"
+    },
+    {
+      "item": "Casual dinner for one on the Strip (before tip)",
+      "cost": "About $30–60"
+    },
+    {
+      "item": "Mid-range Strip hotel, per night (weekday)",
+      "cost": "About $100–250, plus resort fee"
+    },
+    {
+      "item": "Nightly resort fee at many Strip hotels",
+      "cost": "Roughly $35–55"
+    },
+    {
+      "item": "Major production show ticket",
+      "cost": "Roughly $80–200+"
+    }
+  ],
+  "tips": [
+    "Compare hotel prices including resort fees; many Strip resorts add a mandatory nightly fee that is not always obvious in the headline rate.",
+    "Drink water constantly and carry a bottle, even in spring and fall; the desert air is very dry.",
+    "Shift your stay to Sunday–Thursday if you can, as weekend and event-night room rates can be much higher.",
+    "Book Red Rock Canyon scenic drive reservations and popular shows before you arrive.",
+    "Tipping is expected for dealers, bartenders, valets and housekeeping as well as restaurant servers."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best time of year to visit Las Vegas?",
+      "a": "March to May and September to November offer warm, dry weather without the extreme summer heat. Check the event calendar too, because big conventions can raise hotel prices."
+    },
+    {
+      "q": "How far is the airport from the Las Vegas Strip?",
+      "a": "Harry Reid International Airport (LAS) is just a few miles from the south end of the Strip. A taxi or ride-share typically takes 10–20 minutes, depending on traffic and your hotel."
+    },
+    {
+      "q": "How hot does Las Vegas get in summer?",
+      "a": "Average July highs are above 100 °F, and heat waves can push temperatures well above that. Nights stay warm, often in the 80s °F."
+    },
+    {
+      "q": "Can you visit the Grand Canyon from Las Vegas?",
+      "a": "Yes. Grand Canyon West is about a 2.5-hour drive and the South Rim about 4.5 hours each way. Many visitors take a guided bus or helicopter tour."
+    },
+    {
+      "q": "Are there direct flights from New York to Las Vegas?",
+      "a": "Yes, several airlines fly nonstop between the New York area and Las Vegas. See [New York to Las Vegas flights](/flights/new-york-to-las-vegas/) or [all flights to Las Vegas](/flights/to-las-vegas/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for LAS.",
+    "TODO-VERIFY: Red Rock Canyon timed-entry reservation season and rules.",
+    "TODO-VERIFY: Deuce pass price, Monorail stations and resort-fee range.",
+    "TODO-VERIFY: drive times to Grand Canyon West and South Rim; Hoover Dam tour availability.",
+    "TODO-VERIFY: cost estimates (hotel, shows, dining)."
+  ]
+}

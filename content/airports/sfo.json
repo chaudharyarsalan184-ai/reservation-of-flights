@@ -1,0 +1,157 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "SFO",
+  "updated": "2026-12-01",
+  "summary": "San Francisco International Airport (SFO) is the Bay Area's largest airport, on the shore of San Francisco Bay about 13 miles south of downtown San Francisco. It is a major hub for United Airlines and a base for Alaska Airlines, and connects to the city by BART train, taxi, ride-share and shuttle.",
+  "image": {
+    "src": "/images/airports/sfo/san-francisco-international-airport-terminal.webp",
+    "alt": "Passenger terminal at San Francisco International Airport (SFO)"
+  },
+  "overview": "SFO is the main international gateway for Northern California and Silicon Valley, with many nonstop flights to Asia, Europe and Australia. It is owned by the City and County of San Francisco, although it sits in San Mateo County. [United Airlines](/airlines/united-airlines/) runs one of its largest hubs here.\n\nThe airport has four terminals around a central parking garage: **Harvey Milk Terminal 1**, **Terminal 2**, **Terminal 3** and the **International Terminal** (Boarding Areas A and G). A free **AirTrain** links them with the BART station, the rental car center and hotels. Most terminals are connected airside, so you can often walk between them without clearing security again. Fog on summer mornings can cause delays because it limits how many planes can land at once.",
+  "address": "San Francisco International Airport, San Francisco, CA 94128, United States",
+  "website": "https://www.flysfo.com/",
+  "terminals": [
+    {
+      "name": "Harvey Milk Terminal 1",
+      "airlines": ["Southwest Airlines", "JetBlue", "Other domestic airlines"],
+      "notes": "Rebuilt in recent years, with modern gate areas and local food options."
+    },
+    {
+      "name": "Terminal 2",
+      "airlines": ["Alaska Airlines", "American Airlines", "Delta Air Lines"],
+      "notes": "Known for its calm design, local restaurants and a water bottle refill station at most gates."
+    },
+    {
+      "name": "Terminal 3",
+      "airlines": ["United Airlines"],
+      "notes": "United's domestic hub terminal, connected airside to the International Terminal's G gates."
+    },
+    {
+      "name": "International Terminal (Boarding Areas A and G)",
+      "airlines": [
+        "United Airlines international flights",
+        "Singapore Airlines",
+        "Cathay Pacific",
+        "Emirates",
+        "British Airways",
+        "Most foreign airlines"
+      ],
+      "notes": "United and Star Alliance airlines mainly use the G gates; most other international airlines use the A gates."
+    }
+  ],
+  "airlines": ["UA", "AS", "AA", "DL", "WN", "B6", "SQ", "CX", "NH", "JL", "EK", "BA", "LH", "AF"],
+  "topDestinations": [
+    "Los Angeles",
+    "New York",
+    "Seattle",
+    "Chicago",
+    "Las Vegas",
+    "Honolulu",
+    "Tokyo",
+    "London",
+    "Taipei",
+    "Hong Kong",
+    "Singapore",
+    "Paris"
+  ],
+  "transport": [
+    {
+      "mode": "BART train",
+      "details": "The BART station is inside the International Terminal and reached from the other terminals by the free **AirTrain**. Trains run to downtown San Francisco (Powell St, Montgomery St, Embarcadero), Oakland and the East Bay.",
+      "time": "About 30–35 minutes to downtown San Francisco",
+      "cost": "Standard BART fare plus an airport surcharge"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Taxis wait at marked stands on the arrivals level of each terminal. Fares are metered, with an airport fee.",
+      "time": "About 25–50 minutes to downtown depending on traffic",
+      "cost": "Metered fare plus fees and tip"
+    },
+    {
+      "mode": "Ride-share",
+      "details": "Uber and Lyft pick up on the departures level or in the domestic parking garage, depending on the terminal; follow the signs for app-based rides.",
+      "time": "About 25–50 minutes"
+    },
+    {
+      "mode": "Caltrain via BART",
+      "details": "For Silicon Valley, take BART one stop to **Millbrae** and change to Caltrain toward Palo Alto and San Jose.",
+      "time": "About 45–80 minutes to Palo Alto or San Jose"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Free AirTrain linking terminals, BART, the rental car center and the on-airport Grand Hyatt hotel",
+    "SFO Museum exhibitions throughout the terminals",
+    "Yoga rooms and a medical clinic",
+    "TSA PreCheck and CLEAR lanes",
+    "Water bottle refill stations, nursing rooms and pet relief areas"
+  ],
+  "lounges": [
+    {
+      "name": "United Polaris lounge and United Clubs",
+      "location": "International Terminal (G gates) and Terminal 3",
+      "access": "Eligible United and Star Alliance passengers and United Club members"
+    },
+    {
+      "name": "Centurion Lounge",
+      "location": "Terminal 3",
+      "access": "Eligible American Express card members"
+    },
+    {
+      "name": "Alaska Lounge, Admirals Club and Delta Sky Club",
+      "location": "Terminal 2 area",
+      "access": "Members and eligible passengers of each airline"
+    },
+    {
+      "name": "International airline lounges",
+      "location": "International Terminal (A gates)",
+      "access": "Varies by airline; mostly premium-cabin and elite passengers"
+    }
+  ],
+  "tips": [
+    "Summer morning fog often slows arrivals; leave extra room if you have a tight connection.",
+    "BART is usually the quickest and cheapest way downtown, especially at rush hour on US-101.",
+    "Many terminals are connected after security, so you can walk to another terminal for food or a lounge.",
+    "Oakland (OAK) and San Jose (SJC) are alternatives; compare fares and ground transport time to where you are staying.",
+    "Allow at least 3 hours for international departures and 2 hours for domestic flights."
+  ],
+  "faqs": [
+    {
+      "q": "How far is SFO from downtown San Francisco?",
+      "a": "SFO is about 13 miles south of downtown San Francisco. BART takes about 30 to 35 minutes, and a taxi or ride-share takes about 25 to 50 minutes depending on traffic."
+    },
+    {
+      "q": "What is the cheapest way from SFO to San Francisco?",
+      "a": "BART is the cheapest direct option. Take the free AirTrain to the BART station in the International Terminal; the fare includes a small airport surcharge."
+    },
+    {
+      "q": "Which terminal does United use at SFO?",
+      "a": "United uses Terminal 3 for most domestic flights and the International Terminal's G gates for international flights."
+    },
+    {
+      "q": "Can I walk between terminals at SFO after security?",
+      "a": "In most cases, yes. Most of SFO's terminals are linked airside, so you can walk between them without clearing security again. Some walkways may close during construction, so follow the signs."
+    },
+    {
+      "q": "What is SFO's airport code?",
+      "a": "San Francisco International Airport's IATA code is SFO and its ICAO code is KSFO."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official San Francisco International Airport website",
+      "url": "https://www.flysfo.com/"
+    },
+    {
+      "label": "BART (Bay Area Rapid Transit)",
+      "url": "https://www.bart.gov/"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: terminal assignments (Terminal 1 vs Terminal 2 for Alaska, American, Delta, JetBlue and Southwest).",
+    "TODO-VERIFY: which terminals are connected airside today.",
+    "TODO-VERIFY: lounge locations (Centurion in Terminal 3, Alaska/Admirals/Sky Club in Terminal 2).",
+    "TODO-VERIFY: ride-share pickup locations by terminal.",
+    "TODO-VERIFY: BART travel time to downtown."
+  ]
+}

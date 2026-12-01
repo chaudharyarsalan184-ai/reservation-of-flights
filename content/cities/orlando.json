@@ -1,0 +1,179 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "orlando",
+  "updated": "2026-12-01",
+  "summary": "Orlando is best visited from late January to early March or from late April to May, when the weather is warm but not sweltering and theme-park crowds are often lighter. Most visitors fly into Orlando International Airport (MCO), then rent a car or use shuttles and ride-shares to reach the parks and hotels.",
+  "image": {
+    "src": "/images/destinations/orlando/lake-eola-and-downtown-orlando.webp",
+    "alt": "Lake Eola and the downtown Orlando skyline",
+    "credit": "Photo: JER3L1337 (CC BY 4.0), via Wikimedia Commons"
+  },
+  "overview": "Orlando is the theme-park capital of the world. **Walt Disney World**, **Universal Orlando Resort** and **SeaWorld** draw families and adults alike, and the area has a huge range of hotels, from budget motels to deluxe on-site resorts.\n\nThere is more to the region than rides: natural springs where manatees gather in winter, the leafy town of Winter Park, and Kennedy Space Center on the Atlantic coast. Most visitors need at least five days to do a couple of parks without exhausting themselves.",
+  "bestTimeToVisit": "**Crowds matter more than weather in Orlando.** The quietest periods are often mid-January to early February, late April to May (outside spring break), and September to early November when children are back in school.\n\n**Summer (June to August)** is hot and humid, in the low 90s °F, with near-daily afternoon thunderstorms and peak family crowds. **Holiday weeks**, spring break in March and the weeks around Easter are the busiest and most expensive.\n\n**Winter** is mild, with highs in the low 70s °F, though cold snaps occasionally bring chilly mornings. Hurricane season runs from June 1 to November 30.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Orlando International Airport",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 72,
+        "lowF": 50,
+        "rainyDays": 6
+      },
+      {
+        "month": "Feb",
+        "highF": 75,
+        "lowF": 53,
+        "rainyDays": 6
+      },
+      {
+        "month": "Mar",
+        "highF": 79,
+        "lowF": 57,
+        "rainyDays": 7
+      },
+      {
+        "month": "Apr",
+        "highF": 84,
+        "lowF": 62,
+        "rainyDays": 5
+      },
+      {
+        "month": "May",
+        "highF": 89,
+        "lowF": 67,
+        "rainyDays": 7
+      },
+      {
+        "month": "Jun",
+        "highF": 91,
+        "lowF": 72,
+        "rainyDays": 14
+      },
+      {
+        "month": "Jul",
+        "highF": 92,
+        "lowF": 74,
+        "rainyDays": 17
+      },
+      {
+        "month": "Aug",
+        "highF": 92,
+        "lowF": 74,
+        "rainyDays": 17
+      },
+      {
+        "month": "Sep",
+        "highF": 90,
+        "lowF": 73,
+        "rainyDays": 14
+      },
+      {
+        "month": "Oct",
+        "highF": 85,
+        "lowF": 66,
+        "rainyDays": 8
+      },
+      {
+        "month": "Nov",
+        "highF": 79,
+        "lowF": 58,
+        "rainyDays": 5
+      },
+      {
+        "month": "Dec",
+        "highF": 74,
+        "lowF": 53,
+        "rainyDays": 6
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Walt Disney World Resort",
+      "description": "Four theme parks (Magic Kingdom, EPCOT, Disney's Hollywood Studios and Disney's Animal Kingdom) plus two water parks and Disney Springs, spread across a vast area southwest of the city."
+    },
+    {
+      "name": "Universal Orlando Resort",
+      "description": "Universal Studios Florida, Islands of Adventure and the newer Epic Universe, plus the Volcano Bay water park. The Wizarding World of Harry Potter spans several parks."
+    },
+    {
+      "name": "SeaWorld Orlando",
+      "description": "A marine-themed park with roller coasters and animal exhibits, near International Drive. Aquatica water park is next door."
+    },
+    {
+      "name": "Kennedy Space Center Visitor Complex",
+      "description": "Space shuttle Atlantis, Saturn V rocket displays and astronaut exhibits, roughly an hour's drive east on the Space Coast. Check the launch schedule; you may catch a rocket launch."
+    },
+    {
+      "name": "International Drive",
+      "description": "A busy tourist corridor with hotels, restaurants, outlet shopping and the Orlando Eye observation wheel at ICON Park."
+    },
+    {
+      "name": "Winter Park",
+      "description": "A leafy town just north of downtown Orlando with boutiques on Park Avenue, a scenic lake boat tour and the Morse Museum's Tiffany glass collection."
+    },
+    {
+      "name": "Natural springs",
+      "description": "Blue Spring State Park and other nearby springs stay around 72 °F year-round. Manatees shelter in some springs in winter."
+    }
+  ],
+  "gettingAround": "Orlando is car-oriented, and **a rental car** gives the most flexibility, especially if you plan to visit several resorts or the coast. Theme-park parking is charged per day.\n\n- **From MCO:** rental car counters, taxis, ride-shares and shuttle services operate from the terminals. Brightline trains run from the airport's Terminal C to South Florida, including Miami.\n- **Hotel shuttles:** many on-site and partner hotels run free buses to the parks; check before you book.\n- **Disney transportation** (buses, monorail, Skyliner gondola and boats) connects Disney resorts and parks.\n- **Ride-shares** are practical for short trips if you are not renting a car.",
+  "costs": [
+    {
+      "item": "One-day, one-park theme park ticket",
+      "cost": "Roughly $120–200+, depending on park and date"
+    },
+    {
+      "item": "Theme park parking, per day",
+      "cost": "Roughly $30–35"
+    },
+    {
+      "item": "Quick-service meal inside a park",
+      "cost": "About $15–25"
+    },
+    {
+      "item": "Mid-range hotel near the parks, per night",
+      "cost": "About $150–300"
+    },
+    {
+      "item": "Rental car, per day (before fuel)",
+      "cost": "Roughly $45–90, varies by season"
+    }
+  ],
+  "tips": [
+    "Buy theme-park tickets in advance online; prices often vary by date and are usually higher at the gate.",
+    "Arrive at park opening and do the most popular rides first, then rest at your hotel during the hottest part of the afternoon.",
+    "Carry a poncho in summer: afternoon storms are frequent but usually pass within an hour.",
+    "Check resort fees and parking charges when comparing hotels near the parks.",
+    "Download each park's official app for wait times, maps and mobile food ordering."
+  ],
+  "faqs": [
+    {
+      "q": "What is the least crowded time to visit Orlando theme parks?",
+      "a": "Mid-January to early February, late April to May (outside spring break), and September to early November are often quieter, though special events can still draw crowds."
+    },
+    {
+      "q": "How many days do you need in Orlando?",
+      "a": "Plan around one day per theme park, plus rest days. Five to seven days covers a mix of Disney and Universal at a comfortable pace."
+    },
+    {
+      "q": "Do you need a car in Orlando?",
+      "a": "Not always. If you stay at a Disney or Universal hotel and focus on one resort, its buses and shuttles may be enough. A car helps for multiple resorts, Kennedy Space Center or beaches."
+    },
+    {
+      "q": "How far is Kennedy Space Center from Orlando?",
+      "a": "The visitor complex is roughly 45–50 miles east of Orlando International Airport, about an hour's drive."
+    },
+    {
+      "q": "Is Orlando hot in summer?",
+      "a": "Yes. Highs are typically in the low 90s °F with high humidity and frequent afternoon thunderstorms from June to September."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for MCO.",
+    "TODO-VERIFY: theme park ticket and parking price ranges; Epic Universe opening details.",
+    "TODO-VERIFY: Brightline service from MCO Terminal C and current destinations.",
+    "TODO-VERIFY: distance from MCO to Kennedy Space Center Visitor Complex.",
+    "TODO-VERIFY: cost estimates (hotel, rental car)."
+  ]
+}

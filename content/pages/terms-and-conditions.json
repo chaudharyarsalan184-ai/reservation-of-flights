@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "terms-and-conditions",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "Terms and Conditions",
+  "metaTitle": "Terms and Conditions | Reservation of Flights",
+  "description": "The terms for using our website and booking flights through our travel agents, including fares, fees, changes and your responsibilities.",
+  "summary": "These terms cover using our website and booking flights through Reservation of Flights. We act as a travel agent: you send a booking request, an agent confirms the fare and details by phone, and the airline provides the flight under its own conditions of carriage. Fares are not guaranteed until ticketed, and airline fare rules apply.",
+  "sections": [
+    {
+      "heading": "About these terms",
+      "body": "These terms apply to your use of www.reservationofflights.com and to bookings made through our travel agents. The website is operated by **[COMPANY LEGAL NAME]**, [REGISTERED ADDRESS] (\"we\", \"us\"). By using the website or making a booking request, you agree to these terms.\n\nThese terms are a **draft pending legal review**."
+    },
+    {
+      "heading": "Our role as a travel agent",
+      "body": "We arrange flights on behalf of airlines; we do not operate flights. Your contract of carriage is with the airline, and the **airline's conditions of carriage and fare rules** apply to your journey, including baggage, check-in, delays, cancellations and denied boarding.\n\nSeller-of-travel registration: [SELLER OF TRAVEL REGISTRATIONS]."
+    },
+    {
+      "heading": "How booking works",
+      "body": "1. You search fares on our website and submit a booking request with passenger and contact details.\n2. A travel agent calls you to confirm the fare, seats, passenger details and any fees.\n3. Your booking is made only after you agree to the fare with the agent and payment is completed as described by the agent ([PAYMENT METHODS]).\n4. You receive confirmation once the ticket is issued.\n\nSubmitting a booking request **does not create a booking** and does not guarantee a fare or seat. We do not collect card details on the website."
+    },
+    {
+      "heading": "Prices and fees",
+      "body": "Fares shown on the website come from a live flight search or are samples labelled with the date they were checked. Prices are in **US dollars** and can change until the ticket is issued. The agent will tell you the total price, including taxes, airline fees and any service fees, before you agree to book.\n\nService fees: [SERVICE FEE POLICY].\n\nOnline fares are economy only; other cabins are quoted by phone."
+    },
+    {
+      "heading": "Your responsibilities",
+      "body": "- Give **accurate passenger details**, with names exactly as on each passport. Name corrections may not be possible or may cost money.\n- Check your confirmation and tell us about any errors promptly.\n- Make sure every traveler has valid **passports, visas and health documents** for the trip. See our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n- Check in on time and follow the airline's rules.\n- Only submit booking requests you are authorized to make for each passenger."
+    },
+    {
+      "heading": "Changes, cancellations and refunds",
+      "body": "Changes and cancellations depend on the airline's fare rules and may involve airline fees and our service fees. Our [refund policy](/refund-policy/) explains how we handle refunds, including when an airline cancels or significantly changes your flight. To change or cancel, see Manage booking on our [contact page](/contact-us/)."
+    },
+    {
+      "heading": "Website content",
+      "body": "Our travel information is provided for general guidance and is prepared according to our [editorial policy](/editorial-policy/). While we work to keep it accurate, airline schedules, airport services and entry rules change, so check important details with official sources before you travel. The website content belongs to us or our licensors; you may not copy it for commercial use without permission.\n\nYou must not misuse the website, for example by submitting false booking requests, scraping it in bulk or interfering with its security."
+    },
+    {
+      "heading": "Limitation of liability",
+      "body": "To the extent permitted by law, we are not responsible for the acts or omissions of airlines or other travel suppliers, including delays, cancellations, schedule changes, lost baggage or denied boarding, or for events beyond our reasonable control. Nothing in these terms limits rights you have under applicable consumer protection law. [LIABILITY WORDING]"
+    },
+    {
+      "heading": "Governing law and disputes",
+      "body": "These terms are governed by the laws of **[GOVERNING LAW]**. [DISPUTE RESOLUTION]"
+    },
+    {
+      "heading": "Changes to these terms",
+      "body": "We may update these terms from time to time. The version shown on the website when you make a booking request applies to that booking."
+    },
+    {
+      "heading": "Contact us about this policy",
+      "body": "Questions about these terms? Call **[SUPPORT PHONE]** during [SUPPORT HOURS], email **[SUPPORT EMAIL]** or use our [contact page](/contact-us/). See also our [privacy policy](/privacy-policy/)."
+    }
+  ],
+  "faqGroups": [],
+  "todo": [
+    "TODO-OWNER: legal review required before launch",
+    "TODO-OWNER: provide [COMPANY LEGAL NAME] and [REGISTERED ADDRESS].",
+    "TODO-OWNER: provide [SELLER OF TRAVEL REGISTRATIONS] for California, Florida, Washington and Hawaii (and any other states) as required.",
+    "TODO-OWNER: decide [PAYMENT METHODS] and payment process after the call.",
+    "TODO-OWNER: define [SERVICE FEE POLICY].",
+    "TODO-OWNER: choose [GOVERNING LAW] and [DISPUTE RESOLUTION] approach (courts, arbitration, venue) with a lawyer.",
+    "TODO-OWNER: lawyer to draft [LIABILITY WORDING] and confirm the limitation clause.",
+    "TODO-OWNER: provide [SUPPORT PHONE], [SUPPORT EMAIL] and [SUPPORT HOURS].",
+    "TODO-VERIFY: US DOT full-fare advertising rule (14 CFR 399.84) requirements for how prices and fees are displayed and disclosed by ticket agents.",
+    "TODO-VERIFY: state seller-of-travel disclosure requirements (e.g. California and Florida require registration numbers to be displayed in advertising)."
+  ]
+}

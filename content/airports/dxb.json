@@ -1,0 +1,136 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "DXB",
+  "updated": "2026-12-01",
+  "summary": "Dubai International Airport (DXB) is Dubai's main airport, in the Al Garhoud area about 3 miles from Deira and roughly 9 miles from Downtown Dubai. It is the home hub of Emirates and flydubai and one of the world's busiest airports for international passengers. Dubai Metro, taxis and ride-hailing connect it to the city.",
+  "image": {
+    "src": "/images/airports/dxb/dubai-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Dubai International Airport (DXB)"
+  },
+  "overview": "DXB is one of the world's great connecting airports, linking Europe, Asia, Africa and Australia, and many US travelers pass through it on [Emirates](/airlines/emirates/) on the way to India, Southeast Asia or Africa. It is run by **Dubai Airports**, a government-owned company.\n\nThe airport has three passenger terminals. **Terminal 3** is used only by Emirates and is one of the largest airport buildings in the world, with Concourses A and B; **Terminal 1** serves most other international airlines from Concourse D; **Terminal 2** is mainly used by flydubai and some regional airlines. Dubai is planning to move flights over time to the much larger **Al Maktoum International Airport (DWC)** at Dubai World Central, but DXB remains the main airport for now. See our [Dubai guide](/destinations/asia/united-arab-emirates/dubai/).",
+  "address": "Dubai International Airport, Al Garhoud, Dubai, United Arab Emirates",
+  "website": "https://www.dubaiairports.ae/",
+  "terminals": [
+    {
+      "name": "Terminal 3 (Concourses A, B and C)",
+      "airlines": ["Emirates"],
+      "notes": "Emirates' exclusive terminal. Concourse A is linked to the main building by an automated train; allow time to reach your gate."
+    },
+    {
+      "name": "Terminal 1 (Concourse D)",
+      "airlines": ["Most international airlines other than Emirates and flydubai"],
+      "notes": "Check-in is in the Terminal 1 building and gates are in Concourse D, reached by a short airside train."
+    },
+    {
+      "name": "Terminal 2",
+      "airlines": ["flydubai", "Some regional and low-cost airlines"],
+      "notes": "A separate, smaller terminal on the opposite side of the airfield. It is not linked to Terminals 1 and 3 by Metro, so allow time for a taxi if you connect."
+    }
+  ],
+  "airlines": ["EK", "BA", "QF", "AI", "6E", "SV", "GF", "KU", "WY", "PK", "UL", "LH", "TK", "KL"],
+  "topDestinations": [
+    "London",
+    "Mumbai",
+    "Delhi",
+    "Riyadh",
+    "Jeddah",
+    "Karachi",
+    "Cairo",
+    "Istanbul",
+    "Bangkok",
+    "Singapore",
+    "New York",
+    "Paris"
+  ],
+  "transport": [
+    {
+      "mode": "Dubai Metro (Red Line)",
+      "details": "The Red Line has stations at **Terminal 1** and **Terminal 3**, with trains to Deira, Downtown Dubai (Burj Khalifa/Dubai Mall) and Dubai Marina. Buy a rechargeable **Nol card** at the station. Luggage size limits apply, and trains do not run 24 hours.",
+      "time": "About 25–35 minutes to Downtown Dubai, about 50–60 minutes to Dubai Marina",
+      "cost": "Low cost; the cheapest option"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Official RTA taxis wait outside arrivals at every terminal. Fares are metered, with an airport pickup charge.",
+      "time": "About 15–30 minutes to Downtown Dubai, about 30–45 minutes to Dubai Marina",
+      "cost": "Metered fare plus airport charge"
+    },
+    {
+      "mode": "Ride-hailing",
+      "details": "Careem and Uber operate in Dubai, often dispatching licensed taxis or limousines. Pickups are at marked areas outside arrivals.",
+      "time": "About 15–45 minutes depending on destination"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Dubai Duty Free shops in all terminals",
+    "Hotels inside Terminals 1 and 3 for transit passengers",
+    "Sleep pods, quiet zones and showers",
+    "Currency exchange and ATMs",
+    "Prayer rooms and family areas"
+  ],
+  "lounges": [
+    {
+      "name": "Emirates lounges",
+      "location": "Terminal 3 (Concourses A, B and C)",
+      "access": "Emirates first- and business-class passengers and eligible Skywards members"
+    },
+    {
+      "name": "Marhaba lounges",
+      "location": "Terminals 1 and 3",
+      "access": "Paid entry and some lounge memberships"
+    },
+    {
+      "name": "Ahlan lounges",
+      "location": "Terminal 1",
+      "access": "Paid entry and passengers of some partner airlines"
+    }
+  ],
+  "tips": [
+    "Check which terminal your airline uses before you go: Terminal 2 is on the other side of the airfield from Terminals 1 and 3.",
+    "If you connect on Emirates, allow time to move between Concourses A, B and C, which can take 20 minutes or more.",
+    "During Ramadan, eating and drinking in public during daylight is discouraged in Dubai, but airport restaurants remain open.",
+    "Summer temperatures in Dubai often top 105°F; pre-book a taxi or ride-hail rather than waiting outside.",
+    "US citizens can usually get a free visa on arrival for a short stay; check the latest rules with the UAE before you travel."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Dubai airport from Downtown Dubai?",
+      "a": "DXB is about 9 miles from Downtown Dubai and the Burj Khalifa. A taxi takes about 15 to 30 minutes and the Metro about 25 to 35 minutes."
+    },
+    {
+      "q": "Which terminal does Emirates use at Dubai airport?",
+      "a": "Emirates uses Terminal 3 exclusively, with gates in Concourses A, B and C. Most other international airlines use Terminal 1, and flydubai uses Terminal 2 and some Terminal 3 gates."
+    },
+    {
+      "q": "Do US citizens need a visa for Dubai?",
+      "a": "US citizens are usually granted a free visa on arrival for a short tourist stay. Rules can change, so check with the UAE government or your airline before you travel."
+    },
+    {
+      "q": "Can I fly nonstop from New York to Dubai?",
+      "a": "Yes. Emirates flies nonstop between New York and Dubai, and other airlines connect via their hubs. See our [New York to Dubai flights](/flights/new-york-to-dubai/) page."
+    },
+    {
+      "q": "What is Dubai airport's code?",
+      "a": "Dubai International Airport's IATA code is DXB and its ICAO code is OMDB."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Dubai International Airport website (Dubai Airports)",
+      "url": "https://www.dubaiairports.ae/"
+    },
+    {
+      "label": "Roads and Transport Authority (RTA), Dubai Metro and taxis",
+      "url": "https://www.rta.ae/"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: 'one of the world's busiest airports for international passengers' against ACI ranking.",
+    "TODO-VERIFY: flydubai's terminals (Terminal 2 and Terminal 3 gates) and which airlines use Terminal 2.",
+    "TODO-VERIFY: airline codes listed (QF, PK, UL, WY and others still serve DXB).",
+    "TODO-VERIFY: Al Maktoum (DWC) transfer timeline; keep copy vague until confirmed.",
+    "TODO-VERIFY: visa-on-arrival rules for US citizens.",
+    "TODO-VERIFY: Metro operating hours and luggage rules; lounge names and access."
+  ]
+}

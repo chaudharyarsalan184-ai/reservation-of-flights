@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/deal-categories.schema.json",
+  "slug": "last-minute-flights",
+  "updated": "2026-12-01",
+  "summary": "Our last-minute flight deals are economy fares for departures in the next few weeks, sampled every day from our live flight search on popular routes. Each deal links to live results so you can check today's price. Last-minute fares can rise quickly, so if a price works for you, request a callback promptly.",
+  "intro": "Need to fly soon? This page collects **economy fares for departures in the coming weeks** on popular routes from New York, Los Angeles, Chicago and Miami. We sample prices from our live flight search every day, so what you see reflects real fares found recently, not made-up example prices.\n\nPrices change quickly close to departure. Use each deal as a starting point, open the live results to see today's fare, and send a callback request when you find a flight that suits you. A travel agent will call to confirm the fare and availability before anything is booked.",
+  "sections": [
+    {
+      "heading": "How do we find last-minute fares?",
+      "body": "Every day we run searches on our most popular routes for three sample departure dates: one **about two weeks out**, one about six weeks out and one about three months ahead. The deals on this page come from the nearest of those dates, which is why they are labeled as last-minute.\n\nEach fare is the lowest economy price our search returned for that date when we sampled it. Because seats sell and airlines adjust prices throughout the day, the fare may be different when you click through. The live results always show the current price, and our agent confirms the final fare by phone. Our search shows economy fares only; for business or first class, see our [business class](/deals/business-class/) page."
+    },
+    {
+      "heading": "Are last-minute flights cheaper?",
+      "body": "Not usually. On popular routes and busy dates, fares tend to rise as a flight fills, so last-minute prices are often higher than those booked weeks ahead. Occasionally a route with spare seats does have a good fare close to departure, and that is what this page helps you spot.\n\nIf your dates are flexible, last-minute travel can still work well. If your dates are fixed, especially around holidays, booking further ahead is usually the safer choice. Our guide on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) explains why."
+    },
+    {
+      "heading": "How can you get the best last-minute fare?",
+      "body": "- **Be flexible on days.** Midweek departures are often cheaper than Friday and Sunday flights.\n- **Compare airports.** In New York, compare JFK, Newark and LaGuardia for domestic trips.\n- **Consider one-stop flights.** A connection can sometimes cost less than a nonstop close to departure.\n- **Travel light.** Check whether your fare includes bags; a carry-on-only trip keeps costs down.\n- **Check your documents now.** For international trips, make sure your passport and any required authorization, such as the UK ETA, are ready. See our [passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n- **Act quickly.** When you find a fare that works, send a callback request rather than waiting, because cheap seats close to departure can sell out."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What counts as a last-minute flight on this page?",
+      "a": "Deals on this page are based on departure dates about two weeks from the day we sampled the price. Open the live results to search other near-term dates."
+    },
+    {
+      "q": "Are the prices on this page guaranteed?",
+      "a": "No. They are economy fares found in our live search when we last sampled them, and they can change at any time. The live results show the current price, and our agent confirms the final fare with you by phone before booking."
+    },
+    {
+      "q": "How quickly can I book a last-minute flight?",
+      "a": "Send a callback request with your passenger and contact details, and a travel agent will call you to confirm the fare and availability. We do not take card details online. For very urgent trips, see our [contact page](/contact-us/)."
+    },
+    {
+      "q": "Is it cheaper to book flights at the last minute?",
+      "a": "Usually not on busy routes and dates, where fares tend to rise as flights fill. Sometimes there are good fares close to departure on routes with spare seats, which is what this page highlights."
+    },
+    {
+      "q": "Can I find last-minute business class fares here?",
+      "a": "Not online. Our search shows economy fares only. Our agents can quote business and first class by phone; see our [business class](/deals/business-class/) page."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: copy assumes sample offsets of 14/45/90 days (src/lib/fares/sample-dates.ts); update if those change.",
+    "TODO-VERIFY: whether the contact page offers a phone number for urgent same-week bookings."
+  ]
+}

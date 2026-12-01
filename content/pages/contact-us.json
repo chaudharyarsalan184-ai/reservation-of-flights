@@ -1,0 +1,40 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "contact-us",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "Contact Reservation of Flights",
+  "metaTitle": "Contact Us | Reservation of Flights",
+  "description": "Call, email or send us a message about a fare, a booking request or a change. Include your booking reference and we will get back to you.",
+  "summary": "You can contact Reservation of Flights by phone at [SUPPORT PHONE], by email at [SUPPORT EMAIL] or with the form on this page. Our team is available during [SUPPORT HOURS]. To change or cancel a booking request, contact us with your booking reference, because there is no online booking lookup yet.",
+  "sections": [
+    {
+      "heading": "How can you reach us?",
+      "body": "- **Phone:** [SUPPORT PHONE]\n- **Email:** [SUPPORT EMAIL]\n- **Hours:** [SUPPORT HOURS]\n- **Postal address:** [COMPANY LEGAL NAME], [REGISTERED ADDRESS]\n\nYou can also send us a message using the form on this page. If your question is urgent, for example a flight departing within the next few days, please call rather than email."
+    },
+    {
+      "heading": "What should you include in your message?",
+      "body": "To help us answer quickly, please include:\n\n- your **booking reference**, if you have one;\n- the **name of the lead passenger** as given in your booking request;\n- your **route and travel dates**;\n- a short description of what you need, such as a fare question, a change or a cancellation.\n\nPlease **never send card numbers or other payment details** by email or through the contact form. We will never ask you to."
+    },
+    {
+      "heading": "How quickly will we reply?",
+      "body": "We aim to reply to messages within **[RESPONSE TIME]**. After you submit a booking request, a travel agent usually calls you within **[CALLBACK TIME]**. If you have not heard from us, please call [SUPPORT PHONE]."
+    },
+    {
+      "heading": "Manage booking",
+      "body": "There is **no online booking lookup yet**. To change or cancel an existing booking request, contact us by phone or email with your **booking reference** and the lead passenger's name.\n\n- **If your request has not been ticketed yet**, we can usually update or withdraw it at no cost.\n- **If a ticket has already been issued**, changes and cancellations depend on the airline's fare rules and may involve airline fees and our service fees ([SERVICE FEE POLICY]).\n\nSee our [refund policy](/refund-policy/) for more on cancellations and refunds."
+    },
+    {
+      "heading": "Where can you find quick answers?",
+      "body": "Many common questions about booking, prices, baggage and travel documents are answered on our [FAQ page](/faq/). For passport and entry requirements, see our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "faqGroups": [],
+  "todo": [
+    "TODO-OWNER: provide [SUPPORT PHONE], [SUPPORT EMAIL] and [SUPPORT HOURS] (include time zone).",
+    "TODO-OWNER: provide [COMPANY LEGAL NAME] and [REGISTERED ADDRESS] for the postal address.",
+    "TODO-OWNER: confirm target email [RESPONSE TIME] and agent [CALLBACK TIME].",
+    "TODO-OWNER: confirm that un-ticketed booking requests can be changed or withdrawn at no cost.",
+    "TODO-OWNER: define [SERVICE FEE POLICY] for changes and cancellations."
+  ]
+}

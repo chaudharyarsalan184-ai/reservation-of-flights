@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "miami-to-madrid-student-fares",
+  "category": "student-flights",
+  "route": "miami-to-madrid",
+  "sample": "advance",
+  "title": "Budget flights to Madrid for students",
+  "blurb": "Our cheapest Miami to Madrid economy fare about three months ahead, popular for study-abroad trips. Standard fares; check Spain’s rules for stays over 90 days.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

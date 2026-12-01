@@ -1,0 +1,4 @@
+{
+  "$comment": "URLs removed permanently. They answer 410 Gone so search engines drop them quickly. Paths must end with a slash. Removed deals (status: removed) are added automatically.",
+  "paths": []
+}

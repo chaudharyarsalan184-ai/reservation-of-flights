@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "los-angeles-to-tokyo-flight-deal",
+  "category": "international-flights",
+  "route": "los-angeles-to-tokyo",
+  "sample": "advance",
+  "title": "Los Angeles to Tokyo round-trip fares",
+  "blurb": "The lowest round-trip fare we found from Los Angeles to Tokyo Haneda for a 7-night trip departing in about three months.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

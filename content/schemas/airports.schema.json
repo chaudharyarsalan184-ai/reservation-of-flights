@@ -1,0 +1,222 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+      "description": "Last substantive update, shown as \"Last updated\""
+    },
+    "todo": {
+      "default": [],
+      "description": "Internal notes, never rendered. Use \"TODO-VERIFY: ...\"",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "iata": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 3
+    },
+    "image": {
+      "type": "object",
+      "properties": {
+        "src": {
+          "type": "string",
+          "pattern": "^\\/images\\/(destinations|airports|airlines|deals|guides|home)\\/[a-z0-9/-]+\\.webp$"
+        },
+        "alt": {
+          "type": "string",
+          "minLength": 10,
+          "maxLength": 150,
+          "description": "Describe what the photo shows; no keyword stuffing"
+        },
+        "credit": {
+          "description": "e.g. \"Photo: Jane Doe, licensed via Unsplash\"",
+          "type": "string",
+          "minLength": 3
+        }
+      },
+      "required": ["src", "alt"]
+    },
+    "summary": {
+      "type": "string",
+      "description": "40–60 word direct answer to the main question of the page"
+    },
+    "overview": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+    },
+    "address": {
+      "type": "string",
+      "minLength": 10
+    },
+    "website": {
+      "type": "string",
+      "format": "uri"
+    },
+    "terminals": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "airlines": {
+            "default": [],
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "notes": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+          }
+        },
+        "required": ["name"]
+      }
+    },
+    "airlines": {
+      "minItems": 3,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z0-9]{2,3}$"
+      }
+    },
+    "topDestinations": {
+      "minItems": 4,
+      "maxItems": 16,
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "transport": {
+      "minItems": 2,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "mode": {
+            "type": "string"
+          },
+          "details": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+          },
+          "time": {
+            "type": "string"
+          },
+          "cost": {
+            "type": "string"
+          }
+        },
+        "required": ["mode", "details"]
+      }
+    },
+    "facilities": {
+      "minItems": 3,
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "lounges": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "name": {
+            "type": "string"
+          },
+          "location": {
+            "type": "string"
+          },
+          "access": {
+            "type": "string"
+          }
+        },
+        "required": ["name", "location", "access"]
+      }
+    },
+    "tips": {
+      "minItems": 3,
+      "maxItems": 8,
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 20
+      }
+    },
+    "faqs": {
+      "minItems": 4,
+      "maxItems": 10,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "q": {
+            "type": "string",
+            "minLength": 10,
+            "format": "ends_with",
+            "pattern": ".*\\?$"
+          },
+          "a": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+          }
+        },
+        "required": ["q", "a"]
+      }
+    },
+    "sources": {
+      "minItems": 1,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "label": {
+            "type": "string",
+            "minLength": 3
+          },
+          "url": {
+            "type": "string",
+            "format": "uri"
+          }
+        },
+        "required": ["label", "url"]
+      }
+    }
+  },
+  "required": [
+    "updated",
+    "iata",
+    "summary",
+    "overview",
+    "address",
+    "website",
+    "terminals",
+    "airlines",
+    "topDestinations",
+    "transport",
+    "facilities",
+    "tips",
+    "faqs",
+    "sources"
+  ]
+}

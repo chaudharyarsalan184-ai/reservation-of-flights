@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "los-angeles-to-new-york-domestic",
+  "category": "domestic-flights",
+  "route": "los-angeles-to-new-york",
+  "sample": "mid",
+  "title": "Los Angeles to New York round-trip fares",
+  "blurb": "The lowest coast-to-coast round trip we found from Los Angeles to New York JFK for travel in about six weeks, with a 7-night stay.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

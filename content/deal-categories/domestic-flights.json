@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/deal-categories.schema.json",
+  "slug": "domestic-flights",
+  "updated": "2026-12-01",
+  "summary": "Our domestic flight deals are economy fares within the United States and to San Juan, Puerto Rico, on routes such as New York to Los Angeles, Miami and Las Vegas. Fares are sampled daily from our live search and link to live results. Request a callback and an agent confirms the fare before booking.",
+  "intro": "This page collects **economy fares on popular US routes**, including coast-to-coast flights and trips to [San Juan, Puerto Rico](/destinations/north-america/puerto-rico/san-juan/). Prices are sampled every day from our live flight search for departures about two weeks, six weeks and three months ahead.\n\nTreat each deal as a snapshot of a fare we found recently. Open the live results to see today's price for your dates, then send a callback request. A travel agent will call to confirm the fare and availability before anything is booked, and we never take card details online.",
+  "sections": [
+    {
+      "heading": "Which domestic routes do we track?",
+      "body": "- [New York to Los Angeles](/flights/new-york-to-los-angeles/) and [Los Angeles to New York](/flights/los-angeles-to-new-york/), the classic coast-to-coast routes.\n- [New York to Miami](/flights/new-york-to-miami/) for winter sun.\n- [New York to Las Vegas](/flights/new-york-to-las-vegas/) for shows, conventions and the desert.\n- [New York to San Juan](/flights/new-york-to-san-juan/) for the Caribbean without a passport.\n\nYou can search any other US route, including [Chicago](/destinations/north-america/united-states/chicago/) and [Orlando](/destinations/north-america/united-states/orlando/), with the search box. New York travelers can compare [JFK](/airports/john-f-kennedy-international-airport-jfk/), Newark and LaGuardia, which often have different fares on the same day."
+    },
+    {
+      "heading": "Do you need a passport to fly to Puerto Rico?",
+      "body": "No. **Puerto Rico is a US territory**, so US citizens do not need a passport to fly there from the mainland, and flights are domestic. You do need acceptable ID at the TSA checkpoint, such as a **REAL ID-compliant** driver's license or a passport.\n\nWhen you fly from Puerto Rico back to the mainland, your checked and carry-on bags go through a **USDA agricultural inspection** before check-in, because some fruits, plants and other items cannot be taken to the mainland. Allow a little extra time at the airport for this."
+    },
+    {
+      "heading": "What do you need to know before booking a domestic flight?",
+      "body": "- **REAL ID.** Adults need a REAL ID-compliant license or another acceptable ID, such as a passport, to fly within the US.\n- **Basic economy.** The cheapest domestic fares often exclude seat selection, changes and sometimes full-size carry-on bags. Compare the total cost, including bags.\n- **Booking window.** As a general guide, booking roughly one to three months ahead works well for ordinary dates, and earlier for holidays.\n- **Flexibility.** Midweek flights and early-morning or late-evening departures are often cheaper than peak times.\n\nFor more ways to save, read our guide on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How are the domestic fares on this page found?",
+      "a": "We run searches on our tracked US routes every day for three sample departure dates and show the lowest economy fare found. Each deal links to live results with today's price."
+    },
+    {
+      "q": "Is a flight to San Juan a domestic flight?",
+      "a": "Yes. Puerto Rico is a US territory, so flights between the mainland US and San Juan are domestic, and US citizens do not need a passport."
+    },
+    {
+      "q": "What ID do I need for a domestic flight?",
+      "a": "Adults need a REAL ID-compliant driver's license or another TSA-accepted ID, such as a US passport. Children under 18 traveling with an adult do not need to show ID to TSA."
+    },
+    {
+      "q": "How far ahead should I book a domestic flight?",
+      "a": "As a general guide, about one to three months ahead for ordinary dates, and earlier for Thanksgiving, Christmas, spring break and summer weekends."
+    },
+    {
+      "q": "Do domestic fares include a checked bag?",
+      "a": "Usually not on major US airlines' economy fares, though policies vary by airline, fare type and loyalty status. Ask our agent to confirm what your fare includes when they call."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: USDA APHIS pre-departure inspection of baggage on flights from Puerto Rico to the mainland.",
+    "TODO-VERIFY: copy assumes sample offsets of 14/45/90 days (src/lib/fares/sample-dates.ts)."
+  ]
+}

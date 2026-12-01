@@ -1,39 +1,37 @@
-# Reservation of Flights - Vite + React, served with nginx
-# Build-time env vars: REACT_APP_API_URL, REACT_APP_WEBSITE_ID
+# Reservation of Flights: Next.js standalone server (Dokploy).
+# Runtime env (set in Dokploy as runtime variables; server-only, never inlined into JS):
+#   SKYFARES_API_URL, SKYFARES_WEBSITE_ID, NEWSLETTER_WEBHOOK_URL, CONTACT_WEBHOOK_URL, FARE_SAMPLING
+# Build argument: ALLOW_INDEXING (true only for the production launch build)
 
-# ----- Stage 1: Build -----
-FROM node:22-alpine AS builder
-
+FROM node:22-alpine AS deps
 WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci
 
-# Build args - use /api for CORS-free proxy (nginx forwards to api.skyfareshub.com)
-ARG REACT_APP_API_URL=/api
-ARG REACT_APP_WEBSITE_ID=f0c88814-ba97-4498-8a4c-d1318d338898
-
-ENV REACT_APP_API_URL=$REACT_APP_API_URL
-ENV REACT_APP_WEBSITE_ID=$REACT_APP_WEBSITE_ID
-
-# Copy package files
-COPY package.json package-lock.json* ./
-
-# Install dependencies (including devDependencies for build)
-RUN npm ci && npm cache clean --force
-
-# Copy source
+FROM node:22-alpine AS builder
+WORKDIR /app
+ENV NEXT_TELEMETRY_DISABLED=1
+# Baked into static pages and robots.txt at build time: set as a Dokploy BUILD argument,
+# and rebuild to switch indexing on at launch.
+ARG ALLOW_INDEXING=false
+ENV ALLOW_INDEXING=$ALLOW_INDEXING
+COPY --from=deps /app/node_modules ./node_modules
 COPY . .
-
-# Build (Vite outputs to ./dist)
 RUN npm run build
 
-# ----- Stage 2: Serve -----
-FROM nginx:alpine
-
-# Copy built static files from builder
-COPY --from=builder /app/dist /usr/share/nginx/html
-
-# Copy nginx config
-COPY nginx.conf /etc/nginx/conf.d/default.conf
-
-EXPOSE 80
-
-CMD ["nginx", "-g", "daemon off;"]
+FROM node:22-alpine AS runner
+WORKDIR /app
+ENV NODE_ENV=production \
+    NEXT_TELEMETRY_DISABLED=1 \
+    PORT=3000 \
+    HOSTNAME=0.0.0.0
+RUN addgroup -S nodejs -g 1001 && adduser -S nextjs -u 1001 -G nodejs
+COPY --from=builder --chown=nextjs:nodejs /app/public ./public
+COPY --from=builder --chown=nextjs:nodejs /app/.next/standalone ./
+COPY --from=builder --chown=nextjs:nodejs /app/.next/static ./.next/static
+RUN mkdir -p /app/.data && chown nextjs:nodejs /app/.data
+VOLUME ["/app/.data"]
+USER nextjs
+EXPOSE 3000
+HEALTHCHECK --interval=30s --timeout=5s --start-period=20s CMD wget -qO- http://127.0.0.1:3000/ >/dev/null || exit 1
+CMD ["node", "server.js"]

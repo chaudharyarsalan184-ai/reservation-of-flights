@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "air-india",
+  "updated": "2026-12-01",
+  "summary": "Air India is India's flag carrier, owned by the Tata Group since 2022 and a member of Star Alliance. Its main hubs are Delhi and Mumbai, and it flies nonstop between India and several US cities, including New York, Newark, Chicago and San Francisco. Its loyalty program is Maharaja Club.",
+  "overview": "Air India (AI) is the only Indian airline with a sizable nonstop network to the US, which makes it a key option for travelers heading to [Delhi](/destinations/asia/india/delhi/) and [Mumbai](/destinations/asia/india/mumbai/). Since the Tata Group took over, the airline has merged with Vistara, ordered hundreds of new aircraft and begun refitting its older long-haul fleet.\n\nAs a Star Alliance member, Air India partners with [United Airlines](/airlines/united-airlines/) and [Lufthansa](/airlines/lufthansa/), among others, which opens up one-stop options through Europe and connections to smaller Indian cities.",
+  "facts": {
+    "iata": "AI",
+    "icao": "AIC",
+    "alliance": "Star Alliance",
+    "hubs": ["DEL", "BOM", "BLR"],
+    "headquarters": "Gurugram, Haryana, India",
+    "loyaltyProgram": "Maharaja Club",
+    "website": "https://www.airindia.com/"
+  },
+  "cabins": [
+    {
+      "name": "Economy",
+      "description": "Long-haul economy with meals, including vegetarian and Jain options, and seatback entertainment on most wide-body aircraft."
+    },
+    {
+      "name": "Premium Economy",
+      "description": "Available on newer and refitted long-haul aircraft, with wider seats, more legroom and upgraded meals."
+    },
+    {
+      "name": "Business",
+      "description": "Lie-flat seats on most long-haul aircraft, with newer suites on aircraft that have been delivered new or refitted."
+    },
+    {
+      "name": "First",
+      "description": "Offered on a limited number of Boeing 777 routes and newer aircraft. Check the aircraft when booking."
+    }
+  ],
+  "baggage": {
+    "summary": "Flights between India and the US generally use a piece concept, with economy fares usually including checked bags. Allowances depend on cabin, fare and Maharaja Club status. Rules for connecting domestic Indian flights can differ, so check Air India's baggage page for your full itinerary.",
+    "source": "https://www.airindia.com/in/en/travel-information/baggage-guidelines.html"
+  },
+  "sections": [
+    {
+      "heading": "Where does Air India fly from the US?",
+      "body": "Air India has flown nonstop to Delhi and Mumbai from New York JFK, Newark, Chicago, San Francisco, Washington Dulles and Dallas/Fort Worth, though routes and frequencies change. See [New York to Delhi](/flights/new-york-to-delhi/), [Chicago to Delhi](/flights/chicago-to-delhi/) or all [flights to Delhi](/flights/to-delhi/). Delhi's [Indira Gandhi International Airport (DEL)](/airports/indira-gandhi-international-airport-del/) is its main hub."
+    },
+    {
+      "heading": "Why do some Air India flights to the US take longer?",
+      "body": "Flight times between India and North America depend on which airspace airlines can use. When routes are restricted, flights may take longer or make a technical stop. Always check the scheduled duration and any stops when you book."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What alliance is Air India in?",
+      "a": "Air India is a member of Star Alliance, with partners including United Airlines, Lufthansa and Air Canada."
+    },
+    {
+      "q": "What is Air India's loyalty program called?",
+      "a": "Air India's loyalty program is Maharaja Club, which replaced Flying Returns in 2025. Check the Air India website for current earning and redemption rules."
+    },
+    {
+      "q": "Can I earn United miles on Air India?",
+      "a": "Yes. As Star Alliance partners, Air India flights can earn United MileagePlus miles, depending on the fare class."
+    },
+    {
+      "q": "What is the Air India airline code?",
+      "a": "Air India's IATA code is AI and its ICAO code is AIC."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Maharaja Club rebrand from Flying Returns (2025) and current name.",
+    "TODO-VERIFY: US nonstop gateways (JFK, EWR, ORD, SFO, IAD, DFW) — several were suspended/reduced in 2025; recheck schedules.",
+    "TODO-VERIFY: hub list (incl. BLR) and Gurugram HQ.",
+    "TODO-VERIFY: First class availability and refit status; baggage URL.",
+    "TODO-VERIFY: Pakistan airspace closure impact on US routes (technical stops) at launch."
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "$schema": "../schemas/continents.schema.json",
+  "slug": "oceania",
+  "updated": "2026-12-01",
+  "summary": "Our Oceania coverage centers on Australia, with a city guide for Sydney. It is one of the longest trips from the US: nonstop flights from Los Angeles to Sydney take roughly 14 to 15 hours, and you lose a calendar day crossing the date line. US citizens need an Electronic Travel Authority before departure.",
+  "overview": "Oceania includes Australia, New Zealand and the Pacific islands. Our current guides cover:\n\n- **[Australia](/destinations/oceania/australia/)**: entry rules, essentials and when to go\n- **[Sydney](/destinations/oceania/australia/sydney/)**: the Opera House, Harbour Bridge and Bondi Beach\n\nBecause the trip is long and expensive, most US travelers plan at least ten days to two weeks and combine Sydney with another region.",
+  "sections": [
+    {
+      "heading": "How do I fly from the US to Sydney?",
+      "body": "Most nonstops leave from the West Coast, especially [Los Angeles (LAX)](/airports/los-angeles-international-airport-lax/) and [San Francisco (SFO)](/airports/san-francisco-international-airport-sfo/), with some service from Texas hubs. Flights typically depart in the late evening and arrive early in the morning. Compare [Los Angeles to Sydney](/flights/los-angeles-to-sydney/) or all [flights to Sydney](/flights/to-sydney/)."
+    },
+    {
+      "heading": "What do US citizens need to enter Australia?",
+      "body": "A valid passport and an approved **Electronic Travel Authority (ETA, subclass 601)**, applied for through the official app before you fly. Australia also enforces strict biosecurity rules on food and plant products. See the [Australia page](/destinations/oceania/australia/) for official sources."
+    },
+    {
+      "heading": "When is the cheapest time to fly to Australia?",
+      "body": "Seasons are reversed. Fares are typically highest over the Australian summer and school holidays, from **mid-December to January**. The shoulder seasons, roughly **March to May** and **September to November**, often combine lower fares with pleasant weather in Sydney."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from Los Angeles to Sydney?",
+      "a": "About 14 to 15 hours nonstop to Sydney, and around 13.5 hours on the return."
+    },
+    {
+      "q": "Do I need a visa to visit Australia from the US?",
+      "a": "US citizens need an Electronic Travel Authority (ETA, subclass 601) rather than a traditional visa for tourist visits."
+    },
+    {
+      "q": "Why do I arrive two days later in Sydney?",
+      "a": "You cross the International Date Line, which adds a calendar day on top of the long flight time. On the way home you get that day back."
+    },
+    {
+      "q": "Is Australia part of Asia?",
+      "a": "No. Australia is usually grouped with New Zealand and the Pacific islands as Oceania."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-SYD block times; US nonstop gateways (SFO, DFW, IAH).",
+    "TODO-VERIFY: ETA subclass 601 details on immi.homeaffairs.gov.au."
+  ]
+}

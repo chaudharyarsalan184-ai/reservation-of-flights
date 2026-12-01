@@ -1,0 +1,65 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "india",
+  "updated": "2026-12-01",
+  "summary": "India is a vast, diverse country, and Delhi and Mumbai are its main gateways from the US, with nonstop flights from cities such as New York and Chicago taking roughly 14 to 16 hours. US citizens need a visa before traveling; most tourists apply online for an e-Visa. The currency is the Indian rupee.",
+  "overview": "[Delhi](/destinations/asia/india/delhi/) is the starting point for the Golden Triangle with Agra (the Taj Mahal) and Jaipur. [Mumbai](/destinations/asia/india/mumbai/) is India's financial capital and a gateway to Goa and the west coast. Many US travelers also visit family across the country, connecting onward on domestic flights.\n\nIndia is huge, so plan routes carefully: domestic flights are often the quickest way to cover long distances, while trains are an experience in themselves.",
+  "essentials": {
+    "currency": "Indian rupee (INR, ₹)",
+    "languages": "Hindi and English are official at the national level, alongside 22 scheduled languages used across the states",
+    "plugTypes": "Types C, D and M, 230 V",
+    "timeZones": "India Standard Time (UTC+5:30) nationwide, with no daylight saving time. India is 9.5 or 10.5 hours ahead of New York"
+  },
+  "entry": {
+    "summary": "**US citizens need a visa to enter India.** For tourism, short business trips or visiting family, most travelers apply online for an **e-Visa** through the official Government of India website before departure, then present the approval at the airport on arrival. Your passport usually needs at least **six months' validity** from arrival and blank pages for stamps. Apply only on the official government site, since look-alike websites charge extra fees. Travelers of Indian origin may qualify for an OCI card instead.",
+    "sources": [
+      {
+        "label": "US Department of State: India travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/India.html"
+      },
+      {
+        "label": "Government of India: e-Visa application",
+        "url": "https://indianvisaonline.gov.in/evisa/"
+      },
+      { "label": "Government of India: Bureau of Immigration", "url": "https://boi.gov.in/" }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Indian airports have nonstop flights from the US?",
+      "body": "[Delhi's Indira Gandhi International Airport (DEL)](/airports/indira-gandhi-international-airport-del/) and [Mumbai's Chhatrapati Shivaji Maharaj International Airport (BOM)](/airports/chhatrapati-shivaji-maharaj-international-airport-bom/) have the most nonstop service from the US, mainly from New York, Newark, Chicago, San Francisco and Washington. Bengaluru also has some direct flights. Compare [New York to Delhi](/flights/new-york-to-delhi/) and [Chicago to Delhi](/flights/chicago-to-delhi/), or see all [flights to Delhi](/flights/to-delhi/)."
+    },
+    {
+      "heading": "When is the best time to visit India?",
+      "body": "**October to March** is the most comfortable season for most of India, including Delhi, Agra and Rajasthan. April to June is extremely hot in the north, and the **monsoon** brings heavy rain to Mumbai and much of the country from about June to September. Flights around **Diwali** and the **December holidays** fill up early with diaspora travelers, so book ahead."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for India?",
+      "a": "Yes. US citizens need a visa. Most tourists apply online for an e-Visa through the official [Government of India e-Visa site](https://indianvisaonline.gov.in/evisa/) before they fly."
+    },
+    {
+      "q": "How far in advance should I apply for an Indian e-Visa?",
+      "a": "Apply well before your trip. The official site sets the earliest and latest application windows, and processing usually takes a few business days."
+    },
+    {
+      "q": "How long is the flight from New York to Delhi?",
+      "a": "Nonstop flights take about 14 hours eastbound and roughly 15 to 16 hours back to New York, depending on the route flown."
+    },
+    {
+      "q": "What plug adapter do I need for India?",
+      "a": "India mostly uses Type C, D and M sockets at 230 volts. A universal adapter is the easiest option."
+    },
+    {
+      "q": "Can I use an OCI card instead of a visa?",
+      "a": "Yes. Eligible people of Indian origin who hold an Overseas Citizenship of India (OCI) card can travel to India without a separate visa, using it with their US passport."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: e-Visa categories, application window and processing time on indianvisaonline.gov.in.",
+    "TODO-VERIFY: six-month passport validity and blank-page requirement on travel.state.gov India page.",
+    "TODO-VERIFY: US-India nonstop gateways (incl. Bengaluru) and JFK-DEL block times; airspace closures may lengthen routes.",
+    "TODO-VERIFY: boi.gov.in URL is current."
+  ]
+}

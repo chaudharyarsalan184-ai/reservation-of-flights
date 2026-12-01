@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "puerto-rico",
+  "updated": "2026-12-01",
+  "summary": "Puerto Rico is a US territory in the Caribbean, so flights from the mainland are domestic and US citizens need no passport. You use US dollars, and US phone plans generally work. San Juan's airport has nonstop flights from many East Coast cities, with New York to San Juan taking about four hours.",
+  "overview": "Puerto Rico is a self-governing US commonwealth, and people born there are US citizens. For mainland travelers that makes it the simplest Caribbean getaway: no passport, no currency exchange and no international roaming worries.\n\nMost visitors start in [San Juan](/destinations/north-america/puerto-rico/san-juan/), with its colorful Old San Juan district, Spanish colonial forts and the beaches of Condado and Isla Verde. Beyond the capital you can visit El Yunque National Forest, the bioluminescent bays and the islands of Vieques and Culebra.",
+  "essentials": {
+    "currency": "US dollar (USD, $)",
+    "languages": "Spanish and English are both official; Spanish is the main everyday language, and English is widely spoken in tourist areas",
+    "plugTypes": "Types A and B, 120 V",
+    "timeZones": "Atlantic Standard Time (UTC-4) year-round, with no daylight saving time. That is one hour ahead of New York in winter and the same time in summer"
+  },
+  "entry": {
+    "summary": "Because Puerto Rico is a US territory, **US citizens do not need a passport** and there is no immigration check on flights from the mainland. You need the same ID as for any domestic flight: since May 2025 that means a **REAL ID-compliant license or state ID**, or another TSA-accepted ID such as a US passport. Travelers who are not US citizens or permanent residents follow the same US entry rules as for the mainland. When you fly back, your checked and carry-on bags pass a **USDA agricultural inspection** before security, because some fruits and plants cannot be taken to the mainland.",
+    "sources": [
+      { "label": "TSA: REAL ID", "url": "https://www.tsa.gov/real-id" },
+      {
+        "label": "TSA: acceptable identification at the checkpoint",
+        "url": "https://www.tsa.gov/travel/security-screening/identification"
+      },
+      {
+        "label": "US Department of State: U.S. passports",
+        "url": "https://travel.state.gov/content/travel/en/passports.html"
+      },
+      {
+        "label": "USDA APHIS: traveling from Hawaii and Puerto Rico",
+        "url": "https://www.aphis.usda.gov/travel"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which airport do flights to Puerto Rico use?",
+      "body": "Almost all mainland flights land at Luis Muñoz Marín International Airport (SJU) in Carolina, a short drive from San Juan's Isla Verde and Condado hotels. A few routes also serve Aguadilla (BQN) and Ponce (PSE) on the west and south coasts. See our [New York to San Juan flights](/flights/new-york-to-san-juan/) or browse all [flights to San Juan](/flights/to-san-juan/)."
+    },
+    {
+      "heading": "When is the best time to visit Puerto Rico?",
+      "body": "**Mid-December to mid-April** is the dry, popular high season, with the highest hotel rates. The Atlantic hurricane season runs from **June to November**, peaking around August to October; fares and hotel prices are often lower then, but consider travel insurance. Temperatures stay warm all year."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a passport to go to Puerto Rico?",
+      "a": "No. US citizens flying from the mainland need only a TSA-accepted ID, such as a REAL ID-compliant driver's license or a US passport."
+    },
+    {
+      "q": "Is Puerto Rico a country?",
+      "a": "No. Puerto Rico is an unincorporated US territory (a commonwealth). People born there are US citizens, and it uses the US dollar and the US postal system."
+    },
+    {
+      "q": "Does my cell phone work in Puerto Rico?",
+      "a": "Major US carriers generally treat Puerto Rico as domestic coverage, but check your plan before you go."
+    },
+    {
+      "q": "How long is the flight from New York to San Juan?",
+      "a": "Nonstop flights from New York take roughly 3.5 to 4 hours. Flights from Florida are shorter, at around 2.5 hours from Miami or Orlando."
+    },
+    {
+      "q": "Can I bring fruit back from Puerto Rico?",
+      "a": "Many fresh fruits and plants are restricted. All bags are inspected by the USDA before you fly to the mainland, so check the USDA rules before packing food."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: confirm the cited US government pages (travel.state.gov, aphis.usda.gov/travel) state the no-passport and agricultural-inspection rules; swap for more specific URLs if available.",
+    "TODO-VERIFY: carrier roaming wording and flight-time ranges (NYC-SJU, MIA/MCO-SJU).",
+    "TODO-VERIFY: BQN and PSE mainland service still operating."
+  ]
+}

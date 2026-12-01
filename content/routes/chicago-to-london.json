@@ -1,0 +1,77 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-london",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to London Heathrow (LHR) take about 8 hours eastbound and roughly 9 hours returning, covering about 3,950 miles. American Airlines, United and British Airways fly the route nonstop, with several daily departures, most leaving Chicago in the evening and landing in London the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "UA", "BA"],
+    "typicalMinutes": { "outbound": 475, "return": 540 }
+  },
+  "connectingVia": ["JFK", "BOS", "DUB", "KEF"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest when booked two to four months ahead. For summer travel and the weeks around Christmas, book four to six months ahead, as both Chicago hub airlines see strong demand to London.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to London?",
+      "body": "A nonstop flight from Chicago to London usually takes **7 hours 45 minutes to 8 hours 15 minutes**. Coming back takes longer, typically **8 hours 45 minutes to 9 hours 15 minutes**, as westbound flights face headwinds from the jet stream.\n\nLondon is **6 hours ahead** of Chicago for most of the year. A typical 6 pm departure from O'Hare lands in London around 8 am, so you arrive at the start of the day. Return flights usually leave London in the late morning or afternoon and land in Chicago the same afternoon or early evening."
+    },
+    {
+      "heading": "Which airports should you use in Chicago and London?",
+      "body": "All nonstop flights to London leave from [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/), a hub for both American Airlines and United. **Midway (MDW)**, Chicago's second airport, has no transatlantic flights.\n\nIn London, flights land at [London Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), west of the city, with the Elizabeth line, Piccadilly line and Heathrow Express into central London. Because O'Hare is a major hub, it is also a common connecting point for travelers from across the Midwest; if you start in a smaller city, a single ticket through Chicago protects you if the first flight is late.\n\nFor other London options from the US, compare our [New York to London](/flights/new-york-to-london/) and [Los Angeles to London](/flights/los-angeles-to-london/) route guides."
+    },
+    {
+      "heading": "When is the best time to fly from Chicago to London?",
+      "body": "For lower fares, look at **January to March** and **November**. For weather, **May, June and September** are often the most pleasant months in London, with highs mostly in the 60s and low 70s °F, but fares in June are already rising toward the summer peak.\n\n**July and August** and the **Christmas holidays** are usually the most expensive times. Winter storms in Chicago can delay departures, so allow some slack in your plans if you fly between December and February. See our [London city guide](/destinations/europe/united-kingdom/london/) for planning your stay."
+    }
+  ],
+  "tips": [
+    "Check which O'Hare terminal you depart from: international flights may leave from Terminal 5 or from your airline's main terminal, depending on the carrier.",
+    "In winter, choose an early-evening departure from Chicago if possible, so a weather delay still leaves later flights to rebook onto.",
+    "Sleep on the overnight flight and get daylight in London in the morning to adjust to the 6-hour time change faster.",
+    "From Chicago, the CTA Blue Line runs to O'Hare around the clock and avoids expressway traffic.",
+    "US citizens need a UK Electronic Travel Authorisation (ETA) before boarding; apply online in advance."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business trips to the UK, but they **must hold an approved Electronic Travel Authorisation (ETA)** before travel. Apply through the official UK government website or the UK ETA app. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Chicago to London?",
+      "a": "About 8 hours from Chicago to London and about 9 hours from London back to Chicago."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to London?",
+      "a": "American Airlines, United Airlines and British Airways fly nonstop from O'Hare to London Heathrow."
+    },
+    {
+      "q": "Are there flights to London from Chicago Midway?",
+      "a": "No. Midway does not have transatlantic service, so all nonstop London flights depart from O'Hare (ORD)."
+    },
+    {
+      "q": "What is the time difference between Chicago and London?",
+      "a": "London is 6 hours ahead of Chicago for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and UK change clocks on different dates."
+    },
+    {
+      "q": "Do I need a visa to fly from Chicago to London?",
+      "a": "US citizens do not need a visa for short visits but must have an approved UK Electronic Travel Authorisation (ETA) before they fly."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-LHR nonstop operators (AA, UA, BA) and whether Virgin Atlantic currently flies ORD-LHR.",
+    "TODO-VERIFY: any ORD-LGW or other London-airport nonstops.",
+    "TODO-VERIFY: typical block times 475/540 minutes against current published schedules.",
+    "TODO-VERIFY: O'Hare terminal assignments for international departures by airline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

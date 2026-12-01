@@ -1,0 +1,44 @@
+{
+  "$schema": "../schemas/continents.schema.json",
+  "slug": "north-america",
+  "updated": "2026-12-01",
+  "summary": "North America covers our home market: domestic US trips, Mexico and Puerto Rico. Our guides include New York, Los Angeles, Chicago, Miami, Las Vegas, Orlando, Cancún, Mexico City and San Juan. Flights within the region are short, typically one to six hours, and Puerto Rico requires no passport for US citizens.",
+  "overview": "For US travelers, North America offers the widest choice of flights and some of the lowest fares. Our coverage spans three places:\n\n- **[The United States](/destinations/north-america/united-states/)**: city guides for [New York](/destinations/north-america/united-states/new-york/), [Los Angeles](/destinations/north-america/united-states/los-angeles/), [Chicago](/destinations/north-america/united-states/chicago/), [Miami](/destinations/north-america/united-states/miami/), [Las Vegas](/destinations/north-america/united-states/las-vegas/) and [Orlando](/destinations/north-america/united-states/orlando/)\n- **[Mexico](/destinations/north-america/mexico/)**: beach trips to [Cancún](/destinations/north-america/mexico/cancun/) and city breaks in [Mexico City](/destinations/north-america/mexico/mexico-city/)\n- **[Puerto Rico](/destinations/north-america/puerto-rico/)**: a US territory, with [San Juan](/destinations/north-america/puerto-rico/san-juan/) as the gateway\n\nThe ID you need differs by destination, so check the entry section on each country page.",
+  "sections": [
+    {
+      "heading": "What documents do I need to travel within North America?",
+      "body": "It depends on where you are going:\n\n- **Within the US and to Puerto Rico**: no passport, but adults need a REAL ID-compliant license or another TSA-accepted ID, such as a US passport, at airport security.\n- **To Mexico by air**: a valid US passport book. No visa is needed for tourist stays.\n\nSee the [United States](/destinations/north-america/united-states/), [Puerto Rico](/destinations/north-america/puerto-rico/) and [Mexico](/destinations/north-america/mexico/) pages for official sources."
+    },
+    {
+      "heading": "What are the most popular flight routes in North America?",
+      "body": "Our route guides cover the coast-to-coast pair [New York to Los Angeles](/flights/new-york-to-los-angeles/) and [Los Angeles to New York](/flights/los-angeles-to-new-york/), plus leisure favorites [New York to Miami](/flights/new-york-to-miami/), [New York to Las Vegas](/flights/new-york-to-las-vegas/), [New York to San Juan](/flights/new-york-to-san-juan/), [New York to Cancún](/flights/new-york-to-cancun/), [Chicago to Cancún](/flights/chicago-to-cancun/) and [Los Angeles to Mexico City](/flights/los-angeles-to-mexico-city/)."
+    },
+    {
+      "heading": "Which airports are the main hubs?",
+      "body": "[Atlanta (ATL)](/airports/hartsfield-jackson-atlanta-international-airport-atl/), [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/), [Los Angeles (LAX)](/airports/los-angeles-international-airport-lax/), [New York JFK](/airports/john-f-kennedy-international-airport-jfk/), [Miami (MIA)](/airports/miami-international-airport-mia/) and [San Francisco (SFO)](/airports/san-francisco-international-airport-sfo/) connect much of the country. For Mexico's Caribbean coast, [Cancún International (CUN)](/airports/cancun-international-airport-cun/) has nonstop flights from dozens of US cities."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a passport to fly to Puerto Rico?",
+      "a": "No. Puerto Rico is a US territory, so US citizens need only a TSA-accepted ID such as a REAL ID-compliant license."
+    },
+    {
+      "q": "Do I need a passport to fly to Cancún?",
+      "a": "Yes. US citizens flying to Mexico need a valid passport book. The passport card is not accepted for air travel."
+    },
+    {
+      "q": "How long is a flight from New York to Cancún?",
+      "a": "Nonstop flights take roughly 4 hours, depending on the airline and direction."
+    },
+    {
+      "q": "When are domestic and Caribbean flights cheapest?",
+      "a": "Fares are often lower midweek and outside school holidays. For Cancún and San Juan, late spring and autumn usually cost less than the December-to-April high season, though autumn falls within hurricane season."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: REAL ID and Mexico passport rules (link to sources on country pages).",
+    "TODO-VERIFY: JFK-CUN block time.",
+    "TODO-VERIFY: 'dozens of US cities' nonstop to CUN."
+  ]
+}

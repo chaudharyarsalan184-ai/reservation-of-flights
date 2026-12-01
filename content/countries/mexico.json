@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "mexico",
+  "updated": "2026-12-01",
+  "summary": "Mexico is one of the easiest international trips from the US, with short nonstop flights to Cancún and Mexico City from many US cities. US citizens flying in need a valid passport book but no visa for tourist stays; immigration records your permitted stay on arrival. The currency is the Mexican peso.",
+  "overview": "Mexico offers two very different trips for US travelers. [Cancún](/destinations/north-america/mexico/cancun/) and the wider Riviera Maya are about Caribbean beaches, all-inclusive resorts, cenotes and Maya sites such as Tulum and Chichén Itzá. [Mexico City](/destinations/north-america/mexico/mexico-city/) is a huge, high-altitude capital known for its food, museums, historic center and neighborhoods such as Roma and Condesa.\n\nFlights are short: about 2 to 4 hours from much of the eastern and central US to Cancún, and around 4 hours from Los Angeles to Mexico City.",
+  "essentials": {
+    "currency": "Mexican peso (MXN, $). US dollars are accepted in some tourist areas, usually at a poor exchange rate",
+    "languages": "Spanish; English is widely spoken in Cancún's hotel zone and other resort areas",
+    "plugTypes": "Types A and B, 127 V",
+    "timeZones": "Mexico City and most of the country use Central Standard Time (UTC-6) year-round; Cancún and Quintana Roo use Eastern Standard Time (UTC-5) year-round. Mexico ended daylight saving time in 2022 except near the US border"
+  },
+  "entry": {
+    "summary": "US citizens do not need a visa for tourist visits. **Air travelers need a valid US passport book**; a passport card is only valid for land and sea crossings. On arrival, Mexican immigration records your entry, now often electronically, and decides how long you may stay, which can be up to 180 days. Keep any entry record (FMM) or stamp you are given, because you may need it when you leave. Check the US State Department and Mexico's National Migration Institute (INM) before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Government of Mexico: National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Mexican airports have flights from the US?",
+      "body": "[Cancún International Airport (CUN)](/airports/cancun-international-airport-cun/) has nonstop flights from dozens of US cities and is the gateway for Playa del Carmen and Tulum. Mexico City's Benito Juárez International Airport (MEX) is the main hub for Aeroméxico. Compare [New York to Cancún](/flights/new-york-to-cancun/), [Chicago to Cancún](/flights/chicago-to-cancun/) and [Los Angeles to Mexico City](/flights/los-angeles-to-mexico-city/)."
+    },
+    {
+      "heading": "When is the best time to visit Mexico?",
+      "body": "On the Caribbean coast, **December to April** is dry and sunny but also the most expensive. June to November is hurricane season, with more rain and lower prices; seaweed (sargassum) can also affect beaches in warmer months. Mexico City is mild all year, with a dry season from about **November to April** and afternoon showers in summer."
+    },
+    {
+      "heading": "Is Mexico safe for US tourists?",
+      "body": "Safety varies a lot by region. The US State Department issues advisories for each Mexican state, and conditions in Quintana Roo (Cancún) and Mexico City differ from those elsewhere. Read the current advisory on the [State Department's Mexico page](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html) before you book and again before you travel."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a passport to fly to Mexico?",
+      "a": "Yes. US citizens flying to Mexico need a valid passport book. The passport card is only accepted for land and sea travel."
+    },
+    {
+      "q": "What is the FMM for Mexico?",
+      "a": "The FMM (Forma Migratoria Múltiple) is Mexico's tourist entry record. At many airports it is now handled electronically or with a passport stamp. Keep any record you are given until you leave."
+    },
+    {
+      "q": "What time zone is Cancún in?",
+      "a": "Cancún uses Eastern Standard Time (UTC-5) all year. That matches New York in winter but is one hour behind New York during US daylight saving time."
+    },
+    {
+      "q": "Can I use US dollars in Mexico?",
+      "a": "Some resorts and tourist businesses accept dollars, but you usually get a better rate paying in pesos by card or with pesos from a bank ATM."
+    },
+    {
+      "q": "What plug adapter do I need for Mexico?",
+      "a": "None. Mexico uses the same Type A and B plugs as the US, at a similar voltage."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: passport book requirement, digital FMM process and 180-day maximum stay on travel.state.gov and gob.mx/inm.",
+    "TODO-VERIFY: Mexico time-zone rules (DST abolished 2022, border exceptions).",
+    "TODO-VERIFY: flight-time ranges to CUN and LAX-MEX against schedules.",
+    "TODO-VERIFY: current State Department advisory wording for Quintana Roo and Mexico City."
+  ]
+}

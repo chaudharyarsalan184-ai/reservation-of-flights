@@ -1,0 +1,159 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "HND",
+  "updated": "2026-12-01",
+  "summary": "Tokyo Haneda Airport (HND) is Tokyo's closer airport, on Tokyo Bay about 9 miles south of central Tokyo. It is the main hub for Japan Airlines and All Nippon Airways, with many nonstop flights to the US. The Keikyu Line, Tokyo Monorail, airport limousine buses and taxis connect it to the city.",
+  "image": {
+    "src": "/images/airports/hnd/tokyo-haneda-airport-terminal.webp",
+    "alt": "Passenger terminal at Tokyo Haneda Airport (HND)",
+    "credit": "Photo: Yoshikazu TAKADA from Tokyo, Japan (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "Haneda, officially Tokyo International Airport, is one of the busiest airports in Asia. For decades it handled mostly domestic flights while international flights used Narita, but it now has a large international terminal and many long-haul flights, including from US cities. For most visitors it is far more convenient than Narita (NRT), which is about 40 miles east of central Tokyo.\n\nHaneda has three terminals: **Terminal 1** for Japan Airlines domestic flights, **Terminal 2** for ANA domestic and some ANA international flights, and **Terminal 3** for most international flights. A free shuttle bus connects them, and the trains also stop at every terminal. Next to Terminal 3, **Haneda Airport Garden** has shops, restaurants and a hotel. See our [Tokyo guide](/destinations/asia/japan/tokyo/).",
+  "address": "Hanedakuko, Ota City, Tokyo 144-0041, Japan",
+  "website": "https://tokyo-haneda.com/en/",
+  "terminals": [
+    {
+      "name": "Terminal 1",
+      "airlines": ["Japan Airlines (domestic)", "Skymark Airlines", "Other domestic airlines"],
+      "notes": "Japan Airlines' domestic base, with an observation deck and a good choice of Japanese food and souvenir shops."
+    },
+    {
+      "name": "Terminal 2",
+      "airlines": [
+        "All Nippon Airways (domestic and some international)",
+        "Air Do",
+        "Other domestic airlines"
+      ],
+      "notes": "ANA's domestic base. Some ANA international flights also use its international section."
+    },
+    {
+      "name": "Terminal 3",
+      "airlines": [
+        "Japan Airlines international flights",
+        "ANA international flights",
+        "Delta Air Lines",
+        "United Airlines",
+        "American Airlines",
+        "Most foreign airlines"
+      ],
+      "notes": "The international terminal, open 24 hours, with Edo Koji, a shopping and dining street styled after old Tokyo."
+    }
+  ],
+  "airlines": ["JL", "NH", "DL", "UA", "AA", "HA", "BA", "AF", "LH", "QF", "SQ", "CX", "KE", "BR"],
+  "topDestinations": [
+    "Sapporo",
+    "Fukuoka",
+    "Osaka",
+    "Okinawa",
+    "Seoul",
+    "Taipei",
+    "Shanghai",
+    "Honolulu",
+    "Los Angeles",
+    "San Francisco",
+    "New York",
+    "London"
+  ],
+  "transport": [
+    {
+      "mode": "Keikyu Line train",
+      "details": "Keikyu trains run from stations at Terminals 1-2 and Terminal 3 to **Shinagawa**, where you can change to the JR Yamanote Line and Shinkansen. Some trains continue on the Asakusa Line to **Asakusa** and Nihombashi. Tap in with a Suica or PASMO IC card.",
+      "time": "About 15–20 minutes to Shinagawa",
+      "cost": "Low cost"
+    },
+    {
+      "mode": "Tokyo Monorail",
+      "details": "The monorail runs from all three terminals to **Hamamatsucho**, where you change to the JR Yamanote Line for Tokyo Station and other central stops.",
+      "time": "About 15–25 minutes to Hamamatsucho",
+      "cost": "Low cost"
+    },
+    {
+      "mode": "Airport Limousine bus",
+      "details": "Buses run directly from the terminals to major hotels and stations such as Shinjuku, Shibuya and Tokyo Station. A good choice with heavy bags. Buy tickets at the counters in arrivals.",
+      "time": "About 30–75 minutes depending on destination and traffic",
+      "cost": "More than the train, less than a taxi"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Taxis wait outside arrivals at every terminal. Fixed fares are available to some areas of central Tokyo; otherwise fares are metered, with late-night surcharges.",
+      "time": "About 25–50 minutes to central Tokyo",
+      "cost": "Fixed or metered; the most expensive option"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Free inter-terminal shuttle bus",
+    "Observation decks in all three terminals",
+    "Currency exchange, ATMs that accept US cards, and SIM and pocket Wi-Fi counters",
+    "Hotels connected to Terminal 3 and Haneda Airport Garden",
+    "Baggage delivery services to hotels throughout Japan"
+  ],
+  "lounges": [
+    {
+      "name": "JAL Sakura Lounge and First Class Lounge",
+      "location": "Terminals 1 and 3",
+      "access": "Eligible Japan Airlines and oneworld premium-cabin and elite passengers"
+    },
+    {
+      "name": "ANA Lounge and ANA Suite Lounge",
+      "location": "Terminals 2 and 3",
+      "access": "Eligible ANA and Star Alliance premium-cabin and elite passengers"
+    },
+    {
+      "name": "Airport and card lounges",
+      "location": "Terminal 3 and the domestic terminals",
+      "access": "Paid entry and some lounge memberships and credit cards"
+    }
+  ],
+  "tips": [
+    "If your flight lands late at night, check train times: trains stop around midnight, but some late-night buses and taxis are available.",
+    "Fill in Visit Japan Web before you fly to get QR codes for immigration and customs, which speeds up arrival.",
+    "Get a Suica or PASMO IC card, or add one to your phone's wallet, for easy travel on trains and buses.",
+    "Use a luggage delivery service (takkyubin) to send big bags to your hotel and travel into Tokyo light.",
+    "Check whether your flight lands at Haneda or Narita; traveling between the two airports usually takes 75 minutes or more."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Haneda Airport from central Tokyo?",
+      "a": "Haneda is about 9 miles south of central Tokyo. The Keikyu Line reaches Shinagawa in about 15 to 20 minutes, and the Tokyo Monorail reaches Hamamatsucho in about 15 to 25 minutes."
+    },
+    {
+      "q": "Is Haneda or Narita better for Tokyo?",
+      "a": "Haneda is much closer to central Tokyo, so it usually saves time and money on ground transport. Narita is about 40 miles away but sometimes has cheaper flights."
+    },
+    {
+      "q": "Which terminal is international at Haneda?",
+      "a": "Terminal 3 is the main international terminal. Some ANA international flights use Terminal 2, so check your booking."
+    },
+    {
+      "q": "Can I fly nonstop from Los Angeles to Tokyo Haneda?",
+      "a": "Yes. Several US and Japanese airlines fly nonstop between Los Angeles and Haneda. See our [Los Angeles to Tokyo flights](/flights/los-angeles-to-tokyo/) page."
+    },
+    {
+      "q": "What is Haneda Airport's code?",
+      "a": "Tokyo Haneda Airport's IATA code is HND and its ICAO code is RJTT."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Haneda Airport website",
+      "url": "https://tokyo-haneda.com/en/"
+    },
+    {
+      "label": "Keikyu Corporation",
+      "url": "https://www.haneda-tokyo-access.com/en/"
+    },
+    {
+      "label": "Visit Japan Web (Digital Agency of Japan)",
+      "url": "https://www.vjw.digital.go.jp/"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Hawaiian Airlines (HA) still operates under its own code at HND after the Alaska merger.",
+    "TODO-VERIFY: which ANA international flights use Terminal 2.",
+    "TODO-VERIFY: taxi fixed-fare zones and late-night bus services.",
+    "TODO-VERIFY: Keikyu source URL (haneda-tokyo-access.com) is official.",
+    "TODO-VERIFY: lounge names and locations.",
+    "TODO-VERIFY: Skymark and Air Do terminal assignments."
+  ]
+}

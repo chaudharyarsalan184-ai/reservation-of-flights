@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/deal-categories.schema.json",
+  "slug": "student-flights",
+  "updated": "2026-12-01",
+  "summary": "Our student flights page highlights budget-friendly economy fares to popular study and gap-year destinations such as London, Paris, Rome, Madrid and Tokyo. These are regular fares, not special student discounts, sampled daily from our live search. Use the tips below to keep costs down and get your documents ready before you fly.",
+  "intro": "Heading abroad for a semester, a study program or a gap year? This page collects **budget-friendly economy fares** to cities that are popular with US students, sampled every day from our live flight search.\n\nTo be clear: **these are regular fares available to everyone, not special student discounts or student-only tickets.** We simply highlight good-value fares on routes students often fly, and share practical tips for planning a study trip. Each deal links to live results, and when you send a callback request, an agent will call you to confirm the fare before anything is booked.",
+  "sections": [
+    {
+      "heading": "Which destinations are popular with students?",
+      "body": "Many US students study or travel in Europe, and our tracked routes include several popular choices:\n\n- [New York to London](/flights/new-york-to-london/), [Chicago to London](/flights/chicago-to-london/) and [Los Angeles to London](/flights/los-angeles-to-london/)\n- [New York to Paris](/flights/new-york-to-paris/) and [New York to Rome](/flights/new-york-to-rome/)\n- [Miami to Madrid](/flights/miami-to-madrid/), a gateway to study programs across [Spain](/destinations/europe/spain/)\n- [Los Angeles to Tokyo](/flights/los-angeles-to-tokyo/) for programs in [Japan](/destinations/asia/japan/)\n\nYou can search any other route with the search box. Fares shown are economy fares found when we last sampled them, and they change daily."
+    },
+    {
+      "heading": "How can students save money on flights?",
+      "body": "- **Book early for semester start dates.** Late August, September and January are busy for student travel, so booking a few months ahead usually gives you more choice.\n- **Be flexible by a few days.** Arriving a little before orientation or leaving midweek can lower the fare.\n- **Compare one-way and round-trip.** If your return date is uncertain, compare a round trip with flexible change rules against two one-way tickets.\n- **Check the baggage allowance.** Moving abroad for a semester means more luggage. A fare that includes checked bags may cost less overall than a basic fare plus bag fees.\n- **Consider nearby airports and connections.** Sometimes a one-stop flight or a different departure airport saves money.\n\nOur guide on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) covers these tips in more detail."
+    },
+    {
+      "heading": "What documents do students need to study abroad?",
+      "body": "Short visits and long study stays have different rules. US citizens can usually visit the Schengen area for up to 90 days in any 180-day period without a visa, but a **study program longer than that generally requires a national long-stay visa** from the country where you will study. The UK also has separate rules for longer courses.\n\nApply for any student visa well before your flight, because consulate appointments and processing can take time. Check your passport's validity, and read our [passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/). Your school's study-abroad office and the destination country's official embassy website are the best sources for student visa rules."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do you offer student discounts on flights?",
+      "a": "No. The fares on this page are regular economy fares available to everyone. We highlight good-value fares on routes popular with students and share tips to help you save."
+    },
+    {
+      "q": "When should students book flights for a semester abroad?",
+      "a": "As a general guide, book a few months ahead, especially for late August, September and January, when many students travel. Check your program's arrival dates before you book."
+    },
+    {
+      "q": "Should I book a one-way or round-trip ticket for study abroad?",
+      "a": "It depends on how certain your return date is. A round trip can be cheaper, but if your plans may change, compare fare rules and two one-way tickets. Note that some countries may ask for proof of onward travel."
+    },
+    {
+      "q": "Do I need a visa to study in Europe?",
+      "a": "For short courses within the 90-day visa-free limit, often not, but programs longer than that generally require a national student visa from the country where you study. Check with your school and the country's official embassy website."
+    },
+    {
+      "q": "How do I book a flight through your site?",
+      "a": "Choose a flight, then send your passenger and contact details as a callback request. A travel agent will call you to confirm the fare and availability. We never take card details online."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: UK study rules for US citizens (short courses up to 6 months under visitor rules with ETA; longer courses need a Student visa) before adding specifics.",
+    "TODO-VERIFY: Schengen long-stay (over 90 days) study requires a national D visa from the host country."
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-rio-de-janeiro",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Miami (MIA) to Rio de Janeiro Galeão (GIG) take about 8 hours 15 minutes southbound and around 8 hours 45 minutes returning, covering roughly 4,150 miles. American Airlines has been the main nonstop carrier, with LATAM also flying the route at times; most flights are overnight in both directions.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "LA"],
+    "typicalMinutes": { "outbound": 500, "return": 525 }
+  },
+  "connectingVia": ["GRU", "PTY", "BOG"],
+  "cheapestMonths": ["May", "Jun", "Aug", "Sep"],
+  "bestTimeToBook": "For economy, aim to book about two to four months ahead. For Carnival (February or March) and New Year's Eve in Rio, book six months or more in advance, as flights and hotels fill up and fares climb sharply.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to Rio de Janeiro?",
+      "body": "A nonstop flight from Miami to Rio de Janeiro takes roughly **8 to 8 hours 30 minutes**, and the return usually takes about **8 hours 30 minutes to 9 hours**. Unlike flights to Europe, this route runs mostly **north-south**, so the jet stream makes less difference.\n\nThe time change is small: Brazil no longer uses daylight saving time, so Rio is **2 hours ahead** of Miami from November to March and **1 hour ahead** the rest of the year. That makes jet lag much milder than on a trip to Europe of similar length. Most flights leave Miami in the evening and land in Rio the next morning."
+    },
+    {
+      "heading": "Should you fly nonstop or connect through São Paulo or Panama?",
+      "body": "Nonstop service from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/) to Rio's **Galeão International Airport (GIG)** is the fastest option, but there are usually only one or two nonstop flights a day, and schedules have changed over the years.\n\nCommon alternatives:\n\n- **Via São Paulo (GRU)**: more nonstop flights from Miami, followed by a short domestic hop to Rio (about 1 hour). The domestic leg may land at Santos Dumont (SDU), right by downtown Rio.\n- **Via Panama City (PTY)** with Copa Airlines, or **Bogotá (BOG)** with Avianca, both convenient one-stop options.\n\nGaleão is about 12 miles north of Rio's beach neighborhoods, so allow 40 minutes to over an hour to reach Copacabana or Ipanema depending on traffic. See our [Rio de Janeiro city guide](/destinations/south-america/brazil/rio-de-janeiro/) for planning your stay."
+    },
+    {
+      "heading": "When is the best time to fly from Miami to Rio de Janeiro?",
+      "body": "Seasons are reversed in Brazil. **December to March** is summer in Rio, hot and humid with highs often in the upper 80s °F and frequent afternoon storms. It is also peak season, especially around **New Year's Eve** and **Carnival**, when fares are highest.\n\n**May to September** (Brazilian autumn and winter) is drier and milder, with highs mostly in the 70s °F, and fares are often lower, except during Brazil's July school holidays. Prices change daily, so compare dates in the live search above. If you are planning a Europe trip from Miami too, see [Miami to Madrid](/flights/miami-to-madrid/)."
+    }
+  ],
+  "tips": [
+    "Apply for Brazil's e-visa well before departure through the official channel linked from the Brazilian government's website, and print the approval.",
+    "Overnight flights to Rio land in the morning, so book a hotel that allows early check-in or plan a relaxed first day at the beach.",
+    "If you connect through São Paulo, check whether your onward flight lands at Galeão (GIG) or Santos Dumont (SDU) before arranging transfers.",
+    "Use registered taxis or app-based rides from the airport, and keep phones and cameras out of sight on busy beaches and streets.",
+    "Brazil's currency is the real; cards and contactless payments are widely accepted, but carry a little cash for beach kiosks and small vendors."
+  ],
+  "entry": {
+    "summary": "Brazil **reinstated a visa requirement for US citizens in April 2025**. Most tourists and short-term business visitors can apply for an **electronic visa (e-visa)** online before travel. Your passport should be valid for the length of your stay. Rules and processing times can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Brazil travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Brazil.html"
+      },
+      {
+        "label": "Government of Brazil: Ministry of Foreign Affairs",
+        "url": "https://www.gov.br/mre/en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Miami to Rio de Janeiro?",
+      "a": "About 8 hours 15 minutes from Miami to Rio and about 8 hours 45 minutes from Rio back to Miami."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to Rio de Janeiro?",
+      "a": "American Airlines has been the main nonstop carrier between Miami and Rio's Galeão airport, and LATAM has also operated the route. Check the live search for current nonstop options on your dates."
+    },
+    {
+      "q": "Do US citizens need a visa for Brazil?",
+      "a": "Yes. Since April 2025, US citizens need a visa to visit Brazil. Most tourists can apply for an e-visa online before travel. Check [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Brazil.html) for current details."
+    },
+    {
+      "q": "What is the time difference between Miami and Rio de Janeiro?",
+      "a": "Rio is 1 hour ahead of Miami from March to November and 2 hours ahead from November to March, because Brazil does not use daylight saving time."
+    },
+    {
+      "q": "Which Rio airport do international flights use?",
+      "a": "International flights land at Galeão (GIG), north of the city. Santos Dumont (SDU), near downtown, handles mainly domestic flights, such as connections from São Paulo."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: current MIA-GIG nonstop operators; confirm American Airlines frequency and whether LATAM (LA) currently operates MIA-GIG nonstop (remove LA if not).",
+    "TODO-VERIFY: typical block times 500/525 minutes against current published schedules.",
+    "TODO-VERIFY: Brazil e-visa requirement for US citizens (reinstated 10 April 2025), fee and official application portal; replace gov.br MRE homepage with the specific e-visa page.",
+    "TODO-VERIFY: MIA-GRU nonstop operators and SDU domestic connections from GRU.",
+    "TODO-VERIFY: Galeão distance to Copacabana/Ipanema and transfer times.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

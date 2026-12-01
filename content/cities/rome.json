@@ -1,0 +1,183 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "rome",
+  "updated": "2026-12-01",
+  "summary": "Rome is best visited from April to June and September to October, when highs range from the upper 60s to low 80s °F and sightseeing is comfortable. Most US flights land at Fiumicino (FCO), linked to Termini station by the Leonardo Express, and the compact historic center is best explored on foot.",
+  "image": {
+    "src": "/images/destinations/rome/colosseum-rome.webp",
+    "alt": "The Colosseum in Rome",
+    "credit": "Photo: …trialsanderrors (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "Rome, Italy's capital, has been inhabited for nearly 3,000 years, and its layers are visible everywhere: ancient ruins, early Christian churches, Renaissance palaces and Baroque fountains often stand side by side.\n\nThe historic center is compact, and many highlights, from the Pantheon to the Trevi Fountain and Piazza Navona, are within a 20-minute walk of each other. **Vatican City**, an independent state, sits across the Tiber River. Plan at least four days for a first visit.",
+  "bestTimeToVisit": "**April to June** and **September to October** are ideal, with warm, sunny days that suit long walks. They are also busy, especially around Easter, so book major sights early.\n\n**July and August** are hot, often in the upper 80s °F, and crowded with tour groups. Around the **Ferragosto** holiday on August 15, many locals leave and some family-run restaurants close.\n\n**November to February** is mild and quieter, with highs in the mid-50s °F, though rain is more frequent. It is a good time for museums and lower hotel rates, outside the Christmas and New Year period.",
+  "climate": {
+    "source": "Approximate averages based on Italian Air Force Meteorological Service (Aeronautica Militare) climate normals for Rome",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 55,
+        "lowF": 38,
+        "rainyDays": 7
+      },
+      {
+        "month": "Feb",
+        "highF": 57,
+        "lowF": 39,
+        "rainyDays": 7
+      },
+      {
+        "month": "Mar",
+        "highF": 62,
+        "lowF": 43,
+        "rainyDays": 7
+      },
+      {
+        "month": "Apr",
+        "highF": 67,
+        "lowF": 47,
+        "rainyDays": 7
+      },
+      {
+        "month": "May",
+        "highF": 75,
+        "lowF": 54,
+        "rainyDays": 5
+      },
+      {
+        "month": "Jun",
+        "highF": 83,
+        "lowF": 61,
+        "rainyDays": 3
+      },
+      {
+        "month": "Jul",
+        "highF": 88,
+        "lowF": 65,
+        "rainyDays": 2
+      },
+      {
+        "month": "Aug",
+        "highF": 89,
+        "lowF": 66,
+        "rainyDays": 3
+      },
+      {
+        "month": "Sep",
+        "highF": 81,
+        "lowF": 60,
+        "rainyDays": 5
+      },
+      {
+        "month": "Oct",
+        "highF": 72,
+        "lowF": 53,
+        "rainyDays": 7
+      },
+      {
+        "month": "Nov",
+        "highF": 63,
+        "lowF": 45,
+        "rainyDays": 9
+      },
+      {
+        "month": "Dec",
+        "highF": 56,
+        "lowF": 40,
+        "rainyDays": 8
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Colosseum, Roman Forum and Palatine Hill",
+      "description": "The ancient amphitheater and the ruined heart of the Roman Empire next door, covered by a combined timed ticket. Book online well ahead, especially for spring and fall."
+    },
+    {
+      "name": "Vatican Museums and the Sistine Chapel",
+      "description": "Papal art collections ending in Michelangelo's Sistine Chapel ceiling. Usually closed on Sundays except the last Sunday of the month; book timed tickets in advance."
+    },
+    {
+      "name": "St. Peter's Basilica",
+      "description": "The vast Renaissance church in Vatican City with Michelangelo's Pietà and a climb to the dome. Entry to the basilica is free; shoulders and knees must be covered."
+    },
+    {
+      "name": "The Pantheon",
+      "description": "A nearly 2,000-year-old temple with an unsupported concrete dome and open oculus. A small entry fee has applied since 2023."
+    },
+    {
+      "name": "Trevi Fountain",
+      "description": "Rome's most famous Baroque fountain, where tradition says tossing a coin over your shoulder ensures a return to Rome. Visit early morning or late at night to avoid crowds."
+    },
+    {
+      "name": "Galleria Borghese",
+      "description": "Sculptures by Bernini and paintings by Caravaggio in a villa set in the Borghese Gardens. Advance reservations are required."
+    },
+    {
+      "name": "Piazza Navona and Campo de' Fiori",
+      "description": "A grand oval piazza with Bernini's Fountain of the Four Rivers, a short walk from the morning market at Campo de' Fiori."
+    },
+    {
+      "name": "Trastevere",
+      "description": "A characterful neighborhood of ivy-covered lanes across the Tiber, popular for evening dining and the mosaics of Santa Maria in Trastevere."
+    }
+  ],
+  "gettingAround": "**Walking** is the best way to see central Rome; many streets are narrow and cobbled, so wear comfortable shoes. Rome has only a few Metro lines, which skirt rather than cross the historic center, so buses and trams fill the gaps.\n\n- **From FCO:** the Leonardo Express train runs nonstop to Roma Termini in about 32 minutes. Cheaper regional FL1 trains serve Trastevere and other stations. Taxis charge a fixed fare to destinations inside the Aurelian Walls. See our [Fiumicino airport guide](/airports/rome-fiumicino-airport-fco/).\n- **Metro Lines A and B** are useful for the Vatican area (Ottaviano), the Spanish Steps and the Colosseum.\n- **Buses and trams** use the same tickets as the Metro; contactless bank cards work at Metro gates and on many vehicles.\n- **Taxis** must be taken from official ranks or booked by phone or app; they are not usually hailed on the street.",
+  "costs": [
+    {
+      "item": "Metro, bus or tram ticket (100 minutes)",
+      "cost": "About €1.50 (under $2)"
+    },
+    {
+      "item": "Espresso standing at the bar",
+      "cost": "About €1.20–2 ($1.30–2.20)"
+    },
+    {
+      "item": "Trattoria dinner for one (pasta, main, house wine)",
+      "cost": "About €25–45 ($27–50)"
+    },
+    {
+      "item": "Mid-range hotel in the center, per night",
+      "cost": "About €150–280 ($165–310), plus city tourist tax"
+    },
+    {
+      "item": "Colosseum, Forum and Palatine combined ticket",
+      "cost": "Roughly €18–24 ($20–27)"
+    }
+  ],
+  "tips": [
+    "Book the Colosseum, Vatican Museums and Galleria Borghese online as early as possible; tickets for popular slots sell out.",
+    "Cover shoulders and knees for St. Peter's and other churches; guards turn people away.",
+    "Drinking coffee standing at the bar is cheaper than sitting at a table, where table service costs more.",
+    "Refill water bottles at the free public drinking fountains known as nasoni.",
+    "Many restaurants add a small cover charge (coperto) per person; tipping beyond that is optional, and rounding up is common."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Rome?",
+      "a": "May and late September to October are often best, with warm weather and long days, though they are busy. November and February are quieter and cheaper."
+    },
+    {
+      "q": "How do I get from Fiumicino Airport to Rome?",
+      "a": "The Leonardo Express train reaches Termini in about 32 minutes. Taxis charge a fixed fare to the historic center. See our [Fiumicino airport guide](/airports/rome-fiumicino-airport-fco/)."
+    },
+    {
+      "q": "How many days do you need in Rome?",
+      "a": "Three to four days covers ancient Rome, the Vatican and the historic center. Five days allows a day trip to Ostia Antica, Tivoli or Orvieto."
+    },
+    {
+      "q": "Is there a tourist tax in Rome?",
+      "a": "Yes. Rome charges a per-person, per-night city tax on hotel stays, usually paid at the hotel. The amount depends on the type and star rating of the accommodation."
+    },
+    {
+      "q": "Are there direct flights from New York to Rome?",
+      "a": "Yes, several airlines fly nonstop between New York and Rome Fiumicino. See [New York to Rome flights](/flights/new-york-to-rome/) or [all flights to Rome](/flights/to-rome/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against Aeronautica Militare normals for Rome (Ciampino or Urbe station).",
+    "TODO-VERIFY: Leonardo Express journey time and fare; FCO taxi fixed fare.",
+    "TODO-VERIFY: public transport ticket price (BIT) and contactless acceptance on buses/trams.",
+    "TODO-VERIFY: Pantheon fee, any Trevi Fountain access charge, Vatican Museums Sunday schedule.",
+    "TODO-VERIFY: Colosseum ticket price and hotel cost estimates."
+  ]
+}

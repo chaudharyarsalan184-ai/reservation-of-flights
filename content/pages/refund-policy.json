@@ -1,0 +1,59 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "refund-policy",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "Refund and Cancellation Policy",
+  "metaTitle": "Refund Policy | Reservation of Flights",
+  "description": "How cancellations, changes and refunds work for flights booked through us, including airline cancellations. Learn what to expect and how to ask.",
+  "summary": "Refunds for flights booked through Reservation of Flights depend mainly on the airline's fare rules. Booking requests that have not been ticketed can be withdrawn. If an airline cancels or significantly changes your flight and you do not accept the alternative, you may be entitled to a refund. Contact us with your booking reference to start.",
+  "sections": [
+    {
+      "heading": "About this policy",
+      "body": "This policy explains how cancellations, changes and refunds work for flights booked through **[COMPANY LEGAL NAME]** (\"we\", \"us\"). It is a **draft pending legal review** and does not replace the airline's own fare rules and conditions of carriage."
+    },
+    {
+      "heading": "Booking requests that are not yet ticketed",
+      "body": "Submitting a booking request on our website does not create a booking, and we collect no payment details online. If you change your mind before you have agreed to the fare with an agent and the ticket has been issued, simply tell us and we will withdraw the request."
+    },
+    {
+      "heading": "If you cancel a ticketed booking",
+      "body": "Once a ticket is issued, whether you can get a refund depends on the **airline's fare rules**:\n\n- **Refundable fares** can be refunded, sometimes minus an airline fee.\n- **Non-refundable fares** usually cannot be refunded in cash, but some airlines offer a travel credit for the unused value.\n- **Basic economy fares** are often the most restrictive.\n\nOur agent explains the rules for your fare before you book. Our own service fees are handled as follows: [SERVICE FEE POLICY]."
+    },
+    {
+      "heading": "Cancelling soon after booking",
+      "body": "Many airlines selling flights in the US allow a booking to be cancelled without penalty within **24 hours** of booking, if it was made at least seven days before departure. This is an airline obligation, and whether and how it applies to a ticket booked through us depends on the airline and fare. If you need to cancel soon after booking, **contact us immediately** so we can check."
+    },
+    {
+      "heading": "If the airline cancels or significantly changes your flight",
+      "body": "If an airline cancels your flight or makes a significant change, such as a large change to departure or arrival time, a change of airport or extra connections, and you choose not to travel or accept the alternative offered, you may be entitled to a **refund of the ticket price** rather than a credit. US Department of Transportation rules that took effect in 2024 cover both airlines and ticket agents in these situations.\n\nContact us with your booking reference and we will work with the airline to process your request."
+    },
+    {
+      "heading": "Changes to your booking",
+      "body": "Date, time or route changes depend on the airline's fare rules and seat availability. You may need to pay an airline change fee and any difference in fare, plus our service fee where applicable ([SERVICE FEE POLICY]). Name changes are generally not permitted by airlines; small spelling corrections may be possible."
+    },
+    {
+      "heading": "How to request a refund or cancellation",
+      "body": "1. Contact us by phone at [SUPPORT PHONE] or email at [SUPPORT EMAIL] with your **booking reference** and the lead passenger's name.\n2. We check the airline's rules and tell you what refund, credit or fees apply.\n3. With your agreement, we submit the cancellation or refund request to the airline.\n\nThere is no online booking lookup yet. See Manage booking on our [contact page](/contact-us/)."
+    },
+    {
+      "heading": "How long do refunds take?",
+      "body": "Refunds are returned using [REFUND METHOD]. Processing time depends on the airline and payment method; we aim to process refunds within [REFUND TIMEFRAME] of receiving the funds or approval from the airline."
+    },
+    {
+      "heading": "Contact us about this policy",
+      "body": "Call **[SUPPORT PHONE]** during [SUPPORT HOURS], email **[SUPPORT EMAIL]** or use our [contact page](/contact-us/). See also our [terms and conditions](/terms-and-conditions/)."
+    }
+  ],
+  "faqGroups": [],
+  "todo": [
+    "TODO-OWNER: legal review required before launch",
+    "TODO-OWNER: provide [COMPANY LEGAL NAME].",
+    "TODO-OWNER: define [SERVICE FEE POLICY], including whether service fees are refunded when an airline cancels.",
+    "TODO-OWNER: decide [PAYMENT METHODS]/[REFUND METHOD] and [REFUND TIMEFRAME].",
+    "TODO-OWNER: provide [SUPPORT PHONE], [SUPPORT EMAIL] and [SUPPORT HOURS].",
+    "TODO-VERIFY: US DOT automatic refunds final rule (effective 2024): definition of significant change, refund timelines (e.g. 7 business days for card, 20 calendar days for other methods) and ticket agent obligations, and how they apply to this business.",
+    "TODO-VERIFY: DOT 24-hour hold/cancel rule (14 CFR 259.5(b)(4)) applies to airlines; confirm practical handling for agency-issued tickets.",
+    "TODO-VERIFY: whether name-correction wording matches the airlines' typical policies."
+  ]
+}

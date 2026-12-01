@@ -1,0 +1,179 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "san-juan",
+  "updated": "2026-12-01",
+  "summary": "San Juan is best visited from mid-December to April, the drier high season, when highs sit in the low to mid 80s °F. Flights arrive at Luis Muñoz Marín International Airport (SJU), minutes from Isla Verde and about 20–30 minutes from Old San Juan, and visitors get around by taxi, ride-share, rental car and on foot.",
+  "image": {
+    "src": "/images/destinations/san-juan/old-san-juan.webp",
+    "alt": "Castillo San Felipe del Morro in Old San Juan, Puerto Rico",
+    "credit": "Photo: Nils Huenerfuerst (CC BY 4.0), via Wikimedia Commons"
+  },
+  "overview": "San Juan is the capital of Puerto Rico, a US territory, so **US citizens do not need a passport**, the currency is the US dollar and US phones and plugs work as at home.\n\nThe city combines the 500-year-old streets and Spanish forts of **Old San Juan** with resort beaches in **Condado** and **Isla Verde** and a lively food and nightlife scene in neighborhoods such as Santurce. It also makes an easy base for the El Yunque rainforest and the island's bioluminescent bays.",
+  "bestTimeToVisit": "**Mid-December to April** is the high season, with slightly cooler, drier weather and the most visitors, especially over the holidays and during the San Sebastián Street Festival in Old San Juan in January.\n\n**May, June and November** often bring good value with fewer crowds. Temperatures barely change through the year, but summer and fall are more humid with more showers, which are usually brief.\n\nThe Atlantic hurricane season runs from June 1 to November 30, with the highest risk typically from August to October. Consider flexible bookings or travel insurance for those months.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Luis Muñoz Marín International Airport, San Juan",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 83,
+        "lowF": 71,
+        "rainyDays": 15
+      },
+      {
+        "month": "Feb",
+        "highF": 84,
+        "lowF": 71,
+        "rainyDays": 11
+      },
+      {
+        "month": "Mar",
+        "highF": 85,
+        "lowF": 72,
+        "rainyDays": 11
+      },
+      {
+        "month": "Apr",
+        "highF": 86,
+        "lowF": 73,
+        "rainyDays": 11
+      },
+      {
+        "month": "May",
+        "highF": 87,
+        "lowF": 76,
+        "rainyDays": 14
+      },
+      {
+        "month": "Jun",
+        "highF": 89,
+        "lowF": 77,
+        "rainyDays": 13
+      },
+      {
+        "month": "Jul",
+        "highF": 89,
+        "lowF": 77,
+        "rainyDays": 16
+      },
+      {
+        "month": "Aug",
+        "highF": 89,
+        "lowF": 77,
+        "rainyDays": 16
+      },
+      {
+        "month": "Sep",
+        "highF": 89,
+        "lowF": 77,
+        "rainyDays": 15
+      },
+      {
+        "month": "Oct",
+        "highF": 88,
+        "lowF": 76,
+        "rainyDays": 16
+      },
+      {
+        "month": "Nov",
+        "highF": 86,
+        "lowF": 74,
+        "rainyDays": 17
+      },
+      {
+        "month": "Dec",
+        "highF": 84,
+        "lowF": 72,
+        "rainyDays": 17
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Old San Juan",
+      "description": "A walled colonial district of pastel houses, plazas and blue-gray cobblestones, founded in the early 1500s. Wander Calle del Cristo, Paseo de la Princesa and the city walls."
+    },
+    {
+      "name": "Castillo San Felipe del Morro",
+      "description": "A 16th-century fortress guarding the entrance to San Juan Bay, part of the San Juan National Historic Site run by the US National Park Service. The lawn in front is popular for flying kites."
+    },
+    {
+      "name": "Castillo San Cristóbal",
+      "description": "The largest Spanish-built fort in the Americas, protecting the old city from land attack, with tunnels and sweeping views. Included in the same National Park Service entry as El Morro."
+    },
+    {
+      "name": "El Yunque National Forest",
+      "description": "The only tropical rainforest in the US National Forest System, about an hour east of San Juan, with waterfalls and hiking trails. Some areas may require advance reservations."
+    },
+    {
+      "name": "Condado and Isla Verde beaches",
+      "description": "The city's main beach strips, lined with hotels and restaurants. Isla Verde has calmer water in places; Condado is close to Old San Juan."
+    },
+    {
+      "name": "La Placita de Santurce",
+      "description": "A market square that turns into a busy open-air party with music, bars and restaurants on weekend evenings."
+    },
+    {
+      "name": "Bioluminescent bays",
+      "description": "Night kayak tours on Laguna Grande in Fajardo, about an hour east, show water that glows when disturbed. Darker, moonless nights are best."
+    }
+  ],
+  "gettingAround": "In Old San Juan, **walking** is best, though the streets are steep in places. Elsewhere, **taxis**, **ride-shares** and **rental cars** are the main options.\n\n- **From SJU:** official taxis wait outside arrivals and use set zone fares for tourist areas such as Isla Verde, Condado and Old San Juan. Ride-shares and rental cars are also available.\n- **A free trolley** circulates around Old San Juan.\n- **Rental cars** make sense for El Yunque, Fajardo and the rest of the island, but parking in Old San Juan is limited.\n- **Public buses** exist but are infrequent for visitors' needs.",
+  "costs": [
+    {
+      "item": "Taxi from SJU to Old San Juan (zone fare)",
+      "cost": "Roughly $20–30 plus luggage surcharges"
+    },
+    {
+      "item": "Mofongo or local lunch",
+      "cost": "About $15–25"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $35–60"
+    },
+    {
+      "item": "Mid-range beach hotel, per night",
+      "cost": "About $180–350 in high season"
+    },
+    {
+      "item": "Entry to El Morro and San Cristóbal (combined)",
+      "cost": "Roughly $10 per adult"
+    }
+  ],
+  "tips": [
+    "Bring your US driver's license and a REAL ID-compliant ID or passport for the flight; no passport is needed for US citizens.",
+    "Puerto Rico's combined sales tax is about 11.5%, added to most purchases and restaurant bills.",
+    "Book a bioluminescent bay tour on a night close to the new moon for the brightest glow.",
+    "Check El Yunque road and reservation requirements before driving out; access rules have changed in recent years.",
+    "Tip 15–20% in restaurants as on the US mainland."
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a passport to go to San Juan, Puerto Rico?",
+      "a": "No, not if you are a US citizen flying from the US mainland. Puerto Rico is a US territory, so a valid government ID is enough, as on a domestic flight."
+    },
+    {
+      "q": "What is the best month to visit San Juan?",
+      "a": "February to April usually offer the driest weather in high season. May and early June bring lower prices and fewer crowds before peak hurricane months."
+    },
+    {
+      "q": "How far is the airport from Old San Juan?",
+      "a": "About 9 miles, roughly 20–30 minutes by taxi depending on traffic. Isla Verde hotels are only a few minutes from the airport."
+    },
+    {
+      "q": "Do you need a car in San Juan?",
+      "a": "Not for Old San Juan, Condado and Isla Verde, where taxis and ride-shares work well. Rent a car for day trips to El Yunque, Fajardo or the west coast."
+    },
+    {
+      "q": "Are there nonstop flights from New York to San Juan?",
+      "a": "Yes, several airlines fly nonstop from New York-area airports. See [New York to San Juan flights](/flights/new-york-to-san-juan/) or [all flights to San Juan](/flights/to-san-juan/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for SJU (rainy days ≥0.01 in).",
+    "TODO-VERIFY: taxi zone fares from SJU and ride-share pickup rules.",
+    "TODO-VERIFY: El Yunque reservation requirements and NPS fort entrance fee.",
+    "TODO-VERIFY: Old San Juan free trolley still operating.",
+    "TODO-VERIFY: Puerto Rico sales tax (IVU) rate and cost estimates."
+  ]
+}

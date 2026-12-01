@@ -1,0 +1,159 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "MAD",
+  "updated": "2026-12-01",
+  "summary": "Adolfo Suárez Madrid-Barajas Airport (MAD) is Spain's busiest airport, about 8 miles northeast of central Madrid. It is the main hub for Iberia and Air Europa and Europe's leading gateway to Latin America. Metro Line 8, Cercanías trains, a 24-hour express bus and flat-fare taxis connect it to the city.",
+  "image": {
+    "src": "/images/airports/mad/adolfo-suarez-madrid-barajas-airport-terminal.webp",
+    "alt": "Passenger terminal at Adolfo Suárez Madrid-Barajas Airport (MAD)",
+    "credit": "Photo: Charles from Port Chester, New York (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "Madrid-Barajas is one of Europe's largest airports and the main European connecting point for flights to and from Latin America. It is run by **Aena**, Spain's state airport operator. Iberia and its oneworld partners use the striking **Terminal 4**, with its wavy bamboo-lined roof, while most other airlines use Terminals 1, 2 and 3.\n\nThe two groups of terminals are about 2 miles apart. A **free shuttle bus** runs between them around the clock, and Metro Line 8 also stops at both. Terminal 4 has a satellite building, **T4S**, used for most non-Schengen flights, including to the US; it is reached by an underground airside train. See our [Madrid guide](/destinations/europe/spain/madrid/).",
+  "address": "Avenida de la Hispanidad, s/n, 28042 Madrid, Spain",
+  "website": "https://www.aena.es/en/adolfo-suarez-madrid-barajas.html",
+  "terminals": [
+    {
+      "name": "Terminal 4 and T4S",
+      "airlines": [
+        "Iberia",
+        "British Airways",
+        "American Airlines",
+        "LATAM",
+        "Qatar Airways",
+        "Other oneworld airlines"
+      ],
+      "notes": "Iberia's hub. Schengen flights leave from T4; non-Schengen flights, including to the US, mostly leave from the T4S satellite."
+    },
+    {
+      "name": "Terminals 1, 2 and 3",
+      "airlines": [
+        "Air Europa",
+        "Delta Air Lines",
+        "United Airlines",
+        "Air France",
+        "Lufthansa",
+        "Ryanair",
+        "easyJet",
+        "Most other airlines"
+      ],
+      "notes": "Three connected terminals. Terminal 1 handles mainly non-Schengen and low-cost flights; Terminal 2 mainly Schengen flights, including many SkyTeam and Star Alliance airlines."
+    }
+  ],
+  "airlines": ["IB", "UX", "AA", "BA", "DL", "UA", "LA", "AV", "AM", "QR", "EK", "AF", "FR", "VY"],
+  "topDestinations": [
+    "Barcelona",
+    "Paris",
+    "London",
+    "Lisbon",
+    "Rome",
+    "Palma de Mallorca",
+    "Mexico City",
+    "Bogotá",
+    "Buenos Aires",
+    "New York",
+    "Miami",
+    "Lima"
+  ],
+  "transport": [
+    {
+      "mode": "Metro Line 8",
+      "details": "Metro **Line 8** has stations at Terminals 1-2-3 and Terminal 4 and runs to **Nuevos Ministerios**, where you change for other lines into central Madrid. An airport supplement is added to the normal fare.",
+      "time": "About 20–40 minutes to central Madrid including a change",
+      "cost": "Metro fare plus an airport supplement"
+    },
+    {
+      "mode": "Cercanías commuter train",
+      "details": "Renfe **Cercanías C1** trains run from Terminal 4 to **Chamartín**, **Nuevos Ministerios** and **Atocha**, without a change. Holders of a long-distance Renfe train ticket may be able to ride free with the Combinado Cercanías option.",
+      "time": "About 25–30 minutes to Atocha",
+      "cost": "Low cost"
+    },
+    {
+      "mode": "Airport Express bus",
+      "details": "The yellow **Exprés Aeropuerto** bus runs **24 hours a day** from all terminals to **Cibeles** and, during the day, to **Atocha** station. Pay with a contactless card on board.",
+      "time": "About 30–45 minutes to Cibeles",
+      "cost": "Fixed fare, low cost"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Official white taxis with a red stripe wait outside each terminal. A **flat fare** applies to anywhere inside the M-30 ring road, which covers central Madrid.",
+      "time": "About 20–40 minutes",
+      "cost": "Flat fare to central Madrid"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Free 24-hour shuttle bus between Terminals 1-2-3 and Terminal 4",
+    "Currency exchange, ATMs and VAT refund (tax-free) counters",
+    "Spanish food and wine shops and tapas bars",
+    "Baggage storage and family rooms",
+    "Pharmacy and medical services"
+  ],
+  "lounges": [
+    {
+      "name": "Iberia Velázquez lounge",
+      "location": "T4S (non-Schengen)",
+      "access": "Eligible Iberia and oneworld premium-cabin and elite passengers"
+    },
+    {
+      "name": "Iberia Dalí lounge",
+      "location": "Terminal 4 (Schengen)",
+      "access": "Eligible Iberia and oneworld premium-cabin and elite passengers"
+    },
+    {
+      "name": "Aena VIP lounges",
+      "location": "Terminals 1, 2, 4 and T4S",
+      "access": "Paid entry and some lounge memberships and airline passengers"
+    }
+  ],
+  "tips": [
+    "Check whether your flight leaves from Terminal 4 or Terminals 1-2-3; the free shuttle between them takes about 10 minutes plus waiting time.",
+    "Flights to the US from T4S require a short airside train ride from T4 after security; allow extra time.",
+    "On your first arrival in the Schengen area, allow time for the Entry/Exit System, which records fingerprints and a photo of non-EU travelers.",
+    "The 24-hour Airport Express bus is a good option for late-night arrivals when the Metro is closed.",
+    "Madrid summers are very hot; afternoon highs often exceed 95°F, so pack water for the trip into the city."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Madrid airport from the city center?",
+      "a": "Madrid-Barajas is about 8 miles northeast of central Madrid. A taxi takes about 20 to 40 minutes, the Cercanías train about 25 to 30 minutes to Atocha, and the Metro about 20 to 40 minutes including a change."
+    },
+    {
+      "q": "How do I get between Terminal 4 and Terminals 1, 2 and 3?",
+      "a": "Take the free shuttle bus, which runs 24 hours a day, or Metro Line 8. Allow at least 20 to 30 minutes, and note that you must clear security again."
+    },
+    {
+      "q": "Which terminal does Iberia use in Madrid?",
+      "a": "Iberia uses Terminal 4 for flights within Europe and the T4S satellite for most long-haul and non-Schengen flights, including to the US."
+    },
+    {
+      "q": "Can I fly nonstop from Miami to Madrid?",
+      "a": "Yes. Iberia, Air Europa and American Airlines have offered nonstop flights between Miami and Madrid. See our [Miami to Madrid flights](/flights/miami-to-madrid/) page."
+    },
+    {
+      "q": "What is Madrid-Barajas airport's code?",
+      "a": "Adolfo Suárez Madrid-Barajas Airport's IATA code is MAD and its ICAO code is LEMD."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Madrid-Barajas Airport website (Aena)",
+      "url": "https://www.aena.es/en/adolfo-suarez-madrid-barajas.html"
+    },
+    {
+      "label": "Metro de Madrid",
+      "url": "https://www.metromadrid.es/en"
+    },
+    {
+      "label": "Renfe Cercanías Madrid",
+      "url": "https://www.renfe.com/es/en/suburban/suburban-madrid"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: 'Spain's busiest airport' and 'Europe's leading gateway to Latin America' wording against Aena figures.",
+    "TODO-VERIFY: Terminal 1/2/3 airline split (Air Europa, Delta, United, Ryanair, easyJet).",
+    "TODO-VERIFY: Airport Express bus route (Atocha daytime only) and fare.",
+    "TODO-VERIFY: Combinado Cercanías free-transfer option still available.",
+    "TODO-VERIFY: current taxi flat fare inside the M-30 and lounge names.",
+    "TODO-VERIFY: Miami-Madrid nonstop carriers (Iberia, Air Europa, American)."
+  ]
+}

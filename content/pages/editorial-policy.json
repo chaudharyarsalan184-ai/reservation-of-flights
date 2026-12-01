@@ -1,0 +1,56 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "editorial-policy",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "Editorial Policy",
+  "metaTitle": "Editorial Policy | Reservation of Flights",
+  "description": "How we research, write, date and correct our flight, airport and destination content, and where our fares come from. Read our standards.",
+  "summary": "Our travel content is based on official government, airport and airline sources, airline schedules and our own live fare data. Prices on content pages are sampled daily and show the date they were checked. Unverified facts are held back or worded as estimates, drafts may be AI-assisted but are reviewed by editors, and we correct errors promptly.",
+  "sections": [
+    {
+      "heading": "What sources do we use?",
+      "body": "We base our content on primary sources wherever possible:\n\n- **Official government websites** for passports, visas, entry rules and travel advice;\n- **Airport websites** for terminals, transport and facilities;\n- **Airline websites** for baggage rules, cabins and loyalty programs;\n- **Airline schedules** for nonstop service and typical flight times;\n- **Our own live fare data** from the flight search that powers our website.\n\nWhere a page relies on specific external sources, we list them on the page."
+    },
+    {
+      "heading": "How are prices on our content pages produced?",
+      "body": "Fares shown on route and deal pages are **sampled daily from our live flight search** for a set of departure dates. Each price is labelled with **the date it was checked**. These are economy fares in US dollars.\n\nPrices are examples, not guarantees. Fares can change at any time until a ticket is issued, and our travel agent always confirms the current fare before booking. If a sampled price is unavailable, the page does not show a price rather than showing an old one."
+    },
+    {
+      "heading": "How do we calculate distances and time differences?",
+      "body": "Flight distances are calculated from the **coordinates of the departure and arrival airports** (great-circle distance), so actual flown distances can be slightly longer. Time differences are calculated from **official time zone data** for each airport and take daylight saving time into account for the dates shown."
+    },
+    {
+      "heading": "What does \"Last updated\" mean?",
+      "body": "Each page shows a **Last updated** date. We change it when we make a substantive update, such as new facts, new sources or rewritten advice, not for minor wording fixes. Daily fare samples carry their own checked date."
+    },
+    {
+      "heading": "How do we handle facts we cannot verify?",
+      "body": "Before a page is published, every fact that has not been checked against a reliable source is flagged internally for verification. Until it is verified, it is either removed or clearly worded as an estimate (for example \"typically\" or \"about\"). We do not publish invented statistics, reviews or quotes."
+    },
+    {
+      "heading": "Do we use AI to write content?",
+      "body": "Yes. Some of our content is **drafted with the help of AI tools**. Every AI-assisted draft is reviewed by an editor, who checks facts against the sources above, removes anything that cannot be verified and edits for clarity before publication. AI is not used to generate prices; those come from our live fare data."
+    },
+    {
+      "heading": "Are we independent?",
+      "body": "We are a travel agency and earn money when customers book through us. [COMMISSION AND AFFILIATE DISCLOSURE]. Commercial relationships do not decide which facts we publish or how we describe airlines, airports or destinations."
+    },
+    {
+      "heading": "How do we correct mistakes?",
+      "body": "If you spot an error, please tell us at **[SUPPORT EMAIL]** or through our [contact page](/contact-us/), with the page address and what you believe is wrong. We review every report, correct confirmed errors promptly and update the page's Last updated date when the correction is substantive."
+    },
+    {
+      "heading": "Where can you learn more about us?",
+      "body": "Read [about us](/about-us/) for how our callback booking works, or browse our [travel guides](/travel-guides/)."
+    }
+  ],
+  "faqGroups": [],
+  "todo": [
+    "TODO-OWNER: provide [COMMISSION AND AFFILIATE DISCLOSURE] describing any commissions from airlines or affiliate relationships.",
+    "TODO-OWNER: confirm the AI-assisted drafting wording and that every draft is reviewed by an editor.",
+    "TODO-OWNER: provide [SUPPORT EMAIL] for corrections (or a dedicated corrections address).",
+    "TODO-VERIFY: confirm with developers that distances are great-circle from airport coordinates and time differences use IANA time zone data with DST for displayed dates.",
+    "TODO-VERIFY: confirm pages hide a price when no fresh sample is available, as stated."
+  ]
+}

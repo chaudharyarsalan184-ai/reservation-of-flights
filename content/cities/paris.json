@@ -1,0 +1,183 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "paris",
+  "updated": "2026-12-01",
+  "summary": "Paris is best visited from April to June and September to October, when highs are in the 60s and 70s °F and crowds are lighter than in midsummer. Most US flights land at Charles de Gaulle (CDG), linked to the city by the RER B train, and the Métro, buses and walking cover nearly everything.",
+  "image": {
+    "src": "/images/destinations/paris/eiffel-tower-paris.webp",
+    "alt": "The Eiffel Tower in Paris",
+    "credit": "Photo: Cristian Bortes from Cluj-Napoca, Romania (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "Paris, the capital of France, is famous for its art, architecture, food and café culture. The city is divided into 20 numbered districts called **arrondissements**, spiraling out from the center along the Seine.\n\nMost landmarks are within the central arrondissements and easy to link on foot or by Métro: the Louvre and Tuileries, Notre-Dame on the Île de la Cité, the Latin Quarter, the Marais, the Eiffel Tower and Montmartre. Four to five days is a good first visit, with an extra day for Versailles.",
+  "bestTimeToVisit": "**April to June** brings blossoming parks, long evenings and pleasant temperatures. **September and October** are similarly mild, with the cultural season starting up after the summer break.\n\n**July and August** are warm and busy with tourists, while many Parisians leave on vacation in August and some small shops and restaurants close. Heat waves have become more common in recent summers, and older hotels may lack air conditioning.\n\n**November to February** is cool and often gray, with highs in the mid-40s °F, but it is the quietest time for museums and hotels, and the city is festive in December.",
+  "climate": {
+    "source": "Approximate averages based on Météo-France 1991–2020 climate normals for Paris-Montsouris",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 45,
+        "lowF": 37,
+        "rainyDays": 10
+      },
+      {
+        "month": "Feb",
+        "highF": 47,
+        "lowF": 37,
+        "rainyDays": 9
+      },
+      {
+        "month": "Mar",
+        "highF": 54,
+        "lowF": 41,
+        "rainyDays": 9
+      },
+      {
+        "month": "Apr",
+        "highF": 61,
+        "lowF": 45,
+        "rainyDays": 9
+      },
+      {
+        "month": "May",
+        "highF": 67,
+        "lowF": 51,
+        "rainyDays": 9
+      },
+      {
+        "month": "Jun",
+        "highF": 73,
+        "lowF": 56,
+        "rainyDays": 8
+      },
+      {
+        "month": "Jul",
+        "highF": 78,
+        "lowF": 60,
+        "rainyDays": 7
+      },
+      {
+        "month": "Aug",
+        "highF": 77,
+        "lowF": 59,
+        "rainyDays": 7
+      },
+      {
+        "month": "Sep",
+        "highF": 70,
+        "lowF": 54,
+        "rainyDays": 8
+      },
+      {
+        "month": "Oct",
+        "highF": 61,
+        "lowF": 48,
+        "rainyDays": 9
+      },
+      {
+        "month": "Nov",
+        "highF": 52,
+        "lowF": 42,
+        "rainyDays": 10
+      },
+      {
+        "month": "Dec",
+        "highF": 46,
+        "lowF": 38,
+        "rainyDays": 11
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Eiffel Tower",
+      "description": "The 1889 iron tower on the Champ de Mars. Book timed tickets for the elevators well in advance, or climb the stairs to the second floor. It sparkles for a few minutes on the hour after dark."
+    },
+    {
+      "name": "The Louvre",
+      "description": "The world's most visited art museum, home to the Mona Lisa and Venus de Milo. Timed-entry tickets booked online are strongly recommended; the museum is closed on Tuesdays."
+    },
+    {
+      "name": "Musée d'Orsay",
+      "description": "Impressionist and Post-Impressionist masterpieces by Monet, Renoir, Degas and Van Gogh in a former railway station on the Left Bank. Closed on Mondays."
+    },
+    {
+      "name": "Notre-Dame Cathedral",
+      "description": "The Gothic cathedral on the Île de la Cité reopened in December 2024 after restoration following the 2019 fire. Entry to the cathedral is free; expect lines."
+    },
+    {
+      "name": "Montmartre and Sacré-Cœur",
+      "description": "A hilltop neighborhood of steep lanes, artists' squares and the white-domed basilica of Sacré-Cœur, with one of the best free views over Paris."
+    },
+    {
+      "name": "Sainte-Chapelle",
+      "description": "A 13th-century royal chapel with walls of stained glass, near Notre-Dame. Best on a sunny day."
+    },
+    {
+      "name": "Palace of Versailles",
+      "description": "The vast royal palace and gardens outside Paris, reached by RER C or regional trains in under an hour. Closed on Mondays; book timed tickets ahead."
+    },
+    {
+      "name": "Seine river cruise",
+      "description": "A one-hour boat trip passes many landmarks from the water and is especially atmospheric at dusk."
+    }
+  ],
+  "gettingAround": "The **Métro** is dense and frequent, with a station within a few minutes' walk almost everywhere in central Paris. Buses, RER suburban trains and trams complete the network. Tickets can be loaded onto a rechargeable Navigo Easy card or bought in the official transit app.\n\n- **From CDG:** the RER B runs to Gare du Nord and Châtelet in roughly 35–50 minutes. Taxis charge a fixed fare to central Paris, which differs for the Right Bank and Left Bank. See our [Charles de Gaulle airport guide](/airports/paris-charles-de-gaulle-airport-cdg/).\n- **From Orly (ORY):** Métro Line 14 now runs directly from the airport into central Paris; taxis also charge fixed fares.\n- **Walking** is the best way to enjoy neighborhoods such as the Marais, Saint-Germain and the Latin Quarter.\n- **Vélib'** bike share and many protected bike lanes make cycling popular.",
+  "costs": [
+    {
+      "item": "Métro or bus ticket",
+      "cost": "About €2.50 (around $3)"
+    },
+    {
+      "item": "Café crème at a café table",
+      "cost": "About €4–6 ($4–7)"
+    },
+    {
+      "item": "Bistro dinner for one (main and glass of wine)",
+      "cost": "About €30–50 ($35–55)"
+    },
+    {
+      "item": "Mid-range hotel, per night",
+      "cost": "About €150–300 ($165–330)"
+    },
+    {
+      "item": "Louvre timed ticket",
+      "cost": "Roughly €22–32 ($25–35), depending on visitor category"
+    }
+  ],
+  "tips": [
+    "Book the Louvre, Eiffel Tower and Versailles online with timed entry; walk-up lines can be very long.",
+    "Check museum closing days: the Louvre closes Tuesdays, while the Musée d'Orsay and Versailles close Mondays.",
+    "Service is included in restaurant prices by law; leaving a few euros for good service is appreciated but not required.",
+    "Greet shopkeepers and waiters with \"Bonjour\" when you enter; it makes a real difference.",
+    "French plugs are Types C and E; bring an adapter for US devices. Watch for pickpockets on the Métro and at major sights."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Paris?",
+      "a": "May, June and September usually offer mild weather, long days and fewer crowds than July and August."
+    },
+    {
+      "q": "How do I get from Charles de Gaulle to central Paris?",
+      "a": "The RER B train is the cheapest option, reaching central Paris in about 35–50 minutes. Taxis charge a fixed fare. See our [CDG airport guide](/airports/paris-charles-de-gaulle-airport-cdg/)."
+    },
+    {
+      "q": "How many days do you need in Paris?",
+      "a": "Four to five days covers the main museums and neighborhoods. Add a day for Versailles or another day trip."
+    },
+    {
+      "q": "Do I need to tip in Paris?",
+      "a": "Not much. A service charge is included in restaurant bills, so tipping is optional. Rounding up or leaving a few euros for good service is common."
+    },
+    {
+      "q": "Are there nonstop flights from New York to Paris?",
+      "a": "Yes, several airlines fly nonstop between New York and Paris every day. See [New York to Paris flights](/flights/new-york-to-paris/) or [all flights to Paris](/flights/to-paris/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against Météo-France 1991–2020 normals for Paris-Montsouris.",
+    "TODO-VERIFY: Métro single ticket price and airport ticket rules after the 2025 fare reform.",
+    "TODO-VERIFY: Louvre ticket price, including any higher tariff for non-EU visitors.",
+    "TODO-VERIFY: CDG/ORY taxi fixed fares and Line 14 Orly service.",
+    "TODO-VERIFY: museum closing days and hotel cost estimates."
+  ]
+}

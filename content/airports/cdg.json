@@ -1,0 +1,163 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "CDG",
+  "updated": "2026-12-01",
+  "summary": "Paris Charles de Gaulle Airport (CDG) is France's largest airport, in Roissy about 15 miles northeast of central Paris. It is Air France's main hub and a major SkyTeam connection point. RER B trains, Roissybus coaches, flat-fare taxis and ride-share link it to the city in about 35 to 75 minutes.",
+  "image": {
+    "src": "/images/airports/cdg/paris-charles-de-gaulle-airport-terminal.webp",
+    "alt": "Passenger terminal at Paris Charles de Gaulle Airport (CDG)",
+    "credit": "Photo: Charles from Port Chester, New York (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "Charles de Gaulle, often called Roissy, is one of Europe's busiest airports and the main arrival point for US travelers flying to Paris. It is the home of [Air France](/airlines/air-france/), which runs most of its long-haul network from here with partners such as Delta and KLM. The airport is run by Groupe ADP under the **Paris Aéroport** brand.\n\nCDG has three terminals. **Terminal 2** is the largest and is split into halls 2A to 2G, which can be far apart; **Terminal 1** is the round concrete building known for its tube-like escalators; **Terminal 3** is a small terminal for charter and low-cost flights. The free **CDGVAL** shuttle train links Terminals 1, 3 and 2 and the train stations. See our [Paris guide](/destinations/europe/france/paris/).",
+  "address": "95700 Roissy-en-France, France",
+  "website": "https://www.parisaeroport.fr/en",
+  "terminals": [
+    {
+      "name": "Terminal 1",
+      "airlines": [
+        "United Airlines",
+        "Lufthansa",
+        "Turkish Airlines",
+        "Other Star Alliance and international airlines"
+      ],
+      "notes": "The original circular terminal, used mainly by Star Alliance and other foreign airlines."
+    },
+    {
+      "name": "Terminal 2E and 2F",
+      "airlines": ["Air France", "Delta Air Lines", "Other SkyTeam airlines"],
+      "notes": "Air France's main long-haul and European base. Hall 2E has satellite gates K, L and M, reached by an airside shuttle."
+    },
+    {
+      "name": "Terminal 2A, 2B, 2C and 2D",
+      "airlines": [
+        "American Airlines",
+        "Emirates",
+        "Qatar Airways",
+        "Other international and European airlines"
+      ],
+      "notes": "Used by many non-SkyTeam airlines. Hall assignments change, so check your boarding pass."
+    },
+    {
+      "name": "Terminal 2G and Terminal 3",
+      "airlines": ["Air France regional flights", "Charter and low-cost airlines"],
+      "notes": "Terminal 2G is reached by shuttle bus from the other Terminal 2 halls. Terminal 3 is mainly used by charter and low-cost airlines."
+    }
+  ],
+  "airlines": ["AF", "DL", "AA", "UA", "KL", "LH", "BA", "EK", "QR", "TK", "AI", "JL", "U2", "AZ"],
+  "topDestinations": [
+    "New York",
+    "London",
+    "Rome",
+    "Madrid",
+    "Barcelona",
+    "Amsterdam",
+    "Montreal",
+    "Dubai",
+    "Los Angeles",
+    "Tokyo",
+    "Delhi",
+    "Mexico City"
+  ],
+  "transport": [
+    {
+      "mode": "RER B train",
+      "details": "RER B trains run from stations at **Terminal 2** (between halls 2C/2D and 2E/2F) and **Terminal 1** (via CDGVAL) to **Gare du Nord**, **Châtelet-Les Halles** and **Saint-Michel**. Some trains run nonstop to Gare du Nord.",
+      "time": "About 35–50 minutes to central Paris",
+      "cost": "Fixed airport ticket (the cheapest fast option)"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Official taxis wait at marked ranks outside each terminal. A **flat fare** applies to central Paris, with one rate for the Right Bank and another for the Left Bank. Ignore drivers who approach you inside the terminal.",
+      "time": "About 40–75 minutes depending on traffic",
+      "cost": "Flat fare to central Paris"
+    },
+    {
+      "mode": "Roissybus",
+      "details": "RATP's Roissybus runs from all terminals to **Opéra** in central Paris.",
+      "time": "About 60–75 minutes",
+      "cost": "Fixed fare, similar to the RER"
+    },
+    {
+      "mode": "Ride-share",
+      "details": "Uber and similar apps pick up at designated areas at each terminal; follow the signs.",
+      "time": "About 40–75 minutes"
+    },
+    {
+      "mode": "TGV high-speed train",
+      "details": "The **Aéroport Charles de Gaulle 2 TGV** station is inside Terminal 2, with direct trains to Lyon, Bordeaux, Marseille, Brussels and other cities, without going into Paris.",
+      "time": "Varies by destination"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Free CDGVAL shuttle train between terminals, parking and stations",
+    "Currency exchange, ATMs and VAT refund (détaxe) counters",
+    "Duty-free and luxury shops, especially in Terminals 2E and 2F",
+    "Hotels near the terminals, some linked by CDGVAL",
+    "Baggage storage, nursing rooms and prayer rooms"
+  ],
+  "lounges": [
+    {
+      "name": "Air France lounges",
+      "location": "Terminals 2E (halls K, L and M) and 2F",
+      "access": "Eligible Air France and SkyTeam premium-cabin and elite passengers"
+    },
+    {
+      "name": "Star Alliance lounge",
+      "location": "Terminal 1",
+      "access": "Eligible Star Alliance premium-cabin and elite passengers"
+    },
+    {
+      "name": "Airline and independent lounges",
+      "location": "Terminals 2A to 2D",
+      "access": "Varies by lounge; some accept paid entry or lounge memberships"
+    }
+  ],
+  "tips": [
+    "Know your exact hall (for example 2E or 2F), not just Terminal 2; walking or shuttling between halls can take 15 minutes or more.",
+    "For connections between Terminal 2E and Terminal 1 or 2G, allow at least 90 minutes, and more if you change between Schengen and non-Schengen flights.",
+    "Europe's Entry/Exit System registers non-EU travelers with fingerprints and a photo, which can lengthen passport lines on arrival.",
+    "Use only official taxis at the taxi rank; the flat fare to central Paris is posted at the rank.",
+    "On the RER B, keep your bags close; pickpocketing is common on airport trains."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Charles de Gaulle Airport from central Paris?",
+      "a": "CDG is about 15 miles northeast of central Paris. The RER B train takes about 35 to 50 minutes, and a taxi takes about 40 to 75 minutes depending on traffic."
+    },
+    {
+      "q": "What is the cheapest way from CDG to Paris?",
+      "a": "The RER B train is the cheapest fast option, running to Gare du Nord, Châtelet-Les Halles and Saint-Michel. The Roissybus to Opéra costs about the same but takes longer."
+    },
+    {
+      "q": "Which terminal does Air France use at CDG?",
+      "a": "Air France mainly uses Terminal 2, especially halls 2E and 2F, with some regional flights from 2G. Delta and other SkyTeam partners share these halls."
+    },
+    {
+      "q": "Can I fly nonstop from New York to Paris CDG?",
+      "a": "Yes. Several US and French airlines fly nonstop from New York to Charles de Gaulle every day. See our [New York to Paris flights](/flights/new-york-to-paris/) page."
+    },
+    {
+      "q": "What is Charles de Gaulle Airport's code?",
+      "a": "Paris Charles de Gaulle Airport's IATA code is CDG and its ICAO code is LFPG."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Paris Aéroport website (Groupe ADP)",
+      "url": "https://www.parisaeroport.fr/en"
+    },
+    {
+      "label": "RATP (Paris public transport)",
+      "url": "https://www.ratp.fr/en"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: terminal hall assignments (American in 2A, United in Terminal 1, Emirates/Qatar halls).",
+    "TODO-VERIFY: current flat taxi fares and whether they still differ by Right/Left Bank.",
+    "TODO-VERIFY: Roissybus route and RER B travel time during ongoing line works.",
+    "TODO-VERIFY: Entry/Exit System rollout status and any ETIAS requirement for US citizens.",
+    "TODO-VERIFY: CDG Express opening date (not mentioned in copy until confirmed).",
+    "TODO-VERIFY: lounge list."
+  ]
+}

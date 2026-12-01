@@ -1,0 +1,82 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-tokyo",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Los Angeles (LAX) to Tokyo Haneda (HND) take about 11 hours 45 minutes westbound and around 10 hours returning, covering roughly 5,450 miles. ANA, Japan Airlines, American, Delta and United fly to Haneda nonstop, and several airlines also fly nonstop from LAX to Tokyo Narita (NRT).",
+  "nonstop": {
+    "available": true,
+    "airlines": ["NH", "JL", "AA", "DL", "UA"],
+    "typicalMinutes": { "outbound": 705, "return": 600 }
+  },
+  "connectingVia": ["SFO", "SEA", "ICN", "TPE"],
+  "cheapestMonths": ["Jan", "Feb", "Jun", "Nov"],
+  "bestTimeToBook": "For economy, aim to book about three to five months ahead. For cherry blossom season (late March to early April), Golden Week (late April to early May) and the year-end holidays, book five to eight months ahead because seats to Tokyo fill early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to Tokyo?",
+      "body": "A nonstop flight from Los Angeles to Tokyo takes roughly **11 hours 30 minutes to 12 hours**. The return flight is quicker, usually **9 hours 45 minutes to 10 hours 30 minutes**, because eastbound flights across the North Pacific ride the jet stream.\n\nYou also cross the **International Date Line**, so you lose a calendar day going out. A typical late-morning or midday departure from LAX lands in Tokyo in the afternoon or evening of the next day. Coming home you gain the day back: an evening departure from Tokyo can land in Los Angeles earlier on the same calendar date. Tokyo is **16 or 17 hours ahead** of Los Angeles, depending on US daylight saving time (Japan does not change its clocks)."
+    },
+    {
+      "heading": "Should you fly into Tokyo Haneda or Narita?",
+      "body": "[Tokyo Haneda (HND)](/airports/tokyo-haneda-airport-hnd/) is the closer airport, about 30 to 45 minutes from central Tokyo by train or monorail, and it has the most nonstop flights from [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/).\n\n**Narita (NRT)** is about 40 miles east of the city, so the transfer typically takes an hour or more by express train. It is still worth comparing: some carriers, including low-cost long-haul airline ZIPAIR and Singapore Airlines (on its flight that continues to Singapore), fly from LAX to Narita, and fares can differ noticeably from Haneda flights on the same dates.\n\nIf you are landing late at night, Haneda is usually easier because more trains and buses are still running into the city. Plan your stay with our [Tokyo city guide](/destinations/asia/japan/tokyo/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to Tokyo?",
+      "body": "Fares are often lowest in **January and February** (after New Year), in **June** during Japan's rainy season, and in **November** outside the holiday rush. Demand is highest during **cherry blossom season**, **Golden Week** in late April and early May, the **Obon** holiday in mid-August, and the **New Year** period, when Japanese domestic travel also peaks.\n\nAutumn, from late October to November, combines comfortable temperatures in the 50s and 60s °F with fall colors, and is a popular shoulder season. Fares change constantly, so compare Haneda and Narita for your dates in the live search above."
+    }
+  ],
+  "tips": [
+    "Fill in Visit Japan Web before you fly; it generates QR codes for immigration and customs that can speed up arrival.",
+    "To beat jet lag, try to sleep on the second half of the westbound flight and get outside in daylight on your first afternoon in Tokyo.",
+    "Haneda has train and monorail links into central Tokyo; from Narita, the Narita Express and Keisei Skyliner are the fastest rail options.",
+    "Carry some cash in yen: cards are widely accepted in Tokyo, but some small restaurants, shrines and rural shops are still cash-only.",
+    "If you plan rail travel beyond Tokyo, compare individual tickets with a Japan Rail Pass before buying, as pass value depends on your itinerary."
+  ],
+  "entry": {
+    "summary": "US citizens can usually visit Japan **without a visa for short tourist or business stays of up to 90 days**, with a passport valid for the length of the stay. Japan's government also offers **Visit Japan Web** for completing immigration and customs details online before arrival. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Japan travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html"
+      },
+      {
+        "label": "Ministry of Foreign Affairs of Japan: visa exemption arrangements",
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+      },
+      {
+        "label": "Digital Agency of Japan: Visit Japan Web",
+        "url": "https://services.digital.go.jp/en/visit-japan-web/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Los Angeles to Tokyo?",
+      "a": "About 11 hours 45 minutes from Los Angeles to Tokyo and about 10 hours from Tokyo back to Los Angeles. The return is faster thanks to tailwinds over the Pacific."
+    },
+    {
+      "q": "Which airlines fly nonstop from Los Angeles to Tokyo?",
+      "a": "ANA, Japan Airlines, American Airlines, Delta and United fly nonstop from LAX to Haneda. ZIPAIR and Singapore Airlines are among the carriers that fly nonstop from LAX to Narita."
+    },
+    {
+      "q": "Will I arrive in Tokyo the next day?",
+      "a": "Yes. Because you cross the International Date Line and Tokyo is 16 or 17 hours ahead, flights from Los Angeles land in Tokyo on the next calendar day."
+    },
+    {
+      "q": "Do US citizens need a visa for Japan?",
+      "a": "Not for short tourist or business visits of up to 90 days. You need a valid passport, and it is a good idea to complete Visit Japan Web before arrival. Check [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html) for current rules."
+    },
+    {
+      "q": "Is Haneda or Narita better for Tokyo?",
+      "a": "Haneda is closer to central Tokyo and has more LAX nonstops. Narita is farther out but can have competitive fares, including on low-cost long-haul flights, so it is worth comparing both."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-HND nonstop operators (NH, JL, AA, DL, UA) against current schedules.",
+    "TODO-VERIFY: LAX-NRT nonstop operators, including ZIPAIR (ZG) and Singapore Airlines SQ11/12 fifth-freedom routing.",
+    "TODO-VERIFY: typical block times 705/600 minutes against current published schedules.",
+    "TODO-VERIFY: Japan visa-free 90-day stay for US citizens and any new pre-travel authorization (JESTA) plans.",
+    "TODO-VERIFY: Visit Japan Web URL and that it remains the official pre-arrival system.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

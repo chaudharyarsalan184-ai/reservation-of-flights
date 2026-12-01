@@ -22,3 +22,20 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+.env.*.local
+scripts/screenshots/
+
+# Runtime data (fare snapshots)
+.data
+
+# Original photos (large); only the optimised WebP output in public/images is committed
+images-src/*
+!images-src/README.md

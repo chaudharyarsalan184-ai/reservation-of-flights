@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/deal-categories.schema.json",
+  "slug": "international-flights",
+  "updated": "2026-12-01",
+  "summary": "Our international flight deals are economy fares from US cities to destinations such as London, Paris, Rome, Delhi, Dubai, Tokyo, Sydney and Cancún, sampled daily from our live flight search. Each deal links to live results with today's price. Request a callback and an agent will confirm the fare before booking.",
+  "intro": "This page brings together **economy fares on popular international routes** from New York, Los Angeles, Chicago and Miami to Europe, Asia, Oceania, Latin America and the Middle East. Prices come from our live flight search, sampled every day for departures about two weeks, six weeks and three months ahead.\n\nFares change constantly, so treat each deal as a snapshot. Click through to see live results for your dates, then send a callback request. A travel agent will call you to confirm the fare, the fare rules and availability before anything is booked, and we never take card details online.",
+  "sections": [
+    {
+      "heading": "Which international routes do we track?",
+      "body": "We sample fares daily on our most popular routes, including:\n\n- **Europe:** [New York to London](/flights/new-york-to-london/), [New York to Paris](/flights/new-york-to-paris/), [New York to Rome](/flights/new-york-to-rome/), [Los Angeles to London](/flights/los-angeles-to-london/), [Chicago to London](/flights/chicago-to-london/) and [Miami to Madrid](/flights/miami-to-madrid/).\n- **Asia and the Middle East:** [New York to Delhi](/flights/new-york-to-delhi/), [Chicago to Delhi](/flights/chicago-to-delhi/), [New York to Dubai](/flights/new-york-to-dubai/) and [Los Angeles to Tokyo](/flights/los-angeles-to-tokyo/).\n- **Oceania:** [Los Angeles to Sydney](/flights/los-angeles-to-sydney/).\n- **Latin America:** [New York to Cancún](/flights/new-york-to-cancun/), [Chicago to Cancún](/flights/chicago-to-cancun/), [Los Angeles to Mexico City](/flights/los-angeles-to-mexico-city/) and [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/).\n\nYou can also search any other international route using the search box. The deals shown are economy fares; our agents quote business and first class by phone."
+    },
+    {
+      "heading": "When should you book an international flight?",
+      "body": "As a general guide, booking roughly **two to six months ahead** works well for most international trips from the US, and earlier for summer in Europe and for the Christmas and New Year holidays. Shorter trips to Mexico and the Caribbean can often be booked a little closer in, except over spring break and holidays.\n\nThese are rules of thumb, not guarantees. Our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) has more detail by region."
+    },
+    {
+      "heading": "What should you check before you book?",
+      "body": "- **Passport validity.** Many countries require your passport to be valid for some time after your trip.\n- **Visas and travel authorizations.** The UK requires an ETA for US visitors, India requires a visa or e-Visa, and Australia requires an ETA. Europe is introducing new border systems. See our [passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n- **What the fare includes.** Check checked-bag allowance, seat selection and change rules, which differ between airlines and fare types.\n- **Connections.** If your itinerary has a stop, make sure the connection time is comfortable and that the flights are on one ticket.\n\nOur agent will go through the fare conditions with you when they call to confirm."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How are the international fares on this page found?",
+      "a": "We run searches on our tracked routes every day for three sample departure dates and show the lowest economy fare we found. Each deal links to live results, where you can see the current price for any date."
+    },
+    {
+      "q": "Why is the price different when I click through?",
+      "a": "Fares change as seats sell and airlines update prices. The deal shows the price when we last sampled it; the live results show today's price, and our agent confirms the final fare by phone."
+    },
+    {
+      "q": "Do international fares include checked bags?",
+      "a": "It depends on the airline and fare type. Many transatlantic economy fares include a checked bag, but basic economy fares may not. Ask our agent to confirm when they call."
+    },
+    {
+      "q": "Can I book international business class through this page?",
+      "a": "Our online search shows economy fares only. Our agents can quote business and first class by phone; see our [business class](/deals/business-class/) page."
+    },
+    {
+      "q": "Do I need a visa for my international trip?",
+      "a": "It depends on your destination and passport. Check our [passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) and the official government websites for your destination before you book."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: copy assumes sample offsets of 14/45/90 days (src/lib/fares/sample-dates.ts).",
+    "TODO-VERIFY: 'many transatlantic economy fares include a checked bag' is general guidance; confirm still broadly true."
+  ]
+}

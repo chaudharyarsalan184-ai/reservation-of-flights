@@ -1,0 +1,43 @@
+{
+  "$schema": "../schemas/continents.schema.json",
+  "slug": "europe",
+  "updated": "2026-12-01",
+  "summary": "Europe is the most popular overseas destination for US travelers, with nonstop flights from most major US cities to hubs such as London, Paris, Rome and Madrid. East Coast flights take about 7 to 9 hours. Our Europe guides cover the United Kingdom, France, Italy and Spain, with city guides for London, Paris, Rome, Barcelona and Madrid.",
+  "overview": "Europe rewards first-time and returning visitors alike: world-famous museums and landmarks, distinct food cultures and short distances between countries. Fast trains and low-cost airlines make it easy to visit two or three cities on one trip.\n\nMany European countries are part of the **Schengen Area**, which has no passport checks at internal borders. The United Kingdom is not part of Schengen and has its own entry rules.",
+  "sections": [
+    {
+      "heading": "How long are flights from the US to Europe?",
+      "body": "From the US East Coast, nonstop flights to Western Europe take about **7 to 9 hours**. From the West Coast they take about **10 to 12 hours**. Return flights are usually an hour or so longer because of headwinds. Compare routes such as [New York to London](/flights/new-york-to-london/), [New York to Paris](/flights/new-york-to-paris/) and [New York to Rome](/flights/new-york-to-rome/)."
+    },
+    {
+      "heading": "Do US citizens need anything to enter Europe?",
+      "body": "US citizens can visit the Schengen Area for short stays without a visa. The EU is introducing an electronic **Entry/Exit System (EES)** and, later, a pre-travel authorization called **ETIAS**. The UK requires an **Electronic Travel Authorisation (ETA)**. Check the official EU and UK government websites before you book, because these rules are changing."
+    },
+    {
+      "heading": "When is the cheapest time to fly to Europe?",
+      "body": "Fares from the US are usually lowest from **November to March** (excluding Christmas) and highest in **June, July and August**. April, May, September and October offer a good balance of price and weather."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What is the cheapest European city to fly to from the US?",
+      "a": "It changes with the season and airline sales, but large hubs with lots of competition, such as London, Paris, Madrid and Dublin, often have the lowest fares. Check live prices for your dates."
+    },
+    {
+      "q": "How long is a flight from New York to Europe?",
+      "a": "About 7 hours to London, around 7.5 hours to Paris and roughly 8.5 to 9 hours to Rome, flying nonstop."
+    },
+    {
+      "q": "Is the United Kingdom part of the Schengen Area?",
+      "a": "No. The UK has its own border controls and requires US visitors to have an Electronic Travel Authorisation (ETA)."
+    },
+    {
+      "q": "What is the best month to visit Europe?",
+      "a": "May, June and September are popular for good weather without the peak summer crowds and prices of July and August."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: EES launch status and ETIAS start date on the official EU travel website before launch.",
+    "TODO-VERIFY: typical flight-time ranges against schedules."
+  ]
+}

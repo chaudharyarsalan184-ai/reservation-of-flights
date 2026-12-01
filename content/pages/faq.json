@@ -1,0 +1,138 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "faq",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "Frequently Asked Questions",
+  "metaTitle": "FAQ | Reservation of Flights",
+  "description": "Answers about callback booking, fares, payment, changes, baggage and travel documents. Find what you need before you book your flight.",
+  "summary": "These are the questions travelers ask us most often. In short: you search live economy fares online and send your passenger details, and a travel agent calls you to confirm the fare and complete the booking. We never collect card details on our website. Fares can change until the ticket is issued.",
+  "sections": [],
+  "faqGroups": [
+    {
+      "title": "How booking works",
+      "faqs": [
+        {
+          "q": "How do I book a flight with Reservation of Flights?",
+          "a": "Search live fares on our website, choose a flight and send each passenger's full name as on their passport, date of birth and gender, plus your email and phone number. A travel agent then calls you to confirm the fare, seats and details and completes the booking with you."
+        },
+        {
+          "q": "Is my flight booked as soon as I submit the form?",
+          "a": "No. Submitting the form sends a booking request. Nothing is booked until you have spoken with one of our agents and agreed to the fare."
+        },
+        {
+          "q": "How soon will an agent call me?",
+          "a": "An agent usually calls within [CALLBACK TIME] during our support hours ([SUPPORT HOURS]). If you have not heard from us, call [SUPPORT PHONE]."
+        },
+        {
+          "q": "Can I book business class or first class?",
+          "a": "Yes, by phone. Our online search shows economy fares only, but our agents can quote business class, premium economy and first class where airlines offer them. See our [business class page](/deals/business-class/)."
+        },
+        {
+          "q": "Why do you book by phone instead of online checkout?",
+          "a": "Speaking with an agent lets you confirm the current fare, check names and connection times, and ask questions before anything is booked. Read more [about us](/about-us/)."
+        }
+      ]
+    },
+    {
+      "title": "Prices and payment",
+      "faqs": [
+        {
+          "q": "Where do your prices come from?",
+          "a": "Fares come from a live flight search. Prices on route and deal pages are sampled daily from that search and labelled with the date they were checked. See our [editorial policy](/editorial-policy/)."
+        },
+        {
+          "q": "Why did the price change after I searched?",
+          "a": "Airline fares change with demand and seat availability, and a price is not guaranteed until the ticket is issued. Our agent will confirm the current fare with you before booking."
+        },
+        {
+          "q": "Do you charge a service fee?",
+          "a": "[SERVICE FEE POLICY]. Any fee is explained by the agent before you agree to book."
+        },
+        {
+          "q": "How do I pay for my booking?",
+          "a": "We never collect card or payment details on our website. Payment is arranged after your call with the agent. Accepted methods: [PAYMENT METHODS]."
+        }
+      ]
+    },
+    {
+      "title": "Changes, cancellations and refunds",
+      "faqs": [
+        {
+          "q": "How do I change or cancel a booking request?",
+          "a": "Contact us with your booking reference by phone or email. There is no online booking lookup yet. See the Manage booking section on our [contact page](/contact-us/)."
+        },
+        {
+          "q": "Can I get a refund if I cancel my ticket?",
+          "a": "It depends on the airline's fare rules. Many economy fares are non-refundable or allow only a credit. Our agent can explain the rules for your fare before you book. See our [refund policy](/refund-policy/)."
+        },
+        {
+          "q": "What happens if the airline cancels or changes my flight?",
+          "a": "Contact us as soon as possible. Under US Department of Transportation rules, you may be entitled to a refund if an airline cancels or significantly changes your flight and you choose not to travel. Our [refund policy](/refund-policy/) explains how we handle this."
+        },
+        {
+          "q": "Is there a 24-hour free cancellation period?",
+          "a": "Many airlines selling flights in the US let you cancel within 24 hours of booking without penalty if the booking was made at least seven days before departure. This is an airline rule, and how it applies to tickets booked through us depends on the airline and fare. Ask your agent when you book."
+        }
+      ]
+    },
+    {
+      "title": "Baggage and seats",
+      "faqs": [
+        {
+          "q": "How much baggage can I bring?",
+          "a": "Baggage allowances are set by the airline and depend on the route and fare type. Our agent will tell you what your fare includes before you book."
+        },
+        {
+          "q": "Can I choose my seat?",
+          "a": "Tell the agent your seat preferences during the call. Some airlines allow free seat selection, while others charge for it or assign seats at check-in."
+        },
+        {
+          "q": "Can I add extra bags or special assistance later?",
+          "a": "Usually yes. Contact us with your booking reference, or manage it directly with the airline once your ticket is issued. Airline fees may apply for extra bags."
+        }
+      ]
+    },
+    {
+      "title": "Travel documents",
+      "faqs": [
+        {
+          "q": "Why do you need names exactly as on the passport?",
+          "a": "Airlines and border authorities check that the name on the ticket matches the travel document. A mismatch can mean being refused boarding, and name corrections may cost money."
+        },
+        {
+          "q": "Do I need a passport or visa for my trip?",
+          "a": "It depends on your nationality and destination. Check official government sources before you travel, and see our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+        },
+        {
+          "q": "Who is responsible for checking entry requirements?",
+          "a": "Each traveler is responsible for having valid passports, visas and other documents. We can point you to official sources, but we cannot guarantee entry to any country."
+        }
+      ]
+    },
+    {
+      "title": "Contact and support",
+      "faqs": [
+        {
+          "q": "How can I contact Reservation of Flights?",
+          "a": "Call [SUPPORT PHONE], email [SUPPORT EMAIL] or use the form on our [contact page](/contact-us/). We are available during [SUPPORT HOURS]."
+        },
+        {
+          "q": "What should I include when I contact you?",
+          "a": "Your booking reference if you have one, the lead passenger's name, your route and dates, and what you need. Never send card details by email."
+        },
+        {
+          "q": "How do you use my personal information?",
+          "a": "We use it to handle your request and booking and share it with airlines and ticketing partners only as needed to book. See our [privacy policy](/privacy-policy/)."
+        }
+      ]
+    }
+  ],
+  "todo": [
+    "TODO-OWNER: provide [CALLBACK TIME], [SUPPORT HOURS], [SUPPORT PHONE] and [SUPPORT EMAIL].",
+    "TODO-OWNER: define [SERVICE FEE POLICY] and [PAYMENT METHODS].",
+    "TODO-OWNER: confirm agents quote premium economy and first class as well as business class.",
+    "TODO-VERIFY: US DOT 24-hour hold/cancel rule (14 CFR 259.5(b)(4)) applies to airlines; confirm how it applies to tickets sold through us and wording of the answer.",
+    "TODO-VERIFY: US DOT automatic refund rule (effective 2024) for cancelled or significantly changed flights, including ticket agent obligations."
+  ]
+}

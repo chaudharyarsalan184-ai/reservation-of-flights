@@ -1,0 +1,183 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "sydney",
+  "updated": "2026-12-01",
+  "summary": "Sydney is best visited in spring (September to November) and autumn (March to May), when highs are in the 70s °F and beaches are less crowded; seasons are reversed from the US. Flights arrive at Sydney Airport (SYD), about 13 minutes from Central station by train, and trains, ferries and buses cover the city.",
+  "image": {
+    "src": "/images/destinations/sydney/sydney-opera-house.webp",
+    "alt": "Sydney Opera House and Harbour",
+    "credit": "Photo: No machine-readable author provided. AnthonyWinning assumed (based on copyright claims). (CC BY 2.5), via Wikimedia Commons"
+  },
+  "overview": "Sydney, Australia's largest city, wraps around one of the world's most beautiful natural harbors. The Opera House and Harbour Bridge define the waterfront, while ferries carry commuters and visitors to beaches, parks and harbor-side suburbs.\n\nThe city combines an outdoor, beach-centered lifestyle with excellent food, from casual cafés to fine dining that showcases Australian produce and Asian influences. Allow four to five days for the city and harbor, plus a day trip to the Blue Mountains.",
+  "bestTimeToVisit": "**Spring (September to November)** and **autumn (March to May)** are the most comfortable seasons, with mild, sunny days and fewer crowds than summer.\n\n**Summer (December to February)** is beach season, with highs around 80 °F and occasional hotter days. It is the busiest and most expensive time, especially around the famous **New Year's Eve fireworks** over the harbor. Summer storms and humidity are common.\n\n**Winter (June to August)** is mild, with highs in the low to mid 60s °F, and brings whale-watching season and the Vivid Sydney light festival, typically held from late May into June.",
+  "climate": {
+    "source": "Approximate averages based on Australian Bureau of Meteorology climate statistics for Sydney (Observatory Hill)",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 80,
+        "lowF": 66,
+        "rainyDays": 8
+      },
+      {
+        "month": "Feb",
+        "highF": 79,
+        "lowF": 66,
+        "rainyDays": 9
+      },
+      {
+        "month": "Mar",
+        "highF": 77,
+        "lowF": 64,
+        "rainyDays": 10
+      },
+      {
+        "month": "Apr",
+        "highF": 73,
+        "lowF": 59,
+        "rainyDays": 9
+      },
+      {
+        "month": "May",
+        "highF": 68,
+        "lowF": 53,
+        "rainyDays": 8
+      },
+      {
+        "month": "Jun",
+        "highF": 64,
+        "lowF": 49,
+        "rainyDays": 9
+      },
+      {
+        "month": "Jul",
+        "highF": 63,
+        "lowF": 47,
+        "rainyDays": 7
+      },
+      {
+        "month": "Aug",
+        "highF": 65,
+        "lowF": 48,
+        "rainyDays": 6
+      },
+      {
+        "month": "Sep",
+        "highF": 70,
+        "lowF": 52,
+        "rainyDays": 7
+      },
+      {
+        "month": "Oct",
+        "highF": 73,
+        "lowF": 56,
+        "rainyDays": 8
+      },
+      {
+        "month": "Nov",
+        "highF": 76,
+        "lowF": 60,
+        "rainyDays": 9
+      },
+      {
+        "month": "Dec",
+        "highF": 79,
+        "lowF": 64,
+        "rainyDays": 8
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Sydney Opera House",
+      "description": "The UNESCO-listed performing arts center on Bennelong Point. Take a guided tour or, better, see a performance inside."
+    },
+    {
+      "name": "Sydney Harbour Bridge",
+      "description": "Walk across the bridge's pedestrian path for free, visit the Pylon Lookout, or join a guided BridgeClimb to the top of the arch."
+    },
+    {
+      "name": "Bondi to Coogee coastal walk",
+      "description": "A roughly 6-kilometer (about 4-mile) clifftop path linking Bondi Beach with Tamarama, Bronte, Clovelly and Coogee beaches."
+    },
+    {
+      "name": "The Rocks",
+      "description": "Sydney's oldest neighborhood, with sandstone buildings, historic pubs and a weekend market beside Circular Quay."
+    },
+    {
+      "name": "Royal Botanic Garden",
+      "description": "Free harbor-side gardens next to the Opera House, leading to Mrs Macquarie's Chair, a classic viewpoint."
+    },
+    {
+      "name": "Manly ferry",
+      "description": "A ferry ride of around 30 minutes from Circular Quay across the harbor to Manly Beach, passing the Opera House and harbor headlands."
+    },
+    {
+      "name": "Taronga Zoo",
+      "description": "A zoo on the harbor's north shore, reached by ferry, with Australian wildlife and views back to the city skyline."
+    },
+    {
+      "name": "Blue Mountains",
+      "description": "A UNESCO-listed area of eucalyptus forests, cliffs and the Three Sisters rock formation, about two hours west of Sydney by train."
+    }
+  ],
+  "gettingAround": "Sydney's **trains, ferries, light rail, metro and buses** share one payment system. Tap on and off with a contactless bank card, phone or Opal card; daily and weekly fare caps apply, with a lower cap on weekends.\n\n- **From SYD:** the Airport Link train reaches Central station in about 13 minutes and Circular Quay shortly after. The airport stations charge an extra access fee. Taxis and ride-shares take about 20–40 minutes to the city center.\n- **Ferries** from Circular Quay are both transport and sightseeing, serving Manly, Taronga Zoo, Watsons Bay and more.\n- **Light rail** connects Circular Quay through the city center to Central and the eastern suburbs.\n- **Buses** reach beaches such as Bondi and Coogee, which have no train station.",
+  "costs": [
+    {
+      "item": "Train trip from the airport to the city center (including station access fee)",
+      "cost": "Roughly A$20–25 ($13–17)"
+    },
+    {
+      "item": "Flat white coffee",
+      "cost": "About A$5–6 ($3.30–4)"
+    },
+    {
+      "item": "Mid-range dinner for one",
+      "cost": "About A$40–75 ($26–50)"
+    },
+    {
+      "item": "Mid-range hotel in the city center, per night",
+      "cost": "About A$250–400 ($165–265)"
+    },
+    {
+      "item": "Ferry from Circular Quay to Manly (one way)",
+      "cost": "About A$8–10 ($5–7)"
+    }
+  ],
+  "tips": [
+    "US citizens need an Electronic Travel Authority (ETA) before flying to Australia, usually applied for through the official Australian ETA app.",
+    "The sun is very strong; wear high-SPF sunscreen, a hat and sunglasses, even on cloudy days.",
+    "Swim only between the red-and-yellow flags at patrolled beaches, where lifeguards are on duty.",
+    "Tipping is not expected in Australia, though rounding up or leaving about 10% for great service is appreciated.",
+    "Australia uses Type I plugs at 230 volts; bring an adapter, and check that your devices support the voltage."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Sydney?",
+      "a": "October, November, March and April usually offer warm, sunny weather without the peak-summer crowds and prices."
+    },
+    {
+      "q": "Are Sydney's seasons opposite to the US?",
+      "a": "Yes. Summer is December to February and winter is June to August. Christmas falls in summer, and many locals spend the holidays at the beach."
+    },
+    {
+      "q": "Do US citizens need a visa for Australia?",
+      "a": "US citizens need an Electronic Travel Authority (ETA) for short tourist visits, applied for before departure. Check the Australian Department of Home Affairs website for current rules."
+    },
+    {
+      "q": "How do I get from Sydney Airport to the city?",
+      "a": "The Airport Link train reaches Central station in about 13 minutes and includes a station access fee. Taxis and ride-shares take 20–40 minutes depending on traffic."
+    },
+    {
+      "q": "How long is the flight from Los Angeles to Sydney?",
+      "a": "Nonstop flights typically take around 14–15 hours outbound. See [Los Angeles to Sydney flights](/flights/los-angeles-to-sydney/) or [all flights to Sydney](/flights/to-sydney/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against BoM climate statistics for Sydney Observatory Hill (rainy days ≥1 mm).",
+    "TODO-VERIFY: airport station access fee and total airport-to-city fare.",
+    "TODO-VERIFY: Opal/contactless fare caps and Manly ferry fare.",
+    "TODO-VERIFY: Australian ETA process and fee for US citizens.",
+    "TODO-VERIFY: LAX–SYD typical nonstop flight time; hotel cost estimates and AUD exchange rate."
+  ]
+}

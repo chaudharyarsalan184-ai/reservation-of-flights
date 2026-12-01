@@ -1,0 +1,78 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-london",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Los Angeles (LAX) to London Heathrow (LHR) take about 10 hours 15 minutes eastbound and roughly 11 hours returning, covering about 5,450 miles. British Airways, Virgin Atlantic, American Airlines and United fly the route nonstop, mostly as overnight departures that land in London the next afternoon or morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "VS", "AA", "UA"],
+    "typicalMinutes": { "outbound": 615, "return": 665 }
+  },
+  "connectingVia": ["JFK", "ORD", "DUB", "KEF"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest when booked around two to five months ahead. For summer trips and the Christmas period, book five to six months out, since there are fewer daily nonstops from Los Angeles than from the East Coast.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to London?",
+      "body": "A nonstop flight from Los Angeles to London usually takes **10 to 10 hours 30 minutes**. The westbound return is longer, typically **10 hours 45 minutes to 11 hours 30 minutes**, because flights home head into the jet stream.\n\nThe route arcs north over Canada and Greenland rather than following a straight line on a flat map, which is the shortest path on a globe. London is **8 hours ahead** of Los Angeles for most of the year, so an afternoon or evening departure from LAX lands in London the next morning or around midday. Flights home usually leave London late morning or afternoon and land at LAX the same afternoon or evening."
+    },
+    {
+      "heading": "Is it better to fly nonstop or connect on the East Coast?",
+      "body": "If you can, fly nonstop between [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/) and [London Heathrow (LHR)](/airports/london-heathrow-airport-lhr/). A one-stop trip adds at least three to five hours, and a missed connection can cost you a day.\n\nConnecting can still make sense when nonstop fares are high or seats are sold out:\n\n- **Via New York (JFK) or Chicago (ORD)**: frequent onward flights, and you can split the trip into a domestic leg plus a shorter Atlantic crossing. See our [New York to London](/flights/new-york-to-london/) and [Chicago to London](/flights/chicago-to-london/) route guides.\n- **Via Dublin (DUB)**: US preclearance at Dublin on the way home means you land at LAX as a domestic arrival.\n- **Via Reykjavík (KEF)**: Icelandair connections, sometimes with an optional stopover in Iceland."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to London?",
+      "body": "Fares tend to be lowest from **January to March** and in **November**. The most expensive periods are **June to August** and **mid-December to early January**, when both vacationers and people visiting family fill the planes.\n\nLondon weather in the cheaper months is cool and damp, with highs mostly in the 40s and 50s °F, but museums, theater and pubs make it a good winter city. See our [London city guide](/destinations/europe/united-kingdom/london/) for what to expect, and compare live fares above for your exact dates."
+    }
+  ],
+  "tips": [
+    "The 8-hour time shift is hard on the body; sleep on the plane if you can, then stay awake until about 10 pm London time on day one.",
+    "Departures from LAX's Tom Bradley International Terminal can involve long security lines in the evening rush, so arrive three hours before departure.",
+    "On the way home, westbound daytime flights let you stay awake and go to bed at a normal Los Angeles hour.",
+    "From Heathrow, the Elizabeth line and Piccadilly line are cheaper than the Heathrow Express and serve many central London neighborhoods directly.",
+    "Apply for your UK Electronic Travel Authorisation (ETA) well before departure; it is linked to the passport you travel with."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the UK, but they **must have an approved Electronic Travel Authorisation (ETA)** before travel, applied for online or through the official UK ETA app. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Los Angeles to London?",
+      "a": "About 10 hours 15 minutes from Los Angeles to London and about 11 hours from London back to Los Angeles."
+    },
+    {
+      "q": "Which airlines fly nonstop from LAX to London Heathrow?",
+      "a": "British Airways, Virgin Atlantic, American Airlines and United Airlines fly nonstop from LAX to Heathrow. Schedules can change by season, so check the live search for your dates."
+    },
+    {
+      "q": "What is the time difference between Los Angeles and London?",
+      "a": "London is 8 hours ahead of Los Angeles for most of the year. For a few weeks in March and in late October or early November it is 7 hours, because the US and UK change their clocks on different dates."
+    },
+    {
+      "q": "Do I need an ETA to fly from Los Angeles to London?",
+      "a": "Yes, if you are a US citizen visiting for a short trip. You need an approved UK Electronic Travel Authorisation before boarding, but not a visa. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta)."
+    },
+    {
+      "q": "Are there nonstop flights from Los Angeles to London Gatwick?",
+      "a": "Service from LAX to Gatwick has been limited and changes over time, so most travelers fly to Heathrow. Search London (all airports) to see every current option."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-LHR nonstop operators (BA, VS, AA, UA) and whether Delta operates its own LAX-LHR flights (DL not listed).",
+    "TODO-VERIFY: any current LAX-LGW nonstop service (e.g. Norse Atlantic) before mentioning a carrier by name.",
+    "TODO-VERIFY: typical block times 615/665 minutes against current published schedules.",
+    "TODO-VERIFY: UK ETA requirement and application channels for US citizens.",
+    "TODO-VERIFY: Dublin preclearance still operating for US-bound flights.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,178 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "chicago",
+  "updated": "2026-12-01",
+  "summary": "Chicago is best visited from late May to early October, when highs reach the 70s and 80s °F and the lakefront, festivals and river cruises are in full swing. Most travelers fly into O'Hare (ORD) or Midway (MDW), both linked to downtown by CTA 'L' trains, which also cover most neighborhoods.",
+  "image": {
+    "src": "/images/destinations/chicago/millennium-park-and-cloud-gate-chicago.webp",
+    "alt": "Millennium Park and Cloud Gate in Chicago",
+    "credit": "Photo: Ryan from Toronto, Canada (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "Chicago sits on the southwestern shore of Lake Michigan and is famous for its architecture, museums, blues and jazz, and food, from deep-dish pizza to Italian beef and an acclaimed fine-dining scene.\n\nThe compact downtown area, known as **the Loop**, holds many of the main sights, and the lakefront trail runs for miles along beaches and parks. Three to four days is enough for a first visit.",
+  "bestTimeToVisit": "**Late May to early October** is peak season. Summer brings festivals in Grant Park, beach days on the lakefront, Cubs games at Wrigley Field and architecture boat tours on the river. July and August can be humid, with occasional thunderstorms.\n\n**September and early October** are often the sweet spot, with mild days and fewer crowds. **Winter (December to February)** is cold, with highs near freezing, wind off the lake and regular snow, but hotels are cheaper and holiday markets add atmosphere in December.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Chicago O'Hare International Airport",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 32,
+        "lowF": 18,
+        "rainyDays": 11
+      },
+      {
+        "month": "Feb",
+        "highF": 36,
+        "lowF": 21,
+        "rainyDays": 9
+      },
+      {
+        "month": "Mar",
+        "highF": 47,
+        "lowF": 30,
+        "rainyDays": 11
+      },
+      {
+        "month": "Apr",
+        "highF": 59,
+        "lowF": 40,
+        "rainyDays": 12
+      },
+      {
+        "month": "May",
+        "highF": 70,
+        "lowF": 50,
+        "rainyDays": 12
+      },
+      {
+        "month": "Jun",
+        "highF": 80,
+        "lowF": 60,
+        "rainyDays": 11
+      },
+      {
+        "month": "Jul",
+        "highF": 84,
+        "lowF": 66,
+        "rainyDays": 10
+      },
+      {
+        "month": "Aug",
+        "highF": 82,
+        "lowF": 65,
+        "rainyDays": 9
+      },
+      {
+        "month": "Sep",
+        "highF": 75,
+        "lowF": 56,
+        "rainyDays": 9
+      },
+      {
+        "month": "Oct",
+        "highF": 62,
+        "lowF": 44,
+        "rainyDays": 10
+      },
+      {
+        "month": "Nov",
+        "highF": 48,
+        "lowF": 33,
+        "rainyDays": 10
+      },
+      {
+        "month": "Dec",
+        "highF": 36,
+        "lowF": 23,
+        "rainyDays": 11
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Millennium Park and Cloud Gate",
+      "description": "Downtown's showpiece park, home to the mirrored Cloud Gate sculpture (\"the Bean\"), the Crown Fountain and free summer concerts at Jay Pritzker Pavilion."
+    },
+    {
+      "name": "Art Institute of Chicago",
+      "description": "One of the country's leading art museums, with major Impressionist works and Grant Wood's American Gothic. Next to Millennium Park."
+    },
+    {
+      "name": "Chicago River architecture cruise",
+      "description": "Boat tours along the river explain the city's skyscraper history and are one of the most popular things to do from spring through fall."
+    },
+    {
+      "name": "Willis Tower Skydeck",
+      "description": "Glass ledges on the 103rd floor of the former Sears Tower let you look straight down. 360 Chicago in the former John Hancock Center is an alternative."
+    },
+    {
+      "name": "Museum Campus",
+      "description": "The Field Museum, Shedd Aquarium and Adler Planetarium share a lakefront campus south of downtown, with skyline views from the Adler."
+    },
+    {
+      "name": "Navy Pier and the Magnificent Mile",
+      "description": "The lakefront pier has a Ferris wheel and boat departures; nearby Michigan Avenue is the city's main shopping street."
+    },
+    {
+      "name": "Wrigley Field",
+      "description": "The Cubs' ivy-walled ballpark, opened in 1914, in the lively Wrigleyville neighborhood. Stadium tours run on many non-game days."
+    }
+  ],
+  "gettingAround": "The **CTA 'L' trains** and buses cover the city. Pay with a contactless bank card, phone or Ventra card; multi-day passes are good value for visitors.\n\n- **From O'Hare:** the Blue Line runs 24 hours to the Loop in roughly 40–45 minutes. See our [O'Hare airport guide](/airports/chicago-ohare-international-airport-ord/).\n- **From Midway:** the Orange Line reaches the Loop in roughly 25 minutes.\n- **Divvy** bike share and the Lakefront Trail are great in good weather.\n- **Taxis and ride-shares** are easy to find; a car is not needed in the city.",
+  "costs": [
+    {
+      "item": "CTA train or bus ride",
+      "cost": "About $2.25–2.50 (higher when boarding at O'Hare)"
+    },
+    {
+      "item": "Deep-dish pizza for two",
+      "cost": "About $30–45"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $35–60"
+    },
+    {
+      "item": "Mid-range downtown hotel, per night",
+      "cost": "About $180–320, higher during big conventions"
+    },
+    {
+      "item": "Architecture river cruise",
+      "cost": "Roughly $50–65"
+    }
+  ],
+  "tips": [
+    "Check the convention calendar before booking; large trade shows at McCormick Place can push hotel prices sharply higher.",
+    "Pack layers even in summer: temperatures near the lake can be noticeably cooler than inland.",
+    "Book architecture cruises and skydeck tickets ahead for summer weekends.",
+    "In winter, plan indoor days around the museums and bring a warm coat, hat and gloves for the wind.",
+    "Compare O'Hare and Midway: Midway is closer to downtown and mainly serves domestic flights."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Chicago?",
+      "a": "June and September are often the best months, with warm weather, outdoor events and fewer crowds than July and August."
+    },
+    {
+      "q": "How do I get from O'Hare to downtown Chicago?",
+      "a": "The CTA Blue Line runs from the airport to the Loop around the clock and takes roughly 40–45 minutes. Taxis and ride-shares take a similar time or longer in traffic. See our [O'Hare guide](/airports/chicago-ohare-international-airport-ord/)."
+    },
+    {
+      "q": "How many days do you need in Chicago?",
+      "a": "Three to four days covers downtown, the museums, an architecture cruise and a neighborhood or two such as Wicker Park or Lincoln Park."
+    },
+    {
+      "q": "Is Chicago very cold in winter?",
+      "a": "Yes. Average highs in January are around freezing, and wind chill off Lake Michigan can make it feel much colder. Snow is common."
+    },
+    {
+      "q": "Can I fly internationally from Chicago?",
+      "a": "Yes. O'Hare is a major hub with routes such as [Chicago to London](/flights/chicago-to-london/), [Chicago to Delhi](/flights/chicago-to-delhi/) and [Chicago to Cancún](/flights/chicago-to-cancun/). See [all flights from Chicago](/flights/from-chicago/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for O'Hare.",
+    "TODO-VERIFY: CTA fares, including the O'Hare boarding fare, and Blue/Orange Line journey times.",
+    "TODO-VERIFY: Willis Tower Skydeck floor number and Wrigley Field tour availability.",
+    "TODO-VERIFY: cost estimates (hotel, cruise, dining)."
+  ]
+}

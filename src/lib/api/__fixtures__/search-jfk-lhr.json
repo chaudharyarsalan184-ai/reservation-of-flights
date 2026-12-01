@@ -1,0 +1,561 @@
+{
+  "_note": "Real SkyFaresHub /date responses captured 2026-12-01 (trimmed to 3 offers). one-way JFK-LHR 1 adult; round-trip JFK-LHR 2 adults + 1 child + 1 infant.",
+  "data": [
+    {
+      "id": "21",
+      "source": "TravelBind",
+      "itineraries": [
+        {
+          "duration": "06:50",
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "JFK",
+                "terminal": "TBD",
+                "at": "2027-01-20T23:20:00.000+00:00"
+              },
+              "arrival": {
+                "iataCode": "LHR",
+                "terminal": "TBD",
+                "at": "2027-01-21T11:10:00.000+00:00"
+              },
+              "carrierCode": "BA",
+              "number": "182",
+              "aircraft": {
+                "code": "Boeing 777"
+              },
+              "operating": {
+                "carrierCode": "BA"
+              },
+              "duration": "06:50",
+              "cabin": "Y",
+              "bookingClass": "L"
+            }
+          ]
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "total": "310",
+        "base": "294.5",
+        "taxes": [
+          {
+            "amount": "15.5"
+          }
+        ]
+      },
+      "pricingOptions": {
+        "fareType": ["PUBLISHED"],
+        "includedCheckedBagsOnly": true
+      },
+      "validatingAirlineCodes": ["BA"],
+      "travelerPricings": [
+        {
+          "travelerId": "adult",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "USD",
+            "total": "310",
+            "base": "294.5"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "JFK-LHR",
+              "cabin": "Y",
+              "fareBasis": "L",
+              "class": "L"
+            }
+          ]
+        }
+      ],
+      "numberOfBookableSeats": 9,
+      "_travelBindData": {
+        "AdultPrice": {
+          "BaseFare": 294.5,
+          "NoPax": 1,
+          "Price": 310,
+          "Tax": 15.5
+        },
+        "ChildPrice": null,
+        "InfantPrice": null,
+        "BaseFare": 294.5,
+        "Carrier": "BA",
+        "InBound": null,
+        "OutBound": {
+          "Sector": [
+            {
+              "ArrAirportCode": "LHR",
+              "ArrDateTime": "2027-01-21T11:10:00.000+00:00",
+              "ArrTerminal": "TBD",
+              "CabinName": "Economy",
+              "Class": "L",
+              "DepAirportCode": "JFK",
+              "DepDateTime": "2027-01-20T23:20:00.000+00:00",
+              "DepTerminal": "TBD",
+              "Distance": null,
+              "ElapsedTime": "06:50",
+              "Equipment": "Boeing 777",
+              "FlightNo": "182",
+              "Group": "0",
+              "MCarrier": "BA",
+              "OCarrier": "BA",
+              "SectorRef": "a51c08ef4ff94c3ba4785cb6bddee858",
+              "StopCode": null,
+              "Connection": null,
+              "StopDuration": null,
+              "NoSeats": "4",
+              "Baggage": "0 Pcs"
+            }
+          ],
+          "Stops": 0,
+          "TotalTime": "06:50"
+        },
+        "IndexKey": "b0289518-dd44-4dcd-812c-177420db10eb",
+        "IndexRef": "21",
+        "Stop": "0",
+        "Tax": 15.5,
+        "TotalPrice": 310
+      },
+      "_searchOrigin": "JFK",
+      "_searchDestination": "LHR",
+      "_searchPaxCount": "1"
+    },
+    {
+      "id": "82",
+      "source": "TravelBind",
+      "itineraries": [
+        {
+          "duration": "34:25",
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "JFK",
+                "terminal": "TBD",
+                "at": "2027-01-20T19:25:00.000+00:00"
+              },
+              "arrival": {
+                "iataCode": "KEF",
+                "terminal": "TBD",
+                "at": "2027-01-21T06:10:00.000+00:00"
+              },
+              "carrierCode": "FI",
+              "number": "614",
+              "aircraft": {
+                "code": "Boeing 737MAX 9 Passenger"
+              },
+              "operating": {
+                "carrierCode": "FI"
+              },
+              "duration": "13:45",
+              "cabin": "Y",
+              "bookingClass": "M"
+            },
+            {
+              "departure": {
+                "iataCode": "KEF",
+                "terminal": "TBD",
+                "at": "2027-01-22T07:35:00.000+00:00"
+              },
+              "arrival": {
+                "iataCode": "LHR",
+                "terminal": "TBD",
+                "at": "2027-01-22T10:50:00.000+00:00"
+              },
+              "carrierCode": "FI",
+              "number": "450",
+              "aircraft": {
+                "code": "Boeing 737MAX 8 Passenger"
+              },
+              "operating": {
+                "carrierCode": "FI"
+              },
+              "duration": "19:15",
+              "cabin": "Y",
+              "bookingClass": "M"
+            }
+          ]
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "total": "500",
+        "base": "475",
+        "taxes": [
+          {
+            "amount": "25"
+          }
+        ]
+      },
+      "pricingOptions": {
+        "fareType": ["PUBLISHED"],
+        "includedCheckedBagsOnly": true
+      },
+      "validatingAirlineCodes": ["FI"],
+      "travelerPricings": [
+        {
+          "travelerId": "adult",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "USD",
+            "total": "500",
+            "base": "475"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "JFK-KEF",
+              "cabin": "Y",
+              "fareBasis": "M",
+              "class": "M"
+            },
+            {
+              "segmentId": "KEF-LHR",
+              "cabin": "Y",
+              "fareBasis": "M",
+              "class": "M"
+            }
+          ]
+        }
+      ],
+      "numberOfBookableSeats": 9,
+      "_travelBindData": {
+        "AdultPrice": {
+          "BaseFare": 475,
+          "NoPax": 1,
+          "Price": 500,
+          "Tax": 25
+        },
+        "ChildPrice": null,
+        "InfantPrice": null,
+        "BaseFare": 475,
+        "Carrier": "FI",
+        "InBound": null,
+        "OutBound": {
+          "Sector": [
+            {
+              "ArrAirportCode": "KEF",
+              "ArrDateTime": "2027-01-21T06:10:00.000+00:00",
+              "ArrTerminal": "TBD",
+              "CabinName": "Economy",
+              "Class": "M",
+              "DepAirportCode": "JFK",
+              "DepDateTime": "2027-01-20T19:25:00.000+00:00",
+              "DepTerminal": "TBD",
+              "Distance": null,
+              "ElapsedTime": "13:45",
+              "Equipment": "Boeing 737MAX 9 Passenger",
+              "FlightNo": "614",
+              "Group": "0",
+              "MCarrier": "FI",
+              "OCarrier": "FI",
+              "SectorRef": "77af15b1dc634c70a239a29cff044d45",
+              "StopCode": null,
+              "Connection": null,
+              "StopDuration": null,
+              "NoSeats": "4",
+              "Baggage": "0 Pcs"
+            },
+            {
+              "ArrAirportCode": "LHR",
+              "ArrDateTime": "2027-01-22T10:50:00.000+00:00",
+              "ArrTerminal": "TBD",
+              "CabinName": "Economy",
+              "Class": "M",
+              "DepAirportCode": "KEF",
+              "DepDateTime": "2027-01-22T07:35:00.000+00:00",
+              "DepTerminal": "TBD",
+              "Distance": null,
+              "ElapsedTime": "19:15",
+              "Equipment": "Boeing 737MAX 8 Passenger",
+              "FlightNo": "450",
+              "Group": "0",
+              "MCarrier": "FI",
+              "OCarrier": "FI",
+              "SectorRef": "e5be346374224553aab9329394616106",
+              "StopCode": null,
+              "Connection": null,
+              "StopDuration": null,
+              "NoSeats": "4",
+              "Baggage": "0 Pcs"
+            }
+          ],
+          "Stops": 1,
+          "TotalTime": "34:25"
+        },
+        "IndexKey": "5f2575dd-b16f-4d51-a6dd-17b95e7f42dd",
+        "IndexRef": "82",
+        "Stop": "1",
+        "Tax": 25,
+        "TotalPrice": 500
+      },
+      "_searchOrigin": "JFK",
+      "_searchDestination": "LHR",
+      "_searchPaxCount": "1"
+    },
+    {
+      "id": "67",
+      "source": "TravelBind",
+      "itineraries": [
+        {
+          "duration": "06:50",
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "JFK",
+                "terminal": "TBD",
+                "at": "2027-01-20T23:20:00.000+00:00"
+              },
+              "arrival": {
+                "iataCode": "LHR",
+                "terminal": "TBD",
+                "at": "2027-01-21T11:10:00.000+00:00"
+              },
+              "carrierCode": "BA",
+              "number": "182",
+              "aircraft": {
+                "code": "Boeing 777"
+              },
+              "operating": {
+                "carrierCode": "BA"
+              },
+              "duration": "06:50",
+              "cabin": "Y",
+              "bookingClass": "Y"
+            }
+          ]
+        },
+        {
+          "duration": "08:00",
+          "segments": [
+            {
+              "departure": {
+                "iataCode": "LHR",
+                "terminal": "TBD",
+                "at": "2027-01-27T08:20:00.000+00:00"
+              },
+              "arrival": {
+                "iataCode": "JFK",
+                "terminal": "TBD",
+                "at": "2027-01-27T11:20:00.000+00:00"
+              },
+              "carrierCode": "BA",
+              "number": "117",
+              "aircraft": {
+                "code": "Boeing 777"
+              },
+              "operating": {
+                "carrierCode": "BA"
+              },
+              "duration": "08:00",
+              "cabin": "Y",
+              "bookingClass": "Y"
+            }
+          ]
+        }
+      ],
+      "price": {
+        "currency": "USD",
+        "total": "3546",
+        "base": "3368.7",
+        "taxes": [
+          {
+            "amount": "177.3"
+          }
+        ]
+      },
+      "pricingOptions": {
+        "fareType": ["PUBLISHED"],
+        "includedCheckedBagsOnly": true
+      },
+      "validatingAirlineCodes": ["BA"],
+      "travelerPricings": [
+        {
+          "travelerId": "adult",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "USD",
+            "total": "886.51",
+            "base": "842.18"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "JFK-LHR",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            },
+            {
+              "segmentId": "LHR-JFK",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            }
+          ]
+        },
+        {
+          "travelerId": "adult",
+          "fareOption": "STANDARD",
+          "travelerType": "ADULT",
+          "price": {
+            "currency": "USD",
+            "total": "886.51",
+            "base": "842.18"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "JFK-LHR",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            },
+            {
+              "segmentId": "LHR-JFK",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            }
+          ]
+        },
+        {
+          "travelerId": "child",
+          "fareOption": "STANDARD",
+          "travelerType": "CHILD",
+          "price": {
+            "currency": "USD",
+            "total": "886.49",
+            "base": "842.17"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "JFK-LHR",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            },
+            {
+              "segmentId": "LHR-JFK",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            }
+          ]
+        },
+        {
+          "travelerId": "infant",
+          "fareOption": "STANDARD",
+          "travelerType": "HELD_INFANT",
+          "price": {
+            "currency": "USD",
+            "total": "886.49",
+            "base": "842.17"
+          },
+          "fareDetailsBySegment": [
+            {
+              "segmentId": "JFK-LHR",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            },
+            {
+              "segmentId": "LHR-JFK",
+              "cabin": "Y",
+              "fareBasis": "Y",
+              "class": "Y"
+            }
+          ]
+        }
+      ],
+      "numberOfBookableSeats": 9,
+      "_travelBindData": {
+        "AdultPrice": {
+          "BaseFare": 842.18,
+          "NoPax": 2,
+          "Price": 886.51,
+          "Tax": 44.33
+        },
+        "ChildPrice": {
+          "BaseFare": 842.17,
+          "NoPax": 1,
+          "Price": 886.49,
+          "Tax": 44.32
+        },
+        "InfantPrice": {
+          "BaseFare": 842.17,
+          "NoPax": 1,
+          "Price": 886.49,
+          "Tax": 44.32
+        },
+        "BaseFare": 3368.7,
+        "Carrier": "BA",
+        "InBound": {
+          "Sector": [
+            {
+              "ArrAirportCode": "JFK",
+              "ArrDateTime": "2027-01-27T11:20:00.000+00:00",
+              "ArrTerminal": "TBD",
+              "CabinName": "Economy",
+              "Class": "Y",
+              "DepAirportCode": "LHR",
+              "DepDateTime": "2027-01-27T08:20:00.000+00:00",
+              "DepTerminal": "TBD",
+              "Distance": null,
+              "ElapsedTime": "08:00",
+              "Equipment": "Boeing 777",
+              "FlightNo": "117",
+              "Group": "1",
+              "MCarrier": "BA",
+              "OCarrier": "BA",
+              "SectorRef": "52bc6946b5504c9d9afa12cc3fd7d2a8",
+              "StopCode": null,
+              "Connection": null,
+              "StopDuration": null,
+              "NoSeats": "4",
+              "Baggage": "0 Pcs"
+            }
+          ],
+          "Stops": 0,
+          "TotalTime": "08:00"
+        },
+        "OutBound": {
+          "Sector": [
+            {
+              "ArrAirportCode": "LHR",
+              "ArrDateTime": "2027-01-21T11:10:00.000+00:00",
+              "ArrTerminal": "TBD",
+              "CabinName": "Economy",
+              "Class": "Y",
+              "DepAirportCode": "JFK",
+              "DepDateTime": "2027-01-20T23:20:00.000+00:00",
+              "DepTerminal": "TBD",
+              "Distance": null,
+              "ElapsedTime": "06:50",
+              "Equipment": "Boeing 777",
+              "FlightNo": "182",
+              "Group": "0",
+              "MCarrier": "BA",
+              "OCarrier": "BA",
+              "SectorRef": "f1ee603c41254e1395ee4f20e62f34b9",
+              "StopCode": null,
+              "Connection": null,
+              "StopDuration": null,
+              "NoSeats": "4",
+              "Baggage": "0 Pcs"
+            }
+          ],
+          "Stops": 0,
+          "TotalTime": "06:50"
+        },
+        "IndexKey": "d50d5cc6-ffa0-42c2-b382-1c88317eb4c7",
+        "IndexRef": "67",
+        "Stop": "0",
+        "Tax": 177.3,
+        "TotalPrice": 3546
+      },
+      "_searchOrigin": "JFK",
+      "_searchDestination": "LHR",
+      "_searchPaxCount": "2"
+    }
+  ]
+}

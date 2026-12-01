@@ -1,0 +1,152 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "CUN",
+  "updated": "2026-12-01",
+  "summary": "Cancún International Airport (CUN) is the main airport for Cancún and the Riviera Maya in Mexico, about 10 miles south of downtown Cancún and a similar distance from the Hotel Zone. It is served by most major US airlines plus Aeroméxico, Volaris and Viva, and connects to resorts by shuttle, ADO bus and taxi.",
+  "image": {
+    "src": "/images/airports/cun/cancun-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Cancún International Airport (CUN)",
+    "credit": "Photo: Larry D. Moore (CC BY 4.0), via Wikimedia Commons"
+  },
+  "overview": "Cancún's airport is Mexico's busiest for international travelers and the arrival point for most US visitors heading to Cancún, Playa del Carmen, Tulum and the rest of the Riviera Maya. It is run by the private operator **ASUR** (Grupo Aeroportuario del Sureste).\n\nThe airport has several separate terminals that are **not connected airside**, so check yours before you leave for the airport. Arrivals halls are known for persistent timeshare and tour sellers; if you have booked a transfer, walk straight outside to meet your driver. See our [Cancún guide](/destinations/north-america/mexico/cancun/) and [flights to Cancún](/flights/to-cancun/).",
+  "address": "Carretera Cancún-Chetumal Km 22, 77565 Cancún, Quintana Roo, Mexico",
+  "website": "https://www.asur.com.mx/",
+  "terminals": [
+    {
+      "name": "Terminal 2",
+      "airlines": ["Aeroméxico", "Volaris", "Viva", "Some Latin American airlines"],
+      "notes": "Mainly domestic Mexican flights and some international flights."
+    },
+    {
+      "name": "Terminal 3",
+      "airlines": [
+        "American Airlines",
+        "Delta Air Lines",
+        "United Airlines",
+        "Other US and international airlines"
+      ],
+      "notes": "Used by many US airlines, with a good choice of shops and restaurants after security."
+    },
+    {
+      "name": "Terminal 4",
+      "airlines": [
+        "JetBlue",
+        "Southwest Airlines",
+        "WestJet",
+        "Other US, Canadian and European airlines"
+      ],
+      "notes": "The newest large terminal, used by many low-cost and leisure airlines."
+    },
+    {
+      "name": "Terminal 1",
+      "airlines": [],
+      "notes": "A small terminal used mainly for charter and some low-cost flights, when open."
+    }
+  ],
+  "airlines": ["AA", "DL", "UA", "WN", "B6", "AS", "SY", "AC", "WS", "AM", "Y4", "VB", "CM", "BA"],
+  "topDestinations": [
+    "Mexico City",
+    "New York",
+    "Chicago",
+    "Dallas",
+    "Houston",
+    "Atlanta",
+    "Toronto",
+    "Los Angeles",
+    "Miami",
+    "Monterrey",
+    "Guadalajara",
+    "Madrid"
+  ],
+  "transport": [
+    {
+      "mode": "Pre-booked shuttle or private transfer",
+      "details": "The most popular choice for resort guests. Shared shuttles stop at several hotels; private transfers go straight to yours. Book with a reputable company or through your hotel and meet the driver **outside** the terminal.",
+      "time": "About 20–40 minutes to the Hotel Zone, 45–60 minutes to Playa del Carmen, about 2 hours to Tulum",
+      "cost": "Shared shuttles are cheaper than private transfers; prices are quoted per person or per vehicle"
+    },
+    {
+      "mode": "ADO bus",
+      "details": "ADO buses leave from outside Terminals 2, 3 and 4 to downtown Cancún's bus station, Playa del Carmen and Tulum. Buy tickets at the ADO counter or online.",
+      "time": "About 25–40 minutes to downtown Cancún, about 1 hour to Playa del Carmen",
+      "cost": "Low cost; the cheapest way to Playa del Carmen"
+    },
+    {
+      "mode": "Airport taxi",
+      "details": "Only authorized airport taxis and transport companies can pick up at the terminals. Buy a ticket at the official counter inside the terminal and agree the price before you leave.",
+      "time": "About 20–40 minutes to the Hotel Zone",
+      "cost": "Fixed fares by zone, more expensive than a shared shuttle"
+    },
+    {
+      "mode": "Tren Maya",
+      "details": "The **Tren Maya** railway has a station serving the airport, with trains toward Playa del Carmen, Tulum and the Yucatán. A shuttle links the terminals and the station; check current schedules, as service is limited.",
+      "time": "Varies by destination"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi in the terminals (with registration)",
+    "Currency exchange and ATMs (US dollars are widely accepted, but rates vary)",
+    "Duty-free shops in all main terminals",
+    "Restaurants and bars, including familiar US chains",
+    "Car rental counters and shuttles to off-airport rental lots"
+  ],
+  "lounges": [
+    {
+      "name": "Airport VIP lounges",
+      "location": "Terminals 2, 3 and 4",
+      "access": "Paid entry and some lounge memberships such as Priority Pass; check access at each lounge"
+    },
+    {
+      "name": "Airline lounges",
+      "location": "Terminal 3",
+      "access": "Varies by airline; mostly premium-cabin and elite passengers"
+    }
+  ],
+  "tips": [
+    "Check your terminal before you leave your hotel: the terminals are far apart and not connected after security.",
+    "Walk past the timeshare and tour sellers in the arrivals hall; your booked transfer will be waiting outside.",
+    "Arrive at least 3 hours before your flight home on Saturdays and Sundays, when security and check-in lines are longest.",
+    "Use ATMs inside the airport, ideally bank-branded ones, rather than exchanging large amounts of cash at the counters.",
+    "Mexico has changed its tourist entry process, so follow the current instructions from immigration and keep any form or stamp you receive."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Cancún airport from the Hotel Zone?",
+      "a": "The airport is about 10 miles from the middle of the Hotel Zone. A shuttle or taxi takes about 20 to 40 minutes depending on where your hotel is."
+    },
+    {
+      "q": "Which terminal is my flight at Cancún airport?",
+      "a": "Most US airlines use Terminal 3 or Terminal 4, and Mexican airlines mainly use Terminal 2. Assignments change, so check your booking or the airport's official website before you go."
+    },
+    {
+      "q": "How do I get from Cancún airport to Playa del Carmen?",
+      "a": "The ADO bus is the cheapest way and takes about an hour. A pre-booked shuttle or private transfer takes about 45 to 60 minutes and drops you at your hotel."
+    },
+    {
+      "q": "Can I fly nonstop from New York to Cancún?",
+      "a": "Yes. Several airlines fly nonstop from New York to Cancún every day. See our [New York to Cancún flights](/flights/new-york-to-cancun/) and [Chicago to Cancún flights](/flights/chicago-to-cancun/) pages."
+    },
+    {
+      "q": "What is Cancún airport's code?",
+      "a": "Cancún International Airport's IATA code is CUN and its ICAO code is MMUN."
+    }
+  ],
+  "sources": [
+    {
+      "label": "ASUR, operator of Cancún International Airport",
+      "url": "https://www.asur.com.mx/"
+    },
+    {
+      "label": "ADO bus company",
+      "url": "https://www.ado.com.mx/"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: official CUN website URL (ASUR root vs a dedicated Cancún airport page).",
+    "TODO-VERIFY: airline-terminal assignments for Terminals 2, 3 and 4, and whether Terminal 1 is open.",
+    "TODO-VERIFY: Tren Maya airport station and shuttle status.",
+    "TODO-VERIFY: 'Mexico's busiest airport for international travelers' claim against ASUR figures.",
+    "TODO-VERIFY: Mexico's current tourist entry process (FMM form vs entry stamp) for US citizens.",
+    "TODO-VERIFY: lounge names and Priority Pass access."
+  ]
+}

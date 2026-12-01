@@ -1,0 +1,153 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "DEL",
+  "updated": "2026-12-01",
+  "summary": "Indira Gandhi International Airport (DEL) is Delhi's main airport and India's busiest, about 10 miles southwest of Connaught Place in central New Delhi. It is the main hub for Air India and a major base for IndiGo. The Delhi Metro Airport Express line, prepaid taxis and app cabs connect it to the city.",
+  "image": {
+    "src": "/images/airports/del/indira-gandhi-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Indira Gandhi International Airport (DEL)",
+    "credit": "Photo: PDXDUS (CC0), via Wikimedia Commons"
+  },
+  "overview": "Delhi's airport is India's largest gateway and the main arrival point for US travelers visiting northern India, including Agra and the Taj Mahal, Jaipur and the Himalayas. It is run by **Delhi International Airport Limited (DIAL)**, a GMR Group company, in partnership with the Airports Authority of India. [Air India](/airlines/air-india/) operates its nonstop flights to the US from here.\n\nThe airport has two main terminal areas. **Terminal 3**, one of the largest terminal buildings in the world, handles all international flights and many domestic ones. **Terminal 1** handles domestic flights for low-cost airlines and was rebuilt and expanded in recent years. **Terminal 2** has been used for domestic flights but has been closed at times for upgrades. Only ticketed passengers may enter terminal buildings, and security staff check your ticket and ID at the door. See our [Delhi guide](/destinations/asia/india/delhi/).",
+  "address": "Indira Gandhi International Airport, New Delhi, Delhi 110037, India",
+  "website": "https://www.newdelhiairport.in/",
+  "terminals": [
+    {
+      "name": "Terminal 3",
+      "airlines": [
+        "Air India",
+        "IndiGo international flights",
+        "United Airlines",
+        "American Airlines",
+        "Emirates",
+        "Other international airlines"
+      ],
+      "notes": "All international flights and many domestic flights, including Air India's. It has its own Airport Express Metro station."
+    },
+    {
+      "name": "Terminal 1",
+      "airlines": ["IndiGo", "Akasa Air", "SpiceJet"],
+      "notes": "Domestic flights for low-cost airlines, expanded with a new departures and arrivals building. It is on the other side of the airfield from Terminal 3."
+    },
+    {
+      "name": "Terminal 2",
+      "airlines": ["Some domestic flights"],
+      "notes": "Used for domestic flights when open; it has been closed at times for refurbishment. Check your airline's terminal before you travel."
+    }
+  ],
+  "airlines": ["AI", "6E", "UA", "AA", "EK", "EY", "QR", "LH", "BA", "AF", "KL", "TK", "SQ", "VS"],
+  "topDestinations": [
+    "Mumbai",
+    "Bengaluru",
+    "Hyderabad",
+    "Kolkata",
+    "Chennai",
+    "Goa",
+    "Dubai",
+    "London",
+    "Singapore",
+    "Bangkok",
+    "New York",
+    "San Francisco"
+  ],
+  "transport": [
+    {
+      "mode": "Delhi Metro Airport Express (Orange Line)",
+      "details": "The **Airport Express** line runs from Terminal 3 to **New Delhi** railway station, with stops including Dhaula Kuan and Shivaji Stadium. Terminal 1 is served by the Magenta Line instead. Trains do not run late at night.",
+      "time": "About 20–25 minutes to New Delhi station",
+      "cost": "Low cost; the fastest way to central Delhi"
+    },
+    {
+      "mode": "Prepaid taxi",
+      "details": "Book a prepaid taxi at the official counters in the arrivals hall, which give a fixed price for your destination. Avoid touts offering rides in the terminal.",
+      "time": "About 30–60 minutes to Connaught Place depending on traffic",
+      "cost": "Fixed price by distance"
+    },
+    {
+      "mode": "App cabs",
+      "details": "Uber and Ola pick up at marked areas outside arrivals at each terminal; you may need to walk to the pickup point.",
+      "time": "About 30–60 minutes to central Delhi"
+    },
+    {
+      "mode": "Airport bus",
+      "details": "Delhi Transport Corporation buses run from the airport to several parts of the city, a budget option if you travel light.",
+      "time": "About 45–90 minutes"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport (with mobile number verification)",
+    "Currency exchange and ATMs in arrivals and departures",
+    "Duty-free shops in Terminal 3",
+    "Transit hotel and sleeping pods in Terminal 3",
+    "Aerocity hotel district a short drive from Terminal 3",
+    "Prayer rooms and medical services"
+  ],
+  "lounges": [
+    {
+      "name": "Air India Maharaja lounge",
+      "location": "Terminal 3",
+      "access": "Eligible Air India and Star Alliance premium-cabin and elite passengers"
+    },
+    {
+      "name": "Encalm lounges",
+      "location": "Terminal 3 (domestic and international) and Terminal 1",
+      "access": "Paid entry and some lounge memberships and credit cards"
+    },
+    {
+      "name": "Airline lounges",
+      "location": "Terminal 3 (international)",
+      "access": "Varies by airline; mostly premium-cabin and elite passengers"
+    }
+  ],
+  "tips": [
+    "Get your Indian e-Visa or visa before you fly; US citizens cannot get a visa on arrival in India.",
+    "Carry a printed or digital ticket and your passport to enter the terminal; you cannot go in without them.",
+    "Winter fog from December to February often causes delays and cancellations, especially in the early morning.",
+    "Domestic connections may involve changing terminals; Terminal 1 and Terminal 3 are far apart, so allow at least 3 hours.",
+    "Arrive at least 3 hours before international departures; lines at security and immigration can be long."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Delhi airport from central New Delhi?",
+      "a": "Indira Gandhi International Airport is about 10 miles southwest of Connaught Place. The Airport Express Metro takes about 20 to 25 minutes to New Delhi station, and a taxi takes about 30 to 60 minutes depending on traffic."
+    },
+    {
+      "q": "Which terminal is international at Delhi airport?",
+      "a": "Terminal 3 handles all international flights. Terminal 1 is used for domestic flights by low-cost airlines such as IndiGo and Akasa Air."
+    },
+    {
+      "q": "Do US citizens need a visa to visit India?",
+      "a": "Yes. US citizens need a visa, and most tourists apply for an e-Visa online before travel. Use only the official [Indian government e-Visa website](https://indianvisaonline.gov.in/evisa/)."
+    },
+    {
+      "q": "Can I fly nonstop from the US to Delhi?",
+      "a": "Yes. Air India and some US airlines have offered nonstop flights to Delhi from several US cities. See our [New York to Delhi](/flights/new-york-to-delhi/) and [Chicago to Delhi](/flights/chicago-to-delhi/) pages."
+    },
+    {
+      "q": "What is Delhi airport's code?",
+      "a": "Indira Gandhi International Airport's IATA code is DEL and its ICAO code is VIDP."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Delhi Airport website (DIAL)",
+      "url": "https://www.newdelhiairport.in/"
+    },
+    {
+      "label": "Delhi Metro Rail Corporation",
+      "url": "https://www.delhimetrorail.com/"
+    },
+    {
+      "label": "Government of India e-Visa portal",
+      "url": "https://indianvisaonline.gov.in/evisa/"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: 'India's busiest airport' wording against AAI traffic data.",
+    "TODO-VERIFY: Terminal 2 status and which airlines use Terminal 1 vs Terminal 3 for domestic flights.",
+    "TODO-VERIFY: US airlines currently flying nonstop to Delhi (United, American).",
+    "TODO-VERIFY: Airport Express line stops and journey time; Magenta Line at Terminal 1.",
+    "TODO-VERIFY: lounge names (Encalm, Maharaja lounge) and access.",
+    "TODO-VERIFY: Wi-Fi registration process."
+  ]
+}

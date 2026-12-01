@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-san-juan-family-vacation",
+  "category": "family-vacations",
+  "route": "new-york-to-san-juan",
+  "sample": "mid",
+  "title": "Family vacation flights from New York to San Juan",
+  "blurb": "Our cheapest per-adult fare to San Juan, Puerto Rico, about six weeks ahead. No passport needed for US citizens, which makes it an easy family trip.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

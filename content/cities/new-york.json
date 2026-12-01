@@ -1,0 +1,183 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "new-york",
+  "updated": "2026-12-01",
+  "summary": "New York is most pleasant from April to early June and September to early November, when highs sit in the 60s and 70s °F. Most international travelers arrive at JFK, with Newark and LaGuardia as alternatives. Getting around is easiest by subway, which runs 24 hours, plus walking and the occasional taxi.",
+  "image": {
+    "src": "/images/destinations/new-york/manhattan-skyline-new-york.webp",
+    "alt": "Manhattan skyline in New York City",
+    "credit": "Photo: William Warby (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "New York City is the largest city in the United States and a global center for art, finance, food and theater. Its five boroughs are Manhattan, Brooklyn, Queens, the Bronx and Staten Island, but most first-time visitors spend nearly all their time in Manhattan and nearby parts of Brooklyn.\n\nThe city rewards walking. Neighborhoods change character every few blocks, from the skyscrapers of Midtown to the brownstones of the West Village. Plan on at least four days to see the major landmarks, a Broadway show and a couple of museums without rushing.",
+  "bestTimeToVisit": "**Spring (April to early June)** and **fall (September to early November)** are the sweet spots: comfortable temperatures, blooming or turning trees in Central Park and plenty of outdoor events.\n\n**Summer (late June to August)** is hot and humid, often in the mid-80s °F with occasional thunderstorms, but it brings free outdoor concerts and Shakespeare in the Park. **The holiday season (late November to December)** is festive, with the Rockefeller Center tree and window displays, and also very crowded and expensive.\n\n**January to early March** is cold, with highs around 40 °F and the chance of snow, but hotel rates are usually at their lowest of the year.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Central Park, New York",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 39,
+        "lowF": 27,
+        "rainyDays": 11
+      },
+      {
+        "month": "Feb",
+        "highF": 42,
+        "lowF": 29,
+        "rainyDays": 10
+      },
+      {
+        "month": "Mar",
+        "highF": 50,
+        "lowF": 35,
+        "rainyDays": 11
+      },
+      {
+        "month": "Apr",
+        "highF": 62,
+        "lowF": 45,
+        "rainyDays": 11
+      },
+      {
+        "month": "May",
+        "highF": 72,
+        "lowF": 55,
+        "rainyDays": 11
+      },
+      {
+        "month": "Jun",
+        "highF": 80,
+        "lowF": 64,
+        "rainyDays": 10
+      },
+      {
+        "month": "Jul",
+        "highF": 85,
+        "lowF": 70,
+        "rainyDays": 10
+      },
+      {
+        "month": "Aug",
+        "highF": 83,
+        "lowF": 69,
+        "rainyDays": 10
+      },
+      {
+        "month": "Sep",
+        "highF": 76,
+        "lowF": 62,
+        "rainyDays": 9
+      },
+      {
+        "month": "Oct",
+        "highF": 65,
+        "lowF": 51,
+        "rainyDays": 9
+      },
+      {
+        "month": "Nov",
+        "highF": 54,
+        "lowF": 42,
+        "rainyDays": 9
+      },
+      {
+        "month": "Dec",
+        "highF": 44,
+        "lowF": 33,
+        "rainyDays": 11
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Central Park",
+      "description": "An 843-acre park in the middle of Manhattan with lakes, meadows, Bethesda Terrace and Strawberry Fields. Rent a bike or simply walk from the south end up to the Reservoir."
+    },
+    {
+      "name": "The Metropolitan Museum of Art",
+      "description": "One of the world's largest art museums, on Fifth Avenue at the edge of Central Park, covering everything from Egyptian temples to European paintings. New York State residents pay what they wish; other visitors pay a fixed admission."
+    },
+    {
+      "name": "Statue of Liberty and Ellis Island",
+      "description": "Ferries leave from Battery Park for Liberty Island and the Ellis Island immigration museum. Pedestal and crown access sells out, so book well ahead through the official ferry operator."
+    },
+    {
+      "name": "Brooklyn Bridge and DUMBO",
+      "description": "Walk across the 1883 bridge from Lower Manhattan for skyline views, then explore the cobbled streets and waterfront parks of DUMBO on the Brooklyn side."
+    },
+    {
+      "name": "9/11 Memorial & Museum",
+      "description": "Two reflecting pools mark the footprints of the Twin Towers in Lower Manhattan. The memorial plaza is free; the underground museum requires a ticket."
+    },
+    {
+      "name": "Times Square and Broadway",
+      "description": "The neon heart of Midtown and the surrounding Theater District, home to dozens of Broadway houses. Same-day discount tickets are sold at the TKTS booth."
+    },
+    {
+      "name": "The High Line",
+      "description": "A park built on a disused elevated freight rail line on the West Side, running from the Meatpacking District to Hudson Yards. Free to walk."
+    },
+    {
+      "name": "Empire State Building and other observation decks",
+      "description": "The Art Deco Empire State Building is the classic choice; newer decks such as Top of the Rock, Edge and Summit One Vanderbilt offer different angles on the skyline."
+    }
+  ],
+  "gettingAround": "The **subway** runs 24 hours and reaches nearly every neighborhood visitors are likely to see. Tap a contactless bank card or phone at the turnstile using the OMNY system; after a set number of paid rides in a seven-day period, further rides that week are free.\n\n- **From JFK:** take the AirTrain to Jamaica (for the E subway or the faster Long Island Rail Road) or Howard Beach (A subway). Taxis charge a flat fare to Manhattan plus surcharges and tolls. See our [JFK airport guide](/airports/john-f-kennedy-international-airport-jfk/).\n- **From Newark (EWR):** the AirTrain connects to NJ Transit and Amtrak trains to Penn Station in Midtown, roughly 30 minutes.\n- **From LaGuardia (LGA):** the free Q70 LaGuardia Link bus connects to several subway lines in Queens; taxis and ride-shares are also common.\n- **Yellow cabs** can be hailed on the street in Manhattan; ride-share apps work everywhere.\n- **Walking** is often fastest for short hops in Midtown, where traffic is slow.",
+  "costs": [
+    {
+      "item": "Subway or bus ride (OMNY contactless)",
+      "cost": "About $3"
+    },
+    {
+      "item": "Coffee in a café",
+      "cost": "About $4–7"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $40–75"
+    },
+    {
+      "item": "Mid-range Manhattan hotel, per night",
+      "cost": "About $250–450, higher in December"
+    },
+    {
+      "item": "Broadway ticket",
+      "cost": "Roughly $80–250+, depending on the show and seat"
+    }
+  ],
+  "tips": [
+    "Tip 18–20% at sit-down restaurants and add a few dollars per drink at bars; New York sales tax of roughly 8.875% is added on top of menu prices.",
+    "Book timed tickets for the Statue of Liberty, observation decks and popular museums online, especially in summer and December.",
+    "Stay in Midtown or Lower Manhattan if you want to walk to sights; Brooklyn and Queens hotels can be better value with a short subway ride.",
+    "Walk on the right and step aside to check your phone; locals move fast on busy sidewalks.",
+    "Comparing flights into JFK, Newark and LaGuardia can widen your options, since all three serve the city."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit New York City?",
+      "a": "May, September and October usually offer the best mix of comfortable weather and things to do. December is magical for holiday decorations but is the most crowded and expensive time."
+    },
+    {
+      "q": "Which airport is best for Manhattan?",
+      "a": "LaGuardia is physically closest, but [JFK](/airports/john-f-kennedy-international-airport-jfk/) has the most international flights and a rail link via AirTrain. Newark is convenient for the West Side thanks to trains to Penn Station."
+    },
+    {
+      "q": "How many days do you need in New York?",
+      "a": "Four to five days covers the main sights, a Broadway show and a few museums. A week lets you explore Brooklyn, Queens and quieter neighborhoods."
+    },
+    {
+      "q": "Do I need a car in New York?",
+      "a": "No. The subway, buses, taxis and walking cover everything visitors need, and parking in Manhattan is expensive and hard to find."
+    },
+    {
+      "q": "Where can I fly from New York?",
+      "a": "New York has nonstop or one-stop flights to almost anywhere. See popular routes such as [New York to London](/flights/new-york-to-london/) or browse [all flights from New York](/flights/from-new-york/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for Central Park (rainy days are days with ≥0.01 in).",
+    "TODO-VERIFY: current subway fare and OMNY weekly fare-cap rules.",
+    "TODO-VERIFY: JFK taxi flat fare and any congestion-pricing surcharge wording.",
+    "TODO-VERIFY: Met admission policy for non-New York residents.",
+    "TODO-VERIFY: cost estimates (hotel, dining, Broadway) before launch."
+  ]
+}

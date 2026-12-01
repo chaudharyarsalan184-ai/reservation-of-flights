@@ -1,8 +1,11 @@
 node_modules
-dist
+.next
 .git
 .env
 .env.*
 !.env.example
 *.md
 .DS_Store
+scripts/screenshots
+.data
+images-src

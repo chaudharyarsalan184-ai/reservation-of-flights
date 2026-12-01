@@ -1,0 +1,179 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "LHR",
+  "updated": "2026-12-01",
+  "summary": "London Heathrow Airport (LHR) is the UK's largest airport, about 15 miles west of central London. It is the main hub for British Airways and Virgin Atlantic and is served by nearly every major US airline. The Elizabeth line, Heathrow Express, Piccadilly line, buses and taxis connect it to the city.",
+  "image": {
+    "src": "/images/airports/lhr/london-heathrow-airport-terminal.webp",
+    "alt": "Passenger terminal at London Heathrow Airport (LHR)"
+  },
+  "overview": "Heathrow is the busiest airport in Europe and the main transatlantic gateway between the US and the UK. It is the home base of [British Airways](/airlines/british-airways/) and Virgin Atlantic, and nearly every major US airline flies here.\n\nHeathrow has four passenger terminals: **2, 3, 4 and 5**. Airlines are largely grouped by alliance, but there are exceptions, so check your terminal. Terminals 2 and 3 share a central area with a train station; Terminals 4 and 5 have their own stations. US citizens now need a **UK Electronic Travel Authorisation (ETA)** before flying to the UK, including to connect at Heathrow in some cases. See our [London guide](/destinations/europe/united-kingdom/london/).",
+  "address": "Longford, Hounslow TW6, United Kingdom",
+  "website": "https://www.heathrow.com/",
+  "terminals": [
+    {
+      "name": "Terminal 2 (The Queen's Terminal)",
+      "airlines": [
+        "United Airlines",
+        "Air Canada",
+        "Lufthansa",
+        "Aer Lingus",
+        "Other Star Alliance airlines"
+      ],
+      "notes": "Heathrow's newest terminal, used mainly by Star Alliance airlines."
+    },
+    {
+      "name": "Terminal 3",
+      "airlines": [
+        "Virgin Atlantic",
+        "Delta Air Lines",
+        "American Airlines",
+        "Emirates",
+        "Some British Airways flights"
+      ],
+      "notes": "Used by Virgin Atlantic and Delta, American and many long-haul airlines. It shares a central area and train station with Terminal 2."
+    },
+    {
+      "name": "Terminal 4",
+      "airlines": [
+        "Air France",
+        "KLM",
+        "Qatar Airways",
+        "Etihad Airways",
+        "Other SkyTeam and international airlines"
+      ],
+      "notes": "On the south side of the airport, with its own Elizabeth line and Piccadilly line stops."
+    },
+    {
+      "name": "Terminal 5",
+      "airlines": ["British Airways", "Iberia", "Some American Airlines flights"],
+      "notes": "British Airways' main terminal, with satellite buildings 5B and 5C reached by an underground train."
+    }
+  ],
+  "airlines": ["BA", "VS", "AA", "DL", "UA", "AC", "EI", "LH", "AF", "KL", "EK", "QR", "AI", "IB"],
+  "topDestinations": [
+    "New York",
+    "Dubai",
+    "Dublin",
+    "Los Angeles",
+    "Chicago",
+    "Miami",
+    "Madrid",
+    "Delhi",
+    "Mumbai",
+    "Singapore",
+    "Hong Kong",
+    "Doha"
+  ],
+  "transport": [
+    {
+      "mode": "Elizabeth line",
+      "details": "Direct trains run from Heathrow to **Paddington**, **Bond Street**, **Tottenham Court Road**, **Liverpool Street** and beyond, without changing. You can tap in with a contactless US credit card.",
+      "time": "About 30–45 minutes to central London",
+      "cost": "Mid-priced; cheaper than Heathrow Express"
+    },
+    {
+      "mode": "Heathrow Express",
+      "details": "Nonstop trains run to **London Paddington** about every 15 minutes. Book in advance online for lower fares.",
+      "time": "About 15–20 minutes to Paddington",
+      "cost": "The most expensive train option"
+    },
+    {
+      "mode": "London Underground (Piccadilly line)",
+      "details": "The Tube runs from all terminals through west London to Knightsbridge, Piccadilly Circus and King's Cross. Slow but cheap, and runs all night on Fridays and Saturdays.",
+      "time": "About 50–70 minutes to central London",
+      "cost": "Standard Tube fare (the cheapest train option)"
+    },
+    {
+      "mode": "Taxi (black cab)",
+      "details": "Licensed black cabs wait at ranks outside every terminal. Fares are metered and can be high; ride-hailing apps and pre-booked minicabs are often cheaper.",
+      "time": "About 45–90 minutes to central London depending on traffic",
+      "cost": "Metered; the most expensive option"
+    },
+    {
+      "mode": "Coach",
+      "details": "National Express coaches run from the Central Bus Station (Terminals 2 and 3) to **Victoria Coach Station** and other UK cities.",
+      "time": "About 45–75 minutes to Victoria"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Free transfer trains and buses between terminals",
+    "Currency exchange, ATMs and VAT refund services",
+    "Large duty-free and luxury shopping areas",
+    "Hotels linked to Terminals 2, 3, 4 and 5 by walkway or Hotel Hoppa bus",
+    "Multi-faith prayer rooms, family rooms and baggage storage"
+  ],
+  "lounges": [
+    {
+      "name": "British Airways Galleries lounges and Concorde Room",
+      "location": "Terminals 5 and 3",
+      "access": "Eligible British Airways and oneworld premium-cabin and elite passengers"
+    },
+    {
+      "name": "Virgin Clubhouse",
+      "location": "Terminal 3",
+      "access": "Virgin Atlantic Upper Class passengers and eligible members"
+    },
+    {
+      "name": "Star Alliance airline lounges, including United",
+      "location": "Terminal 2",
+      "access": "Eligible Star Alliance premium-cabin and elite passengers"
+    },
+    {
+      "name": "Plaza Premium Lounge",
+      "location": "Several terminals",
+      "access": "Paid entry and some lounge memberships"
+    }
+  ],
+  "tips": [
+    "Apply for your UK ETA online before you book a flight or leave home; it is required for US citizens visiting the UK.",
+    "Check your terminal carefully: Terminal 4 and Terminal 5 are far from Terminals 2 and 3, and moving between them takes time.",
+    "The Elizabeth line is usually the best value for central London; Heathrow Express is fastest if you are staying near Paddington.",
+    "Allow plenty of time for UK immigration on arrival; US passport holders can usually use the ePassport gates.",
+    "Liquids rules at security vary by checkpoint as new scanners are installed, so check the current rules before you pack."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Heathrow from central London?",
+      "a": "Heathrow is about 15 miles west of central London. The Heathrow Express takes about 15 to 20 minutes to Paddington, the Elizabeth line about 30 to 45 minutes, and the Piccadilly line about 50 to 70 minutes."
+    },
+    {
+      "q": "What is the cheapest way from Heathrow to central London?",
+      "a": "The Piccadilly line on the London Underground is the cheapest train option. The Elizabeth line costs a little more but is faster and more comfortable. Both accept contactless payment cards."
+    },
+    {
+      "q": "Do US citizens need an ETA to fly to London?",
+      "a": "Yes. US citizens need a UK Electronic Travel Authorisation (ETA) to visit the UK. Apply on the official [UK government ETA page](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) before you travel."
+    },
+    {
+      "q": "Can I fly nonstop to Heathrow from New York?",
+      "a": "Yes. Several airlines fly nonstop from New York to Heathrow many times a day. See our [New York to London flights](/flights/new-york-to-london/) page."
+    },
+    {
+      "q": "What is Heathrow's airport code?",
+      "a": "London Heathrow Airport's IATA code is LHR and its ICAO code is EGLL."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Heathrow Airport website",
+      "url": "https://www.heathrow.com/"
+    },
+    {
+      "label": "Transport for London (TfL)",
+      "url": "https://tfl.gov.uk/"
+    },
+    {
+      "label": "UK government: Electronic Travel Authorisation (ETA)",
+      "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: terminal assignments (American split between Terminals 3 and 5; Qatar Airways in Terminal 4; Emirates in Terminal 3).",
+    "TODO-VERIFY: 'busiest airport in Europe' wording against the latest ACI Europe passenger ranking.",
+    "TODO-VERIFY: ETA rules for US citizens transiting airside at Heathrow.",
+    "TODO-VERIFY: current Heathrow security liquids rules.",
+    "TODO-VERIFY: lounge list (Plaza Premium locations, United Club in Terminal 2)."
+  ]
+}

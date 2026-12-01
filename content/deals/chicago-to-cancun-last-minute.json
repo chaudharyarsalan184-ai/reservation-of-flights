@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "chicago-to-cancun-last-minute",
+  "category": "last-minute-flights",
+  "route": "chicago-to-cancun",
+  "sample": "soon",
+  "title": "Last-minute flights from Chicago to Cancún",
+  "blurb": "The lowest fare we found for a short-notice week in Cancún from Chicago O’Hare. Click through to see live prices and flight times for the same dates.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

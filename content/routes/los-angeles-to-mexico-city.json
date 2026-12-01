@@ -1,0 +1,78 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-mexico-city",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Los Angeles (LAX) to Mexico City (MEX) take about 3 hours 45 minutes southbound and roughly 4 hours returning, covering about 1,550 miles. Aeromexico, Volaris, Delta and American Airlines are among the carriers flying the route nonstop, with many departures throughout the day.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AM", "Y4", "DL", "AA"],
+    "typicalMinutes": { "outbound": 225, "return": 245 }
+  },
+  "connectingVia": ["GDL", "PHX", "DFW", "IAH"],
+  "cheapestMonths": ["Jan", "Feb", "Aug", "Sep"],
+  "bestTimeToBook": "For economy, fares are usually best when booked about one to three months ahead. For Christmas, Holy Week (Semana Santa) and Day of the Dead in early November, book three to four months ahead because demand from both tourists and family travelers rises.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to Mexico City?",
+      "body": "A nonstop flight from Los Angeles to Mexico City takes about **3 hours 30 minutes to 4 hours**, and the return to Los Angeles usually takes **3 hours 45 minutes to 4 hours 15 minutes**.\n\nMexico City stopped observing daylight saving time in 2022, so the time difference changes during the year: Mexico City is **2 hours ahead** of Los Angeles from early November to mid-March and **1 hour ahead** the rest of the year. Departures run from early morning to late night, which makes this an easy trip to fit around a work schedule."
+    },
+    {
+      "heading": "Which Mexico City airport do flights from Los Angeles use?",
+      "body": "Most flights from [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/) land at **Mexico City International Airport (MEX)**, also called Benito Juárez, which is about 5 miles from the historic center. It has two terminals, so check which one your airline uses before you travel and allow time if you connect.\n\nA newer airport, **Felipe Ángeles International Airport (NLU)**, about 30 miles north of the city, is used by some low-cost and domestic flights. The transfer from NLU into the city takes much longer, so confirm the airport code before you book. For things to do on arrival, see our [Mexico City guide](/destinations/north-america/mexico/mexico-city/)."
+    },
+    {
+      "heading": "What should you know about arriving in Mexico City?",
+      "body": "Mexico City sits at about **7,350 feet above sea level**. Many visitors feel the altitude on the first day as shortness of breath, headaches or poor sleep, so take it easy, drink water and go light on alcohol at first.\n\nThe weather is mild all year, with daytime highs mostly in the 70s °F. The **rainy season runs roughly June to October**, usually with afternoon or evening showers, while **November to April** is drier. If you are also planning a beach trip, compare flights to [Cancún](/destinations/north-america/mexico/cancun/), which has many connections from Mexico City."
+    }
+  ],
+  "tips": [
+    "Use the official authorized taxi stands or app-based rides inside the terminal rather than accepting offers from people in the arrivals hall.",
+    "Keep your entry record from immigration (paper or digital) until you leave Mexico, as you may be asked for it on departure.",
+    "If you are heading to San Diego first, check flights from Tijuana via the Cross Border Xpress bridge, which can offer more Mexican airline options.",
+    "Altitude makes alcohol stronger and stairs harder; plan an easy first afternoon after you land.",
+    "Carry some pesos in cash for small vendors, markets and tips, even though cards are widely accepted in restaurants and shops."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid passport book** to fly to Mexico (a passport card is not valid for air travel). Visitors receive a tourist entry record, the **FMM (Forma Migratoria Múltiple)**, which at Mexico City and many other airports is now usually issued digitally at immigration. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Government of Mexico: National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Los Angeles to Mexico City?",
+      "a": "About 3 hours 45 minutes from Los Angeles to Mexico City and about 4 hours from Mexico City back to Los Angeles."
+    },
+    {
+      "q": "Which airlines fly nonstop from Los Angeles to Mexico City?",
+      "a": "Aeromexico, Volaris, Delta and American Airlines are among the airlines with nonstop LAX-Mexico City flights. Schedules change, so check the live search for the full list on your dates."
+    },
+    {
+      "q": "Do I need a passport to fly from Los Angeles to Mexico City?",
+      "a": "Yes. US citizens need a valid passport book to fly to Mexico. You will also receive a tourist entry record (FMM) when you arrive."
+    },
+    {
+      "q": "What is the time difference between Los Angeles and Mexico City?",
+      "a": "Mexico City is 1 hour ahead of Los Angeles for most of the year and 2 hours ahead in winter, because Mexico no longer uses daylight saving time."
+    },
+    {
+      "q": "Does the altitude in Mexico City affect travelers?",
+      "a": "It can. At about 7,350 feet, some people feel tired or short of breath for the first day or two. Rest, drink water and limit alcohol until you adjust."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-MEX nonstop operators (AM, Y4, DL, AA) and whether United, Alaska or Viva Aerobus also fly LAX-MEX nonstop.",
+    "TODO-VERIFY: typical block times 225/245 minutes against current published schedules.",
+    "TODO-VERIFY: digital FMM issuance at MEX for air arrivals and the INM guidance for US citizens.",
+    "TODO-VERIFY: which airlines use NLU for US flights, if any.",
+    "TODO-VERIFY: Mexico City elevation (about 7,350 ft) and rainy-season months.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

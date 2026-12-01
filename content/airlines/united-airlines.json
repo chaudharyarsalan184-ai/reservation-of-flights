@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "united-airlines",
+  "updated": "2026-12-01",
+  "summary": "United Airlines is a major US carrier headquartered in Chicago and a founding member of Star Alliance. Its hubs include Chicago O'Hare, Denver, Houston, Newark, San Francisco, Washington Dulles and Los Angeles. United has one of the largest international networks of any US airline, with strong coverage of the Pacific.",
+  "overview": "United (UA) is particularly strong on long-haul flying: [San Francisco (SFO)](/airports/san-francisco-international-airport-sfo/) is its gateway to Asia and Australia, Newark serves Europe, India and beyond, and Houston covers Latin America. [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/) and Denver are its main domestic connecting hubs.\n\nAs a Star Alliance member, United partners with [Lufthansa](/airlines/lufthansa/), Air Canada, ANA, Singapore Airlines and [Air India](/airlines/air-india/), among others.",
+  "facts": {
+    "iata": "UA",
+    "icao": "UAL",
+    "alliance": "Star Alliance",
+    "hubs": ["ORD", "DEN", "IAH", "EWR", "SFO", "IAD", "LAX", "GUM"],
+    "headquarters": "Willis Tower, Chicago, Illinois, United States",
+    "loyaltyProgram": "MileagePlus",
+    "website": "https://www.united.com/"
+  },
+  "cabins": [
+    {
+      "name": "Basic Economy and Economy",
+      "description": "Economy seating sold at several fare levels. Basic Economy has the most restrictions on seat selection and changes."
+    },
+    {
+      "name": "Economy Plus",
+      "description": "Economy seats with extra legroom near the front of the economy cabin, available for purchase or with MileagePlus status."
+    },
+    {
+      "name": "United Premium Plus",
+      "description": "Premium economy on long-haul aircraft, with wider seats, more recline and upgraded meals."
+    },
+    {
+      "name": "United First and United Polaris",
+      "description": "United First is the domestic first class cabin. Polaris is the lie-flat business class on long-haul flights, with direct aisle access; newer aircraft add a Polaris Studio seat."
+    }
+  ],
+  "baggage": {
+    "summary": "Most domestic economy fares do not include a free checked bag, and Basic Economy can have extra restrictions on some routes. Many international fares include one or more checked bags. MileagePlus status and some United credit cards add free bags. Check your allowance on United's baggage page.",
+    "source": "https://www.united.com/en/us/fly/baggage.html"
+  },
+  "sections": [
+    {
+      "heading": "Where does United fly from the US?",
+      "body": "United flies to hundreds of US cities and to every inhabited continent. Its Pacific network includes Tokyo, Sydney and many other Asian cities, and its Newark hub has nonstops to Europe, the Middle East and India. Routes in our guides that United has served include [Chicago to London](/flights/chicago-to-london/), [New York to Delhi](/flights/new-york-to-delhi/) (from Newark), [Los Angeles to Sydney](/flights/los-angeles-to-sydney/) and [New York to Los Angeles](/flights/new-york-to-los-angeles/) (from Newark)."
+    },
+    {
+      "heading": "How does MileagePlus work?",
+      "body": "MileagePlus members earn miles based on fare paid, and miles do not expire. They can be redeemed on United and Star Alliance partners. Elite **Premier** status is earned with Premier qualifying points and flights. United also has a partnership with [JetBlue](/airlines/jetblue/) that lets members earn and use miles across the two airlines."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What alliance is United Airlines in?",
+      "a": "United is a founding member of Star Alliance, with partners including Lufthansa, Air Canada, ANA and Air India."
+    },
+    {
+      "q": "What is United Polaris?",
+      "a": "Polaris is United's long-haul business class, with lie-flat seats, direct aisle access and access to Polaris lounges at select hubs."
+    },
+    {
+      "q": "Does United charge for checked bags on domestic flights?",
+      "a": "On most domestic economy fares, yes. See the [United baggage page](https://www.united.com/en/us/fly/baggage.html) for your route, fare and status."
+    },
+    {
+      "q": "Where is United's headquarters?",
+      "a": "United is headquartered in Chicago, in Willis Tower, and Chicago O'Hare is one of its largest hubs."
+    },
+    {
+      "q": "What is the United Airlines airline code?",
+      "a": "United's IATA code is UA and its ICAO code is UAL."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: hub list (incl. GUM) and HQ on united.com.",
+    "TODO-VERIFY: Polaris Studio rollout and cabin names.",
+    "TODO-VERIFY: United-JetBlue 'Blue Sky' partnership scope and launch status.",
+    "TODO-VERIFY: United currently operates ORD-LHR, EWR-DEL, LAX-SYD and EWR-LAX before launch (EWR-DEL may be affected by airspace closures)."
+  ]
+}

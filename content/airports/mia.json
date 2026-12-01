@@ -1,0 +1,149 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "MIA",
+  "updated": "2026-12-01",
+  "summary": "Miami International Airport (MIA) is Miami's main airport, about 8 miles northwest of downtown. It is American Airlines' largest gateway to Latin America and the Caribbean, and connects to the city by the free MIA Mover train to Metrorail, plus taxis with flat fares to popular areas, ride-share and buses.",
+  "image": {
+    "src": "/images/airports/mia/miami-international-airport-terminal.webp",
+    "alt": "Passenger terminal at Miami International Airport (MIA)",
+    "credit": "Photo: qwesy qwesy (CC BY 3.0), via Wikimedia Commons"
+  },
+  "overview": "MIA is one of the leading US airports for flights to Latin America and the Caribbean, with nonstop service to most capitals in the region. It is also a major cargo hub. The airport is owned by Miami-Dade County and run by the Miami-Dade Aviation Department.\n\nAll gates are in **one large, horseshoe-shaped terminal** divided into the North Terminal (Concourse D), the Central Terminal (Concourses E, F and G) and the South Terminal (Concourses H and J). [American Airlines](/airlines/american-airlines/) operates most of its flights from the North Terminal, which is long, so allow time to walk or use the **Skytrain** inside Concourse D. See our [Miami guide](/destinations/north-america/united-states/miami/).",
+  "address": "2100 NW 42nd Ave, Miami, FL 33142, United States",
+  "website": "https://www.miami-airport.com/",
+  "terminals": [
+    {
+      "name": "North Terminal (Concourse D)",
+      "airlines": ["American Airlines", "Other oneworld airlines"],
+      "notes": "American's hub. An airside Skytrain runs along the concourse, which is more than a mile long."
+    },
+    {
+      "name": "Central Terminal (Concourses E, F and G)",
+      "airlines": ["Various US and international airlines"],
+      "notes": "The oldest part of the terminal. Concourse E has a satellite area reached by a short people mover."
+    },
+    {
+      "name": "South Terminal (Concourses H and J)",
+      "airlines": [
+        "Delta Air Lines",
+        "United Airlines",
+        "Lufthansa",
+        "Air France",
+        "Avianca",
+        "Other international airlines"
+      ],
+      "notes": "Used by many international airlines and some US carriers."
+    }
+  ],
+  "airlines": ["AA", "DL", "UA", "WN", "B6", "LA", "AV", "CM", "IB", "BA", "LH", "AF", "TK", "QR"],
+  "topDestinations": [
+    "New York",
+    "Bogotá",
+    "Havana",
+    "Cancún",
+    "São Paulo",
+    "Lima",
+    "Madrid",
+    "London",
+    "Mexico City",
+    "Rio de Janeiro",
+    "Atlanta",
+    "Los Angeles"
+  ],
+  "transport": [
+    {
+      "mode": "MIA Mover + Metrorail",
+      "details": "The free **MIA Mover** train runs from the terminal (Level 3, between Concourses D and E) to the **Miami Intermodal Center**, where you can take the Metrorail **Orange Line** to downtown and Brickell, Tri-Rail commuter trains or local buses. The rental car center is at the same station.",
+      "time": "About 25–35 minutes to downtown",
+      "cost": "Standard Metrorail fare (the cheapest option)"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Taxis wait outside baggage claim. **Flat fares** apply to several zones, including Miami Beach and downtown; other trips are metered.",
+      "time": "About 20–45 minutes to downtown or Miami Beach",
+      "cost": "Flat fare to some zones, metered elsewhere"
+    },
+    {
+      "mode": "Ride-share",
+      "details": "Uber and Lyft pick up on the arrivals level at marked ride-share zones; follow the signs.",
+      "time": "About 20–45 minutes"
+    },
+    {
+      "mode": "Miami Beach Airport Express bus",
+      "details": "Metrobus route **150** runs from the airport to Miami Beach, a low-cost option if you are staying near the beach.",
+      "time": "About 45–75 minutes"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Miami International Airport Hotel inside the terminal",
+    "TSA PreCheck and CLEAR lanes",
+    "Currency exchange and ATMs",
+    "Nursing rooms and pet relief areas",
+    "Art exhibitions throughout the terminal",
+    "Automated Passport Control and Mobile Passport Control for arriving travelers"
+  ],
+  "lounges": [
+    {
+      "name": "Admirals Club and Flagship Lounge",
+      "location": "North Terminal (Concourse D)",
+      "access": "Admirals Club members and eligible American and oneworld passengers"
+    },
+    {
+      "name": "Centurion Lounge",
+      "location": "North Terminal (Concourse D)",
+      "access": "Eligible American Express card members"
+    },
+    {
+      "name": "Airline lounges in the Central and South terminals",
+      "location": "Concourses E to J",
+      "access": "Varies by airline; mostly premium-cabin and elite passengers"
+    }
+  ],
+  "tips": [
+    "If you fly American from the far end of Concourse D, use the Skytrain; walking end to end can take 20 minutes or more.",
+    "Arrive at least 3 hours before international flights to Latin America, especially around holidays when check-in lines are long.",
+    "Summer afternoons bring frequent thunderstorms, which can pause ramp operations; a morning flight is more likely to leave on time.",
+    "Fort Lauderdale (FLL) is about 30 miles north and sometimes has cheaper fares, but allow time for the drive.",
+    "Use Mobile Passport Control on arrival from abroad to speed up immigration if you are a US citizen."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Miami airport from downtown Miami?",
+      "a": "MIA is about 8 miles northwest of downtown Miami. The trip takes about 20 to 45 minutes by taxi or ride-share, or about 25 to 35 minutes by MIA Mover and Metrorail."
+    },
+    {
+      "q": "How far is Miami airport from Miami Beach?",
+      "a": "Miami Beach is about 12 to 15 miles from MIA, depending on where you stay. A taxi takes about 25 to 45 minutes, and the Route 150 bus takes about an hour."
+    },
+    {
+      "q": "Which terminal does American Airlines use at Miami?",
+      "a": "American Airlines uses the North Terminal, Concourse D, for most flights. A few flights may use Concourse E, so check your boarding pass."
+    },
+    {
+      "q": "Can I fly nonstop from Miami to Madrid?",
+      "a": "Yes. Spanish and US airlines fly nonstop from Miami to Madrid. See our [Miami to Madrid flights](/flights/miami-to-madrid/) page for options."
+    },
+    {
+      "q": "What is Miami airport's code?",
+      "a": "Miami International Airport's IATA code is MIA and its ICAO code is KMIA."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Miami International Airport website",
+      "url": "https://www.miami-airport.com/"
+    },
+    {
+      "label": "Miami-Dade Transit",
+      "url": "https://www.miamidade.gov/global/transportation/home.page"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: South Terminal airline assignments (Delta, United, Lufthansa, Air France, Avianca).",
+    "TODO-VERIFY: 'nonstop service to most capitals in Latin America and the Caribbean' against MIA's route map.",
+    "TODO-VERIFY: taxi flat-fare zones, and that Metrobus 150 still runs as the Miami Beach Airport Express.",
+    "TODO-VERIFY: lounge list (Centurion in Concourse D) and access rules.",
+    "TODO-VERIFY: Concourse D Skytrain still in service."
+  ]
+}

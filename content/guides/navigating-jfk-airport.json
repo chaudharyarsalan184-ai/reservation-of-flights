@@ -1,0 +1,105 @@
+{
+  "$schema": "../schemas/guides.schema.json",
+  "slug": "navigating-jfk-airport",
+  "title": "Navigating JFK Airport: Terminals, Transit and Tips",
+  "description": "Find your JFK terminal, get to and from Manhattan, clear security faster and connect between terminals. Plan ahead for a smoother trip through JFK.",
+  "published": "2026-11-26",
+  "updated": "2026-12-01",
+  "author": "editorial-team",
+  "topic": "airports",
+  "summary": "To navigate JFK smoothly, confirm your terminal with your airline shortly before you fly, because terminals are changing during the airport's redevelopment. Use the AirTrain to reach the subway or Long Island Rail Road, arrive about three hours early for international flights, and allow extra time if you need to change terminals.",
+  "image": {
+    "src": "/images/guides/navigating-jfk-airport/jfk-airport-departures-hall.webp",
+    "alt": "Departures hall at JFK Airport in New York",
+    "credit": "Photo: Quintin Soloviev (CC BY 4.0), via Wikimedia Commons"
+  },
+  "sections": [
+    {
+      "heading": "Why can JFK feel confusing?",
+      "body": "[John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/) is not one building but a ring of separate terminals around a central area of parking garages and roads. Each terminal has its own check-in, security and gates, and most are not connected airside. On top of that, JFK is in the middle of a **multi-year redevelopment**: new terminals are opening in phases, older ones are closing, and some airlines are moving.\n\nThe result is that information you remember from a previous trip, or read on an older website, may be out of date. The single most useful habit at JFK is to **check your terminal on your airline's website or app, and on the official JFK website, a day or two before you fly**."
+    },
+    {
+      "heading": "Which terminal does your airline use?",
+      "body": "At the time of writing, these are the main long-standing assignments:\n\n- **Terminal 4:** Delta Air Lines and many international airlines.\n- **Terminal 5:** JetBlue.\n- **Terminal 8:** American Airlines, British Airways and other oneworld partners.\n\nThe older **Terminals 1 and 7** are being replaced by **New Terminal One** and a new **Terminal 6**, which open in phases. Airlines that used the older terminals are moving as new gates open. Treat any terminal list, including this one, as a guide only, and confirm with your airline. Your booking confirmation and mobile boarding pass usually show the terminal too."
+    },
+    {
+      "heading": "How do you get to JFK from Manhattan?",
+      "body": "You have four main options:\n\n- **AirTrain and subway:** take the subway to **Jamaica** (E, J or Z lines) or **Howard Beach** (A line), then the AirTrain to your terminal. It is usually the cheapest option, but allow plenty of time.\n- **AirTrain and Long Island Rail Road:** take the LIRR from Penn Station or Grand Central Madison to Jamaica, then the AirTrain. It is often faster than the subway and can beat a taxi at rush hour.\n- **Taxi:** yellow cabs between Manhattan and JFK use a flat fare plus surcharges, tolls and tip. Check the current fare on the official NYC Taxi and Limousine Commission or JFK websites.\n- **Ride-share and car service:** convenient with luggage, but prices rise at busy times and traffic on the Van Wyck Expressway can be heavy.\n\nYou pay the AirTrain fee when you enter or exit at Jamaica or Howard Beach. Riding the AirTrain **between terminals** inside the airport is free."
+    },
+    {
+      "heading": "How early should you arrive at JFK?",
+      "body": "As general guidance, arrive at least **three hours before an international flight** and **two hours before a domestic flight**. Allow more time on Thanksgiving, Christmas and summer weekends, early mornings and during construction-related changes to roads and drop-off areas.\n\nCheck your airline's own recommendation and its **check-in and bag-drop cutoff times**, which can be earlier than you expect for international flights. If you are checking bags, online check-in and a mobile boarding pass can save time at the counter."
+    },
+    {
+      "heading": "How can you get through security faster?",
+      "body": "Security lines at JFK can be long at peak times. To make the process quicker:\n\n- **TSA PreCheck** and **CLEAR** lanes are available at most JFK checkpoints for eligible travelers.\n- Follow the **TSA 3-1-1 rule** for liquids in carry-on bags, and keep large electronics easy to reach.\n- Have your boarding pass and a REAL ID-compliant license or passport ready.\n- Check estimated wait times in your airline's app or on the airport website where available.\n\nIf you are flying internationally, your passport is your ID at security as well as at the gate."
+    },
+    {
+      "heading": "What if you have a connection at JFK?",
+      "body": "If both of your flights are in the **same terminal**, connecting is usually straightforward. If they are in **different terminals**, you normally need to leave the secure area, take the free AirTrain to the other terminal, possibly re-check your bags and go through security again. This can take a long time, so allow a generous connection.\n\nArriving from abroad, you clear **US immigration and customs** at JFK even if you are connecting to another US city. You collect your checked bags, clear customs, then re-check them for your onward flight. US citizens may be able to speed up immigration with **Mobile Passport Control** or **Global Entry**.\n\nIf you book through our site, ask our agent when they call about the minimum connection time and whether your flights are on one ticket. Tickets booked together give you more protection if your first flight is late.\n\nIf JFK is your final destination after an international flight, follow the signs for passport control, then baggage claim and customs. Once you are in the arrivals hall, follow the signs for the AirTrain, taxis or ride-share pickup. Arriving passengers should be ready for long lines at busy times, especially when several wide-body flights land close together."
+    },
+    {
+      "heading": "What is there to do at JFK while you wait?",
+      "body": "The larger terminals, especially Terminals 4, 5 and 8, have a good choice of restaurants, cafés, shops and duty-free stores. Free Wi-Fi is available, and there are charging points throughout. Several lounges are open to members, eligible premium passengers and some credit card holders.\n\nIf you have a long layover or an early flight, the **TWA Hotel**, set in the restored TWA Flight Center next to Terminal 5, is inside the airport. Families can find nursing rooms in the terminals, and there are pet relief areas for travelers flying with animals."
+    },
+    {
+      "heading": "Where do you fly from JFK?",
+      "body": "JFK is New York's main gateway for long-haul flights. Popular routes on our site include [New York to London](/flights/new-york-to-london/), [New York to Paris](/flights/new-york-to-paris/), [New York to Rome](/flights/new-york-to-rome/), [New York to Delhi](/flights/new-york-to-delhi/), [New York to Dubai](/flights/new-york-to-dubai/), [New York to Cancún](/flights/new-york-to-cancun/) and [New York to San Juan](/flights/new-york-to-san-juan/), plus domestic routes such as [New York to Los Angeles](/flights/new-york-to-los-angeles/).\n\nNewark (EWR) and LaGuardia (LGA) also serve New York, and comparing all three can sometimes turn up a better fare. Browse [all flights from New York](/flights/from-new-york/) to compare."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I find out which JFK terminal I am flying from?",
+      "a": "Check your airline's website or app, your booking confirmation or boarding pass, and the official JFK website a day or two before you fly. Terminals are changing during the redevelopment, so do not rely on an old trip."
+    },
+    {
+      "q": "Can you walk between terminals at JFK?",
+      "a": "Generally no. Terminals are separate buildings, so use the AirTrain, which is free between terminals. You will usually need to go through security again in the new terminal."
+    },
+    {
+      "q": "Is the AirTrain at JFK free?",
+      "a": "Riding between terminals and to the parking and rental car stations is free. You pay a fee when you enter or exit the AirTrain at Jamaica or Howard Beach stations."
+    },
+    {
+      "q": "How long does it take to get from JFK to Manhattan?",
+      "a": "Roughly 35 to 75 minutes by AirTrain and train, depending on whether you use the LIRR or the subway, and about 45 to 90 minutes by taxi depending on traffic."
+    },
+    {
+      "q": "What are New Terminal One and the new Terminal 6?",
+      "a": "They are new terminals being built as part of JFK's redevelopment to replace older Terminals 1 and 7. They are opening in phases, and airlines are moving into them over time."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official JFK Airport website (Port Authority of NY & NJ)",
+      "url": "https://www.jfkairport.com/"
+    },
+    {
+      "label": "JFK Airport redevelopment program",
+      "url": "https://www.anewjfk.com/"
+    },
+    {
+      "label": "TSA: Liquids, aerosols and gels rule",
+      "url": "https://www.tsa.gov/travel/security-screening/liquids-aerosols-gels-rule"
+    },
+    {
+      "label": "US Customs and Border Protection: Mobile Passport Control",
+      "url": "https://www.cbp.gov/travel/us-citizens/mobile-passport-control"
+    }
+  ],
+  "related": {
+    "routes": [
+      "new-york-to-london",
+      "new-york-to-paris",
+      "new-york-to-rome",
+      "new-york-to-san-juan",
+      "new-york-to-los-angeles"
+    ],
+    "cities": ["new-york", "london", "paris"]
+  },
+  "todo": [
+    "TODO-VERIFY: current terminal assignments and opening status of New Terminal One and new Terminal 6 on jfkairport.com.",
+    "TODO-VERIFY: AirTrain free between terminals and to parking/rental car stations; fee only at Jamaica and Howard Beach.",
+    "TODO-VERIFY: /flights/from-new-york/ hub page is published (validator accepts it)."
+  ]
+}

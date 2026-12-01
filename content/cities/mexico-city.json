@@ -1,0 +1,182 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "mexico-city",
+  "updated": "2026-12-01",
+  "summary": "Mexico City is best visited from March to May and in October and November, when days are dry and mild, with highs in the 70s °F. Most international flights arrive at Benito Juárez International Airport (MEX), close to the center, and visitors get around by ride-share, Metro, Metrobús and on foot in walkable neighborhoods.",
+  "image": {
+    "src": "/images/destinations/mexico-city/palacio-de-bellas-artes-mexico-city.webp",
+    "alt": "Palacio de Bellas Artes in the historic center of Mexico City",
+    "credit": "Photo: Alex Covarrubias (CC BY 2.5), via Wikimedia Commons"
+  },
+  "overview": "Mexico City (Ciudad de México, or CDMX) is one of the largest cities in the Americas and the country's capital. Built on the ruins of the Aztec capital Tenochtitlan, it layers pre-Hispanic temples, colonial churches and modern architecture within a few blocks.\n\nThe city sits at about **7,350 feet (2,240 meters)** above sea level, so take it easy on your first day. Visitors usually base themselves in the **Centro Histórico**, or in leafy **Roma** and **Condesa**, known for cafés, parks and some of the best food in the country.",
+  "bestTimeToVisit": "**March to May** is warm and dry, and jacaranda trees bloom purple across the city in early spring. April and May are the warmest months, with highs around 80 °F.\n\n**October and November** are mild and include **Día de Muertos** (Day of the Dead) around November 1–2, with altars, parades and marigolds everywhere.\n\n**June to September** is the rainy season, with frequent afternoon and evening downpours, though mornings are often clear. **December to February** is dry and sunny but chilly at night, sometimes in the low 40s °F.",
+  "climate": {
+    "source": "Approximate averages based on Mexico's National Meteorological Service (SMN) climate normals for Mexico City (Tacubaya)",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 72,
+        "lowF": 43,
+        "rainyDays": 2
+      },
+      {
+        "month": "Feb",
+        "highF": 75,
+        "lowF": 45,
+        "rainyDays": 2
+      },
+      {
+        "month": "Mar",
+        "highF": 79,
+        "lowF": 48,
+        "rainyDays": 3
+      },
+      {
+        "month": "Apr",
+        "highF": 80,
+        "lowF": 51,
+        "rainyDays": 6
+      },
+      {
+        "month": "May",
+        "highF": 80,
+        "lowF": 53,
+        "rainyDays": 10
+      },
+      {
+        "month": "Jun",
+        "highF": 77,
+        "lowF": 54,
+        "rainyDays": 17
+      },
+      {
+        "month": "Jul",
+        "highF": 74,
+        "lowF": 53,
+        "rainyDays": 21
+      },
+      {
+        "month": "Aug",
+        "highF": 75,
+        "lowF": 53,
+        "rainyDays": 20
+      },
+      {
+        "month": "Sep",
+        "highF": 73,
+        "lowF": 53,
+        "rainyDays": 17
+      },
+      {
+        "month": "Oct",
+        "highF": 73,
+        "lowF": 50,
+        "rainyDays": 9
+      },
+      {
+        "month": "Nov",
+        "highF": 73,
+        "lowF": 46,
+        "rainyDays": 3
+      },
+      {
+        "month": "Dec",
+        "highF": 72,
+        "lowF": 44,
+        "rainyDays": 2
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Zócalo and the Centro Histórico",
+      "description": "One of the largest public squares in the world, framed by the Metropolitan Cathedral and the National Palace, with the ruins of the Templo Mayor alongside."
+    },
+    {
+      "name": "National Museum of Anthropology",
+      "description": "Mexico's most important museum, in Chapultepec Park, home to the Aztec Sun Stone and outstanding collections from Mexico's ancient cultures. Closed Mondays."
+    },
+    {
+      "name": "Chapultepec Park and Castle",
+      "description": "A huge urban park with lakes, museums and the hilltop Chapultepec Castle, which houses the National History Museum and offers city views."
+    },
+    {
+      "name": "Frida Kahlo Museum (Casa Azul)",
+      "description": "The blue house in Coyoacán where Frida Kahlo was born and lived. Tickets are timed and often sell out, so book online well ahead."
+    },
+    {
+      "name": "Teotihuacán",
+      "description": "The vast ancient city with the Pyramids of the Sun and Moon, roughly 30 miles northeast. Go early for cooler temperatures; hot-air balloon flights operate at dawn."
+    },
+    {
+      "name": "Xochimilco",
+      "description": "Colorful trajinera boats glide along ancient canals in the south of the city, accompanied by floating food vendors and mariachi bands. Liveliest on weekends."
+    },
+    {
+      "name": "Palacio de Bellas Artes",
+      "description": "A white marble Art Nouveau and Art Deco palace next to the Alameda Central, with murals by Rivera, Siqueiros and Orozco and performances of the Ballet Folklórico."
+    },
+    {
+      "name": "Roma and Condesa",
+      "description": "Walkable, tree-lined neighborhoods with Art Deco buildings, parks, cafés, mezcal bars and some of the city's best taquerías and restaurants."
+    }
+  ],
+  "gettingAround": "**Ride-share apps** are widely used, inexpensive and convenient, especially at night. The **Metro** is very cheap and extensive but extremely crowded at rush hour.\n\n- **From MEX:** use authorized taxis from the pre-paid booths inside the terminal, or a ride-share. Metrobús Line 4 connects both terminals with the Centro Histórico, and the Metro's Terminal Aérea station serves Terminal 1. The drive to Roma or the Centro is often 20–40 minutes, longer at peak times.\n- **Metro and Metrobús** use a rechargeable Mexico City mobility card.\n- **Walking** is the best way to explore Centro, Roma, Condesa and Coyoacán.\n- **Ecobici** bike share and the car-free Paseo de la Reforma on Sunday mornings are popular with locals.",
+  "costs": [
+    {
+      "item": "Metro ride",
+      "cost": "About MXN 5 (well under $1)"
+    },
+    {
+      "item": "Tacos al pastor at a street stand",
+      "cost": "About MXN 15–30 each ($1–2)"
+    },
+    {
+      "item": "Mid-range dinner for one",
+      "cost": "About MXN 400–800 ($20–45)"
+    },
+    {
+      "item": "Mid-range hotel in Roma or Condesa, per night",
+      "cost": "Roughly $90–180"
+    },
+    {
+      "item": "National Museum of Anthropology entry",
+      "cost": "Roughly MXN 100–110 ($5–6)"
+    }
+  ],
+  "tips": [
+    "Drink bottled or filtered water; tap water is not considered safe to drink.",
+    "Use ride-share apps or authorized taxis rather than hailing cabs on the street.",
+    "Pace yourself on day one; the high altitude can cause shortness of breath and headaches.",
+    "Bring a light rain jacket from June to September and a warm layer for evenings year-round.",
+    "Tip about 10–15% in sit-down restaurants; carry small peso bills for street food and markets."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Mexico City?",
+      "a": "March and April are warm, dry and colorful with jacaranda blooms. Late October to early November is popular for Day of the Dead celebrations."
+    },
+    {
+      "q": "How high is Mexico City?",
+      "a": "About 7,350 feet (2,240 meters) above sea level. Most visitors adjust within a day or two; stay hydrated and limit alcohol at first."
+    },
+    {
+      "q": "How do I get from the airport to the city center?",
+      "a": "Authorized pre-paid taxis and ride-shares are the simplest options. Metrobús Line 4 and the Metro are cheaper but less practical with luggage."
+    },
+    {
+      "q": "How many days do you need in Mexico City?",
+      "a": "Four to five days covers the Centro Histórico, Chapultepec, Coyoacán, Roma and Condesa, plus a day trip to Teotihuacán."
+    },
+    {
+      "q": "Are there direct flights to Mexico City from the US?",
+      "a": "Yes, many US cities have nonstop flights. See [Los Angeles to Mexico City](/flights/los-angeles-to-mexico-city/) or [all flights to Mexico City](/flights/to-mexico-city/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against SMN 1991–2020 normals for Tacubaya; rainy day counts are approximate.",
+    "TODO-VERIFY: Metro fare, Metrobús Line 4 airport stops and airport taxi process.",
+    "TODO-VERIFY: Museum of Anthropology entry fee and closing day; Casa Azul ticketing.",
+    "TODO-VERIFY: cost estimates in MXN and USD exchange rate."
+  ]
+}

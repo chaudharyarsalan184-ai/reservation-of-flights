@@ -1,0 +1,183 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "tokyo",
+  "updated": "2026-12-01",
+  "summary": "Tokyo is best visited in spring (late March to May) for cherry blossoms and in autumn (October to November) for mild weather and fall colors, with highs in the 60s and 70s °F. Haneda (HND) is closest to the center, Narita (NRT) is farther out, and trains and subways reach nearly everywhere.",
+  "image": {
+    "src": "/images/destinations/tokyo/shibuya-crossing-tokyo.webp",
+    "alt": "Shibuya Crossing in Tokyo at night",
+    "credit": "Photo: Moyan Brenn from Italy (CC BY 2.0), via Wikimedia Commons"
+  },
+  "overview": "Tokyo is Japan's capital and one of the largest metropolitan areas in the world, yet it is famously safe, clean and efficient. Rather than one downtown, it is a collection of distinct districts: neon-lit **Shinjuku** and **Shibuya**, traditional **Asakusa**, upscale **Ginza**, and the electronics and anime shops of **Akihabara**.\n\nThe food scene is exceptional at every price, from convenience-store snacks and ramen counters to celebrated sushi restaurants. Allow at least four or five days, plus day trips to places such as Nikko, Kamakura or Hakone.",
+  "bestTimeToVisit": "**Spring (late March to May)** is the most popular season. Cherry blossoms usually peak in Tokyo in late March or early April, though timing varies each year. Hotels fill quickly, and **Golden Week** (late April to early May) is very busy across Japan.\n\n**Autumn (October to November)** brings clear skies, comfortable temperatures and colorful leaves, typically peaking in late November in the city.\n\n**June to mid-July** is the rainy season (tsuyu). **Late July and August** are hot and humid, often near 90 °F, and typhoons can affect travel from roughly August to October. **Winter** is cool, dry and sunny, with highs around 50 °F and rare snow.",
+  "climate": {
+    "source": "Approximate averages based on Japan Meteorological Agency 1991–2020 climate normals for Tokyo",
+    "months": [
+      {
+        "month": "Jan",
+        "highF": 50,
+        "lowF": 34,
+        "rainyDays": 4
+      },
+      {
+        "month": "Feb",
+        "highF": 51,
+        "lowF": 36,
+        "rainyDays": 6
+      },
+      {
+        "month": "Mar",
+        "highF": 57,
+        "lowF": 41,
+        "rainyDays": 10
+      },
+      {
+        "month": "Apr",
+        "highF": 66,
+        "lowF": 50,
+        "rainyDays": 10
+      },
+      {
+        "month": "May",
+        "highF": 73,
+        "lowF": 59,
+        "rainyDays": 11
+      },
+      {
+        "month": "Jun",
+        "highF": 78,
+        "lowF": 66,
+        "rainyDays": 12
+      },
+      {
+        "month": "Jul",
+        "highF": 86,
+        "lowF": 73,
+        "rainyDays": 11
+      },
+      {
+        "month": "Aug",
+        "highF": 88,
+        "lowF": 75,
+        "rainyDays": 8
+      },
+      {
+        "month": "Sep",
+        "highF": 81,
+        "lowF": 69,
+        "rainyDays": 11
+      },
+      {
+        "month": "Oct",
+        "highF": 71,
+        "lowF": 59,
+        "rainyDays": 10
+      },
+      {
+        "month": "Nov",
+        "highF": 62,
+        "lowF": 48,
+        "rainyDays": 7
+      },
+      {
+        "month": "Dec",
+        "highF": 54,
+        "lowF": 39,
+        "rainyDays": 5
+      }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Senso-ji Temple, Asakusa",
+      "description": "Tokyo's oldest temple, approached through the Kaminarimon gate and the Nakamise shopping street. Visit early or after dark to avoid the crowds."
+    },
+    {
+      "name": "Meiji Jingu",
+      "description": "A Shinto shrine dedicated to Emperor Meiji, set in a large forest next to Harajuku. A calm contrast to the busy streets nearby."
+    },
+    {
+      "name": "Shibuya Crossing",
+      "description": "The famous scramble intersection, best viewed from above at Shibuya Sky or from cafés overlooking the square."
+    },
+    {
+      "name": "Shinjuku Gyoen National Garden",
+      "description": "A large garden blending Japanese, English and French styles, one of the city's best cherry-blossom and autumn-color spots. Small entry fee."
+    },
+    {
+      "name": "Tsukiji Outer Market",
+      "description": "Stalls and small restaurants selling fresh seafood, tamagoyaki and snacks. The wholesale fish market moved to Toyosu in 2018."
+    },
+    {
+      "name": "teamLab digital art museums",
+      "description": "Immersive digital art installations at teamLab Planets in Toyosu and teamLab Borderless in Azabudai Hills. Timed tickets often sell out."
+    },
+    {
+      "name": "Tokyo Skytree",
+      "description": "A 634-meter (about 2,080-foot) broadcasting tower with observation decks and, on clear days, views of Mount Fuji."
+    },
+    {
+      "name": "Akihabara",
+      "description": "A district packed with electronics stores, anime and manga shops, retro game arcades and themed cafés."
+    }
+  ],
+  "gettingAround": "Tokyo's **trains and subways** are fast, punctual and extensive. Load a rechargeable IC card such as Suica or PASMO, or add one to your phone's wallet, and simply tap in and out.\n\n- **From Haneda:** the Keikyu Line and the Tokyo Monorail reach central Tokyo in roughly 20–40 minutes; airport limousine buses serve major hotels. See our [Haneda airport guide](/airports/tokyo-haneda-airport-hnd/).\n- **From Narita:** the Keisei Skyliner reaches Ueno in about 40–45 minutes, and the JR Narita Express (N'EX) runs to Tokyo Station, Shinjuku and Shibuya in about an hour or more.\n- **Taxis** are clean and safe but expensive; doors open automatically.\n- **Avoid rush hours** (roughly 7:30–9:30 am) when trains are extremely crowded, especially with luggage.",
+  "costs": [
+    {
+      "item": "Subway or train ride within central Tokyo",
+      "cost": "About ¥180–330 ($1.20–2.20)"
+    },
+    {
+      "item": "Bowl of ramen",
+      "cost": "About ¥1,000–1,500 ($7–10)"
+    },
+    {
+      "item": "Mid-range dinner for one (izakaya or restaurant)",
+      "cost": "About ¥3,000–6,000 ($20–40)"
+    },
+    {
+      "item": "Mid-range hotel, per night",
+      "cost": "About ¥18,000–35,000 ($120–235), higher in cherry blossom season"
+    },
+    {
+      "item": "Shibuya Sky observation deck",
+      "cost": "Roughly ¥2,500–3,500 ($17–24)"
+    }
+  ],
+  "tips": [
+    "Tipping is not customary in Japan and can cause confusion; excellent service is standard.",
+    "Carry some cash: cards are widely accepted in Tokyo, but small restaurants, shrines and markets may be cash-only.",
+    "Japan uses Type A two-pin plugs at 100 volts, so most US two-prong devices work without an adapter; three-prong plugs need one.",
+    "Book cherry-blossom-season hotels and teamLab tickets well in advance.",
+    "Keep phone calls off trains and carry your trash with you; public bins are rare."
+  ],
+  "faqs": [
+    {
+      "q": "When is cherry blossom season in Tokyo?",
+      "a": "Cherry blossoms usually peak in Tokyo in late March or early April. Exact dates change every year, so follow the official forecasts released in early spring."
+    },
+    {
+      "q": "Which airport is better for Tokyo, Haneda or Narita?",
+      "a": "[Haneda (HND)](/airports/tokyo-haneda-airport-hnd/) is much closer to central Tokyo, often 30 minutes or less by train. Narita (NRT) is about an hour or more away but also has many international flights."
+    },
+    {
+      "q": "How many days do you need in Tokyo?",
+      "a": "Four to five days covers the main districts and sights. Add a day or two for trips to Nikko, Kamakura or Hakone."
+    },
+    {
+      "q": "Do US citizens need a visa for Japan?",
+      "a": "US passport holders can visit Japan visa-free for short tourist stays. Check current entry rules with the Japanese embassy or US State Department before you travel."
+    },
+    {
+      "q": "Are there nonstop flights from Los Angeles to Tokyo?",
+      "a": "Yes, several airlines fly nonstop from Los Angeles to Haneda and Narita. See [Los Angeles to Tokyo flights](/flights/los-angeles-to-tokyo/) or [all flights to Tokyo](/flights/to-tokyo/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against JMA 1991–2020 normals for Tokyo (rainy days ≥1 mm).",
+    "TODO-VERIFY: Suica/PASMO card availability for visitors and mobile options.",
+    "TODO-VERIFY: Skyliner and N'EX journey times; Haneda train times.",
+    "TODO-VERIFY: Japan visa-free stay length for US citizens and any new pre-arrival authorization.",
+    "TODO-VERIFY: cost estimates in JPY and USD exchange rate; Shibuya Sky price."
+  ]
+}
