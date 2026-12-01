@@ -3,7 +3,10 @@ import Link from 'next/link';
 import { Suspense } from 'react';
 import { airlineName } from '@content/airline-index';
 import { FaqList } from '@/components/content/blocks';
-import { CityCards } from '@/components/content/destination-cards';
+import { AIRPORT_INDEX } from '@content/airport-index';
+import { DestinationMosaic } from '@/components/home/destination-mosaic';
+import { HeroSky, PlaneGlyph } from '@/components/home/hero-sky';
+import { TripStyles } from '@/components/home/trip-styles';
 import { DealGrid, DealGridSkeleton, NoDealsMessage } from '@/components/fares/deal-cards';
 import { FromPrice } from '@/components/fares/route-fares';
 import { SearchWidget } from '@/components/search/search-widget';
@@ -48,16 +51,34 @@ const WHY: { icon: IconName; title: string; body: string }[] = [
   },
 ];
 
-const STEPS = [
+const FACTS: { icon: IconName; title: string; body: string }[] = [
   {
+    icon: 'tag',
+    title: `${ROUTES.filter((r) => r.priceTracked).length} routes`,
+    body: 'Fares checked every day',
+  },
+  {
+    icon: 'map-pin',
+    title: `${Math.floor(AIRPORT_INDEX.length / 10) * 10}+ airports`,
+    body: 'In our airport search',
+  },
+  { icon: 'headset', title: 'Real agents', body: 'Confirm every booking' },
+  { icon: 'lock', title: 'No card details', body: 'Ever entered online' },
+];
+
+const STEPS: { icon: IconName; title: string; body: string }[] = [
+  {
+    icon: 'search',
     title: 'Search and compare',
     body: 'Enter your route and dates to see live fares from many airlines, then pick the flight that suits you.',
   },
   {
+    icon: 'users',
     title: 'Send your details',
     body: 'Add passenger names and your phone number. No payment details are needed at this stage.',
   },
   {
+    icon: 'phone',
     title: 'An agent calls you',
     body: `A travel agent calls${SITE.callbackWithinMinutes ? ` within about ${SITE.callbackWithinMinutes} minutes during opening hours` : ''} to confirm the fare and complete your booking.`,
   },
@@ -93,39 +114,50 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Hero: full-bleed band, search form is the primary action */}
-      <section className="relative w-full overflow-hidden bg-band text-band-fg">
-        <div
-          aria-hidden
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(55%_80%_at_95%_0%,rgb(30_107_255/0.5),transparent_60%),radial-gradient(45%_70%_at_0%_100%,rgb(255_91_58/0.22),transparent_60%)]"
-        />
-        <div className="relative container-page grid gap-10 py-[clamp(2.5rem,1.5rem+5vw,6.5rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,30rem)] lg:items-center xl:gap-20">
-          <div>
-            <Badge tone="inverse" icon="headset">
+      {/* Hero: animated sky; the whole search form fits on the first screen (phone and desktop). */}
+      <section className="hero-sky relative isolate w-full overflow-hidden text-white">
+        <HeroSky />
+        <div className="container-page pt-5 pb-[clamp(3rem,2rem+5vw,7rem)] sm:pt-10 lg:pt-[clamp(2.5rem,1rem+3vw,4.5rem)]">
+          <div className="max-w-[46rem]">
+            <Badge tone="inverse" icon="headset" className="hidden sm:inline-flex">
               Real agents · No card details online
             </Badge>
-            <h1 className="mt-5 max-w-3xl text-display text-white">
-              Cheap flights, booked with a real travel agent
+            <h1 className="text-[clamp(1.75rem,1.1rem+2.9vw,3.75rem)] leading-[1.06] tracking-[-0.02em] text-white sm:mt-5">
+              Cheap flights, booked with a{' '}
+              <span className="bg-gradient-to-r from-sky-300 via-white to-coral-300 bg-clip-text text-transparent">
+                real travel agent
+              </span>
             </h1>
-            <p className="mt-5 max-w-2xl text-lead text-navy-100">
-              Compare fares from hundreds of airlines on routes from New York, Los Angeles, Chicago,
-              Miami and beyond. Pick your flight online and a travel agent calls you to confirm the
-              price and seats, so you always know exactly what you are paying for.
+            <p className="mt-4 hidden max-w-2xl text-lead text-navy-100 sm:block">
+              Compare live fares from hundreds of airlines. Pick your flight and an agent calls you
+              to confirm the price and seats. No card details online.
             </p>
-            <ul className="mt-8 flex flex-wrap gap-x-6 gap-y-3 text-[0.9375rem] text-navy-100">
-              {['Fares checked daily', 'Clear price breakdown', 'Help from real people'].map(
-                (t) => (
-                  <li key={t} className="flex items-center gap-2">
-                    <Icon name="check-circle" size={18} className="text-sky-300" />
-                    {t}
-                  </li>
-                ),
-              )}
-            </ul>
           </div>
-          <SearchWidget />
+          <SearchWidget
+            layout="hero"
+            className="mt-4 shadow-[0_30px_80px_-24px_rgb(6_15_31/0.75)] ring-1 ring-white/30 sm:mt-8 lg:mt-10"
+          />
         </div>
       </section>
+
+      {/* Key facts strip */}
+      <div className="relative z-10 container-page -mt-6 sm:-mt-10">
+        <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius-card)] border border-border bg-border shadow-raised lg:grid-cols-4">
+          {FACTS.map((f) => (
+            <li key={f.title} className="flex items-center gap-3 bg-surface p-4 sm:gap-4 sm:p-5">
+              <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-primary-soft text-link">
+                <Icon name={f.icon} size={22} />
+              </span>
+              <span className="min-w-0">
+                <span className="block font-display text-lg leading-tight font-extrabold sm:text-xl">
+                  {f.title}
+                </span>
+                <span className="block text-sm text-fg-muted">{f.body}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+      </div>
 
       <Section>
         <SectionHeading
@@ -199,7 +231,21 @@ export default function HomePage() {
             </ButtonLink>
           }
         />
-        <CityCards cities={featured} />
+        <DestinationMosaic cities={featured} />
+      </Section>
+
+      <Section tone="subtle" width="wide">
+        <SectionHeading
+          eyebrow="Trip styles"
+          title="Explore by the way you travel"
+          description="Last-minute escapes, family vacations, business trips and more."
+          action={
+            <ButtonLink href={urls.deals()} variant="secondary">
+              All deals <Icon name="arrow-right" size={18} />
+            </ButtonLink>
+          }
+        />
+        <TripStyles />
       </Section>
 
       <Section tone="band">
@@ -228,26 +274,37 @@ export default function HomePage() {
           title="Book your flight in three steps"
           align="center"
         />
-        <ol className="mx-auto grid max-w-5xl gap-6 md:grid-cols-3">
-          {STEPS.map((s, i) => (
-            <li
-              key={s.title}
-              className="relative rounded-[var(--radius-card)] border border-border bg-surface p-6 text-center shadow-card"
-            >
-              <span className="mx-auto grid size-12 place-items-center rounded-full bg-primary font-display text-lg font-bold text-primary-fg">
-                {i + 1}
-              </span>
-              <h3 className="mt-4 text-lg">{s.title}</h3>
-              <p className="mt-2 text-[0.9375rem] text-fg-muted">{s.body}</p>
-            </li>
-          ))}
-        </ol>
+        <div className="relative mx-auto max-w-5xl">
+          {/* Dashed flight path between the steps, with a plane flying along it. */}
+          <div
+            aria-hidden
+            className="fly-track absolute inset-x-[16.6%] top-10 hidden border-t-2 border-dashed border-sky-200 md:block dark:border-navy-600"
+          >
+            <span className="fly-across absolute -top-[0.9rem] -left-4 block size-7 text-link">
+              <PlaneGlyph />
+            </span>
+          </div>
+          <ol className="relative grid gap-10 md:grid-cols-3 md:gap-8">
+            {STEPS.map((s, i) => (
+              <li key={s.title} className="text-center">
+                <span className="relative z-10 mx-auto grid size-20 place-items-center rounded-full bg-surface text-link shadow-raised ring-8 ring-bg">
+                  <Icon name={s.icon} size={30} />
+                  <span className="absolute -top-1 -right-1 grid size-7 place-items-center rounded-full bg-cta font-display text-sm font-bold text-white">
+                    {i + 1}
+                  </span>
+                </span>
+                <h3 className="mt-5 text-xl">{s.title}</h3>
+                <p className="mx-auto mt-2 max-w-xs text-[0.9375rem] text-fg-muted">{s.body}</p>
+              </li>
+            ))}
+          </ol>
+        </div>
       </Section>
 
       <Section tone="subtle">
         <div className="grid gap-12 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.4fr)]">
           <div>
-            <SectionHeading eyebrow="Travel guides" title="Plan smarter trips" />
+            <SectionHeading eyebrow="Blog" title="Plan smarter trips" />
             <ul className="flex flex-col gap-4">
               {guides.map((g) => (
                 <li key={g.slug}>
@@ -265,7 +322,7 @@ export default function HomePage() {
               ))}
             </ul>
             <ButtonLink href={urls.guides()} variant="secondary" className="mt-6">
-              All travel guides <Icon name="arrow-right" size={18} />
+              Read the blog <Icon name="arrow-right" size={18} />
             </ButtonLink>
           </div>
           <FaqList faqs={HOME_FAQS} id="home-faq" />

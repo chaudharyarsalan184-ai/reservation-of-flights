@@ -3,22 +3,18 @@
 import { clsx } from 'clsx';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { useEffect, useMemo, useState, useSyncExternalStore, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import { buttonClasses } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
-import { localToday } from '@/lib/dates';
 import { buildSearchUrl, type Cabin, type FlightSearch } from '@/lib/search/params';
 import { AirportCombobox, airportValue, type AirportValue } from './airport-combobox';
 import { DateRangePicker } from './date-range-picker';
-import { TravelersPicker, travelersSummary, type Travelers } from './travelers-picker';
+import { TravelersPicker, type Travelers } from './travelers-picker';
 
 type Trip = 'round' | 'oneway' | 'multi';
 type Errors = Partial<Record<'from' | 'to' | 'depart' | 'ret', string>>;
 
-const RECENT_KEY = 'rof:recent-searches';
-const MAX_RECENT = 4;
-
-interface Recent {
+interface Query {
   trip: 'round' | 'oneway';
   from: string;
   to: string;
@@ -30,39 +26,45 @@ interface Recent {
   cabin: Cabin;
 }
 
-function parseRecent(raw: string): Recent[] {
-  try {
-    const list = JSON.parse(raw) as Recent[];
-    // Only read the clock when there is something to filter: on the server the list is always
-    // empty, and reading the time during prerender is not allowed with Cache Components.
-    if (!Array.isArray(list) || !list.length) return [];
-    const today = localToday();
-    return list.filter((r) => r.depart >= today).slice(0, MAX_RECENT);
-  } catch {
-    return [];
-  }
-}
-
-const subscribeStorage = (cb: () => void) => {
-  window.addEventListener('storage', cb);
-  return () => window.removeEventListener('storage', cb);
-};
-
-function saveRecent(r: Recent) {
-  try {
-    const list = parseRecent(localStorage.getItem(RECENT_KEY) ?? '[]').filter(
-      (x) =>
-        !(x.from === r.from && x.to === r.to && x.depart === r.depart && x.return === r.return),
-    );
-    localStorage.setItem(RECENT_KEY, JSON.stringify([r, ...list].slice(0, MAX_RECENT)));
-  } catch {
-    /* storage unavailable (private mode) */
-  }
-}
+/**
+ * Grid classes per layout. All breakpoints are container queries on the form itself.
+ * - stacked: hero card / sidebar, one field per row.
+ * - bar: results page, one row from 90rem.
+ * - hero: home page, compact on phones (swap button overlaps the From/To fields, travelers and
+ *   search share a row) and one row from 56rem, so the whole form fits on the first screen.
+ */
+const LAYOUTS = {
+  stacked: {
+    grid: 'mt-4 gap-4 @md:grid-cols-2',
+    fromTo: 'gap-4 @md:col-span-2',
+    swap: '@md:mb-0.5',
+    dates: '@md:col-span-2',
+    travelers: '@md:col-span-2',
+    submit: '@md:col-span-2',
+  },
+  bar: {
+    grid: 'mt-4 gap-4 @md:grid-cols-2 @[90rem]:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_minmax(0,1.7fr)_minmax(0,1.15fr)_auto] @[90rem]:items-start',
+    // In the wide bar layout the From/swap/To fields join the parent grid directly.
+    fromTo: 'gap-4 @md:col-span-2 @[90rem]:col-span-1 @[90rem]:contents',
+    swap: '@[90rem]:mt-7',
+    dates: '',
+    travelers: '',
+    submit: '@md:col-span-2 @[90rem]:col-span-1 @[90rem]:mt-7 @[90rem]:w-auto',
+  },
+  hero: {
+    grid: 'mt-3 grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-3 @md:grid-cols-2 @md:gap-4 @[56rem]:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_minmax(0,1.7fr)_minmax(0,1.3fr)_auto] @[56rem]:items-start',
+    fromTo: 'col-span-2 gap-3 @md:gap-4 @[56rem]:col-span-1 @[56rem]:contents',
+    // Phones: the swap button floats on the right, straddling the From and To inputs.
+    swap: 'absolute top-[4.4rem] right-3 z-10 shadow-sm @md:static @md:mb-0.5 @md:shadow-none @[56rem]:mt-7 @[56rem]:mb-0',
+    dates: 'col-span-2 @md:col-span-1',
+    travelers: 'col-span-2 min-w-0 @md:col-span-1',
+    submit: 'col-span-2 self-end @[56rem]:col-span-1 @[56rem]:mt-7 @[56rem]:w-auto',
+  },
+} as const;
 
 /**
  * Flight search widget: trip type, airport autocomplete, date range, travelers and cabin,
- * validation and recent searches. Navigates to /search/ with the canonical parameters.
+ * and validation. Navigates to /search/ with the canonical parameters.
  * `layout="bar"` is the wide horizontal version used on the results page.
  */
 export function SearchWidget({
@@ -73,7 +75,7 @@ export function SearchWidget({
   className,
 }: {
   initial?: Partial<FlightSearch>;
-  layout?: 'stacked' | 'bar';
+  layout?: 'stacked' | 'bar' | 'hero';
   title?: string;
   id?: string;
   className?: string;
@@ -91,12 +93,6 @@ export function SearchWidget({
     cabin: initial?.cabin ?? 'economy',
   });
   const [errors, setErrors] = useState<Errors>({});
-  const recentRaw = useSyncExternalStore(
-    subscribeStorage,
-    () => localStorage.getItem(RECENT_KEY) ?? '[]',
-    () => '[]',
-  );
-  const recent = useMemo(() => parseRecent(recentRaw), [recentRaw]);
   const [submitting, setSubmitting] = useState(false);
 
   function swap() {
@@ -121,7 +117,7 @@ export function SearchWidget({
     const found = validate();
     setErrors(found);
     if (Object.keys(found).length) return;
-    const search: Recent = {
+    const search: Query = {
       trip,
       from: from!.iata,
       to: to!.iata,
@@ -129,7 +125,6 @@ export function SearchWidget({
       ...(trip === 'round' ? { return: ret! } : {}),
       ...travelers,
     };
-    saveRecent(search);
     setSubmitting(true);
     router.push(buildSearchUrl(search));
   }
@@ -142,6 +137,8 @@ export function SearchWidget({
   }, []);
 
   const bar = layout === 'bar';
+  const hero = layout === 'hero';
+  const L = LAYOUTS[layout];
 
   return (
     <form
@@ -153,7 +150,7 @@ export function SearchWidget({
         'rounded-[var(--radius-card)] bg-surface text-fg shadow-raised',
         // Layout responds to the widget's own width (hero card, sidebar or full-width bar).
         '@container',
-        bar ? 'p-4 sm:p-5' : 'p-5 sm:p-6',
+        bar || hero ? 'p-4 sm:p-5' : 'p-5 sm:p-6',
         className,
       )}
     >
@@ -201,19 +198,11 @@ export function SearchWidget({
         </div>
       ) : (
         <>
-          <div
-            className={clsx(
-              'mt-4 grid gap-4',
-              bar
-                ? '@md:grid-cols-2 @[90rem]:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)_minmax(0,1.7fr)_minmax(0,1.15fr)_auto] @[90rem]:items-start'
-                : '@md:grid-cols-2',
-            )}
-          >
+          <div className={clsx('grid', L.grid)}>
             <div
               className={clsx(
-                'relative grid gap-4 @md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] @md:items-end',
-                // In the wide bar layout the From/swap/To fields join the parent grid directly.
-                bar ? '@md:col-span-2 @[90rem]:col-span-1 @[90rem]:contents' : '@md:col-span-2',
+                'relative grid @md:grid-cols-[minmax(0,1fr)_auto_minmax(0,1fr)] @md:items-end',
+                L.fromTo,
               )}
             >
               <AirportCombobox
@@ -229,8 +218,7 @@ export function SearchWidget({
                 aria-label="Swap origin and destination"
                 className={clsx(
                   'grid size-11 place-items-center self-end justify-self-center rounded-full border border-border-strong bg-surface text-fg-muted hover:border-primary hover:text-link',
-                  bar && '@[90rem]:mt-7',
-                  !bar && '@md:mb-0.5',
+                  L.swap,
                 )}
               >
                 <Icon name="swap" size={18} className="rotate-90 @md:rotate-0" />
@@ -243,7 +231,7 @@ export function SearchWidget({
                 error={errors.to}
               />
             </div>
-            <div className={clsx(!bar && '@md:col-span-2')}>
+            <div className={L.dates}>
               <DateRangePicker
                 trip={trip}
                 depart={depart}
@@ -256,49 +244,27 @@ export function SearchWidget({
                 errors={{ depart: errors.depart, ret: errors.ret }}
               />
             </div>
-            <div className={clsx(!bar && '@md:col-span-2')}>
+            <div className={L.travelers}>
               <TravelersPicker value={travelers} onChange={setTravelers} />
             </div>
             <button
               type="submit"
               disabled={submitting}
-              className={buttonClasses(
-                'cta',
-                'lg',
-                clsx(
-                  'w-full',
-                  bar
-                    ? '@md:col-span-2 @[90rem]:col-span-1 @[90rem]:mt-7 @[90rem]:w-auto'
-                    : '@md:col-span-2',
-                ),
-              )}
+              className={buttonClasses('cta', 'lg', clsx('w-full', L.submit))}
             >
               <Icon name="search" />
-              {submitting ? 'Searching…' : 'Search flights'}
+              {submitting ? (
+                'Searching…'
+              ) : hero ? (
+                <>
+                  <span className="hidden @[56rem]:inline @[84rem]:hidden">Search</span>
+                  <span className="@[56rem]:hidden @[84rem]:inline">Search flights</span>
+                </>
+              ) : (
+                'Search flights'
+              )}
             </button>
           </div>
-
-          {recent.length && !bar ? (
-            <div className="mt-4 border-t border-border pt-4">
-              <p className="text-sm font-semibold text-fg-muted">Recent searches</p>
-              <ul className="mt-2 flex flex-wrap gap-2">
-                {recent.map((r) => (
-                  <li key={`${r.from}-${r.to}-${r.depart}`}>
-                    <Link
-                      href={buildSearchUrl(r)}
-                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-border px-3 text-sm hover:border-primary hover:text-link"
-                      title={travelersSummary(r)}
-                    >
-                      <span className="font-semibold">
-                        {r.from} → {r.to}
-                      </span>
-                      <span className="text-fg-muted">{r.depart.slice(5).replace('-', '/')}</span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-            </div>
-          ) : null}
         </>
       )}
     </form>

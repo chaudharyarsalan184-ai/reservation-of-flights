@@ -10,6 +10,7 @@
  *   --eval="js"        run in the page before capturing (e.g. open a menu), waits 600 ms
  *   --name=menu        suffix for the file name
  *   --viewport         capture only the visible viewport (for menus, drawers, sticky header)
+ *   --height=640       viewport height (default 800 on phones, 1000 on desktop)
  *
  * Output: scripts/screenshots/<slug>-<width>.png; exits 1 if any width overflows.
  */
@@ -115,7 +116,7 @@ for (const width of WIDTHS) {
   const mobile = width < 768;
   await send('Emulation.setDeviceMetricsOverride', {
     width,
-    height: mobile ? 800 : 1000,
+    height: Number(flag('height') ?? (mobile ? 800 : 1000)),
     deviceScaleFactor: 1,
     mobile,
   });

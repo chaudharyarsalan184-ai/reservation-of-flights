@@ -20,7 +20,7 @@ export interface OgData {
 
 const HUBS: Record<string, OgData> = {
   home: {
-    eyebrow: 'Flights · Deals · Travel guides',
+    eyebrow: 'Flights · Deals · Blog',
     title: 'Cheap flights, booked with a real travel agent',
     subtitle: SITE.url.replace('https://', ''),
   },
@@ -50,7 +50,7 @@ const HUBS: Record<string, OgData> = {
     subtitle: 'Updated daily, linked to live search',
   },
   'travel-guides': {
-    eyebrow: 'Travel guides',
+    eyebrow: 'Blog',
     title: 'Practical advice for US travelers',
     subtitle: 'Booking tips, documents and airports',
   },
@@ -141,7 +141,7 @@ export function ogDataFor(segments: string[]): OgData | null {
   }
   if (first === 'travel-guides' && second) {
     const g = content.guide(second);
-    return g ? { eyebrow: 'Travel guide', title: g.title, subtitle: SITE.name } : null;
+    return g ? { eyebrow: 'Blog', title: g.title, subtitle: SITE.name } : null;
   }
   if (segments.length === 1) {
     const p = content.page(first);

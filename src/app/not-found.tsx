@@ -14,7 +14,7 @@ const SECTIONS: { label: string; href: string; icon: IconName }[] = [
   { label: 'Flight deals', href: urls.deals(), icon: 'tag' },
   { label: 'Destinations', href: urls.destinations(), icon: 'globe' },
   { label: 'Airports', href: urls.airports(), icon: 'building' },
-  { label: 'Travel guides', href: urls.guides(), icon: 'book-open' },
+  { label: 'Blog', href: urls.guides(), icon: 'book-open' },
   { label: 'Contact us', href: urls.contact(), icon: 'headset' },
 ];
 

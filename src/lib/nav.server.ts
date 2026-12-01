@@ -184,7 +184,7 @@ export function getMegaMenus(): MegaMenu[] {
 
 /** Plain top-level links shown after the mega-menus. */
 export const TOP_LINKS: NavLink[] = [
-  { label: 'Travel guides', href: urls.guides(), icon: 'book-open' },
+  { label: 'Blog', href: urls.guides(), icon: 'book-open' },
 ];
 
 export interface FooterColumn {
@@ -228,7 +228,7 @@ export function getFooterColumns(): FooterColumn[] {
         { label: 'About us', href: urls.about() },
         { label: 'Contact us', href: urls.contact() },
         { label: 'FAQ', href: urls.faq() },
-        { label: 'Travel guides', href: urls.guides() },
+        { label: 'Blog', href: urls.guides() },
         { label: 'Editorial policy', href: urls.editorialPolicy() },
       ],
     },

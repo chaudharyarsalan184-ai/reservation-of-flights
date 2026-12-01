@@ -8,7 +8,7 @@ import { pageMetadata } from '@/lib/seo/metadata';
 import { TOPIC_LABELS } from '@/lib/content/topics';
 
 export const metadata: Metadata = pageMetadata({
-  title: 'Travel Guides: Flight Booking Tips & Advice',
+  title: 'Blog: Flight Booking Tips & Travel Advice',
   description:
     'Practical travel guides: how to find cheap flights, when to book, entry requirements for US travelers, long-haul flight tips and airport guides.',
   path: urls.guides(),
@@ -22,9 +22,9 @@ export default function GuidesHubPage() {
         tone="subtle"
         crumbs={[
           { label: 'Home', href: urls.home() },
-          { label: 'Travel guides', href: urls.guides() },
+          { label: 'Blog', href: urls.guides() },
         ]}
-        title="Travel guides"
+        title="Blog"
         summary="Practical, regularly updated advice for US travelers: how to find cheaper flights, when to book international trips, what documents you need for popular destinations, how to cope with long-haul flights and how to get through busy airports. Every guide cites official sources where rules apply."
       />
       <div className="container-wide py-[clamp(2.5rem,2rem+3vw,5rem)]">

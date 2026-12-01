@@ -40,7 +40,7 @@ export function GET() {
     ),
     link('Airports', urls.airports(), 'terminals, airlines, transport to the city, lounges'),
     link('Airlines', urls.airlines(), 'alliances, hubs, cabins and baggage rules'),
-    link('Travel guides', urls.guides(), 'booking tips, entry requirements, long-haul advice'),
+    link('Blog', urls.guides(), 'booking tips, entry requirements, long-haul advice'),
     '',
     '## Flight routes',
     ...ROUTES.filter((r) => content.route(r.slug)).map((r) =>
@@ -65,7 +65,7 @@ export function GET() {
     '## Deal categories',
     ...DEAL_CATEGORIES.map((d) => link(d.name, urls.dealCategory(d.slug), d.short)),
     '',
-    '## Travel guides',
+    '## Blog',
     ...content.guides().map((g) => link(g.title, urls.guide(g.slug), g.description)),
     '',
     '## About and policies',

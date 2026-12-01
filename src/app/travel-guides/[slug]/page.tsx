@@ -98,7 +98,7 @@ export default async function GuidePage({ params }: Props) {
           <Breadcrumbs
             items={[
               { label: 'Home', href: urls.home() },
-              { label: 'Travel guides', href: urls.guides() },
+              { label: 'Blog', href: urls.guides() },
               { label: g.title, href: urls.guide(g.slug) },
             ]}
           />
