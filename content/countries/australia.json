@@ -1,0 +1,67 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "australia",
+  "updated": "2026-12-01",
+  "summary": "Australia is a long-haul trip from the US, with nonstop flights from Los Angeles to Sydney taking roughly 14 to 15 hours. Sydney, Melbourne and Brisbane are the main gateways. US citizens need an Electronic Travel Authority (ETA, subclass 601) before departure, applied for through the official app. The currency is the Australian dollar.",
+  "overview": "[Sydney](/destinations/oceania/australia/sydney/) is the usual first stop, with its Opera House, Harbour Bridge and beaches such as Bondi and Manly. From there, travelers fly on to Melbourne for food and culture, Queensland for the Great Barrier Reef, or the outback around Uluru.\n\nDistances are huge, so most visitors use domestic flights between regions. Allow a day to recover from jet lag: you lose a calendar day flying west across the Pacific.",
+  "essentials": {
+    "currency": "Australian dollar (AUD, $)",
+    "languages": "English",
+    "plugTypes": "Type I, 230 V",
+    "timeZones": "Three main zones: Eastern (UTC+10), Central (UTC+9:30) and Western (UTC+8). New South Wales, Victoria, Tasmania, the ACT and South Australia observe daylight saving time from October to April; Queensland, the Northern Territory and Western Australia do not"
+  },
+  "entry": {
+    "summary": "US citizens need a valid passport and an approved **Electronic Travel Authority (ETA, subclass 601)** before boarding a flight to Australia. You apply through the official **AustralianETA app**; there is a service charge. An ETA generally allows tourist or business visits of **up to three months per visit** over a twelve-month validity period. Australia also has strict **biosecurity rules**: declare food, plant and animal products on arrival.",
+    "sources": [
+      {
+        "label": "Australian Department of Home Affairs: Electronic Travel Authority (subclass 601)",
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+      },
+      {
+        "label": "US Department of State: Australia travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Australia.html"
+      },
+      {
+        "label": "Australian Border Force: arriving in Australia",
+        "url": "https://www.abf.gov.au/entering-and-leaving-australia"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which airports have nonstop flights from the US to Australia?",
+      "body": "Sydney Kingsford Smith (SYD) has the most US service, mainly from [Los Angeles](/airports/los-angeles-international-airport-lax/), [San Francisco](/airports/san-francisco-international-airport-sfo/), Dallas/Fort Worth and Houston. Melbourne and Brisbane also have nonstops from the West Coast. See [Los Angeles to Sydney](/flights/los-angeles-to-sydney/) or all [flights to Sydney](/flights/to-sydney/)."
+    },
+    {
+      "heading": "When is the best time to visit Australia?",
+      "body": "Seasons are the reverse of the US. **September to November** (spring) and **March to May** (autumn) offer mild weather in Sydney and Melbourne. December to February is summer and school-holiday peak season, with the highest fares. Tropical northern Queensland is best from about **May to October**, outside the wet season."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Australia?",
+      "a": "US citizens need an Electronic Travel Authority (ETA, subclass 601) for tourism or short business visits. Apply through the official AustralianETA app before you fly."
+    },
+    {
+      "q": "How long is the flight from Los Angeles to Sydney?",
+      "a": "Nonstop flights take about 14 to 15 hours to Sydney and roughly 13.5 hours back to Los Angeles."
+    },
+    {
+      "q": "Why do I lose a day flying to Australia?",
+      "a": "Flights cross the International Date Line. A late-evening departure from Los Angeles typically arrives in Sydney early in the morning two calendar days later; on the way back you arrive on the same day or even earlier than you left."
+    },
+    {
+      "q": "What plug adapter do I need for Australia?",
+      "a": "Australia uses Type I plugs with two angled pins at 230 volts, so you need an adapter."
+    },
+    {
+      "q": "What can't I bring into Australia?",
+      "a": "Many foods, plants, seeds and animal products are restricted. Declare anything you are unsure about on your arrival card; undeclared items can lead to fines."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ETA subclass 601 eligibility, app-only application, stay length and validity on immi.homeaffairs.gov.au.",
+    "TODO-VERIFY: abf.gov.au URL path.",
+    "TODO-VERIFY: US-Australia nonstop gateways (DFW, IAH, SFO, MEL, BNE) and LAX-SYD block times."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-las-vegas-domestic",
+  "category": "domestic-flights",
+  "route": "new-york-to-las-vegas",
+  "sample": "soon",
+  "title": "New York to Las Vegas round-trip fares",
+  "blurb": "Our cheapest New York to Las Vegas round trip departing in about two weeks. Nonstop flights take around five and a half hours westbound.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

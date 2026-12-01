@@ -1,0 +1,148 @@
+{
+  "$schema": "../schemas/guides.schema.json",
+  "slug": "us-passport-and-entry-requirements-checklist",
+  "title": "US Passport and Entry Requirements Checklist",
+  "description": "Check passport validity, REAL ID, the UK ETA, Europe's EES and ETIAS, and visas before you fly. Use our checklist and official links to travel stress-free.",
+  "published": "2026-11-18",
+  "updated": "2026-12-01",
+  "author": "editorial-team",
+  "topic": "travel-documents",
+  "summary": "Before any trip, US travelers should confirm that their passport is valid for long enough, check whether the destination needs a visa or electronic travel authorization such as the UK ETA, and use a REAL ID or passport for domestic flights. Entry rules change, so always confirm with official government websites before you book.",
+  "sections": [
+    {
+      "heading": "Is your passport valid for long enough?",
+      "body": "Many countries require your passport to be valid for a period **beyond the dates of your trip**, not just on the day you arrive. Requirements differ:\n\n- Some countries require **six months** of validity remaining on entry.\n- The **Schengen area** in Europe generally requires your passport to be valid for at least **three months after the date you plan to leave** and to have been issued within the previous ten years.\n- Some destinations also require **blank pages** for entry stamps.\n\nAirlines can refuse boarding if your passport does not meet the destination's rules, so check your expiration date now, not at the airport. The US Department of State's country information pages list the passport validity and blank-page requirements for every country.\n\nIf you need to renew, allow plenty of time. Processing times change throughout the year, so check the current estimates on [travel.state.gov](https://travel.state.gov/content/travel/en/passports.html) before you book a trip that depends on a new passport."
+    },
+    {
+      "heading": "What do you need for domestic flights within the US?",
+      "body": "For domestic flights, adults need an acceptable ID at the TSA checkpoint. Since **May 7, 2025**, a standard driver's license that is not **REAL ID-compliant** is no longer accepted on its own. Acceptable alternatives include a valid **US passport or passport card**, and other documents listed on the TSA website.\n\nREAL ID-compliant licenses are usually marked with a star in the upper corner. If yours is not, either upgrade it at your state's motor vehicle agency or bring your passport.\n\nThis also applies to flights to **San Juan, Puerto Rico**. Puerto Rico is a US territory, so US citizens do not need a passport to fly there, but you still need acceptable ID such as a REAL ID or passport. See our [New York to San Juan](/flights/new-york-to-san-juan/) route page for more."
+    },
+    {
+      "heading": "Do you need an ETA to visit the United Kingdom?",
+      "body": "Yes. US citizens do not need a visa for short tourist or business visits to the UK, but they must have an approved **Electronic Travel Authorisation (ETA)** before traveling. You apply online through the official UK government website or the official UK ETA app, and you should apply well before your flight.\n\nAn ETA is linked to your passport. If you get a new passport, you need a new ETA. Only use the official GOV.UK service; unofficial sites may charge extra fees. If you are flying to [London](/destinations/europe/united-kingdom/london/), check the details on our [New York to London](/flights/new-york-to-london/) page."
+    },
+    {
+      "heading": "What are Europe's EES and ETIAS?",
+      "body": "The European Union is introducing two systems that affect US visitors to most of Europe:\n\n- **EES (Entry/Exit System)** is an automated system that registers non-EU travelers each time they cross the external border of participating countries. It records your name, passport details, fingerprints and a facial image, and replaces passport stamping. It does not require an application before you travel, but your first entry under EES can take longer, so allow extra time at the border.\n- **ETIAS (European Travel Information and Authorisation System)** will require visa-exempt travelers, including US citizens, to obtain a travel authorization online before visiting participating European countries. It is scheduled to start after EES, and the EU has said there will be a transition period when it begins.\n\nCheck the EU's official travel website for the current status of both systems before visiting [France](/destinations/europe/france/), [Italy](/destinations/europe/italy/), [Spain](/destinations/europe/spain/) or other participating countries. Beware of unofficial websites that offer to apply for ETIAS on your behalf for a fee.\n\nRemember the **90/180-day rule**: US citizens can generally stay in the Schengen area for up to 90 days in any 180-day period without a visa. Longer stays, for example for study or work, need a national visa from the country concerned."
+    },
+    {
+      "heading": "Which popular destinations need a visa or eVisa?",
+      "body": "Rules differ by country and can change, so treat this as a starting point and confirm each one on official sources:\n\n- **India:** US citizens need a visa. Many tourists use the official **e-Visa** system, which must be approved before travel. See [India](/destinations/asia/india/).\n- **Australia:** US citizens need an **Electronic Travel Authority (ETA)** or another visa before traveling. See [Australia](/destinations/oceania/australia/).\n- **Brazil:** the Brazilian government has required US citizens to obtain a visa, available as an eVisa, for tourist visits. Check the current rule before you book. See [Brazil](/destinations/south-america/brazil/).\n- **Mexico:** US citizens generally do not need a visa for tourist visits, but do need a valid passport for air travel. See [Mexico](/destinations/north-america/mexico/).\n- **Japan** and the **United Arab Emirates:** US citizens can currently visit for short tourist stays without applying for a visa in advance, subject to the destination's rules. See [Japan](/destinations/asia/japan/) and the [United Arab Emirates](/destinations/asia/united-arab-emirates/).\n\nThe State Department's country information page for each destination is the best place to start, followed by the destination government's own website."
+    },
+    {
+      "heading": "What extra documents do children need?",
+      "body": "Every child, including infants, needs their **own passport** for international air travel. For children **under 16**, passport applications generally require both parents or guardians to consent, usually by applying in person together or by providing a notarized statement of consent.\n\nIf a child is traveling with only one parent, or with grandparents or another adult, some countries and airlines may ask for a **signed consent letter** from the absent parent or parents. Carry a copy of the child's birth certificate if the child's surname differs from yours. For domestic flights, TSA does not require children under 18 to show ID when traveling with an adult, but airlines may have their own rules, especially for lap infants."
+    },
+    {
+      "heading": "What else should be on your pre-trip document checklist?",
+      "body": "A few extra steps can save you time and trouble:\n\n- **Enroll in STEP.** The State Department's free Smart Traveler Enrollment Program sends you safety updates and helps the nearest US embassy contact you in an emergency.\n- **Make copies.** Keep a photo of your passport's information page and visa or authorization approvals somewhere secure, separate from the originals.\n- **Check your return.** Coming home, US citizens can use **Mobile Passport Control** at participating airports, and frequent travelers may want to apply for **Global Entry**.\n- **Match your names.** The name on your booking must match your passport exactly. When our agent calls to confirm your fare, have your passport ready so the details are entered correctly.\n\nIf you have questions about a trip you are planning, see our [FAQ](/faq/) or [contact us](/contact-us/)."
+    }
+  ],
+  "howTo": {
+    "name": "How to prepare your travel documents for an international trip",
+    "steps": [
+      {
+        "name": "Check your passport expiration date",
+        "text": "Compare your passport's expiration date with your destination's validity rule, such as six months beyond your stay or three months after leaving the Schengen area."
+      },
+      {
+        "name": "Renew early if needed",
+        "text": "If your passport will not meet the rule, renew it through travel.state.gov and allow for current processing times before you book."
+      },
+      {
+        "name": "Look up entry requirements",
+        "text": "Read the State Department country information page and the destination government's website to find out whether you need a visa, eVisa or electronic travel authorization."
+      },
+      {
+        "name": "Apply for authorizations and visas",
+        "text": "Apply for any UK ETA, Australian ETA, eVisa or other permission through official government websites only, well before departure."
+      },
+      {
+        "name": "Prepare documents for children",
+        "text": "Make sure each child has a valid passport and, if one parent is not traveling, carry a signed consent letter and a copy of the birth certificate."
+      },
+      {
+        "name": "Check your domestic ID",
+        "text": "For flights within the US, including to Puerto Rico, make sure you have a REAL ID-compliant license or a valid passport."
+      },
+      {
+        "name": "Enroll in STEP and make copies",
+        "text": "Register your trip with the Smart Traveler Enrollment Program and store copies of your passport and approvals separately from the originals."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long does my passport need to be valid for international travel?",
+      "a": "It depends on the destination. Some countries require six months of validity beyond your stay, while the Schengen area generally requires three months beyond your planned departure. Check the State Department country page for your destination."
+    },
+    {
+      "q": "Do I need a passport to fly to Puerto Rico?",
+      "a": "No. Puerto Rico is a US territory, so US citizens do not need a passport. You do need acceptable ID for TSA, such as a REAL ID-compliant license or a passport."
+    },
+    {
+      "q": "Do US citizens need an ETA for the UK?",
+      "a": "Yes. US citizens need an approved Electronic Travel Authorisation before traveling to the UK for short visits. Apply through the official GOV.UK service or the UK ETA app."
+    },
+    {
+      "q": "Do I need ETIAS to visit Europe?",
+      "a": "ETIAS is a planned travel authorization for visa-exempt visitors, including US citizens, to participating European countries. Check the EU's official ETIAS website for its current start date and requirements before you travel."
+    },
+    {
+      "q": "Can I use my driver's license to fly domestically?",
+      "a": "Only if it is REAL ID-compliant, usually shown by a star on the card. Otherwise, bring another acceptable ID such as a US passport or passport card."
+    }
+  ],
+  "sources": [
+    {
+      "label": "US Department of State: Passports",
+      "url": "https://travel.state.gov/content/travel/en/passports.html"
+    },
+    {
+      "label": "US Department of State: International travel country information",
+      "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages.html"
+    },
+    { "label": "TSA: REAL ID", "url": "https://www.tsa.gov/real-id" },
+    {
+      "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+      "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+    },
+    {
+      "label": "European Union: Entry/Exit System (EES)",
+      "url": "https://travel-europe.europa.eu/ees_en"
+    },
+    { "label": "European Union: ETIAS", "url": "https://travel-europe.europa.eu/etias_en" },
+    {
+      "label": "Australian Department of Home Affairs: Electronic Travel Authority (subclass 601)",
+      "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+    },
+    { "label": "Government of India: e-Visa", "url": "https://indianvisaonline.gov.in/evisa/" },
+    {
+      "label": "US Department of State: Smart Traveler Enrollment Program (STEP)",
+      "url": "https://step.state.gov/"
+    },
+    {
+      "label": "US Customs and Border Protection: Mobile Passport Control",
+      "url": "https://www.cbp.gov/travel/us-citizens/mobile-passport-control"
+    }
+  ],
+  "related": {
+    "routes": [
+      "new-york-to-london",
+      "new-york-to-paris",
+      "new-york-to-delhi",
+      "new-york-to-san-juan",
+      "miami-to-rio-de-janeiro"
+    ],
+    "cities": ["london", "paris", "delhi", "san-juan", "sydney"]
+  },
+  "todo": [
+    "TODO-VERIFY: ETIAS launch status and date on travel-europe.europa.eu/etias_en (was scheduled for the last quarter of 2026; text deliberately avoids a date).",
+    "TODO-VERIFY: EES is fully operational at all Schengen external borders (phased rollout from Oct 12, 2025, full operation planned by Apr 2026).",
+    "TODO-VERIFY: Brazil visa/eVisa requirement for US citizens (reinstated Apr 10, 2025) is still in force.",
+    "TODO-VERIFY: Japan and UAE visa-free short stays for US citizens; Japan's planned JESTA pre-travel authorization timing.",
+    "TODO-VERIFY: Mexico FMM / entry process for US air travelers.",
+    "TODO-VERIFY: Schengen passport rule (3 months beyond departure, issued within 10 years) and children-under-16 passport consent rules on travel.state.gov.",
+    "TODO-VERIFY: all source URLs resolve (especially immi.homeaffairs.gov.au and indianvisaonline.gov.in)."
+  ]
+}

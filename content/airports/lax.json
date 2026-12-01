@@ -1,0 +1,160 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "LAX",
+  "updated": "2026-12-01",
+  "summary": "Los Angeles International Airport (LAX) is the main airport for Los Angeles, on the coast in Westchester about 17 miles southwest of downtown. It is a major hub for American, Delta, United and Alaska Airlines, and connects to the city by FlyAway bus, Metro rail via the airport people mover, taxi and ride-share.",
+  "overview": "LAX is the busiest airport on the US West Coast and the main gateway between the United States and Asia and the Pacific. Its nine passenger terminals, Terminals 1 to 8 plus the Tom Bradley International Terminal, form a horseshoe around a single loop road, which is why traffic on the loop can be slow at peak times. It is run by Los Angeles World Airports (LAWA), a department of the City of Los Angeles.\n\nThe airport is finishing a multi-year modernization ahead of the 2028 Olympic Games, including an **Automated People Mover** train that links the terminals with a Metro rail station, a consolidated rental car center and parking. Pickup areas and walking routes have changed several times during construction, so **follow the airport signs and check [flylax.com](https://www.flylax.com/) before you travel**. Planning a trip from LA? See our [Los Angeles guide](/destinations/north-america/united-states/los-angeles/) and [flights from Los Angeles](/flights/from-los-angeles/).",
+  "address": "1 World Way, Los Angeles, CA 90045, United States",
+  "website": "https://www.flylax.com/",
+  "terminals": [
+    {
+      "name": "Terminal 1",
+      "airlines": ["Southwest Airlines"],
+      "notes": "Southwest's base at LAX. It sits at the start of the loop, close to the LAX-it pickup area."
+    },
+    {
+      "name": "Terminals 2 and 3",
+      "airlines": ["Delta Air Lines", "Delta partner airlines"],
+      "notes": "Delta's rebuilt home at LAX, with connected airside walkways between the two terminals."
+    },
+    {
+      "name": "Terminals 4 and 5",
+      "airlines": ["American Airlines", "JetBlue", "Other domestic airlines"],
+      "notes": "American's main base. Terminal 4 has an airside connector to the Tom Bradley International Terminal for international connections."
+    },
+    {
+      "name": "Terminal 6",
+      "airlines": ["Alaska Airlines", "Other domestic airlines"],
+      "notes": "Alaska Airlines' main terminal at LAX."
+    },
+    {
+      "name": "Terminals 7 and 8",
+      "airlines": ["United Airlines"],
+      "notes": "United's hub terminals, used for domestic flights and some flights to Mexico and Canada."
+    },
+    {
+      "name": "Tom Bradley International Terminal (TBIT)",
+      "airlines": ["Qantas", "Emirates", "Japan Airlines", "Korean Air", "Most foreign airlines"],
+      "notes": "The main international terminal, with the widest choice of shops, restaurants and airline lounges. Its West Gates are reached by an airside walkway."
+    }
+  ],
+  "airlines": ["AA", "DL", "UA", "AS", "WN", "B6", "QF", "EK", "JL", "NH", "KE", "BA", "AF", "LH"],
+  "topDestinations": [
+    "New York",
+    "San Francisco",
+    "Las Vegas",
+    "Chicago",
+    "Honolulu",
+    "Mexico City",
+    "London",
+    "Tokyo",
+    "Sydney",
+    "Seoul",
+    "Cancún",
+    "Seattle"
+  ],
+  "transport": [
+    {
+      "mode": "Automated People Mover + Metro rail",
+      "details": "The people mover train links the terminals with the **LAX/Metro Transit Center** station on the Metro **K Line** and **C Line**, with connections toward downtown, Santa Monica and Long Beach. Until the people mover is fully running, a free airport shuttle bus serves the same station.",
+      "time": "About 50–75 minutes to downtown",
+      "cost": "Standard Metro fare (low cost)"
+    },
+    {
+      "mode": "LAX FlyAway bus",
+      "details": "Express buses run from the terminals to **Union Station** in downtown LA and other stops in the region. Buses leave from the lower (arrivals) level; check the current routes on the official FlyAway page.",
+      "time": "About 35–75 minutes to Union Station depending on traffic",
+      "cost": "Fixed fare, cheaper than a taxi"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Taxis have picked up at the **LAX-it** lot next to Terminal 1, reached on foot or by a free shuttle from the terminals. Use only official taxis; fares are metered, with an airport surcharge.",
+      "time": "About 30–75 minutes to downtown depending on traffic",
+      "cost": "Metered fare plus surcharge"
+    },
+    {
+      "mode": "Ride-share",
+      "details": "Uber and Lyft pickups have also been at **LAX-it**. Arrangements may change as new facilities open, so follow the pink LAX-it signs or the instructions in your app.",
+      "time": "About 30–75 minutes"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Charging points at most gates",
+    "TSA PreCheck and CLEAR lanes at most checkpoints",
+    "Currency exchange and ATMs, especially in the Tom Bradley International Terminal",
+    "Nursing rooms and pet relief areas",
+    "Consolidated rental car center linked to the terminals",
+    "Free cell phone waiting lot for drivers picking up passengers"
+  ],
+  "lounges": [
+    {
+      "name": "Star Alliance and oneworld lounges",
+      "location": "Tom Bradley International Terminal",
+      "access": "Eligible premium-cabin passengers and elite members of those alliances"
+    },
+    {
+      "name": "Centurion Lounge",
+      "location": "Tom Bradley International Terminal",
+      "access": "Eligible American Express card members"
+    },
+    {
+      "name": "Delta Sky Club and Delta One Lounge",
+      "location": "Terminals 2 and 3",
+      "access": "Eligible Delta and partner passengers and members"
+    },
+    {
+      "name": "Admirals Club and Flagship Lounge",
+      "location": "Terminal 4",
+      "access": "Admirals Club members and eligible American and oneworld passengers"
+    },
+    {
+      "name": "United Club and United Polaris lounge",
+      "location": "Terminal 7",
+      "access": "United Club members and eligible United and Star Alliance passengers"
+    }
+  ],
+  "tips": [
+    "Leave extra time for the terminal loop: at rush hour it can take 30 minutes or more just to reach your terminal by car.",
+    "Allow at least 3 hours for international departures from the Tom Bradley International Terminal and 2 hours for domestic flights.",
+    "If you are flying out of the West Gates, budget extra walking time from security.",
+    "Taxis and ride-shares may not pick up at the curb, so check where pickups happen before you land.",
+    "Traffic on the 405 and the 105 freeways is heavy most afternoons; the FlyAway bus or Metro rail can be more predictable."
+  ],
+  "faqs": [
+    {
+      "q": "How far is LAX from downtown Los Angeles?",
+      "a": "LAX is about 17 miles southwest of downtown Los Angeles. The trip takes about 30 to 75 minutes by car or FlyAway bus depending on traffic, and about an hour by people mover and Metro rail."
+    },
+    {
+      "q": "Where do I get an Uber or Lyft at LAX?",
+      "a": "Ride-share pickups have been at the **LAX-it** lot next to Terminal 1, reached by a free shuttle or on foot. Pickup rules have changed during construction, so follow the airport signs or your app's instructions."
+    },
+    {
+      "q": "Which terminal does my airline use at LAX?",
+      "a": "Southwest uses Terminal 1, Delta Terminals 2 and 3, American Terminals 4 and 5, Alaska Terminal 6 and United Terminals 7 and 8. Most foreign airlines use the Tom Bradley International Terminal. Confirm with your airline before you fly, as assignments change."
+    },
+    {
+      "q": "Can I fly nonstop from LAX to Tokyo?",
+      "a": "Yes. Several US and Japanese airlines fly nonstop from LAX to Tokyo, including to Haneda. See our [Los Angeles to Tokyo flights](/flights/los-angeles-to-tokyo/) page for current options."
+    },
+    {
+      "q": "What is LAX's airport code?",
+      "a": "Los Angeles International Airport's IATA code is LAX and its ICAO code is KLAX."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official LAX website (Los Angeles World Airports)",
+      "url": "https://www.flylax.com/"
+    },
+    { "label": "LA Metro", "url": "https://www.metro.net/" }
+  ],
+  "todo": [
+    "TODO-VERIFY: Automated People Mover opening status and whether the free shuttle to LAX/Metro Transit Center still runs.",
+    "TODO-VERIFY: taxi and ride-share pickup location (LAX-it vs terminal curbs) after the people mover opens.",
+    "TODO-VERIFY: terminal assignments, especially Terminal 5 tenants and JetBlue's terminal.",
+    "TODO-VERIFY: lounge list and access rules (Delta One Lounge location, Centurion in TBIT).",
+    "TODO-VERIFY: current FlyAway routes and fare."
+  ]
+}

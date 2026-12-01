@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "united-arab-emirates",
+  "updated": "2026-12-01",
+  "summary": "The United Arab Emirates is a federation of seven emirates on the Arabian Gulf, best known for Dubai and Abu Dhabi. Nonstop flights from the US take about 12 to 16 hours. US citizens currently receive a free visa on arrival for short tourist stays. The currency is the UAE dirham.",
+  "overview": "[Dubai](/destinations/asia/united-arab-emirates/dubai/) is the main draw, with the Burj Khalifa, huge malls, beach resorts and desert safaris. Abu Dhabi, the capital, is about an hour and a half away by road and is home to the Sheikh Zayed Grand Mosque and Louvre Abu Dhabi.\n\nThe UAE is also one of the world's great connecting points: Dubai and Abu Dhabi link the US with India, Southeast Asia, Africa and Australia, so many travelers spend a stopover of a day or two there.",
+  "essentials": {
+    "currency": "UAE dirham (AED). The dirham is pegged to the US dollar",
+    "languages": "Arabic is official; English is widely used in business, tourism and on signage",
+    "plugTypes": "Type G (the same as the UK), 230 V",
+    "timeZones": "Gulf Standard Time (UTC+4), with no daylight saving time. Dubai is 8 or 9 hours ahead of New York"
+  },
+  "entry": {
+    "summary": "US citizens currently receive a **visa on arrival** at UAE airports for short tourist stays, with no advance application, typically allowing a stay of around 30 days. Your passport should be valid for at least **six months** from arrival. Rules on medications are strict: some prescription and over-the-counter medicines are controlled, so check before you pack. Confirm current requirements with the official UAE and US government sources below.",
+    "sources": [
+      {
+        "label": "US Department of State: United Arab Emirates travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedArabEmirates.html"
+      },
+      {
+        "label": "UAE Federal Authority for Identity, Citizenship, Customs and Port Security (ICP)",
+        "url": "https://icp.gov.ae/"
+      },
+      {
+        "label": "UAE government portal: visa on arrival",
+        "url": "https://u.ae/en/information-and-services/visa-and-emirates-id"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which airlines fly nonstop from the US to the UAE?",
+      "body": "[Emirates](/airlines/emirates/) flies nonstop to [Dubai International (DXB)](/airports/dubai-international-airport-dxb/) from about a dozen US cities, and Etihad flies to Abu Dhabi from several US gateways. See [New York to Dubai](/flights/new-york-to-dubai/) or all [flights to Dubai](/flights/to-dubai/)."
+    },
+    {
+      "heading": "When is the best time to visit the UAE?",
+      "body": "**November to March** is the pleasant season, with warm, sunny days ideal for beaches and outdoor sightseeing. From June to September, daytime temperatures often exceed 100°F, though hotel rates drop. During **Ramadan**, whose dates shift each year, eating and drinking in public during daylight is discouraged and some venues change their hours."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Dubai?",
+      "a": "US citizens currently get a free visa on arrival for short tourist stays, so no advance application is needed. Check the official UAE sources before you travel."
+    },
+    {
+      "q": "How long is the flight from New York to Dubai?",
+      "a": "Nonstop flights take roughly 12 to 13 hours eastbound and about 14 hours back to New York."
+    },
+    {
+      "q": "What plug adapter do I need for the UAE?",
+      "a": "The UAE uses Type G plugs, the same three-pin style as the UK, at 230 volts."
+    },
+    {
+      "q": "Can I bring my medications to the UAE?",
+      "a": "Some common medicines, including certain painkillers and ADHD medications, are controlled in the UAE. Carry prescriptions and check the UAE's rules on controlled medicines before you travel."
+    },
+    {
+      "q": "What is the dress code in Dubai?",
+      "a": "Swimwear is fine at beaches and pools, but cover shoulders and knees in malls, government buildings and mosques."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: visa-on-arrival eligibility and permitted stay length (30 days?) for US citizens on icp.gov.ae and travel.state.gov.",
+    "TODO-VERIFY: u.ae visa-on-arrival URL path.",
+    "TODO-VERIFY: number of Emirates US gateways and Etihad US gateways; JFK-DXB block times.",
+    "TODO-VERIFY: controlled-medication guidance and how travelers can apply for approval."
+  ]
+}

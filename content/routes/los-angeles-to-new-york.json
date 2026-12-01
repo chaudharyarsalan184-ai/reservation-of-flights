@@ -1,0 +1,65 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-new-york",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Los Angeles (LAX) to New York (JFK) take about 5 hours 15 minutes eastbound and roughly 6 hours 15 minutes back west, covering about 2,475 miles. American Airlines, Delta, JetBlue and Alaska Airlines fly LAX to JFK nonstop, and United serves Newark (EWR) from LAX.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "DL", "B6", "AS"],
+    "typicalMinutes": { "outbound": 320, "return": 380 }
+  },
+  "connectingVia": ["DEN", "ORD", "ATL", "DFW"],
+  "cheapestMonths": ["Jan", "Feb", "Aug", "Sep"],
+  "bestTimeToBook": "For domestic economy trips, fares are usually most reasonable when booked about one to three months ahead. For Thanksgiving, Christmas and New Year, book two to three months ahead or earlier, because coast-to-coast demand peaks around the holidays.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to New York?",
+      "body": "A nonstop flight from Los Angeles to New York usually takes **5 hours to 5 hours 30 minutes**. Flying the other way, from New York to Los Angeles, typically takes **6 hours to 6 hours 30 minutes**, because westbound flights push into the prevailing west-to-east jet stream.\n\nNew York is **3 hours ahead** of Los Angeles, so the clock moves fast on this trip: a 9 am departure from LAX lands in New York in the late afternoon. Overnight \"red-eye\" flights leave LAX late in the evening and land at JFK early the next morning, which saves a hotel night but makes for a short sleep."
+    },
+    {
+      "heading": "Should you fly into JFK, Newark or LaGuardia?",
+      "body": "Most nonstop service runs between [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/) and [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/), where American, Delta, JetBlue and Alaska all operate the route.\n\n- **Newark (EWR)** in New Jersey is United Airlines' New York-area hub and has frequent nonstops from LAX. It is often quicker for west Manhattan and New Jersey.\n- **LaGuardia (LGA)** has no nonstop flights from Los Angeles because of the long-standing perimeter rule that limits the distance of most LaGuardia flights, so you would need to connect.\n\nIf you are heading to Brooklyn or Queens, JFK is usually the most practical choice. For midtown Manhattan, compare JFK and Newark ground transfer times for the hour you land."
+    },
+    {
+      "heading": "What kind of cabin can you expect on LAX to JFK flights?",
+      "body": "Los Angeles to New York is one of the busiest premium routes in the US, so airlines often fly it with **lie-flat business or first class seats** in the front cabin, which is unusual for a domestic flight. Economy cabins are standard, with seatback or streaming entertainment and Wi-Fi on most flights.\n\nAircraft and seat types vary by flight number and can change, so check the seat map before you choose a departure. See our [New York city guide](/destinations/north-america/united-states/new-york/) for planning your stay, or the [return route from New York to Los Angeles](/flights/new-york-to-los-angeles/)."
+    }
+  ],
+  "tips": [
+    "Red-eye flights from LAX land at JFK around sunrise; book an aisle or window seat for sleep and plan a light first morning.",
+    "LAX traffic can be heavy at almost any hour, so leave extra time to reach the terminal, especially on weekday afternoons.",
+    "Compare JFK and Newark for the same day: United's Newark flights can price very differently from the JFK carriers.",
+    "Basic economy fares on this route may not include a carry-on with every airline or allow seat selection; read the fare rules before you buy.",
+    "For a JFK arrival, the AirTrain connects to the subway and Long Island Rail Road, which is often faster than a taxi at rush hour."
+  ],
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Los Angeles to New York?",
+      "a": "About 5 hours 15 minutes from Los Angeles to New York and about 6 hours 15 minutes from New York back to Los Angeles. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from LAX to JFK?",
+      "a": "American Airlines, Delta, JetBlue and Alaska Airlines fly nonstop from LAX to JFK. United Airlines flies nonstop from LAX to Newark (EWR) instead."
+    },
+    {
+      "q": "Are there nonstop flights from Los Angeles to LaGuardia?",
+      "a": "No. Most LaGuardia flights are limited by a distance rule, so there is no nonstop service from Los Angeles. Use JFK or Newark for a nonstop flight."
+    },
+    {
+      "q": "Is there a time difference between Los Angeles and New York?",
+      "a": "Yes. New York is 3 hours ahead of Los Angeles all year, since both cities observe daylight saving time on the same dates."
+    },
+    {
+      "q": "Do red-eye flights from Los Angeles to New York save money?",
+      "a": "Sometimes, but not always. Overnight departures can be cheaper than prime morning flights, but fares change daily. Compare departure times in the live search to see the difference for your dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Alaska Airlines still operates LAX-JFK nonstop (and JetBlue frequency) per current schedules.",
+    "TODO-VERIFY: United does not currently fly LAX-JFK (operates LAX-EWR only).",
+    "TODO-VERIFY: typical block times 320/380 minutes against current published schedules.",
+    "TODO-VERIFY: lie-flat premium cabins on AA, DL, B6 (Mint) and AS LAX-JFK flights.",
+    "TODO-VERIFY: LaGuardia perimeter rule wording and that no LAX-LGA nonstops exist.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

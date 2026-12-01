@@ -1,0 +1,143 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "ORD",
+  "updated": "2026-12-01",
+  "summary": "Chicago O'Hare International Airport (ORD) is Chicago's main airport, on the city's Northwest Side about 17 miles from the Loop. It is a major hub for United Airlines and American Airlines, and connects to downtown by the CTA Blue Line train, which runs around the clock, as well as by taxi and ride-share.",
+  "overview": "O'Hare is one of the busiest airports in the United States and one of the few where two of the largest US airlines, United and American, both run major hubs. That gives Chicago travelers an unusually wide choice of nonstop domestic and international flights. The airport is run by the Chicago Department of Aviation.\n\nO'Hare is in the middle of a long expansion program known as **O'Hare 21**, which is replacing Terminal 2 with a new **O'Hare Global Terminal** and adding new satellite concourses. Gate areas and walkways change as work progresses, so **check your terminal and allow extra walking time**. See our [Chicago guide](/destinations/north-america/united-states/chicago/) and [flights from Chicago](/flights/from-chicago/).",
+  "address": "10000 W O'Hare Ave, Chicago, IL 60666, United States",
+  "website": "https://www.flychicago.com/ohare/home/pages/default.aspx",
+  "terminals": [
+    {
+      "name": "Terminal 1",
+      "airlines": ["United Airlines", "Lufthansa", "Other Star Alliance airlines"],
+      "notes": "United's main terminal (Concourses B and C), known for the neon-lit walkway between the two concourses."
+    },
+    {
+      "name": "Terminal 2",
+      "airlines": ["United Airlines", "Air Canada", "Other airlines"],
+      "notes": "The oldest terminal, being replaced in stages by the new O'Hare Global Terminal. Airline gates here may move during construction."
+    },
+    {
+      "name": "Terminal 3",
+      "airlines": ["American Airlines", "Other oneworld and domestic airlines"],
+      "notes": "American's main base at O'Hare (Concourses G, H, K and L)."
+    },
+    {
+      "name": "Terminal 5",
+      "airlines": ["Delta Air Lines", "JetBlue", "British Airways", "Most foreign airlines"],
+      "notes": "O'Hare's international terminal, recently expanded. It handles most international arrivals, including some United and American flights."
+    }
+  ],
+  "airlines": ["UA", "AA", "DL", "AS", "B6", "F9", "AC", "LH", "BA", "AI", "EI", "QR", "TK", "JL"],
+  "topDestinations": [
+    "New York",
+    "Los Angeles",
+    "Denver",
+    "Atlanta",
+    "Orlando",
+    "Las Vegas",
+    "London",
+    "Toronto",
+    "Cancún",
+    "Frankfurt",
+    "Delhi",
+    "Tokyo"
+  ],
+  "transport": [
+    {
+      "mode": "CTA Blue Line train",
+      "details": "The Blue Line station is under the parking garage, linked by walkways to Terminals 1, 2 and 3. From Terminal 5, take the free **Airport Transit System (ATS)** train. Trains run **24 hours a day** to the Loop.",
+      "time": "About 40–50 minutes to the Loop",
+      "cost": "Standard CTA fare (the cheapest option)"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Taxis wait at official stands on the lower level of each terminal. Fares are metered, and some trips are shared-ride.",
+      "time": "About 30–75 minutes to downtown depending on traffic",
+      "cost": "Metered fare plus tip"
+    },
+    {
+      "mode": "Ride-share",
+      "details": "Uber and Lyft pick up from the **Ride Share Pickup** area on the upper level of the Multi-Modal Facility and at designated spots; follow the signs.",
+      "time": "About 30–75 minutes"
+    },
+    {
+      "mode": "Metra train",
+      "details": "The Metra North Central Service stops at O'Hare Transfer station near the Multi-Modal Facility on weekdays, with a limited schedule to Union Station.",
+      "time": "About 30–40 minutes to Union Station"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Free Airport Transit System (ATS) train linking all terminals, parking and the rental car center",
+    "TSA PreCheck and CLEAR lanes at most checkpoints",
+    "Currency exchange and ATMs, mainly in Terminal 5",
+    "Nursing rooms and pet relief areas",
+    "Hilton Chicago O'Hare hotel, connected to the terminals by tunnel"
+  ],
+  "lounges": [
+    {
+      "name": "United Polaris lounge and United Clubs",
+      "location": "Terminal 1 (Concourse C) and other concourses",
+      "access": "Eligible United and Star Alliance passengers and United Club members"
+    },
+    {
+      "name": "Admirals Club and Flagship Lounge",
+      "location": "Terminal 3",
+      "access": "Admirals Club members and eligible American and oneworld passengers"
+    },
+    {
+      "name": "Delta Sky Club",
+      "location": "Terminal 5",
+      "access": "Eligible Delta and partner passengers and members"
+    },
+    {
+      "name": "Airline and independent lounges",
+      "location": "Terminal 5",
+      "access": "Varies by lounge; some accept Priority Pass"
+    }
+  ],
+  "tips": [
+    "Winter snowstorms and summer thunderstorms can cause delays; check your flight status before you leave home.",
+    "The Blue Line is usually faster than a taxi at weekday rush hour, and it runs all night.",
+    "If you change between Terminal 5 and Terminals 1 to 3, use the ATS train and allow time to clear security again.",
+    "Allow at least 3 hours for international departures from Terminal 5 and 2 hours for domestic flights.",
+    "Chicago has a second airport, Midway (MDW), so double-check which one your ticket uses."
+  ],
+  "faqs": [
+    {
+      "q": "How far is O'Hare from downtown Chicago?",
+      "a": "O'Hare is about 17 miles northwest of the Loop. The CTA Blue Line takes about 40 to 50 minutes, and a taxi or ride-share takes about 30 to 75 minutes depending on traffic."
+    },
+    {
+      "q": "What is the cheapest way from O'Hare to downtown Chicago?",
+      "a": "The CTA Blue Line train is the cheapest way. It runs 24 hours a day from a station next to Terminals 1 to 3 straight to the Loop."
+    },
+    {
+      "q": "Which terminal is international at O'Hare?",
+      "a": "Terminal 5 is the international terminal and handles most international arrivals. Some United and American international departures leave from Terminals 1 and 3, so check your boarding pass."
+    },
+    {
+      "q": "Can I fly nonstop from Chicago to London?",
+      "a": "Yes. Several airlines fly nonstop from O'Hare to London Heathrow every day. See our [Chicago to London flights](/flights/chicago-to-london/) page for current options."
+    },
+    {
+      "q": "What is O'Hare's airport code?",
+      "a": "Chicago O'Hare International Airport's IATA code is ORD and its ICAO code is KORD. The code comes from Orchard Field, the airport's original name."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official O'Hare website (Chicago Department of Aviation)",
+      "url": "https://www.flychicago.com/ohare/home/pages/default.aspx"
+    },
+    { "label": "Chicago Transit Authority (CTA)", "url": "https://www.transitchicago.com/" }
+  ],
+  "todo": [
+    "TODO-VERIFY: terminal assignments (Terminal 2 tenants, which airlines moved to Terminal 5, Alaska and JetBlue terminals).",
+    "TODO-VERIFY: O'Hare Global Terminal and satellite concourse construction status.",
+    "TODO-VERIFY: ride-share pickup location and Metra North Central Service schedule.",
+    "TODO-VERIFY: lounge list and access rules (Terminal 5 lounges, Polaris location).",
+    "TODO-VERIFY: Hilton hotel tunnel access still in place."
+  ]
+}

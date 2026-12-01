@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-cancun-family-vacation",
+  "category": "family-vacations",
+  "route": "new-york-to-cancun",
+  "sample": "mid",
+  "title": "Family vacation flights from New York to Cancún",
+  "blurb": "The lowest per-adult round-trip fare we found for a week in Cancún about six weeks out. Search with your whole family to see the total price for everyone.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "rio-de-janeiro",
+  "updated": "2026-12-01",
+  "summary": "Rio de Janeiro is best visited from April to June or September to November, when the weather is warm but less humid and crowds are lighter; December to March is hot summer and Carnival season. International flights arrive at Galeão (GIG), and visitors get around by ride-hailing apps, taxis and the Metro.",
+  "overview": "Rio de Janeiro is Brazil's most famous city, set between granite mountains, rainforest and the Atlantic. Its beaches, especially **Copacabana** and **Ipanema**, are the center of daily life, and the city's music, from samba to bossa nova, is woven into its identity.\n\nVisitors usually stay in the **Zona Sul** (South Zone), which includes Copacabana, Ipanema and Leblon. From there it is easy to reach Christ the Redeemer, Sugarloaf Mountain, the Botanical Garden and the historic center. Plan at least four or five days.",
+  "bestTimeToVisit": "Seasons are reversed from the US. **Summer (December to March)** is hot and humid, often in the upper 80s °F, with sudden afternoon showers. It is peak season, with New Year's Eve on Copacabana beach and **Carnival**, usually in February or early March, when hotel prices soar and minimum stays are common.\n\n**April to June** and **September to November** bring warm, more comfortable weather and fewer visitors. **Winter (June to August)** is mild, with highs in the upper 70s °F; it is still beach weather on many days, though the sea is cooler.",
+  "climate": {
+    "source": "Approximate averages based on Brazil's National Institute of Meteorology (INMET) 1991–2020 climate normals for Rio de Janeiro",
+    "months": [
+      { "month": "Jan", "highF": 86, "lowF": 74, "rainyDays": 11 },
+      { "month": "Feb", "highF": 87, "lowF": 75, "rainyDays": 8 },
+      { "month": "Mar", "highF": 85, "lowF": 74, "rainyDays": 9 },
+      { "month": "Apr", "highF": 82, "lowF": 71, "rainyDays": 9 },
+      { "month": "May", "highF": 79, "lowF": 68, "rainyDays": 7 },
+      { "month": "Jun", "highF": 77, "lowF": 65, "rainyDays": 5 },
+      { "month": "Jul", "highF": 77, "lowF": 64, "rainyDays": 5 },
+      { "month": "Aug", "highF": 78, "lowF": 65, "rainyDays": 5 },
+      { "month": "Sep", "highF": 78, "lowF": 66, "rainyDays": 7 },
+      { "month": "Oct", "highF": 80, "lowF": 68, "rainyDays": 9 },
+      { "month": "Nov", "highF": 82, "lowF": 70, "rainyDays": 10 },
+      { "month": "Dec", "highF": 85, "lowF": 72, "rainyDays": 11 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Christ the Redeemer",
+      "description": "The Art Deco statue atop Corcovado mountain, reached by a cog railway through Tijuca forest or by official vans. Go early on a clear day; clouds often cover the summit later."
+    },
+    {
+      "name": "Sugarloaf Mountain",
+      "description": "Two cable cars climb to the summit of Pão de Açúcar for views over Guanabara Bay, Copacabana and the city. Sunset is the most popular time."
+    },
+    {
+      "name": "Copacabana and Ipanema beaches",
+      "description": "The city's iconic beaches, with wave-pattern promenades, kiosks, beach volleyball and the Two Brothers mountain at the end of Ipanema."
+    },
+    {
+      "name": "Escadaria Selarón",
+      "description": "A staircase between Lapa and Santa Teresa covered in colorful tiles collected from around the world by artist Jorge Selarón."
+    },
+    {
+      "name": "Tijuca National Park",
+      "description": "One of the world's largest urban forests, with hiking trails, waterfalls and viewpoints such as Vista Chinesa. Hike with a guide on less-trafficked trails."
+    },
+    {
+      "name": "Jardim Botânico",
+      "description": "A botanical garden founded in 1808, famous for its avenue of imperial palms, orchids and resident monkeys and toucans."
+    },
+    {
+      "name": "Museum of Tomorrow and the port area",
+      "description": "A science museum in a striking building on the revitalized waterfront, near the Rio Art Museum and the Boulevard Olímpico murals."
+    },
+    {
+      "name": "Maracanã Stadium",
+      "description": "The legendary soccer stadium; take a tour or, better, catch a match between local rivals such as Flamengo and Fluminense."
+    }
+  ],
+  "gettingAround": "**Ride-hailing apps** are widely used, inexpensive and generally considered the safest option, especially at night. The **Metro** is clean and efficient for trips along the Zona Sul, to the center and out to Barra da Tijuca.\n\n- **From GIG:** official taxis (pay at the counter inside arrivals), ride-hailing apps and airport buses connect to the Zona Sul. The drive to Copacabana usually takes 40–60 minutes, more in heavy traffic. Santos Dumont (SDU), the downtown airport, handles mainly domestic flights.\n- **The Metro** connects Ipanema and Copacabana to downtown; pay with a contactless card or a rechargeable card.\n- **The VLT light rail** links downtown, the port area and Santos Dumont airport.\n- **Walking** along the beachfront promenades is a highlight, but take a car rather than walking through unfamiliar areas after dark.",
+  "costs": [
+    { "item": "Metro ride", "cost": "About R$7–8 ($1.30–1.50)" },
+    { "item": "Fresh coconut water on the beach", "cost": "About R$7–12 ($1.30–2.20)" },
+    { "item": "Mid-range dinner for one", "cost": "About R$90–180 ($16–32)" },
+    {
+      "item": "Mid-range hotel in Copacabana or Ipanema, per night",
+      "cost": "About R$500–1,000 ($90–180), much higher at Carnival and New Year"
+    },
+    {
+      "item": "Sugarloaf cable car round trip",
+      "cost": "Roughly R$180–200 ($32–36) for foreign adults"
+    }
+  ],
+  "tips": [
+    "US citizens currently need a visa for Brazil, available as an e-visa; apply well before travel and check current rules.",
+    "Keep phones out of sight on the beach and in crowded streets, and bring only what you need; petty theft is common.",
+    "Use ride-hailing apps instead of walking at night, and avoid entering favelas without a reputable local guide.",
+    "Book hotels for Carnival and New Year's Eve many months ahead; most require multi-night minimum stays.",
+    "Brazil uses Type N plugs (and some older Type C outlets); bring a suitable adapter for US devices."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best time to visit Rio de Janeiro?",
+      "a": "April to June and September to November offer warm weather, fewer crowds and lower prices. Choose December to March for summer heat, New Year's Eve and Carnival."
+    },
+    {
+      "q": "When is Carnival in Rio?",
+      "a": "Carnival takes place in the days before Ash Wednesday, usually in February or early March. The exact dates change every year."
+    },
+    {
+      "q": "Do US citizens need a visa for Brazil?",
+      "a": "Yes. Brazil reinstated a visa requirement for US citizens in 2025. Apply for the e-visa through official Brazilian government channels well before your trip."
+    },
+    {
+      "q": "Is Rio de Janeiro safe for tourists?",
+      "a": "Many visitors travel without problems, but petty crime is common. Stay in well-traveled areas, keep valuables hidden and use ride-hailing apps at night."
+    },
+    {
+      "q": "Are there nonstop flights from Miami to Rio de Janeiro?",
+      "a": "Yes, Miami is a common gateway to Rio. See [Miami to Rio de Janeiro flights](/flights/miami-to-rio-de-janeiro/) or [all flights to Rio de Janeiro](/flights/to-rio-de-janeiro/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against INMET 1991–2020 normals for Rio de Janeiro (Forte de Copacabana or Jacarepaguá station).",
+    "TODO-VERIFY: Brazil e-visa requirement and process for US citizens.",
+    "TODO-VERIFY: Metro fare, GIG airport bus options and drive times to Zona Sul.",
+    "TODO-VERIFY: Sugarloaf and Christ the Redeemer ticket prices.",
+    "TODO-VERIFY: cost estimates in BRL and USD exchange rate."
+  ]
+}

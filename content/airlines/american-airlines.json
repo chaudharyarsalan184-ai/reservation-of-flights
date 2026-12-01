@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "american-airlines",
+  "updated": "2026-12-01",
+  "summary": "American Airlines is one of the largest US airlines and a founding member of the oneworld alliance. Its biggest hub is Dallas/Fort Worth, with other major hubs including Charlotte, Chicago O'Hare and Miami. It flies throughout the US, to Latin America and the Caribbean, and across the Atlantic and Pacific.",
+  "overview": "American Airlines (AA) runs a very large domestic network from hubs spread across the country, so most US travelers can reach it from their home airport with at most one connection. [Miami (MIA)](/airports/miami-international-airport-mia/) is its gateway to Latin America and the Caribbean, while New York JFK, Philadelphia, Chicago and Dallas/Fort Worth anchor its transatlantic flights.\n\nOn routes to Europe, American cooperates closely with oneworld partners British Airways, Iberia, Finnair and Aer Lingus through a joint business, which coordinates schedules and lets you mix and match flights.",
+  "facts": {
+    "iata": "AA",
+    "icao": "AAL",
+    "alliance": "oneworld",
+    "hubs": ["DFW", "CLT", "ORD", "MIA", "PHL", "PHX", "DCA", "LAX", "JFK", "LGA"],
+    "headquarters": "Fort Worth, Texas, United States",
+    "loyaltyProgram": "AAdvantage",
+    "website": "https://www.aa.com/"
+  },
+  "cabins": [
+    {
+      "name": "Basic Economy",
+      "description": "The lowest fare, with restrictions such as limited changes and seat selection. Check the current rules for your route before buying."
+    },
+    {
+      "name": "Main Cabin and Main Cabin Extra",
+      "description": "Standard economy, with Main Cabin Extra offering extra legroom seats toward the front of the cabin and earlier boarding."
+    },
+    {
+      "name": "Premium Economy",
+      "description": "A separate cabin on many long-haul aircraft with wider seats, more recline and upgraded meals."
+    },
+    {
+      "name": "Flagship Business and First",
+      "description": "Lie-flat seats on long-haul and selected premium transcontinental flights. Newer aircraft feature Flagship Suite seats with privacy doors; on most domestic flights, First is a recliner seat."
+    }
+  ],
+  "baggage": {
+    "summary": "Checked-bag rules depend on your route, fare type and AAdvantage status. On most domestic flights, economy fares do not include a free checked bag, while many international and long-haul fares do. Some credit cards and elite tiers include free bags. Check your allowance on the American Airlines baggage page.",
+    "source": "https://www.aa.com/i18n/travel-info/baggage/baggage.jsp"
+  },
+  "sections": [
+    {
+      "heading": "Where does American Airlines fly from the US?",
+      "body": "American flies to hundreds of US cities, plus a large network to Mexico, the Caribbean, and Central and South America, much of it via Miami and Dallas/Fort Worth. Across the Atlantic and Pacific it serves major cities in Europe and Asia. Routes in our guides that American has served include [New York to Los Angeles](/flights/new-york-to-los-angeles/), [Chicago to London](/flights/chicago-to-london/), [Miami to Madrid](/flights/miami-to-madrid/) and [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/)."
+    },
+    {
+      "heading": "How does AAdvantage work?",
+      "body": "AAdvantage is American's loyalty program. You earn miles on American and oneworld partner flights and with co-branded credit cards, and you earn **Loyalty Points** toward elite status. Miles can be redeemed for flights on American and partners such as [British Airways](/airlines/british-airways/) and [Qatar Airways](/airlines/qatar-airways/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What alliance is American Airlines in?",
+      "a": "American Airlines is a founding member of the oneworld alliance, alongside British Airways, Qantas, Cathay Pacific and others."
+    },
+    {
+      "q": "What is American Airlines' largest hub?",
+      "a": "Dallas/Fort Worth International Airport (DFW), where American also has its headquarters nearby in Fort Worth."
+    },
+    {
+      "q": "Does American Airlines include a free checked bag?",
+      "a": "On most domestic economy fares, no. Many international fares include at least one bag. Check the [American Airlines baggage page](https://www.aa.com/i18n/travel-info/baggage/baggage.jsp) for your route."
+    },
+    {
+      "q": "What is the American Airlines airline code?",
+      "a": "American Airlines' IATA code is AA and its ICAO code is AAL."
+    },
+    {
+      "q": "Can I earn AAdvantage miles on British Airways flights?",
+      "a": "Yes. As oneworld partners, British Airways flights can earn and redeem AAdvantage miles. Earning depends on the fare class."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: hub list (AA lists 10 hubs incl. LGA) and HQ location.",
+    "TODO-VERIFY: cabin names (Flagship Suite rollout, Flagship First retirement, Premium Economy branding) on aa.com.",
+    "TODO-VERIFY: domestic free-bag policy and baggage URL.",
+    "TODO-VERIFY: AA currently operates ORD-LHR, MIA-MAD, MIA-GIG and JFK-LAX before launch."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "qatar-airways",
+  "updated": "2026-12-01",
+  "summary": "Qatar Airways is the national airline of Qatar and a member of the oneworld alliance. It flies from its hub at Hamad International Airport in Doha to more than 150 destinations, with nonstop service from about ten US cities. It is best known for Qsuite business class. Its loyalty program is Privilege Club.",
+  "overview": "Qatar Airways (QR) routes almost all of its network through Doha's Hamad International Airport (DOH), making it a one-stop option from the US to the Middle East, India, Africa, Southeast Asia and Australia.\n\nAs a oneworld member, Qatar Airways partners with [American Airlines](/airlines/american-airlines/) and [British Airways](/airlines/british-airways/), so you can earn and redeem miles across those airlines. Its Privilege Club uses **Avios**, the same currency as British Airways' program.",
+  "facts": {
+    "iata": "QR",
+    "icao": "QTR",
+    "alliance": "oneworld",
+    "hubs": ["DOH"],
+    "headquarters": "Doha, Qatar",
+    "loyaltyProgram": "Privilege Club (Avios)",
+    "website": "https://www.qatarairways.com/"
+  },
+  "cabins": [
+    {
+      "name": "Economy",
+      "description": "Long-haul economy with meals, drinks and the Oryx One seatback entertainment system; Wi-Fi is available on many aircraft."
+    },
+    {
+      "name": "Business (Qsuite)",
+      "description": "Qsuite is a business class seat with a privacy door and direct aisle access; center seats can be combined for couples or families. Some aircraft have an older lie-flat business seat instead."
+    },
+    {
+      "name": "First",
+      "description": "Offered on a limited number of A380 routes, with large private seats and dedicated lounge access."
+    }
+  ],
+  "baggage": {
+    "summary": "Allowances depend on route, cabin and fare family. Flights to and from the US typically use a piece concept, with economy fares including checked bags on most long-haul fares. Privilege Club tier status can add allowance. Check the Qatar Airways baggage page for your specific ticket.",
+    "source": "https://www.qatarairways.com/en-us/baggage/allowance.html"
+  },
+  "sections": [
+    {
+      "heading": "Which US cities does Qatar Airways fly from?",
+      "body": "Qatar Airways flies nonstop to Doha from US gateways including New York JFK, Boston, Philadelphia, Washington Dulles, Atlanta, Chicago O'Hare, Dallas/Fort Worth, Houston, Miami, Los Angeles and San Francisco. Not every route operates daily or year-round."
+    },
+    {
+      "heading": "Is Qatar Airways a good way to get to India?",
+      "body": "Many US travelers to India connect through Doha, where flights continue to Delhi, Mumbai and many other Indian cities. One-stop trips can cost less than nonstops and suit travelers outside New York or Chicago. Compare with nonstop options on [New York to Delhi](/flights/new-york-to-delhi/) and [Chicago to Delhi](/flights/chicago-to-delhi/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What alliance is Qatar Airways in?",
+      "a": "Qatar Airways is a member of oneworld, alongside American Airlines, British Airways and others."
+    },
+    {
+      "q": "What is Qsuite?",
+      "a": "Qsuite is Qatar Airways' business class seat, with a sliding privacy door and the option to combine center seats into a shared space. It is not installed on every aircraft."
+    },
+    {
+      "q": "Can I use American AAdvantage miles on Qatar Airways?",
+      "a": "Yes. As oneworld partners, you can earn and redeem AAdvantage miles on Qatar Airways flights, subject to fare class and award availability."
+    },
+    {
+      "q": "What is the Qatar Airways airline code?",
+      "a": "Qatar Airways' IATA code is QR and its ICAO code is QTR."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Qatar US gateway list (incl. PHL, ATL, SFO) and 'more than 150 destinations' figure.",
+    "TODO-VERIFY: First class routes (A380) and Qsuite fleet coverage; Oryx One/Wi-Fi wording.",
+    "TODO-VERIFY: baggage URL path on qatarairways.com.",
+    "TODO-VERIFY: Privilege Club name and Avios currency."
+  ]
+}

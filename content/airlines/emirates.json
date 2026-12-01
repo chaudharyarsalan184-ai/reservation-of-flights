@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "emirates",
+  "updated": "2026-12-01",
+  "summary": "Emirates is the Dubai-based international airline of the United Arab Emirates, flying long-haul from its single hub at Dubai International. It serves about a dozen US cities nonstop, often with the Airbus A380, and connects onward to Asia, Africa and Australia. It is not in an alliance. Its loyalty program is Emirates Skywards.",
+  "overview": "Emirates (EK) operates one of the world's largest fleets of wide-body aircraft, made up of Airbus A380s, Boeing 777s and, more recently, Airbus A350s. All flights route through [Dubai International (DXB)](/airports/dubai-international-airport-dxb/), where Emirates has its own Terminal 3.\n\nFor US travelers, Emirates is both a way to reach [Dubai](/destinations/asia/united-arab-emirates/dubai/) and a one-stop option to India, Southeast Asia, Africa and beyond. Many itineraries allow a stopover in Dubai.",
+  "facts": {
+    "iata": "EK",
+    "icao": "UAE",
+    "alliance": "None",
+    "hubs": ["DXB"],
+    "headquarters": "Dubai, United Arab Emirates",
+    "loyaltyProgram": "Emirates Skywards",
+    "website": "https://www.emirates.com/"
+  },
+  "cabins": [
+    {
+      "name": "Economy",
+      "description": "Long-haul economy with meals, drinks and the ice seatback entertainment system on every flight."
+    },
+    {
+      "name": "Premium Economy",
+      "description": "A newer cabin on selected A380s, A350s and refitted 777s, with wider leather seats, leg rests and upgraded dining."
+    },
+    {
+      "name": "Business",
+      "description": "Lie-flat seats on most long-haul aircraft. On the A380, business class passengers can visit an onboard lounge."
+    },
+    {
+      "name": "First",
+      "description": "Private suites on most A380s and many 777s; A380 First passengers have access to an onboard shower spa."
+    }
+  ],
+  "baggage": {
+    "summary": "Emirates uses weight-based or piece-based allowances depending on the route. Flights to and from the US generally use a piece concept, with the number of bags included depending on your cabin and fare. Skywards status can add allowance. Check Emirates' baggage page for your booking.",
+    "source": "https://www.emirates.com/us/english/before-you-fly/baggage/"
+  },
+  "sections": [
+    {
+      "heading": "Which US cities does Emirates fly from?",
+      "body": "Emirates flies nonstop to Dubai from US gateways including New York JFK, Newark, Boston, Washington Dulles, Chicago O'Hare, Dallas/Fort Worth, Houston, Miami, Orlando, Los Angeles, San Francisco and Seattle. See [New York to Dubai](/flights/new-york-to-dubai/) or all [flights to Dubai](/flights/to-dubai/)."
+    },
+    {
+      "heading": "Is Emirates a good option to India?",
+      "body": "It can be. Emirates connects US cities with Delhi, Mumbai and many other Indian cities through Dubai, which can offer competitive fares and more departure options than nonstops. Compare total travel time with nonstops on [New York to Delhi](/flights/new-york-to-delhi/) and [Chicago to Delhi](/flights/chicago-to-delhi/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Emirates part of an alliance?",
+      "a": "No. Emirates is not a member of oneworld, SkyTeam or Star Alliance, but it has partnerships with individual airlines."
+    },
+    {
+      "q": "Does Emirates fly the A380 to the US?",
+      "a": "Yes, on several US routes. Aircraft assignments change, so check the aircraft shown when you book."
+    },
+    {
+      "q": "Can I stop over in Dubai on an Emirates flight?",
+      "a": "Yes. Many Emirates itineraries allow a stopover in Dubai, and US citizens currently receive a visa on arrival for short stays."
+    },
+    {
+      "q": "Which terminal does Emirates use in Dubai?",
+      "a": "Emirates operates from Terminal 3 at Dubai International (DXB)."
+    },
+    {
+      "q": "What is the Emirates airline code?",
+      "a": "Emirates' IATA code is EK and its ICAO code is UAE."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Emirates US gateway list (12 cities incl. MCO, MIA, EWR) and which use the A380.",
+    "TODO-VERIFY: Premium Economy aircraft list and A350 service.",
+    "TODO-VERIFY: piece-vs-weight baggage concept on US routes; baggage URL.",
+    "TODO-VERIFY: stopover offer wording."
+  ]
+}

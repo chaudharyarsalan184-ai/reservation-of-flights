@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "france",
+  "updated": "2026-12-01",
+  "summary": "France is one of the most visited countries in the world, and most US travelers arrive at Paris Charles de Gaulle on nonstop flights from major US cities. US citizens can visit visa-free for up to 90 days in any 180-day period under Schengen rules. The currency is the euro.",
+  "overview": "[Paris](/destinations/europe/france/paris/) is the main draw, with the Louvre, the Eiffel Tower, Montmartre and endless cafés, but France is also easy to explore beyond the capital. High-speed TGV trains link Paris with Lyon, Bordeaux, Marseille and the Riviera in a few hours, and day trips to Versailles, Giverny or the Champagne region are simple from the city.\n\nFrance is part of the **Schengen Area**, so you can continue to Italy, Spain and other member countries without further passport checks.",
+  "essentials": {
+    "currency": "Euro (EUR, €)",
+    "languages": "French; English is commonly spoken in hotels and tourist areas of Paris",
+    "plugTypes": "Types C and E, 230 V",
+    "timeZones": "Central European Time (UTC+1); Central European Summer Time (UTC+2) from late March to late October. Paris is usually six hours ahead of New York"
+  },
+  "entry": {
+    "summary": "US citizens can visit France and the rest of the Schengen Area **without a visa for up to 90 days in any 180-day period** for tourism or business. Your passport should be valid for at least **three months beyond your planned departure** from the Schengen Area and issued within the last ten years. The EU's **Entry/Exit System (EES)** began in October 2025 and records your fingerprints and photo at the border instead of stamping your passport. A separate pre-travel authorization, **ETIAS**, is expected to start later. Check the official sources before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "France-Visas: official visa website of France",
+        "url": "https://france-visas.gouv.fr/"
+      },
+      {
+        "label": "European Union: Travel to Europe (EES and ETIAS)",
+        "url": "https://travel-europe.europa.eu/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which French airports have flights from the US?",
+      "body": "[Paris Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/) receives nearly all transatlantic flights and is Air France's hub. Paris Orly (ORY) has a smaller number of flights from the US, and Nice has seasonal service from New York. Compare fares on [New York to Paris](/flights/new-york-to-paris/) or see all [flights to Paris](/flights/to-paris/)."
+    },
+    {
+      "heading": "When is the best time to visit France?",
+      "body": "**April to June** and **September to October** offer pleasant weather with fewer crowds than midsummer. July and August are hot and busy on the coast, while many Parisians leave the city in August. Winter is the cheapest time to fly and is lovely around the Christmas markets, though days are short and gray."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for France?",
+      "a": "Not for tourist or business stays of up to 90 days in any 180-day period across the Schengen Area. Longer stays, study or work require a French visa."
+    },
+    {
+      "q": "What is the EU Entry/Exit System?",
+      "a": "The Entry/Exit System (EES) registers non-EU travelers' passport details, fingerprints and facial image at the Schengen border, replacing passport stamps. It began operating in October 2025 and is being phased in."
+    },
+    {
+      "q": "Do I need ETIAS to visit France?",
+      "a": "Not yet. ETIAS is a planned online travel authorization for visa-exempt visitors, including US citizens, and is expected to start after the EES. Check the [EU's official travel website](https://travel-europe.europa.eu/) for the start date."
+    },
+    {
+      "q": "How long is the flight from New York to Paris?",
+      "a": "Nonstop flights take about 7 to 7.5 hours eastbound and around 8 to 8.5 hours back to New York."
+    },
+    {
+      "q": "What plug adapter do I need for France?",
+      "a": "France uses Type C and E plugs at 230 volts. Most phone and laptop chargers handle 230 V, but you will need a plug adapter."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Schengen 90/180 rule and passport validity (3 months beyond departure, issued within 10 years) on travel.state.gov France page.",
+    "TODO-VERIFY: EES start date (October 12, 2025) and phase-in status; ETIAS expected start date on travel-europe.europa.eu.",
+    "TODO-VERIFY: Nice seasonal US service and ORY transatlantic service.",
+    "TODO-VERIFY: JFK-CDG block times against schedules."
+  ]
+}

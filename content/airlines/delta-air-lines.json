@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "delta-air-lines",
+  "updated": "2026-12-01",
+  "summary": "Delta Air Lines is a major US airline headquartered in Atlanta and a founding member of the SkyTeam alliance. Its largest hub is Hartsfield-Jackson Atlanta International Airport, with other key hubs in Detroit, Minneapolis-St. Paul, Salt Lake City, New York, Boston, Los Angeles and Seattle. Its loyalty program is SkyMiles.",
+  "overview": "Delta (DL) runs one of the biggest domestic networks in the US, built around its giant [Atlanta (ATL)](/airports/hartsfield-jackson-atlanta-international-airport-atl/) hub. [New York JFK](/airports/john-f-kennedy-international-airport-jfk/) and [Los Angeles (LAX)](/airports/los-angeles-international-airport-lax/) are its main coastal gateways for long-haul flights.\n\nAcross the Atlantic, Delta works closely with [Air France](/airlines/air-france/), KLM and Virgin Atlantic through a joint venture, coordinating schedules and fares. In Asia it partners with Korean Air, and in Latin America with Aeroméxico and LATAM.",
+  "facts": {
+    "iata": "DL",
+    "icao": "DAL",
+    "alliance": "SkyTeam",
+    "hubs": ["ATL", "DTW", "MSP", "SLC", "JFK", "LGA", "BOS", "LAX", "SEA"],
+    "headquarters": "Atlanta, Georgia, United States",
+    "loyaltyProgram": "Delta SkyMiles",
+    "website": "https://www.delta.com/"
+  },
+  "cabins": [
+    {
+      "name": "Delta Main (economy)",
+      "description": "Delta's economy cabin, sold in several fare levels from a restrictive basic fare upward. Free in-flight messaging and, on many aircraft, Wi-Fi for SkyMiles members."
+    },
+    {
+      "name": "Delta Comfort",
+      "description": "Economy seats with extra legroom, priority boarding and dedicated overhead space. Previously branded Comfort+."
+    },
+    {
+      "name": "Delta Premium Select",
+      "description": "Premium economy on long-haul flights, with wider seats, leg rests and upgraded dining."
+    },
+    {
+      "name": "Delta First and Delta One",
+      "description": "Delta First is the domestic first class cabin. Delta One is the lie-flat business cabin on long-haul and select transcontinental flights, with suites featuring privacy doors on many aircraft."
+    }
+  ],
+  "baggage": {
+    "summary": "Most domestic economy fares do not include a free checked bag, while many long-haul international fares include one. Allowances depend on route, cabin, fare and Medallion status, and some Delta credit cards include a free first bag. Check your booking on the Delta baggage page before you fly.",
+    "source": "https://www.delta.com/us/en/baggage/overview"
+  },
+  "sections": [
+    {
+      "heading": "Where does Delta fly from the US?",
+      "body": "Delta serves hundreds of US cities and flies to Europe, Asia, Latin America, Africa and Australia. Routes in our guides that Delta has served include [New York to Los Angeles](/flights/new-york-to-los-angeles/), [New York to Paris](/flights/new-york-to-paris/), [New York to Rome](/flights/new-york-to-rome/), [New York to London](/flights/new-york-to-london/), [Los Angeles to Tokyo](/flights/los-angeles-to-tokyo/) and [Los Angeles to Sydney](/flights/los-angeles-to-sydney/)."
+    },
+    {
+      "heading": "How does Delta SkyMiles work?",
+      "body": "SkyMiles members earn miles based mainly on the fare paid rather than distance flown. Miles do not expire and can be used on Delta and SkyTeam partners such as Air France and KLM. Elite **Medallion** status is earned with Medallion Qualification Dollars (MQDs) from flying and eligible spending."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What alliance is Delta in?",
+      "a": "Delta is a founding member of SkyTeam, along with Air France, Aeroméxico and Korean Air."
+    },
+    {
+      "q": "Where is Delta's main hub?",
+      "a": "Hartsfield-Jackson Atlanta International Airport (ATL), which is also near Delta's headquarters."
+    },
+    {
+      "q": "Does Delta charge for checked bags?",
+      "a": "On most domestic economy fares, yes. Many international fares include at least one checked bag. See the [Delta baggage page](https://www.delta.com/us/en/baggage/overview) for your route."
+    },
+    {
+      "q": "What is the difference between Delta One and Delta First?",
+      "a": "Delta One is the lie-flat business class on long-haul and some premium domestic routes. Delta First is a recliner first class used on most domestic flights."
+    },
+    {
+      "q": "What is the Delta airline code?",
+      "a": "Delta's IATA code is DL and its ICAO code is DAL."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Delta cabin rebrand names (Delta Main, Delta Comfort, fare levels) and Wi-Fi offer on delta.com.",
+    "TODO-VERIFY: hub list and whether LGA/BOS/SEA/LAX are listed as hubs.",
+    "TODO-VERIFY: Delta currently operates JFK-FCO, JFK-LHR (with Virgin), LAX-HND and LAX-SYD before launch.",
+    "TODO-VERIFY: baggage URL and SkyMiles MQD rules."
+  ]
+}

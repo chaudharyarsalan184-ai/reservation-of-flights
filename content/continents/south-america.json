@@ -1,0 +1,44 @@
+{
+  "$schema": "../schemas/continents.schema.json",
+  "slug": "south-america",
+  "updated": "2026-12-01",
+  "summary": "Our South America coverage focuses on Brazil, with a city guide for Rio de Janeiro. Nonstop flights from Miami to Rio take about eight and a half hours, with little jet lag for East Coast travelers. US citizens need a visa for Brazil, usually an electronic visa applied for online before travel.",
+  "overview": "South America is closer than many US travelers expect, especially from Florida and the East Coast, and the time difference is small. Our current guides cover:\n\n- **[Brazil](/destinations/south-america/brazil/)**: the continent's largest country, with beaches, rainforest and huge cities\n- **[Rio de Janeiro](/destinations/south-america/brazil/rio-de-janeiro/)**: Copacabana, Ipanema, Sugarloaf Mountain and Carnival\n\nSeasons are reversed south of the equator, so December to March is summer in Rio.",
+  "sections": [
+    {
+      "heading": "How do I fly from the US to Rio de Janeiro?",
+      "body": "Miami is the classic gateway: see [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/) for nonstop options, or browse all [flights to Rio de Janeiro](/flights/to-rio-de-janeiro/). From other US cities, you can connect in Miami, Atlanta or Houston, or fly to São Paulo and continue on a short domestic flight. [Miami International (MIA)](/airports/miami-international-airport-mia/) has one of the largest networks to Latin America of any US airport."
+    },
+    {
+      "heading": "Do US citizens need a visa for Brazil?",
+      "body": "Yes. Brazil reinstated its visa requirement for US citizens in **April 2025**. Most tourists apply online for an e-visa before departure. See the [Brazil page](/destinations/south-america/brazil/) for official sources."
+    },
+    {
+      "heading": "When is the best time to fly to Brazil?",
+      "body": "**April to June** and **August to October** usually offer milder weather and better value. Fares and hotel rates peak around **Carnival** (February or March) and over **Christmas and New Year**, when Rio hosts a huge beach celebration."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from the US to Brazil?",
+      "a": "About 8.5 hours nonstop from Miami to Rio de Janeiro. From New York to São Paulo, nonstops take roughly 10 hours."
+    },
+    {
+      "q": "Is there jet lag between the US and Brazil?",
+      "a": "Very little. Rio is only one or two hours ahead of the East Coast, depending on the time of year."
+    },
+    {
+      "q": "Do I need a visa for Brazil as a US citizen?",
+      "a": "Yes, since April 2025. Most visitors apply online for an electronic visa before they travel."
+    },
+    {
+      "q": "When is Carnival in Rio?",
+      "a": "Carnival takes place in the days before Ash Wednesday, so it falls in February or early March and the dates change each year."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Brazil e-visa requirement and April 2025 date.",
+    "TODO-VERIFY: MIA-GIG and JFK-GRU block times.",
+    "TODO-VERIFY: MIA Latin America network claim wording."
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "spain",
+  "updated": "2026-12-01",
+  "summary": "Spain combines big-city culture in Madrid and Barcelona with beaches, islands and historic Andalusia. Madrid-Barajas is the main gateway from the US, with nonstop flights from cities including Miami and New York. US citizens can visit visa-free for up to 90 days in any 180-day period. Spain uses the euro.",
+  "overview": "[Madrid](/destinations/europe/spain/madrid/) is the capital, known for the Prado, Retiro Park and late-night dining. [Barcelona](/destinations/europe/spain/barcelona/) pairs Gaudí's architecture with a city beach. Spain's high-speed AVE trains connect the two in roughly two and a half to three hours, and also reach Seville, Córdoba, Málaga and Valencia.\n\nSpain is in the **Schengen Area**, so it combines easily with France, Italy or Portugal on one trip.",
+  "essentials": {
+    "currency": "Euro (EUR, €)",
+    "languages": "Spanish (Castilian); Catalan, Galician and Basque are co-official in their regions, including Catalan in Barcelona",
+    "plugTypes": "Types C and F, 230 V",
+    "timeZones": "Mainland Spain and the Balearic Islands use Central European Time (UTC+1, UTC+2 in summer); the Canary Islands are one hour behind (UTC+0, UTC+1 in summer)"
+  },
+  "entry": {
+    "summary": "US citizens can enter Spain **without a visa for up to 90 days in any 180-day period** within the Schengen Area. Your passport should be valid for at least **three months beyond your planned departure** from the Schengen Area. Border officers may ask for proof of onward travel, accommodation and sufficient funds. The EU's **Entry/Exit System (EES)** started in October 2025, and the **ETIAS** pre-travel authorization is expected to follow. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Spain travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Spain.html"
+      },
+      {
+        "label": "Spanish Ministry of Foreign Affairs: entry requirements",
+        "url": "https://www.exteriores.gob.es/en/ServiciosAlCiudadano/Paginas/Entrada-en-Espana.aspx"
+      },
+      {
+        "label": "European Union: Travel to Europe (EES and ETIAS)",
+        "url": "https://travel-europe.europa.eu/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Spanish airports have flights from the US?",
+      "body": "[Madrid-Barajas (MAD)](/airports/madrid-barajas-airport-mad/) is Iberia's hub and has the widest choice of US nonstops. Barcelona-El Prat (BCN) also has direct flights from several US cities, and Málaga and Palma have had seasonal service. See [Miami to Madrid](/flights/miami-to-madrid/) or all [flights to Madrid](/flights/to-madrid/)."
+    },
+    {
+      "heading": "When is the best time to visit Spain?",
+      "body": "**Spring (April to June)** and **autumn (September to October)** are the sweet spots. Summer is very hot inland, especially in Madrid and Seville, and the coast is crowded. Winter is mild in the south and the Canary Islands and brings the lowest fares from the US."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Spain?",
+      "a": "Not for tourist or business stays of up to 90 days in any 180-day period across the Schengen Area."
+    },
+    {
+      "q": "Should I fly into Madrid or Barcelona?",
+      "a": "Madrid usually has more nonstop options from the US and is central for rail trips. Barcelona suits a beach and city trip. Many travelers fly into one and out of the other."
+    },
+    {
+      "q": "How long is the flight from Miami to Madrid?",
+      "a": "Nonstop flights take roughly 8.5 hours eastbound and about 9.5 to 10 hours back to Miami."
+    },
+    {
+      "q": "What plug adapter do I need for Spain?",
+      "a": "Spain uses Type C and F plugs at 230 volts, so bring a European plug adapter."
+    },
+    {
+      "q": "Is Spanish spoken everywhere in Spain?",
+      "a": "Yes, but some regions have co-official languages. In Barcelona you will see signs in Catalan as well as Spanish."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Spain entry rules and the exteriores.gob.es entry-requirements URL.",
+    "TODO-VERIFY: EES start date and ETIAS expected start date.",
+    "TODO-VERIFY: MIA-MAD block times and seasonal AGP/PMI US service.",
+    "TODO-VERIFY: Madrid-Barcelona AVE journey time."
+  ]
+}

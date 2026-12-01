@@ -1,0 +1,103 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "madrid",
+  "updated": "2026-12-01",
+  "summary": "Madrid is best visited from April to June and September to October, when highs range from the 60s to the 80s °F and evenings outdoors are pleasant. Flights land at Adolfo Suárez Madrid-Barajas (MAD), linked to the center by Metro, Cercanías train and express bus, and the Metro and walking cover most sights.",
+  "overview": "Madrid, Spain's capital and largest city, sits on a high plateau in the center of the country. It is known for world-class art museums, grand boulevards, leafy parks and a famously late, sociable nightlife.\n\nThe **Golden Triangle of Art** (the Prado, the Reina Sofía and the Thyssen-Bornemisza) lies along a single boulevard, the Paseo del Prado, next to Retiro Park. The old center around Plaza Mayor and Puerta del Sol is compact and walkable. Three to four days is a good first visit, with day trips to Toledo or Segovia.",
+  "bestTimeToVisit": "**April to June** and **September to October** are the most comfortable months, with warm, sunny days ideal for terraces and parks. The San Isidro festival in mid-May celebrates the city's patron saint.\n\n**July and August** are very hot, often in the 90s °F, and many residents leave the city in August, though museums stay open. **Winter (December to February)** is cool and sunny, with highs around 50 °F and cold nights near freezing, but it is a good time for museums and lower hotel rates.",
+  "climate": {
+    "source": "Approximate averages based on Spanish State Meteorological Agency (AEMET) 1991–2020 climate normals for Madrid Retiro",
+    "months": [
+      { "month": "Jan", "highF": 50, "lowF": 37, "rainyDays": 6 },
+      { "month": "Feb", "highF": 54, "lowF": 38, "rainyDays": 5 },
+      { "month": "Mar", "highF": 61, "lowF": 42, "rainyDays": 4 },
+      { "month": "Apr", "highF": 65, "lowF": 46, "rainyDays": 6 },
+      { "month": "May", "highF": 74, "lowF": 53, "rainyDays": 6 },
+      { "month": "Jun", "highF": 85, "lowF": 62, "rainyDays": 3 },
+      { "month": "Jul", "highF": 92, "lowF": 67, "rainyDays": 1 },
+      { "month": "Aug", "highF": 91, "lowF": 67, "rainyDays": 1 },
+      { "month": "Sep", "highF": 81, "lowF": 60, "rainyDays": 3 },
+      { "month": "Oct", "highF": 69, "lowF": 51, "rainyDays": 6 },
+      { "month": "Nov", "highF": 57, "lowF": 42, "rainyDays": 6 },
+      { "month": "Dec", "highF": 50, "lowF": 37, "rainyDays": 6 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Museo del Prado",
+      "description": "One of the world's great art museums, with masterpieces by Velázquez, Goya, El Greco, Titian and Bosch. Free entry is offered during the last two hours of most days, when lines can be long."
+    },
+    {
+      "name": "Museo Reina Sofía",
+      "description": "Spain's national museum of modern art, home to Picasso's Guernica as well as works by Dalí and Miró."
+    },
+    {
+      "name": "Thyssen-Bornemisza Museum",
+      "description": "A wide-ranging private collection spanning European painting from the Middle Ages to the 20th century, across the boulevard from the Prado."
+    },
+    {
+      "name": "Royal Palace of Madrid",
+      "description": "The official residence of the Spanish royal family, used for state ceremonies, with lavish state rooms, a royal armory and views over the Campo del Moro gardens."
+    },
+    {
+      "name": "Retiro Park",
+      "description": "A large park with a boating lake, the glass Crystal Palace and rose gardens. Together with the Paseo del Prado, it is a UNESCO World Heritage Site."
+    },
+    {
+      "name": "Plaza Mayor and Puerta del Sol",
+      "description": "The arcaded 17th-century main square and the busy plaza nearby that marks Kilometer Zero for Spain's national roads."
+    },
+    {
+      "name": "Mercado de San Miguel",
+      "description": "A restored iron-and-glass market near Plaza Mayor with stalls selling tapas, ham, oysters and vermouth."
+    },
+    {
+      "name": "Santiago Bernabéu Stadium",
+      "description": "Real Madrid's renovated home stadium, offering a tour and museum on non-match days."
+    }
+  ],
+  "gettingAround": "Madrid's **Metro** is one of the most extensive in Europe, clean and easy to use. Buses and Cercanías commuter trains add coverage, and the center is very walkable.\n\n- **From MAD:** Metro Line 8 links all terminals to Nuevos Ministerios, with an airport supplement on the fare. Cercanías trains run from Terminal 4 to Chamartín, Atocha and Sol. The 24-hour Exprés Aeropuerto bus runs to Atocha (and to Cibeles at night). Taxis charge a fixed fare to the center. See our [Madrid-Barajas airport guide](/airports/madrid-barajas-airport-mad/).\n- **Tourist travel passes** offer unlimited rides for 1 to 7 days.\n- **High-speed AVE trains** from Atocha and Chamartín reach Toledo in about 30 minutes and Segovia in under 30 minutes from Chamartín.\n- **Taxis** are white with a red stripe and reasonably priced.",
+  "costs": [
+    { "item": "Single Metro ticket in the central zone", "cost": "About €1.50–2 ($1.60–2.20)" },
+    { "item": "Menú del día (weekday set lunch)", "cost": "About €12–18 ($13–20)" },
+    { "item": "Tapas dinner for one with a drink", "cost": "About €20–40 ($22–45)" },
+    { "item": "Mid-range hotel, per night", "cost": "About €120–220 ($130–245)" },
+    { "item": "Prado Museum ticket", "cost": "About €15 ($16), free during late-afternoon hours" }
+  ],
+  "tips": [
+    "Eat on Spanish time: lunch around 2 pm and dinner from about 9 pm. Weekday set-menu lunches are excellent value.",
+    "Use the free museum hours at the Prado and Reina Sofía, but arrive early in the free window as lines form.",
+    "Stay near Sol, Huertas or Malasaña for an easy walk to most sights and nightlife.",
+    "Carry water and sunscreen in summer; the high plateau sun is intense.",
+    "Tipping is modest in Spain; rounding up or leaving 5–10% for good service is generous."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Madrid?",
+      "a": "May, June, late September and October offer warm, pleasant weather. July and August are very hot."
+    },
+    {
+      "q": "How do I get from Madrid airport to the city center?",
+      "a": "Metro Line 8, Cercanías trains from Terminal 4, the Exprés Aeropuerto bus and fixed-fare taxis all connect to the center. See our [Madrid-Barajas airport guide](/airports/madrid-barajas-airport-mad/)."
+    },
+    {
+      "q": "How many days do you need in Madrid?",
+      "a": "Three days covers the major museums, the Royal Palace, Retiro Park and the old center. Add a day or two for Toledo and Segovia."
+    },
+    {
+      "q": "Is Madrid or Barcelona better for a first trip to Spain?",
+      "a": "Madrid is best for art museums, food and nightlife; [Barcelona](/destinations/europe/spain/barcelona/) adds beaches and Gaudí's architecture. The two cities are about 2.5 hours apart by high-speed train, so many visitors see both."
+    },
+    {
+      "q": "Are there nonstop flights from Miami to Madrid?",
+      "a": "Yes, Madrid is well connected to Miami and other US gateways. See [Miami to Madrid flights](/flights/miami-to-madrid/) or [all flights to Madrid](/flights/to-madrid/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against AEMET 1991–2020 normals for Madrid Retiro.",
+    "TODO-VERIFY: Metro fare and airport supplement; MAD taxi fixed fare; Exprés Aeropuerto route.",
+    "TODO-VERIFY: Prado ticket price and free-hours schedule.",
+    "TODO-VERIFY: AVE journey times to Toledo and Segovia; Madrid–Barcelona high-speed time.",
+    "TODO-VERIFY: hotel and dining cost estimates."
+  ]
+}

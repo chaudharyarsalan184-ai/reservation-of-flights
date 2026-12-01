@@ -1,0 +1,78 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-cancun",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to Cancún (CUN) take about 3 hours 45 minutes southbound and roughly 4 hours returning, covering about 1,450 miles. United and American Airlines fly the route nonstop from O'Hare, and Southwest Airlines serves Cancún from Chicago Midway (MDW), with extra flights during winter and spring break.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["UA", "AA"],
+    "typicalMinutes": { "outbound": 225, "return": 240 }
+  },
+  "connectingVia": ["DFW", "IAH", "ATL", "CLT"],
+  "cheapestMonths": ["May", "Aug", "Sep", "Oct"],
+  "bestTimeToBook": "For economy, book about one to three months ahead for most dates. For Christmas, New Year and March spring break, when Chicago travelers head south in large numbers, book three to five months ahead.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to Cancún?",
+      "body": "A nonstop flight from Chicago to Cancún takes about **3 hours 30 minutes to 4 hours**, and the return usually takes **3 hours 45 minutes to 4 hours 15 minutes**.\n\nCancún stays on **Eastern Standard Time all year** and does not use daylight saving time. That means Cancún is **1 hour ahead** of Chicago from November to March, and on the **same time** as Chicago from March to November. Most flights leave Chicago in the morning, so you can be on the beach by mid-afternoon."
+    },
+    {
+      "heading": "Should you fly from O'Hare or Midway to Cancún?",
+      "body": "Both Chicago airports have Cancún flights, so it is worth checking each:\n\n- [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/) has nonstops on **United** and **American**, and is the easier choice from the northern and western suburbs.\n- **Chicago Midway (MDW)** is served by **Southwest Airlines**, Midway's largest carrier. Midway is closer for the South Side and southwest suburbs.\n\nAll flights land at [Cancún International Airport (CUN)](/airports/cancun-international-airport-cun/), which has several terminals; your airline determines which one. Most hotels in the Hotel Zone are 15 to 30 minutes away, while Playa del Carmen and Tulum are farther south. See our [Cancún city guide](/destinations/north-america/mexico/cancun/) for where to stay."
+    },
+    {
+      "heading": "When is the best time to fly from Chicago to Cancún?",
+      "body": "The busiest and usually most expensive time is **mid-December to April**, when Chicago is cold and Cancún is dry and warm, with highs in the low to mid 80s °F. **Spring break in March** is especially busy.\n\nFares often drop from **late April to early June** and from **August to early November**. The trade-offs: the Atlantic **hurricane season runs June 1 to November 30**, with most storm activity from August to October, and **sargassum seaweed** can affect some beaches in spring and summer. Travel insurance that covers weather disruptions is worth considering for late-summer trips. Flying from the East Coast instead? See [New York to Cancún](/flights/new-york-to-cancun/)."
+    }
+  ],
+  "tips": [
+    "Check whether your fare includes a checked bag; beach trips often need one, and policies differ between United, American and Southwest.",
+    "Book airport transfers through your hotel or a licensed operator before you land, and head straight past the timeshare sales desks in arrivals.",
+    "In winter, Chicago snowstorms can delay morning departures; choose a flight that leaves room to rebook the same day.",
+    "Keep your Mexican entry record (paper or digital) until you leave Mexico, as you may be asked for it at departure.",
+    "Quintana Roo, the state where Cancún is located, charges a visitor fee (Visitax); check the official state site for current rules before you travel."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid passport book** to fly to Mexico; a passport card is not valid for air travel. On arrival you receive a tourist entry record, the **FMM (Forma Migratoria Múltiple)**, which at Cancún is now usually issued digitally at immigration. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Government of Mexico: National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Chicago to Cancún?",
+      "a": "About 3 hours 45 minutes from Chicago to Cancún and about 4 hours from Cancún back to Chicago."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to Cancún?",
+      "a": "United and American Airlines fly nonstop from O'Hare, and Southwest Airlines flies nonstop from Midway. Other airlines may add seasonal flights in winter and spring."
+    },
+    {
+      "q": "Is there a time difference between Chicago and Cancún?",
+      "a": "In winter, Cancún is 1 hour ahead of Chicago. From March to November, while Chicago is on daylight saving time, the two cities share the same clock time."
+    },
+    {
+      "q": "Do I need a passport to fly from Chicago to Cancún?",
+      "a": "Yes. US citizens need a valid passport book to fly to Mexico, and receive a tourist entry record (FMM) on arrival."
+    },
+    {
+      "q": "When is hurricane season in Cancún?",
+      "a": "The Atlantic hurricane season runs from June 1 to November 30, with the highest risk usually from August to October. Fares are often lower then, but check forecasts and travel insurance terms."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-CUN nonstop operators (UA, AA) and seasonal carriers such as Frontier, Volaris or Spirit; and Southwest MDW-CUN nonstop.",
+    "TODO-VERIFY: typical block times 225/240 minutes against current published schedules.",
+    "TODO-VERIFY: digital FMM issuance at CUN for air arrivals.",
+    "TODO-VERIFY: Quintana Roo Visitax requirement and official website.",
+    "TODO-VERIFY: Southwest is still the main (or only) MDW-CUN nonstop carrier.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

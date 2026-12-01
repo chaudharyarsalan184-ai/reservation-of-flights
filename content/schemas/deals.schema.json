@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+      "description": "Last substantive update, shown as \"Last updated\""
+    },
+    "todo": {
+      "default": [],
+      "description": "Internal notes, never rendered. Use \"TODO-VERIFY: ...\"",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "slug": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "category": {
+      "type": "string"
+    },
+    "route": {
+      "type": "string",
+      "description": "Route slug from content/catalog.ts"
+    },
+    "sample": {
+      "type": "string",
+      "enum": ["soon", "mid", "advance"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 15,
+      "maxLength": 70
+    },
+    "blurb": {
+      "type": "string",
+      "minLength": 60,
+      "maxLength": 300
+    },
+    "status": {
+      "default": "active",
+      "type": "string",
+      "enum": ["active", "removed"]
+    }
+  },
+  "required": ["updated", "slug", "category", "route", "sample", "title", "blurb"]
+}

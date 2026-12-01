@@ -1,0 +1,115 @@
+{
+  "$schema": "../schemas/guides.schema.json",
+  "slug": "how-to-find-cheap-flights",
+  "title": "How to Find Cheap Flights: A Practical Guide",
+  "description": "Learn how flexible dates, nearby airports, smart timing and fare rules help you find cheap flights. Compare live fares and book with confidence.",
+  "published": "2026-11-10",
+  "updated": "2026-12-01",
+  "author": "editorial-team",
+  "topic": "money-saving",
+  "summary": "The most reliable way to find cheap flights is to stay flexible: compare several travel dates, check nearby airports, book international trips a few months ahead and avoid peak holiday weeks. Always compare the total price, including bags and seat fees, and read the fare rules before you commit.",
+  "sections": [
+    {
+      "heading": "Why do flight prices change so often?",
+      "body": "Airlines sell seats on each flight in several **fare buckets**, each with its own price and rules. When the cheapest bucket sells out, the next available fare is higher. Airlines also adjust prices as they see how quickly a flight is filling, which is why the same route can cost very different amounts from one day to the next.\n\nThis means there is no single magic day or hour when every fare drops. What you can control is **when you travel, where you fly from and to, and what kind of fare you buy**. Those choices usually matter far more than the exact moment you search."
+    },
+    {
+      "heading": "How much do flexible dates help?",
+      "body": "Flexibility is the single biggest lever you have. Moving your departure by a day or two, or flying out midweek instead of on a Friday or Sunday, can change the price noticeably on many routes.\n\n- **Search a range of dates**, not just one. Try departing a few days earlier or later and compare.\n- **Fly midweek when you can.** Tuesday, Wednesday and Saturday departures are often less in demand than Friday and Sunday flights, especially on leisure routes.\n- **Avoid the peak weeks.** Thanksgiving, Christmas and New Year, spring break and the middle of summer are usually the most expensive times to fly. Traveling the week before or after a holiday is often cheaper.\n- **Consider shoulder season.** For Europe, April, May, September and October often combine pleasant weather with lower fares than July and August.\n\nOur route pages, such as [New York to London](/flights/new-york-to-london/), show which months are typically cheapest, and the search box lets you compare live fares for your own dates."
+    },
+    {
+      "heading": "Should you check nearby and alternative airports?",
+      "body": "Yes. Many large cities have more than one airport, and the same airline can price them differently on the same day. New York travelers can compare [JFK](/airports/john-f-kennedy-international-airport-jfk/), Newark (EWR) and LaGuardia (LGA); Chicago has O'Hare and Midway; London has Heathrow, Gatwick and Stansted.\n\nIt can also pay to look at the destination side. Flying into Madrid instead of Barcelona, or into one Italian city and out of another, sometimes opens up cheaper options. Before you switch airports, add up the cost and time of getting to and from each one: a cheaper fare into a distant airport is not always a saving once ground transportation is included."
+    },
+    {
+      "heading": "When should you book to get a good fare?",
+      "body": "There is no fixed rule, but some general patterns hold on most routes:\n\n- **Domestic US flights:** booking roughly one to three months ahead is a sensible target for ordinary travel dates.\n- **International flights:** aim for roughly two to six months ahead, and earlier for summer and the December holidays.\n- **Peak holidays:** book as early as you can. Demand is predictable, and cheaper seats on popular dates tend to sell first.\n\nThese are guidelines rather than guarantees. Occasionally a last-minute fare is cheaper, but waiting is a gamble, especially when you need specific dates. Our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) goes into more detail."
+    },
+    {
+      "heading": "Is one-stop cheaper than nonstop?",
+      "body": "Often, but not always. Connecting itineraries can be cheaper because airlines compete for travelers who are willing to change planes. On long-haul routes such as [Los Angeles to Sydney](/flights/los-angeles-to-sydney/) or [Chicago to Delhi](/flights/chicago-to-delhi/), a one-stop option through a hub can sometimes save money.\n\nWeigh the saving against the extra travel time and the risk of a missed connection. Leave enough time between flights, ideally on a single ticket so that the airline is responsible for rebooking you if the first flight is late. Self-connecting on separate tickets can look cheap, but if you miss the second flight you may have to buy a new ticket."
+    },
+    {
+      "heading": "How do you compare the real total price?",
+      "body": "The headline fare is not always the whole cost. Basic economy and low-cost fares can exclude things you may need:\n\n- **Checked and carry-on bags.** Some fares include only a small personal item.\n- **Seat selection.** You may pay to choose a seat or to sit together.\n- **Changes and cancellations.** The cheapest fares are often non-changeable or charge a fee.\n\nWhen you compare two flights, add the extras you will actually use. A slightly higher fare that includes a checked bag can work out cheaper than a basic fare plus bag fees. Check the airline's official baggage page for current fees before you book.\n\nFor families and groups, remember that the fare is per person. A small difference per ticket adds up quickly across four or five travelers, so it is worth comparing a few more dates and airports when several people are flying together."
+    },
+    {
+      "heading": "Do price alerts and incognito mode help?",
+      "body": "**Price alerts** are useful: set one for your route and dates and you will see how the fare moves over a few weeks, which helps you recognize a good price when you see it.\n\nThe idea that searching in **incognito or private mode** lowers prices is widely repeated, but we are not aware of reliable evidence that airlines raise prices because you searched before. Prices usually change because seats are selling or the airline has adjusted its fares. Searching again later can show a different price simply because availability has changed."
+    },
+    {
+      "heading": "How does booking with Reservation of Flights work?",
+      "body": "Our search shows live economy fares from our flight search provider. When you find a flight you like, you send your passenger and contact details as a **callback request**. A travel agent then calls you to confirm the fare and availability before anything is booked. We never ask for card details online.\n\nIf you want business or first class, our agents can quote premium cabins by phone. You can also browse current fares on our [deals pages](/deals/) or reach us through the [contact page](/contact-us/)."
+    }
+  ],
+  "howTo": {
+    "name": "How to find a cheap flight",
+    "steps": [
+      {
+        "name": "Decide how flexible you are",
+        "text": "Write down the earliest and latest dates you could leave and return, and whether you could use a different airport at either end."
+      },
+      {
+        "name": "Search a range of dates",
+        "text": "Compare fares for several departure days, including midweek options, rather than a single fixed date."
+      },
+      {
+        "name": "Compare nearby airports",
+        "text": "Check alternative airports near your home and destination, then add the cost and time of getting to each one."
+      },
+      {
+        "name": "Compare nonstop and one-stop options",
+        "text": "Look at connecting itineraries on a single ticket and weigh any saving against the extra travel time."
+      },
+      {
+        "name": "Add up the full price",
+        "text": "Include bag fees, seat selection and change rules so that you compare the real total cost of each option."
+      },
+      {
+        "name": "Set an alert or book",
+        "text": "If the price looks fair for your dates, book; otherwise set a price alert and check again over the following days."
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "What is the cheapest day to fly?",
+      "a": "Midweek days such as Tuesday and Wednesday are often cheaper than Friday and Sunday, but it varies by route and season. The best approach is to compare several dates for your own trip."
+    },
+    {
+      "q": "Is it cheaper to book flights at the last minute?",
+      "a": "Usually not. Last-minute fares are sometimes low on routes with spare seats, but on popular dates prices tend to rise as the flight fills. If your dates are fixed, booking ahead is the safer choice."
+    },
+    {
+      "q": "Are basic economy fares worth it?",
+      "a": "They can be if you travel light and your plans are fixed. If you need a checked bag, a specific seat or the ability to change your flight, a standard economy fare may cost less overall."
+    },
+    {
+      "q": "Can I cancel a flight within 24 hours of booking?",
+      "a": "Under US Department of Transportation rules, airlines must either hold a reservation without payment or let you cancel without penalty for 24 hours, for bookings made at least seven days before departure. Check the specific fare rules when your agent confirms your booking."
+    }
+  ],
+  "sources": [
+    {
+      "label": "US Department of Transportation: Aviation Consumer Protection",
+      "url": "https://www.transportation.gov/airconsumer"
+    },
+    {
+      "label": "US Department of Transportation: Refunds and other consumer rights",
+      "url": "https://www.transportation.gov/individuals/aviation-consumer-protection/refunds"
+    }
+  ],
+  "related": {
+    "routes": [
+      "new-york-to-london",
+      "los-angeles-to-sydney",
+      "chicago-to-delhi",
+      "new-york-to-cancun"
+    ],
+    "cities": ["london", "cancun"]
+  },
+  "todo": [
+    "TODO-VERIFY: DOT 24-hour hold/cancel rule wording (14 CFR 259.5) and that the transportation.gov/individuals/aviation-consumer-protection/refunds URL still resolves.",
+    "TODO-VERIFY: booking-window ranges are general guidance, not derived from our own fare data."
+  ]
+}

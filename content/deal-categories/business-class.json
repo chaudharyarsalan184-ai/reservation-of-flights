@@ -1,0 +1,47 @@
+{
+  "$schema": "../schemas/deal-categories.schema.json",
+  "slug": "business-class",
+  "updated": "2026-12-01",
+  "summary": "We cannot show live business class fares online, because our flight search prices economy only. Instead, our travel agents quote business, first and premium economy fares by phone. Send a callback request with your route and dates, and an agent will call with available premium-cabin options and prices before anything is booked.",
+  "intro": "Looking for a lie-flat seat to Europe or Asia, or simply more space on a long flight? Our online search shows **economy fares only**, so this page does not list live business class prices. Instead, **our travel agents quote premium cabins by phone**, including business class, first class and premium economy where airlines offer them.\n\nTo get a quote, send a callback request with your route, travel dates and number of passengers, and mention that you want business class. An agent will call you to discuss the options and confirm the fare before anything is booked. We never take card details online.",
+  "sections": [
+    {
+      "heading": "Why don't we show business class prices online?",
+      "body": "Our live flight search is powered by a provider whose data covers **economy fares only**. Rather than show estimated or out-of-date premium prices, we ask our agents to check current business and first class availability and quote you directly.\n\nThat also gives you a chance to ask questions that matter more in premium cabins: which aircraft operates the flight, whether the seat is fully flat, and what the fare allows if your plans change."
+    },
+    {
+      "heading": "What should you compare in a business class fare?",
+      "body": "Business class products vary widely between airlines and even between aircraft on the same route. When our agent quotes you, it helps to ask about:\n\n- **Seat type.** Some long-haul business seats are fully flat with direct aisle access; others are angled or arranged in rows where you climb over a neighbor.\n- **Aircraft.** The same airline may fly newer and older cabins on the same route.\n- **Fare rules.** Business class fares can be flexible or restricted; check change and cancellation terms.\n- **Baggage and lounge access.** Business fares usually include more baggage and airport lounge access, but confirm the details for your airline.\n- **Premium economy as an alternative.** On some routes, premium economy offers more space and comfort than economy at a lower price than business class.\n\nYou can learn more about individual airlines on our pages for [Delta Air Lines](/airlines/delta-air-lines/), [American Airlines](/airlines/american-airlines/), [United Airlines](/airlines/united-airlines/), [British Airways](/airlines/british-airways/), [Emirates](/airlines/emirates/) and [Qatar Airways](/airlines/qatar-airways/)."
+    },
+    {
+      "heading": "Which routes are popular in business class?",
+      "body": "Business class is most popular on long overnight and ultra-long flights, where a flat bed makes the biggest difference. Examples on our site include [New York to London](/flights/new-york-to-london/), [New York to Dubai](/flights/new-york-to-dubai/), [New York to Delhi](/flights/new-york-to-delhi/), [Los Angeles to Tokyo](/flights/los-angeles-to-tokyo/) and [Los Angeles to Sydney](/flights/los-angeles-to-sydney/).\n\nAs with economy, premium fares usually vary by season and demand, so giving our agent a range of dates can help them find better options. For tips on the journey itself, see [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Can I see business class prices on your website?",
+      "a": "No. Our online search shows economy fares only. Our travel agents quote business class, first class and premium economy by phone after you send a callback request."
+    },
+    {
+      "q": "How do I get a business class quote?",
+      "a": "Send a callback request with your route, dates and number of passengers, and say you want business class. An agent will call you with available options and prices. You can also reach us through our [contact page](/contact-us/)."
+    },
+    {
+      "q": "Do you offer first class and premium economy as well?",
+      "a": "Our agents can check and quote first class and premium economy where the airline offers them on your route. Availability varies by airline and aircraft."
+    },
+    {
+      "q": "Does business class always include a flat bed?",
+      "a": "Not always. Most long-haul business class cabins on major airlines have flat-bed seats, but some aircraft and shorter routes use recliner-style seats. Ask our agent which seat your flight has."
+    },
+    {
+      "q": "Do I pay online for a business class booking?",
+      "a": "No. We do not take card details online. Our agent confirms the fare and booking details with you by phone."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: owner confirmation that agents quote premium economy and first class as well as business class.",
+    "TODO-VERIFY: airline pages linked here (delta, american, united, british-airways, emirates, qatar) are published before launch."
+  ]
+}

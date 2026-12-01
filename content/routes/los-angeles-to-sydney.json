@@ -1,0 +1,77 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-sydney",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Los Angeles (LAX) to Sydney (SYD) take about 14 hours 45 minutes southbound and roughly 13 hours 30 minutes returning, covering about 7,500 miles. Qantas, United and Delta fly the route nonstop, usually overnight, and because of the date line you land in Sydney two calendar days after leaving.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["QF", "UA", "DL"],
+    "typicalMinutes": { "outbound": 890, "return": 810 }
+  },
+  "connectingVia": ["AKL", "NAN", "BNE", "SFO"],
+  "cheapestMonths": ["Apr", "May", "Jun", "Aug"],
+  "bestTimeToBook": "For economy, book about three to six months ahead. For the Australian summer and holiday season (mid-December to January), book six to nine months ahead, as long-haul seats on this route are limited and sell out early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to Sydney?",
+      "body": "A nonstop flight from Los Angeles to Sydney takes roughly **14 hours 30 minutes to 15 hours 15 minutes**, making it one of the longest regularly scheduled flights from the US West Coast. Flights back to Los Angeles are usually **13 to 14 hours**.\n\nMost departures leave LAX late in the evening. You cross the **International Date Line** and Sydney is **17 to 19 hours ahead** of Los Angeles (both cities use daylight saving time, in opposite seasons), so a Monday night departure typically lands in Sydney early on **Wednesday morning**. On the way home it reverses: you can leave Sydney in the morning or midday and land in Los Angeles earlier on the same calendar day."
+    },
+    {
+      "heading": "Should you fly nonstop or break the trip?",
+      "body": "Nonstop flights between [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/) and Sydney are the fastest option. But a stop can make this very long journey easier, or cheaper:\n\n- **Auckland (AKL)** with Air New Zealand, splitting the trip into a long Pacific leg and a short Tasman Sea hop.\n- **Nadi, Fiji (NAN)** with Fiji Airways, which some travelers turn into a beach stopover.\n- **Brisbane (BNE)**, where some US flights land, with a short domestic connection to Sydney.\n\nA connection adds several hours, so weigh fare savings against arriving more tired. Plan your time on the ground with our [Sydney city guide](/destinations/oceania/australia/sydney/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to Sydney?",
+      "body": "Seasons are reversed in Australia. Fares are often lowest in the **Australian autumn and winter (April to August)**, when Sydney is mild, with daytime highs mostly in the 60s °F. The most expensive time is **December and January**, the Australian summer and school holidays, plus the Christmas and New Year period, when Sydney Harbour's fireworks draw big crowds.\n\n**September to November** (spring) is a pleasant shoulder season with warming weather. Fares change daily, so check the live search above for your dates."
+    }
+  ],
+  "tips": [
+    "Expect to land two calendar days after you leave LAX; book your first hotel night for the arrival date, not the day after departure.",
+    "Set your watch to Sydney time when you board and sleep in the first half of the overnight flight to start adjusting early.",
+    "Apply for Australia's Electronic Travel Authority (subclass 601) through the official Australian ETA app before you fly, not through third-party sites.",
+    "Australia has strict biosecurity rules: declare food, plant and animal products on arrival or throw them away in the bins before immigration.",
+    "On a flight this long, pick an aisle seat if you like to walk around, and drink plenty of water to reduce jet lag."
+  ],
+  "entry": {
+    "summary": "US citizens need a valid passport and an **Electronic Travel Authority (ETA, subclass 601)** for short tourist or business visits to Australia. The ETA is applied for through the Australian government's official ETA app. Rules and fees can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "Australian Department of Home Affairs: Electronic Travel Authority (subclass 601)",
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601"
+      },
+      {
+        "label": "US Department of State: Australia travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Australia.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Los Angeles to Sydney?",
+      "a": "About 14 hours 45 minutes from Los Angeles to Sydney and about 13 hours 30 minutes from Sydney back to Los Angeles."
+    },
+    {
+      "q": "Why do I arrive in Sydney two days after leaving Los Angeles?",
+      "a": "You cross the International Date Line and Sydney is 17 to 19 hours ahead of Los Angeles. Combined with a 15-hour overnight flight, a late-evening departure lands early in the morning two calendar days later."
+    },
+    {
+      "q": "Which airlines fly nonstop from LAX to Sydney?",
+      "a": "Qantas, United Airlines and Delta fly nonstop between Los Angeles and Sydney. Air New Zealand and Fiji Airways offer one-stop options through Auckland and Nadi."
+    },
+    {
+      "q": "Do US citizens need a visa for Australia?",
+      "a": "US citizens need an Electronic Travel Authority (subclass 601) for short visits, applied for through the official Australian ETA app. Check the [Department of Home Affairs](https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601) for current rules."
+    },
+    {
+      "q": "What is the best time of year to fly from Los Angeles to Sydney?",
+      "a": "For fares, April to August is often cheaper. For weather, September to November and March to May are mild and less crowded than the December-January peak."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-SYD nonstop operators (QF, UA, DL) and whether American Airlines or Virgin Australia currently fly LAX-SYD nonstop.",
+    "TODO-VERIFY: typical block times 890/810 minutes against current published schedules.",
+    "TODO-VERIFY: Australia ETA (subclass 601) process via the Australian ETA app for US citizens.",
+    "TODO-VERIFY: which US carriers currently fly to Brisbane (BNE) from the US West Coast.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

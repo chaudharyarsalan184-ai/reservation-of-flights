@@ -1,0 +1,62 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "united-kingdom",
+  "updated": "2026-12-01",
+  "summary": "The United Kingdom is made up of England, Scotland, Wales and Northern Ireland. Most US travelers fly into London Heathrow, with direct flights from many major US cities. US citizens need no visa for short visits but must get an Electronic Travel Authorisation (ETA) before traveling. The currency is the pound sterling.",
+  "overview": "The UK packs a lot into a small area: London's museums and theaters, the historic cities of Edinburgh, Bath and York, and the countryside of the Cotswolds, the Lake District and the Scottish Highlands.\n\nTrains connect the major cities, so it is easy to combine London with a few days elsewhere. Edinburgh, for example, is about four and a half hours from London by train.",
+  "essentials": {
+    "currency": "Pound sterling (GBP, £)",
+    "languages": "English (Welsh and Scottish Gaelic are also spoken)",
+    "plugTypes": "Type G, 230 V",
+    "timeZones": "Greenwich Mean Time (GMT); British Summer Time (GMT+1) from late March to late October"
+  },
+  "entry": {
+    "summary": "US citizens can visit the UK for up to six months as a tourist without a visa, but **must have an approved Electronic Travel Authorisation (ETA)** before they travel. Apply online through the UK government. Your passport must be valid for the whole of your stay. Travelers with other nationalities should check the UK government's visa checker.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "UK government: check if you need a UK visa",
+        "url": "https://www.gov.uk/check-uk-visa"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which UK airports have flights from the US?",
+      "body": "[London Heathrow (LHR)](/airports/london-heathrow-airport-lhr/) has by far the most flights from the US. London Gatwick, Manchester and Edinburgh also have transatlantic service from a smaller number of US cities. See our guide to [London](/destinations/europe/united-kingdom/london/) and our [New York to London flights](/flights/new-york-to-london/)."
+    },
+    {
+      "heading": "When is the best time to visit the UK?",
+      "body": "May to September has the warmest weather and longest days. Spring and early autumn are quieter and cheaper. Winters are mild but dark and damp, though December is festive in the cities."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for the UK?",
+      "a": "No visa is needed for tourist visits of up to six months, but US citizens must obtain an approved Electronic Travel Authorisation (ETA) before traveling."
+    },
+    {
+      "q": "What currency is used in the UK?",
+      "a": "The pound sterling (GBP). Cards and contactless payments are accepted almost everywhere."
+    },
+    {
+      "q": "What plug adapter do I need for the UK?",
+      "a": "The UK uses Type G plugs at 230 volts. Most phone and laptop chargers work at that voltage, but you will need a plug adapter."
+    },
+    {
+      "q": "How long is the flight from the US to the UK?",
+      "a": "From the East Coast, nonstop flights take about 6.5 to 7.5 hours. From the West Coast they take about 10 to 11 hours."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ETA requirements and six-month visit rule for US citizens on gov.uk before launch.",
+    "TODO-VERIFY: West Coast flight times (LAX-LHR) against schedules."
+  ]
+}

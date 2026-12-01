@@ -1,0 +1,76 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "air-france",
+  "updated": "2026-12-01",
+  "summary": "Air France is France's flag carrier, part of the Air France-KLM group and a founding member of SkyTeam. Its main hub is Paris Charles de Gaulle, with nonstop flights from many US cities. It offers four long-haul cabins, including La Première, and partners with Delta on transatlantic routes. Its loyalty program is Flying Blue.",
+  "overview": "Air France (AF) flies from [Paris Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/) to destinations across Europe, Africa, the Middle East, Asia and the Americas. Paris Orly is its secondary base, mainly for domestic French and some leisure routes.\n\nFor US travelers, the airline's transatlantic joint venture with [Delta Air Lines](/airlines/delta-air-lines/), KLM and Virgin Atlantic means coordinated schedules, shared fares and reciprocal benefits, so you can often fly out on Air France and back on Delta.",
+  "facts": {
+    "iata": "AF",
+    "icao": "AFR",
+    "alliance": "SkyTeam",
+    "hubs": ["CDG", "ORY"],
+    "headquarters": "Tremblay-en-France, near Paris Charles de Gaulle Airport, France",
+    "loyaltyProgram": "Flying Blue",
+    "website": "https://www.airfrance.us/"
+  },
+  "cabins": [
+    {
+      "name": "Economy",
+      "description": "Long-haul economy includes meals with French wine, a seatback screen and, on many aircraft, Wi-Fi messaging."
+    },
+    {
+      "name": "Premium",
+      "description": "Air France's premium economy cabin, with wider seats, more legroom, upgraded meals and priority services."
+    },
+    {
+      "name": "Business",
+      "description": "Lie-flat seats with direct aisle access on long-haul flights. Newer aircraft feature a redesigned business suite with a sliding door on some fleets."
+    },
+    {
+      "name": "La Première",
+      "description": "Air France's top cabin on selected long-haul routes, with a private suite, a dedicated lounge at CDG and chauffeured transfers at Paris."
+    }
+  ],
+  "baggage": {
+    "summary": "Allowances depend on your route, cabin and fare. Transatlantic economy fares usually include at least one checked bag, but the lightest fares may be hand-baggage only on some routes. Flying Blue status can add an extra bag. Check the Air France baggage page for your booking.",
+    "source": "https://wwws.airfrance.us/information/bagages"
+  },
+  "sections": [
+    {
+      "heading": "Where does Air France fly from the US?",
+      "body": "Air France flies nonstop to Paris from many US cities, including New York JFK, Newark, Boston, Washington, Atlanta, Chicago, Miami, Los Angeles and San Francisco. From CDG it connects to more than a hundred cities. See [New York to Paris](/flights/new-york-to-paris/) or all [flights to Paris](/flights/to-paris/)."
+    },
+    {
+      "heading": "How does Flying Blue work?",
+      "body": "Flying Blue is the shared loyalty program of Air France and KLM. Members earn miles based on the fare paid and earn **XP** (Experience Points) toward elite status. Miles can be redeemed on Air France, KLM and SkyTeam partners including Delta."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "What alliance is Air France in?",
+      "a": "Air France is a founding member of SkyTeam, along with Delta, Aeroméxico and Korean Air."
+    },
+    {
+      "q": "What is Air France La Première?",
+      "a": "La Première is Air France's first class, offered on selected long-haul routes. It includes a private suite, a dedicated lounge and ground services in Paris."
+    },
+    {
+      "q": "Can I earn Delta SkyMiles on Air France?",
+      "a": "Yes. As SkyTeam and joint-venture partners, Air France flights can earn Delta SkyMiles, and Delta flights can earn Flying Blue miles. Earning depends on the fare."
+    },
+    {
+      "q": "Which terminal does Air France use at CDG?",
+      "a": "Air France operates mainly from Terminal 2, especially 2E and 2F. Check your boarding pass, since the exact hall varies by destination."
+    },
+    {
+      "q": "What is the Air France airline code?",
+      "a": "Air France's IATA code is AF and its ICAO code is AFR."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: US gateway list (incl. ATL, ORD, MIA) and 'more than a hundred' destinations.",
+    "TODO-VERIFY: cabin names and new business suite rollout; La Première routes.",
+    "TODO-VERIFY: HQ location and baggage URL (airfrance.us path).",
+    "TODO-VERIFY: Flying Blue XP structure and CDG terminal assignments."
+  ]
+}

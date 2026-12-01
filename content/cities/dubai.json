@@ -1,0 +1,109 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "dubai",
+  "updated": "2026-12-01",
+  "summary": "Dubai is best visited from November to March, when highs are in the mid-70s to mid-80s °F and beaches, desert trips and outdoor dining are comfortable. Flights arrive at Dubai International Airport (DXB), connected to Downtown by the Dubai Metro Red Line in about 20–30 minutes, and taxis and ride-hailing apps fill the gaps.",
+  "overview": "Dubai is the best-known of the seven emirates that make up the United Arab Emirates. In a few decades it grew from a trading port on Dubai Creek into a city of record-breaking skyscrapers, vast malls, beach resorts and artificial islands.\n\nThe city stretches along the coast. **Downtown**, with the Burj Khalifa and Dubai Mall, and **Dubai Marina** are modern hubs, while the **Al Fahidi** and **Deira** areas around the Creek preserve older souks and wind-tower houses. Three to four days covers the highlights, plus a desert excursion.",
+  "bestTimeToVisit": "**November to March** is the best time to visit, with warm, sunny days and pleasant evenings. It is also peak season, with major events, outdoor markets and higher hotel rates, especially around Christmas and New Year.\n\n**April and October** are hot but manageable, with highs in the 90s °F. **May to September** is extremely hot and humid, with highs often above 100 °F; life moves indoors to malls and air-conditioned attractions, and hotel deals are common.\n\nThe dates of **Ramadan** move about 11 days earlier each year. Visitors are welcome during the holy month, but expect shorter business hours and be respectful by not eating or drinking in public during daylight.",
+  "climate": {
+    "source": "Approximate averages based on UAE National Center of Meteorology climate data for Dubai International Airport",
+    "months": [
+      { "month": "Jan", "highF": 75, "lowF": 58, "rainyDays": 2 },
+      { "month": "Feb", "highF": 78, "lowF": 60, "rainyDays": 2 },
+      { "month": "Mar", "highF": 84, "lowF": 65, "rainyDays": 2 },
+      { "month": "Apr", "highF": 92, "lowF": 71, "rainyDays": 1 },
+      { "month": "May", "highF": 101, "lowF": 79, "rainyDays": 0 },
+      { "month": "Jun", "highF": 104, "lowF": 83, "rainyDays": 0 },
+      { "month": "Jul", "highF": 106, "lowF": 86, "rainyDays": 0 },
+      { "month": "Aug", "highF": 106, "lowF": 87, "rainyDays": 0 },
+      { "month": "Sep", "highF": 103, "lowF": 82, "rainyDays": 0 },
+      { "month": "Oct", "highF": 96, "lowF": 75, "rainyDays": 0 },
+      { "month": "Nov", "highF": 86, "lowF": 67, "rainyDays": 1 },
+      { "month": "Dec", "highF": 78, "lowF": 61, "rainyDays": 2 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Burj Khalifa",
+      "description": "The world's tallest building, at about 2,717 feet. Observation decks on levels 124–125 (At the Top) and higher levels offer sweeping views; sunset slots cost more and sell out."
+    },
+    {
+      "name": "Dubai Mall and the Dubai Fountain",
+      "description": "One of the largest malls in the world, with an aquarium and ice rink. The free Dubai Fountain shows run in the evening on the lake beneath the Burj Khalifa."
+    },
+    {
+      "name": "Al Fahidi Historical Neighbourhood",
+      "description": "Restored wind-tower houses, small museums and art galleries along narrow lanes near Dubai Creek."
+    },
+    {
+      "name": "Dubai Creek, abras and the souks",
+      "description": "Cross the creek on a traditional wooden abra water taxi for a token fare, then browse the Gold Souk and Spice Souk in Deira."
+    },
+    {
+      "name": "Museum of the Future",
+      "description": "A torus-shaped landmark covered in Arabic calligraphy, with immersive exhibits about future technology. Book timed tickets online."
+    },
+    {
+      "name": "Palm Jumeirah",
+      "description": "The palm-shaped artificial island lined with resorts, including Atlantis, with views from The View at The Palm observation deck."
+    },
+    {
+      "name": "Desert safari",
+      "description": "Afternoon tours into the dunes outside the city typically include dune driving, camel rides, sandboarding and a dinner camp. Choose a reputable licensed operator."
+    },
+    {
+      "name": "Jumeirah Beach and JBR",
+      "description": "Public beaches along the coast, including the busy beachfront promenade at Jumeirah Beach Residence and quieter stretches near the Burj Al Arab."
+    }
+  ],
+  "gettingAround": "The **Dubai Metro** is clean, driverless and inexpensive, with Red and Green lines covering the airport, Downtown, Dubai Marina and the Creek. Pay with a rechargeable **Nol card**; the Gold Class carriage costs more, and some carriages are reserved for women and children.\n\n- **From DXB:** the Red Line stops at Terminals 1 and 3, reaching the Burj Khalifa/Dubai Mall station in roughly 20–30 minutes. Taxis wait outside arrivals and are metered. Terminal 2 has no metro station. See our [Dubai airport guide](/airports/dubai-international-airport-dxb/).\n- **Taxis and ride-hailing apps** (such as Careem and Uber) are reasonably priced and widely used.\n- **The Dubai Tram** runs along Dubai Marina and JBR, linking to the Palm Monorail.\n- **Walking** is pleasant in cooler months but impractical between areas in the heat.",
+  "costs": [
+    { "item": "Metro ride (Nol card, standard class)", "cost": "About AED 3–8.50 ($1–2.30)" },
+    { "item": "Coffee in a café", "cost": "About AED 18–25 ($5–7)" },
+    { "item": "Mid-range dinner for one", "cost": "About AED 100–200 ($27–55)" },
+    {
+      "item": "Mid-range hotel, per night (winter)",
+      "cost": "About AED 600–1,200 ($165–330), plus tourism dirham fee"
+    },
+    {
+      "item": "Burj Khalifa At the Top (levels 124–125)",
+      "cost": "Roughly AED 160–250 ($45–70), depending on time slot"
+    }
+  ],
+  "tips": [
+    "The UAE dirham is pegged to the US dollar at about AED 3.67 per $1, so prices are easy to convert.",
+    "Dress modestly in malls, souks and religious sites, covering shoulders and knees; swimwear is fine at beaches and pools.",
+    "Alcohol is served in licensed hotels, restaurants and bars; public drunkenness is an offense.",
+    "Book Burj Khalifa and Museum of the Future tickets online in advance, especially for sunset slots.",
+    "In summer, plan outdoor activities for early morning or after dark and drink plenty of water."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Dubai?",
+      "a": "December to February offers the most comfortable weather, with highs in the upper 70s °F. November and March are also pleasant and slightly warmer."
+    },
+    {
+      "q": "Do US citizens need a visa for Dubai?",
+      "a": "US passport holders currently receive a free visa on arrival for short tourist stays. Confirm current rules with official UAE government sources or the US State Department before you travel."
+    },
+    {
+      "q": "How do I get from Dubai airport to Downtown Dubai?",
+      "a": "Take the Dubai Metro Red Line from Terminal 1 or 3, or a metered taxi, which typically takes 15–25 minutes outside rush hour. See our [DXB airport guide](/airports/dubai-international-airport-dxb/)."
+    },
+    {
+      "q": "Is Dubai too hot in summer?",
+      "a": "From June to September, highs regularly exceed 100 °F with high humidity. Indoor attractions and hotel pools make it manageable, and hotel prices are often lower."
+    },
+    {
+      "q": "Are there nonstop flights from New York to Dubai?",
+      "a": "Yes, nonstop flights connect New York and Dubai. See [New York to Dubai flights](/flights/new-york-to-dubai/) or [all flights to Dubai](/flights/to-dubai/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against UAE NCM normals for Dubai International Airport.",
+    "TODO-VERIFY: Metro fares by zone and Red Line airport station coverage.",
+    "TODO-VERIFY: UAE visa-on-arrival policy for US citizens.",
+    "TODO-VERIFY: Burj Khalifa At the Top price range and height figure.",
+    "TODO-VERIFY: hotel cost estimates and Tourism Dirham fee wording."
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "$schema": "../schemas/deal-categories.schema.json",
+  "slug": "family-vacations",
+  "updated": "2026-12-01",
+  "summary": "Our family vacation deals are economy fares to beach and theme-park favorites such as Cancún, San Juan, Miami, Los Angeles and Orlando, sampled daily from our live flight search. Each deal links to live results. Request a callback and an agent will confirm fares and seating for your whole family before booking.",
+  "intro": "Planning a family trip? This page highlights **economy fares to family-friendly destinations**, from Caribbean beaches to theme parks, sampled every day from our live flight search on popular routes.\n\nFamily travel brings its own questions: sitting together, traveling with infants, bags and car seats, and passports for children. Below you will find practical advice for each. When you send a callback request, a travel agent will call you to confirm the fare for every passenger before anything is booked.",
+  "sections": [
+    {
+      "heading": "Which family destinations do we feature?",
+      "body": "- **Beaches:** [New York to Cancún](/flights/new-york-to-cancun/), [Chicago to Cancún](/flights/chicago-to-cancun/), [New York to San Juan](/flights/new-york-to-san-juan/) and [New York to Miami](/flights/new-york-to-miami/).\n- **Theme parks and cities:** [New York to Los Angeles](/flights/new-york-to-los-angeles/) and flights to [Orlando](/destinations/north-america/united-states/orlando/), which you can search with the search box.\n- **Big-city trips:** [New York to London](/flights/new-york-to-london/) and [New York to Rome](/flights/new-york-to-rome/) for families heading to Europe.\n\n[San Juan, Puerto Rico](/destinations/north-america/puerto-rico/san-juan/) is a US territory, so US citizens can fly there without a passport, which can make it an easy Caribbean option with young children."
+    },
+    {
+      "heading": "How can families save on flights?",
+      "body": "- **Book school-holiday dates early.** Spring break, summer, Thanksgiving and Christmas are the busiest and usually the most expensive times to fly. Book as early as you can for those weeks.\n- **Remember fares are per person.** A small saving per ticket adds up across a family, so compare a few dates and airports.\n- **Count the bags.** Add up checked-bag fees for everyone before comparing fares.\n- **Consider shoulder dates.** If your children's school calendar allows, traveling just before or after peak weeks can cost less.\n\nSee our guide on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) for more ideas."
+    },
+    {
+      "heading": "What should you know about flying with children?",
+      "body": "- **Seating together.** Several major US airlines have committed to seating young children next to an accompanying adult without an extra fee, subject to conditions. Ask our agent about seating when they call to confirm your booking.\n- **Infants.** Children under 2 can usually fly on a parent's lap on domestic flights, but the FAA recommends that children have their own seat and use an approved child safety seat or device. International lap-infant tickets usually carry a fee.\n- **ID and passports.** TSA does not require children under 18 to show ID when traveling with an adult on domestic flights, but every child needs their own passport for international travel. See our [passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n- **Strollers and car seats.** Most US airlines let you check a stroller and a car seat, often free of charge, but policies differ, so check your airline's website."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How are the family vacation fares on this page found?",
+      "a": "We sample economy fares from our live flight search every day on popular routes and show the lowest fare found. Each deal links to live results, where you can check today's price for your dates."
+    },
+    {
+      "q": "Will my family be seated together?",
+      "a": "Several US airlines have committed to seating young children next to an adult at no extra cost, subject to conditions, and the US Department of Transportation publishes a dashboard of these commitments. Ask our agent about seating when they confirm your booking."
+    },
+    {
+      "q": "Does a baby need a ticket to fly?",
+      "a": "On domestic flights, children under 2 can usually travel on an adult's lap without their own seat, although the FAA recommends a separate seat with an approved child restraint. International lap-infant tickets usually carry a fee."
+    },
+    {
+      "q": "Do children need a passport to fly to Puerto Rico?",
+      "a": "No. Puerto Rico is a US territory, so US citizens, including children, do not need a passport to fly there from the mainland US."
+    },
+    {
+      "q": "Can I book flights for the whole family in one request?",
+      "a": "Yes. Add every passenger's details to your callback request, and our agent will confirm fares and availability for the whole group by phone. We do not take card details online."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: DOT fee-free family seating dashboard (transportation.gov/airconsumer/fee-free-family-seating) still live and which airlines have committed.",
+    "TODO-VERIFY: FAA child safety seat guidance (faa.gov/travelers/fly_children).",
+    "TODO-VERIFY: Orlando has no tracked route; link goes to the city page only."
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "mumbai",
+  "updated": "2026-12-01",
+  "summary": "Mumbai is best visited from November to February, when skies are clear, humidity is lower and highs sit in the upper 80s °F. International flights use Chhatrapati Shivaji Maharaj International Airport (BOM), about 15 miles north of the historic south, and visitors get around by taxi, ride-hailing apps, local trains and metro.",
+  "overview": "Mumbai (formerly Bombay) is India's financial capital and home of the Hindi film industry. It stretches along a narrow peninsula on the Arabian Sea, with the colonial-era districts of **Colaba** and **Fort** at the southern tip and suburbs such as **Bandra** and **Juhu** to the north.\n\nThe city is fast-paced and full of contrasts: grand Victorian Gothic and Art Deco buildings, seaside promenades, busy markets and some of India's best restaurants and street food, from vada pav to Parsi cafés.",
+  "bestTimeToVisit": "**November to February** is the most comfortable time, with sunny days, cooler evenings and little rain. **March to May** gets increasingly hot and humid.\n\nThe **monsoon (roughly June to September)** brings very heavy rain, particularly in July and August, and can cause flooding and transport disruptions. Some travelers enjoy the dramatic seas and green surroundings, but sightseeing plans need flexibility.\n\nThe **Ganesh Chaturthi** festival, usually in August or September, fills the streets with processions and is a spectacular, crowded time to visit.",
+  "climate": {
+    "source": "Approximate averages based on India Meteorological Department (IMD) climate normals for Mumbai (Santacruz)",
+    "months": [
+      { "month": "Jan", "highF": 88, "lowF": 62, "rainyDays": 0 },
+      { "month": "Feb", "highF": 89, "lowF": 64, "rainyDays": 0 },
+      { "month": "Mar", "highF": 91, "lowF": 69, "rainyDays": 0 },
+      { "month": "Apr", "highF": 91, "lowF": 75, "rainyDays": 0 },
+      { "month": "May", "highF": 92, "lowF": 79, "rainyDays": 1 },
+      { "month": "Jun", "highF": 89, "lowF": 79, "rainyDays": 14 },
+      { "month": "Jul", "highF": 86, "lowF": 78, "rainyDays": 22 },
+      { "month": "Aug", "highF": 85, "lowF": 77, "rainyDays": 21 },
+      { "month": "Sep", "highF": 87, "lowF": 77, "rainyDays": 14 },
+      { "month": "Oct", "highF": 92, "lowF": 75, "rainyDays": 3 },
+      { "month": "Nov", "highF": 92, "lowF": 71, "rainyDays": 1 },
+      { "month": "Dec", "highF": 90, "lowF": 66, "rainyDays": 0 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Gateway of India",
+      "description": "A basalt arch on the waterfront in Colaba, completed in 1924, facing the Taj Mahal Palace hotel. Ferries to Elephanta Island leave from here."
+    },
+    {
+      "name": "Elephanta Caves",
+      "description": "Rock-cut cave temples dedicated to Shiva on an island in Mumbai Harbour, about an hour by ferry. A UNESCO World Heritage Site; closed on Mondays."
+    },
+    {
+      "name": "Chhatrapati Shivaji Maharaj Terminus",
+      "description": "A spectacular Victorian Gothic railway station, still in daily use and a UNESCO World Heritage Site."
+    },
+    {
+      "name": "Marine Drive",
+      "description": "A curving seafront promenade known as the Queen's Necklace for its lights at night. Best at sunset."
+    },
+    {
+      "name": "Chhatrapati Shivaji Maharaj Vastu Sangrahalaya",
+      "description": "The city's main museum, formerly the Prince of Wales Museum, with Indian sculpture, miniature paintings and decorative arts in an Indo-Saracenic building."
+    },
+    {
+      "name": "Colaba Causeway and Kala Ghoda",
+      "description": "A busy street market for clothes and souvenirs near the arts district of Kala Ghoda, with galleries, cafés and an annual arts festival."
+    },
+    {
+      "name": "Haji Ali Dargah",
+      "description": "A mosque and Sufi shrine on an islet in the sea, reached by a causeway that floods at high tide."
+    },
+    {
+      "name": "Bandra",
+      "description": "A lively suburb with sea-facing promenades, colonial-era bungalows, street art, cafés and nightlife."
+    }
+  ],
+  "gettingAround": "**Ride-hailing apps** (Uber and Ola) and black-and-yellow **taxis** are the easiest way to get around for visitors. The suburban **local trains** are fast and very cheap but extremely crowded at peak times.\n\n- **From BOM:** international flights use Terminal 2. Prepaid taxis, metered taxis and app pickups are available; the drive to Colaba can take 45 minutes to well over an hour depending on traffic. Metro Line 3 also serves the airport. See our [Mumbai airport guide](/airports/chhatrapati-shivaji-maharaj-international-airport-bom/).\n- **Local trains** on the Western and Central lines have first-class and women-only coaches; avoid rush hours.\n- **The Metro** network is expanding, with an underground line linking the airport, Bandra-Kurla Complex and South Mumbai.\n- **Auto-rickshaws** operate in the northern suburbs but are not allowed in South Mumbai.",
+  "costs": [
+    {
+      "item": "Local train ticket (second class, short trip)",
+      "cost": "About ₹5–15 (well under $1)"
+    },
+    { "item": "Vada pav from a street stall", "cost": "About ₹20–40 ($0.25–0.50)" },
+    { "item": "Mid-range dinner for one", "cost": "About ₹1,000–2,500 ($12–30)" },
+    { "item": "Mid-range hotel, per night", "cost": "About ₹6,000–12,000 ($70–145)" },
+    {
+      "item": "Taxi from the airport to South Mumbai",
+      "cost": "Roughly ₹700–1,200 ($8–15), more at night or with app surge pricing"
+    }
+  ],
+  "tips": [
+    "US citizens need a visa for India; most tourists apply online for an e-Visa before travel.",
+    "Plan around traffic: travel between South Mumbai and the suburbs can take far longer than distances suggest.",
+    "Drink only bottled or filtered water and choose busy food stalls.",
+    "Carry an umbrella and waterproof bag in monsoon season, and keep plans flexible in case of flooding.",
+    "Dress modestly at religious sites such as Haji Ali and Siddhivinayak Temple."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best time to visit Mumbai?",
+      "a": "November to February offers the most comfortable weather, with low humidity and almost no rain."
+    },
+    {
+      "q": "How bad is the monsoon in Mumbai?",
+      "a": "Very heavy rain falls from roughly June to September, especially in July and August. Flooding can disrupt roads and trains, but many days still have breaks in the rain."
+    },
+    {
+      "q": "How do I get from Mumbai airport to Colaba?",
+      "a": "A prepaid taxi or ride-hailing app is easiest. The trip takes around 45 minutes to more than an hour depending on traffic. See our [BOM airport guide](/airports/chhatrapati-shivaji-maharaj-international-airport-bom/)."
+    },
+    {
+      "q": "How many days do you need in Mumbai?",
+      "a": "Two to three days covers South Mumbai's landmarks, Elephanta Caves and a taste of Bandra. Add more time for food tours or day trips."
+    },
+    {
+      "q": "Can I combine Mumbai and Delhi in one trip?",
+      "a": "Yes. Frequent domestic flights connect the two cities in about two hours. See our [Delhi travel guide](/destinations/asia/india/delhi/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against IMD normals for Santacruz; rainy days per IMD definition (≥2.5 mm).",
+    "TODO-VERIFY: Metro Line 3 airport stations and operating status through South Mumbai.",
+    "TODO-VERIFY: Elephanta Caves closing day and ferry time.",
+    "TODO-VERIFY: auto-rickshaw restriction in South Mumbai and airport taxi fare range.",
+    "TODO-VERIFY: cost estimates in INR and USD exchange rate."
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "barcelona",
+  "updated": "2026-12-01",
+  "summary": "Barcelona is best visited from May to June and September to October, when highs are in the 70s °F and the sea is warm enough for swimming without peak-summer crowds. Flights arrive at Barcelona–El Prat Airport (BCN), linked to the center by Aerobús, Metro and train, and the Metro and walking cover most sights.",
+  "overview": "Barcelona, the capital of Catalonia in northeastern Spain, combines a medieval old town, a long city beach and the extraordinary Modernista architecture of **Antoni Gaudí**, including the Sagrada Família.\n\nBoth Catalan and Spanish are official languages, and you will see Catalan on most signs. The city is famous for tapas, seafood, late dinners and a lively street life. Plan four days to see the Gaudí highlights, the Gothic Quarter and a museum or two, with time for the beach.",
+  "bestTimeToVisit": "**May, June, September and early October** are the best months: warm, sunny days, a swimmable sea from about June, and fewer crowds than midsummer. La Mercè, the city's largest street festival, takes place in late September.\n\n**July and August** are hot and humid, with very busy beaches and sights. Many locals take vacations in August.\n\n**November to March** is mild, with highs in the upper 50s to low 60s °F. It is too cool for the beach, but good for museums and architecture with shorter lines.",
+  "climate": {
+    "source": "Approximate averages based on Spanish State Meteorological Agency (AEMET) 1991–2020 climate normals for Barcelona",
+    "months": [
+      { "month": "Jan", "highF": 58, "lowF": 43, "rainyDays": 4 },
+      { "month": "Feb", "highF": 59, "lowF": 44, "rainyDays": 4 },
+      { "month": "Mar", "highF": 62, "lowF": 48, "rainyDays": 4 },
+      { "month": "Apr", "highF": 66, "lowF": 52, "rainyDays": 6 },
+      { "month": "May", "highF": 72, "lowF": 58, "rainyDays": 5 },
+      { "month": "Jun", "highF": 79, "lowF": 65, "rainyDays": 4 },
+      { "month": "Jul", "highF": 84, "lowF": 71, "rainyDays": 2 },
+      { "month": "Aug", "highF": 84, "lowF": 71, "rainyDays": 4 },
+      { "month": "Sep", "highF": 79, "lowF": 66, "rainyDays": 5 },
+      { "month": "Oct", "highF": 72, "lowF": 59, "rainyDays": 6 },
+      { "month": "Nov", "highF": 64, "lowF": 50, "rainyDays": 5 },
+      { "month": "Dec", "highF": 59, "lowF": 45, "rainyDays": 5 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Sagrada Família",
+      "description": "Gaudí's still-unfinished basilica, under construction since 1882, with forest-like columns and stained glass. Timed tickets usually sell out, so book online well ahead."
+    },
+    {
+      "name": "Park Güell",
+      "description": "A hillside park with Gaudí's mosaic terrace, gingerbread-style gatehouses and city views. The Monumental Zone requires a timed ticket."
+    },
+    {
+      "name": "Casa Batlló and Casa Milà (La Pedrera)",
+      "description": "Two Gaudí apartment buildings on Passeig de Gràcia with undulating façades and imaginative rooftops, both open for tours."
+    },
+    {
+      "name": "Gothic Quarter",
+      "description": "A maze of medieval lanes around Barcelona Cathedral and Plaça del Rei, with Roman wall remains and small squares."
+    },
+    {
+      "name": "La Boqueria market",
+      "description": "The famous covered food market just off La Rambla, with fruit, ham, seafood and counter bars. Go in the morning, and avoid Sundays, when it is closed."
+    },
+    {
+      "name": "Barceloneta beach",
+      "description": "The city's best-known beach, a short walk from the old town, lined with seafood restaurants and beach bars."
+    },
+    {
+      "name": "Montjuïc",
+      "description": "A hill overlooking the port with the National Art Museum of Catalonia (MNAC), the Joan Miró Foundation, the 1992 Olympic venues and a castle, reachable by cable car."
+    },
+    {
+      "name": "Picasso Museum",
+      "description": "A large collection of Picasso's early work set in medieval palaces in the El Born neighborhood."
+    }
+  ],
+  "gettingAround": "The **Metro** is fast and covers most of the city; buses and trams fill the gaps. Multi-trip cards such as the **T-casual** (10 journeys) are much cheaper per ride than single tickets.\n\n- **From BCN:** the Aerobús runs frequently to Plaça de Catalunya in about 35 minutes. Metro Line L9 Sud serves both terminals but requires a special airport ticket, and R2 Nord trains run from Terminal 2. Taxis to the center typically take 25–35 minutes.\n- **Walking** is the best way to explore the Gothic Quarter, El Born and the Eixample grid.\n- **Bicycles and e-scooter rentals** are common, with many bike lanes along the waterfront and in the Eixample.\n- **Taxis** are black and yellow and can be hailed on the street.",
+  "costs": [
+    { "item": "T-casual card (10 Metro/bus journeys)", "cost": "About €12–13 ($13–14)" },
+    { "item": "Café con leche", "cost": "About €2–3 ($2–3.50)" },
+    { "item": "Tapas dinner for one with a drink", "cost": "About €25–45 ($27–50)" },
+    {
+      "item": "Mid-range hotel, per night",
+      "cost": "About €140–280 ($155–310), plus city tourist tax"
+    },
+    { "item": "Sagrada Família basic ticket", "cost": "Roughly €26–36 ($28–40)" }
+  ],
+  "tips": [
+    "Barcelona has a reputation for pickpocketing, especially on La Rambla, the Metro and beaches; keep phones and wallets secure.",
+    "Book the Sagrada Família, Park Güell and Casa Batlló online days or weeks ahead in high season.",
+    "Dinner starts late, usually from about 9 pm; many restaurants close between lunch and dinner service.",
+    "Catalonia charges a tourist tax per person per night, which Barcelona has increased in recent years.",
+    "Spanish plugs are Types C and F; bring an adapter for US devices."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Barcelona?",
+      "a": "June and September are often best, with warm beach weather and fewer crowds than July and August. May and October are pleasant for sightseeing."
+    },
+    {
+      "q": "How do I get from Barcelona airport to the city center?",
+      "a": "The Aerobús to Plaça de Catalunya is the simplest option, taking about 35 minutes. Metro L9 Sud and R2 Nord trains are also available, as are taxis."
+    },
+    {
+      "q": "How many days do you need in Barcelona?",
+      "a": "Three to four days covers Gaudí's main works, the Gothic Quarter, Montjuïc and some beach time. Add a day for Montserrat or Girona."
+    },
+    {
+      "q": "Is Barcelona safe for tourists?",
+      "a": "Barcelona is generally safe, but petty theft is common in busy tourist areas. Keep valuables out of sight and stay alert on public transport."
+    },
+    {
+      "q": "Can I fly to Barcelona from the US?",
+      "a": "Yes, Barcelona has nonstop flights from several US cities in season, and many one-stop options year-round. Madrid is another major gateway; see [Miami to Madrid flights](/flights/miami-to-madrid/) and our [Madrid guide](/destinations/europe/spain/madrid/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against AEMET 1991–2020 normals for Barcelona (Aeropuerto or Fabra station).",
+    "TODO-VERIFY: T-casual price, L9 Sud airport ticket and Aerobús fare.",
+    "TODO-VERIFY: Sagrada Família ticket price range and Boqueria opening days.",
+    "TODO-VERIFY: current Barcelona/Catalonia tourist tax amounts.",
+    "TODO-VERIFY: hotel and dining cost estimates."
+  ]
+}

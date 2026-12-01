@@ -1,0 +1,102 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "los-angeles",
+  "updated": "2026-12-01",
+  "summary": "Los Angeles is pleasant year-round, but late spring and September to November bring warm, sunny days with fewer coastal clouds and smaller crowds. Most visitors fly into LAX, near the beach cities, and rent a car or combine Metro trains, ride-shares and buses, because attractions are spread across a huge area.",
+  "overview": "Los Angeles is a sprawling collection of neighborhoods and separate cities rather than one compact center. Hollywood, Santa Monica, Venice, Downtown, Beverly Hills and Pasadena each feel distinct, so it pays to group sightseeing by area.\n\nThe draw is variety: world-class museums, beaches, hiking in the Santa Monica Mountains, a huge food scene shaped by Mexican, Korean and many other communities, and the film industry. Allow at least four or five days, and expect to spend some of that time in traffic.",
+  "bestTimeToVisit": "**September to November** is often the best overall window, with warm, clear days, ocean water at its warmest and fewer summer crowds. Hot, dry Santa Ana winds can occasionally raise wildfire risk in fall.\n\n**March to May** brings green hills and mild temperatures. **May and June** are known for \"May Gray\" and \"June Gloom,\" when morning marine clouds can linger near the coast. **July and August** are warm and busy, with inland valleys much hotter than the beaches.\n\n**Winter (December to February)** is mild, in the upper 60s °F, and when most of the year's limited rain falls.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Downtown Los Angeles (USC)",
+    "months": [
+      { "month": "Jan", "highF": 68, "lowF": 49, "rainyDays": 6 },
+      { "month": "Feb", "highF": 69, "lowF": 50, "rainyDays": 6 },
+      { "month": "Mar", "highF": 70, "lowF": 52, "rainyDays": 5 },
+      { "month": "Apr", "highF": 73, "lowF": 55, "rainyDays": 3 },
+      { "month": "May", "highF": 75, "lowF": 58, "rainyDays": 1 },
+      { "month": "Jun", "highF": 79, "lowF": 62, "rainyDays": 0 },
+      { "month": "Jul", "highF": 84, "lowF": 65, "rainyDays": 0 },
+      { "month": "Aug", "highF": 85, "lowF": 66, "rainyDays": 0 },
+      { "month": "Sep", "highF": 83, "lowF": 65, "rainyDays": 1 },
+      { "month": "Oct", "highF": 79, "lowF": 60, "rainyDays": 2 },
+      { "month": "Nov", "highF": 73, "lowF": 53, "rainyDays": 3 },
+      { "month": "Dec", "highF": 68, "lowF": 48, "rainyDays": 5 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Griffith Observatory",
+      "description": "A free hilltop observatory in Griffith Park with views over the city and the best-known angle on the Hollywood Sign. Go around sunset; parking fills quickly on weekends."
+    },
+    {
+      "name": "The Getty Center",
+      "description": "A hilltop museum in Brentwood with European art, architecture by Richard Meier and landscaped gardens. General admission is free; parking is paid."
+    },
+    {
+      "name": "Santa Monica Pier and Venice Beach",
+      "description": "The historic pier with its small amusement park, linked by a beach path to the Venice Boardwalk, its skate park and the nearby canals."
+    },
+    {
+      "name": "Hollywood Walk of Fame",
+      "description": "More than 2,700 stars line Hollywood Boulevard around the TCL Chinese Theatre. Busy and touristy, but most first-timers want to see it."
+    },
+    {
+      "name": "Universal Studios Hollywood",
+      "description": "A working film studio and theme park with a studio tram tour and rides themed to Universal films. Weekdays outside school holidays are least crowded."
+    },
+    {
+      "name": "LACMA and the Museum Row on Wilshire",
+      "description": "The Los Angeles County Museum of Art, the Academy Museum of Motion Pictures and the La Brea Tar Pits sit within a few blocks of each other."
+    },
+    {
+      "name": "The Broad and Downtown LA",
+      "description": "A contemporary art museum with free general admission (advance reservations recommended), near Walt Disney Concert Hall and Grand Central Market."
+    }
+  ],
+  "gettingAround": "Most visitors find a **rental car** the most practical option, though traffic is heavy at peak hours. If you base yourself in one area, you can manage with **Metro** rail and buses plus **ride-shares**.\n\n- **From LAX:** taxis and ride-shares pick up at the LAX-it lot, reached by a free shuttle from the terminals. The FlyAway bus runs to Union Station in Downtown, and free shuttles connect to the LAX/Metro Transit Center for light-rail connections. See our [LAX airport guide](/airports/los-angeles-international-airport-lax/).\n- **Metro Rail** covers Downtown, Hollywood, Pasadena, Long Beach and Santa Monica. Pay with a TAP card or the TAP app.\n- **Ride-shares** are widely used for evenings out and trips between neighborhoods.\n- Allow extra time: a 15-mile trip can take over an hour at rush hour.",
+  "costs": [
+    { "item": "Metro rail or bus ride (TAP)", "cost": "About $1.75" },
+    { "item": "Coffee in a café", "cost": "About $5–7" },
+    { "item": "Mid-range dinner for one (before tip)", "cost": "About $35–65" },
+    { "item": "Mid-range hotel, per night", "cost": "About $200–350" },
+    {
+      "item": "Rental car, per day (before fuel and parking)",
+      "cost": "Roughly $50–100, varies by season"
+    }
+  ],
+  "tips": [
+    "Group sights by area (beach cities one day, Hollywood and Griffith Park another) to cut down on driving.",
+    "Avoid driving on freeways between about 7–10 am and 3–7 pm on weekdays when possible.",
+    "Hotel parking can add $30–60 a night; check before you book if you are renting a car.",
+    "Bring layers: coastal mornings can be cool and cloudy even when inland areas are hot.",
+    "Tip 18–20% at restaurants, as elsewhere in the US; California sales tax is added to menu prices."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Los Angeles?",
+      "a": "September and October are often ideal: warm and sunny with fewer crowds than summer. April and May are also pleasant, though coastal mornings can be cloudy."
+    },
+    {
+      "q": "Do you need a car in Los Angeles?",
+      "a": "It helps. Attractions are spread out, and while Metro rail and ride-shares work for some trips, a car gives the most flexibility for beaches, hikes and day trips."
+    },
+    {
+      "q": "How far is Disneyland from Los Angeles?",
+      "a": "Disneyland Resort is in Anaheim, roughly 25–30 miles southeast of Downtown LA. The drive takes about 45 minutes without traffic and much longer at peak times."
+    },
+    {
+      "q": "Which airport should I fly into for Los Angeles?",
+      "a": "[LAX](/airports/los-angeles-international-airport-lax/) has the most domestic and international flights. Smaller airports such as Burbank and Long Beach can be easier for some neighborhoods."
+    },
+    {
+      "q": "Can I fly from Los Angeles to Asia and Australia?",
+      "a": "Yes. LAX is a major gateway across the Pacific, with flights such as [Los Angeles to Tokyo](/flights/los-angeles-to-tokyo/) and [Los Angeles to Sydney](/flights/los-angeles-to-sydney/). See [all flights from Los Angeles](/flights/from-los-angeles/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for Downtown LA (USC).",
+    "TODO-VERIFY: LAX ground transport (LAX-it, FlyAway, Transit Center shuttles, automated people mover status) before launch.",
+    "TODO-VERIFY: Metro base fare and Walk of Fame star count.",
+    "TODO-VERIFY: Getty and Broad admission/parking policies.",
+    "TODO-VERIFY: cost estimates (hotel, dining, car rental, hotel parking)."
+  ]
+}

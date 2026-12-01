@@ -1,0 +1,78 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-delhi",
+  "updated": "2026-12-01",
+  "summary": "Flights from Chicago O'Hare (ORD) to Delhi (DEL) cover roughly 7,500 miles. Air India has operated the only nonstop service, taking around 14 to 15 hours, but its schedule has changed over time. Most travelers connect through a hub such as Dubai, Doha, London or Frankfurt, for a total trip of about 18 to 22 hours.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AI"],
+    "typicalMinutes": { "outbound": 870, "return": 960 }
+  },
+  "connectingVia": ["DXB", "DOH", "LHR", "FRA", "IST"],
+  "cheapestMonths": ["Feb", "Mar", "Aug", "Sep"],
+  "bestTimeToBook": "For economy, aim to book three to five months ahead. For the Diwali season (usually October or November) and the December holidays, when many families travel to India, book six months or more in advance.",
+  "sections": [
+    {
+      "heading": "Is there a nonstop flight from Chicago to Delhi?",
+      "body": "**Air India** has been the only airline to fly Chicago to Delhi nonstop, on a route of roughly 7,500 miles that can pass over the Arctic. When operating normally, the outbound flight takes around **14 to 15 hours** and the return around **15 to 16 hours**.\n\nThe service has **changed several times**, including schedule cuts and airspace restrictions that added a technical stop or a longer routing on some flights. Always check the live search for your exact dates before assuming a nonstop is available.\n\nDelhi is **10 hours 30 minutes ahead** of Chicago during US daylight saving time and **11 hours 30 minutes ahead** in winter (India does not change its clocks)."
+    },
+    {
+      "heading": "What are the best one-stop routes from Chicago to Delhi?",
+      "body": "Most travelers fly one-stop from [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/), with a total journey of roughly **18 to 22 hours** depending on the layover:\n\n- **Via the Gulf**: Emirates through [Dubai (DXB)](/airports/dubai-international-airport-dxb/) or Qatar Airways through Doha (DOH), both with frequent onward flights to Delhi.\n- **Via Europe**: British Airways through [London Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), Lufthansa through Frankfurt (FRA), or other European carriers.\n- **Via Istanbul (IST)** with Turkish Airlines.\n\nGulf connections often have the shortest total time because the hubs sit almost on a straight line between the two cities. If driving or flying to the East Coast first is an option, compare our [New York to Delhi](/flights/new-york-to-delhi/) route guide; if your trip ends in Mumbai instead, see our [Mumbai city guide](/destinations/asia/india/mumbai/)."
+    },
+    {
+      "heading": "When is the best time to fly from Chicago to Delhi?",
+      "body": "For weather, **October to March** is the most comfortable time in Delhi, with daytime highs from the upper 60s to the 80s °F. **April to June** is very hot, often above 100 °F, and the **monsoon** brings humid, rainy weather from about late June to September.\n\nFares often peak around **Diwali**, **December holidays** and the **US summer break**, when many families visit relatives. Late winter and the monsoon months can be cheaper. Winter fog in Delhi, mainly in December and January, sometimes delays flights, so leave a cushion before any onward connection. Explore more in our [Delhi city guide](/destinations/asia/india/delhi/)."
+    }
+  ],
+  "tips": [
+    "Apply for your Indian e-Visa only on the official Government of India website; many look-alike sites charge extra fees.",
+    "On a one-stop trip, book a single ticket so your bags are checked through and the airline rebooks you if a flight runs late.",
+    "Choose a layover of at least two hours in Dubai, Doha or Europe, as long walks and security checks are common at large hubs.",
+    "Delhi's winter fog can disrupt late-night and early-morning flights in December and January; avoid tight onward connections in India during that period.",
+    "Delhi Airport Metro Express links the airport with central New Delhi and avoids road traffic for many arrivals."
+  ],
+  "entry": {
+    "summary": "US citizens **need a visa to enter India**. For tourism, short business trips and some other purposes, most travelers can apply for an **e-Visa** online through the Government of India's official portal before departure. Your passport generally needs at least six months of validity and blank pages. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "Government of India: e-Visa application portal",
+        "url": "https://indianvisaonline.gov.in/evisa/"
+      },
+      {
+        "label": "US Department of State: India travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/India.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "Is there a nonstop flight from Chicago to Delhi?",
+      "a": "Air India has operated nonstop flights between Chicago O'Hare and Delhi, but the schedule has changed over time. Check the live search for your dates to see whether a nonstop is running."
+    },
+    {
+      "q": "How long does it take to fly from Chicago to Delhi?",
+      "a": "A nonstop flight takes around 14 to 15 hours. With one stop in the Gulf, Europe or Istanbul, plan on about 18 to 22 hours in total."
+    },
+    {
+      "q": "Which airlines fly from Chicago to Delhi with one stop?",
+      "a": "Common options include Emirates via Dubai, Qatar Airways via Doha, British Airways via London, Lufthansa via Frankfurt and Turkish Airlines via Istanbul."
+    },
+    {
+      "q": "Do US citizens need a visa for India?",
+      "a": "Yes. Most US tourists apply for an e-Visa online before travel through the [official Government of India portal](https://indianvisaonline.gov.in/evisa/)."
+    },
+    {
+      "q": "What is the time difference between Chicago and Delhi?",
+      "a": "Delhi is 10 hours 30 minutes ahead of Chicago in summer and 11 hours 30 minutes ahead in winter, because India does not use daylight saving time."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: current status of Air India ORD-DEL nonstop (frequency, any technical stops or suspension) as of the update date; set nonstop.available accordingly.",
+    "TODO-VERIFY: typical block times 870/960 minutes; these are estimates of normal-routing schedules and may be longer under airspace restrictions.",
+    "TODO-VERIFY: whether any other carrier (e.g. United, American) has announced Chicago-Delhi nonstops.",
+    "TODO-VERIFY: India e-Visa eligibility, passport validity rules and the official portal URL for US citizens.",
+    "TODO-VERIFY: total one-stop journey range of 18 to 22 hours.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

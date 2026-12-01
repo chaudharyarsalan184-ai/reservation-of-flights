@@ -1,0 +1,81 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-madrid",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from Miami (MIA) to Madrid (MAD) take about 8 hours 15 minutes eastbound and roughly 9 hours 30 minutes returning, covering about 4,400 miles. Iberia, American Airlines and Air Europa fly the route nonstop, mostly overnight from Miami, arriving in Madrid the next morning or around midday.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["IB", "AA", "UX"],
+    "typicalMinutes": { "outbound": 495, "return": 575 }
+  },
+  "connectingVia": ["JFK", "LIS", "CDG", "BCN"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. For summer, Holy Week (Semana Santa) and the Christmas season, book four to six months ahead, as Miami's large Spanish-speaking community keeps demand to Madrid high.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to Madrid?",
+      "body": "A nonstop flight from Miami to Madrid takes about **8 to 8 hours 30 minutes**. The return to Miami is longer, typically **9 hours 15 minutes to 9 hours 45 minutes**, because westbound flights fight the jet stream over the Atlantic.\n\nMadrid is **6 hours ahead** of Miami for most of the year. Typical evening departures from Miami land in Madrid between early morning and midday, while flights home usually leave Madrid around midday and land in Miami in the late afternoon or evening, which makes the return easier on your body clock."
+    },
+    {
+      "heading": "Why is Madrid a good gateway from Miami?",
+      "body": "[Madrid-Barajas (MAD)](/airports/madrid-barajas-airport-mad/) is the main hub for **Iberia** and **Air Europa**, so a flight from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/) can connect easily to the rest of Spain, Portugal and Europe on one ticket. Iberia and American Airlines cooperate on transatlantic flights, which can widen your choice of times and onward connections.\n\nBarajas is about 8 miles from central Madrid. The Metro, Cercanías commuter trains and an airport express bus all run into the city. Iberia and many partner airlines use **Terminal 4**, while other airlines use Terminals 1 to 3, so check your terminal before you go. Plan your stay with our [Madrid city guide](/destinations/europe/spain/madrid/), or add a high-speed train trip to [Barcelona](/destinations/europe/spain/barcelona/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Miami to Madrid?",
+      "body": "Fares are often lowest from **January to March** and in **November**. **June to August** is the most expensive period, and Madrid is also very hot then, with highs often in the 90s °F. **Holy Week** in March or April and the **Christmas holidays** are busy too.\n\nFor pleasant weather and moderate demand, **April to May** and **late September to October** are good choices, with highs mostly in the 60s and 70s °F. Prices change daily, so compare dates in the live search above. If you are also considering South America, see our [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/) guide."
+    }
+  ],
+  "tips": [
+    "Spain runs on a late schedule: lunch is often around 2 pm and dinner after 9 pm, which can actually help you stay awake on arrival day.",
+    "Iberia's base is Terminal 4 at Barajas, which is separate from Terminals 1 to 3; allow time if you are meeting someone or connecting.",
+    "Renfe high-speed trains connect Madrid with Barcelona, Seville and other cities; book ahead for the best seat choice.",
+    "Be ready for the EU's new Entry/Exit System at the border: your fingerprints and a facial photo may be taken at your first entry.",
+    "Pickpocketing is common in busy central areas and on the Metro; keep your phone and wallet in a front pocket or zipped bag."
+  ],
+  "entry": {
+    "summary": "Spain is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to start later. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Spain travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Spain.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Miami to Madrid?",
+      "a": "About 8 hours 15 minutes from Miami to Madrid and about 9 hours 30 minutes from Madrid back to Miami."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to Madrid?",
+      "a": "Iberia, American Airlines and Air Europa fly nonstop between Miami and Madrid. Frequencies can vary by season."
+    },
+    {
+      "q": "Do US citizens need a visa for Spain?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between Miami and Madrid?",
+      "a": "Madrid is 6 hours ahead of Miami for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change clocks on different dates."
+    },
+    {
+      "q": "How do I get from Madrid airport to the city center?",
+      "a": "Options include the Metro, Cercanías commuter trains (from Terminal 4), the airport express bus and taxis. The trip to the center usually takes about 20 to 45 minutes depending on the mode and traffic."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MIA-MAD nonstop operators (IB, AA, UX) and seasonality of the American Airlines flight.",
+    "TODO-VERIFY: typical block times 495/575 minutes against current published schedules.",
+    "TODO-VERIFY: EES start date (October 2025) and current ETIAS launch timeline.",
+    "TODO-VERIFY: Madrid airport terminal assignments (Iberia T4) and Cercanías service from T4.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

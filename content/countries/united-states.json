@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "united-states",
+  "updated": "2026-12-01",
+  "summary": "Domestic flights connect every major US city, from coast-to-coast routes such as New York to Los Angeles to short hops to Miami, Orlando and Las Vegas. To pass airport security on a domestic flight, adults now need a REAL ID-compliant license or another accepted ID, such as a US passport. No passport is otherwise required.",
+  "overview": "For most of our readers, a US trip means a domestic flight: a long weekend in [New York](/destinations/north-america/united-states/new-york/), a beach break in [Miami](/destinations/north-america/united-states/miami/), theme parks in [Orlando](/destinations/north-america/united-states/orlando/), shows in [Las Vegas](/destinations/north-america/united-states/las-vegas/) or the coast in [Los Angeles](/destinations/north-america/united-states/los-angeles/). [Chicago](/destinations/north-america/united-states/chicago/) rounds out our city guides.\n\nThe country is big enough that flight times vary widely. A nonstop between New York and Los Angeles takes roughly five and a half to six and a half hours, while New York to Miami is about three hours. Large hubs such as Atlanta, Chicago O'Hare and Dallas/Fort Worth link hundreds of smaller cities, so many itineraries involve one connection.",
+  "essentials": {
+    "currency": "US dollar (USD, $)",
+    "languages": "English; Spanish is also widely spoken, especially in Florida, California, Texas and New York",
+    "plugTypes": "Types A and B, 120 V",
+    "timeZones": "Six main zones: Eastern, Central, Mountain, Pacific, Alaska and Hawaii-Aleutian. Most states observe daylight saving time from March to November; Hawaii and most of Arizona do not"
+  },
+  "entry": {
+    "summary": "US citizens do not need a passport to fly within the 50 states. Since **May 7, 2025**, the TSA requires travelers 18 and older to show a **REAL ID-compliant** driver's license or state ID, or another accepted document such as a **US passport, passport card or trusted traveler card**, at airport security. REAL ID cards are usually marked with a star. If your license is not compliant, bring your passport or check the TSA's list of acceptable IDs before you fly.",
+    "sources": [
+      { "label": "TSA: REAL ID", "url": "https://www.tsa.gov/real-id" },
+      {
+        "label": "TSA: acceptable identification at the checkpoint",
+        "url": "https://www.tsa.gov/travel/security-screening/identification"
+      },
+      {
+        "label": "US Department of Homeland Security: REAL ID",
+        "url": "https://www.dhs.gov/real-id"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "What are the most popular domestic flight routes?",
+      "body": "Our guides cover some of the busiest leisure and business routes in the country:\n\n- [New York to Los Angeles](/flights/new-york-to-los-angeles/) and [Los Angeles to New York](/flights/los-angeles-to-new-york/), the classic transcontinental pair\n- [New York to Miami](/flights/new-york-to-miami/) for winter sun\n- [New York to Las Vegas](/flights/new-york-to-las-vegas/) for shows and conventions\n\nPuerto Rico is also a domestic trip for US citizens; see [New York to San Juan](/flights/new-york-to-san-juan/)."
+    },
+    {
+      "heading": "Which US airports are the biggest hubs?",
+      "body": "[Hartsfield-Jackson Atlanta (ATL)](/airports/hartsfield-jackson-atlanta-international-airport-atl/) is Delta's main hub, [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/) is a hub for both United and American, and [Los Angeles (LAX)](/airports/los-angeles-international-airport-lax/), [New York JFK](/airports/john-f-kennedy-international-airport-jfk/), [San Francisco (SFO)](/airports/san-francisco-international-airport-sfo/) and [Miami (MIA)](/airports/miami-international-airport-mia/) handle both domestic and international traffic. Connecting through a hub often opens up cheaper fares than flying nonstop."
+    },
+    {
+      "heading": "When are domestic flights cheapest?",
+      "body": "Fares are usually highest around **Thanksgiving, Christmas and New Year**, during spring break and in summer. Midweek departures (Tuesday and Wednesday) and quieter months such as **late January, February and early autumn** often cost less, but prices change daily, so compare live fares for your dates."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do I need a REAL ID to fly within the US?",
+      "a": "Since May 7, 2025, travelers 18 and older need a REAL ID-compliant license or state ID, or another TSA-accepted ID such as a US passport, to pass airport security. Check the [TSA REAL ID page](https://www.tsa.gov/real-id) for current rules."
+    },
+    {
+      "q": "Can I use my passport instead of a REAL ID for a domestic flight?",
+      "a": "Yes. A valid US passport or passport card is an accepted ID at TSA checkpoints, so you can use it if your license is not REAL ID-compliant."
+    },
+    {
+      "q": "Do I need a passport to fly to Puerto Rico?",
+      "a": "No. Puerto Rico is a US territory, so flights from the mainland are domestic. You need the same ID as for any other domestic flight. See our [Puerto Rico guide](/destinations/north-america/puerto-rico/)."
+    },
+    {
+      "q": "How long is a flight from New York to Los Angeles?",
+      "a": "About 6 to 6.5 hours westbound and around 5.5 hours eastbound, because of prevailing winds. Times vary by airline and season."
+    },
+    {
+      "q": "Do children need ID to fly domestically?",
+      "a": "The TSA does not require travelers under 18 to show ID when traveling with an adult within the US, but airlines may have their own rules, so check with your airline."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: REAL ID enforcement date (May 7, 2025) and acceptable-ID list on tsa.gov and dhs.gov before launch.",
+    "TODO-VERIFY: TSA rule for under-18 travelers and any airline-specific ID rules for minors.",
+    "TODO-VERIFY: NYC-LAX block times in both directions against schedules.",
+    "TODO-VERIFY: language wording (federal English official-language executive order of 2025) and time-zone list."
+  ]
+}

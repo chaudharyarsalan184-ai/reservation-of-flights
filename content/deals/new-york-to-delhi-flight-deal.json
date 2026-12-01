@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-delhi-flight-deal",
+  "category": "international-flights",
+  "route": "new-york-to-delhi",
+  "sample": "mid",
+  "title": "New York to Delhi round-trip fares",
+  "blurb": "Our cheapest New York to Delhi round trip for travel in about six weeks. US citizens need an Indian visa or e-Visa, so apply well before you fly.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

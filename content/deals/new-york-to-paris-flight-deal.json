@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-paris-flight-deal",
+  "category": "international-flights",
+  "route": "new-york-to-paris",
+  "sample": "mid",
+  "title": "New York to Paris round-trip fares",
+  "blurb": "The cheapest New York to Paris round trip we found for travel in about six weeks. Paris is one of the most competitive transatlantic routes, with several nonstop airlines.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

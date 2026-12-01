@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-rome-flight-deal",
+  "category": "international-flights",
+  "route": "new-york-to-rome",
+  "sample": "advance",
+  "title": "New York to Rome round-trip fares",
+  "blurb": "Our lowest New York to Rome fare for travel in about three months. Booking a few months ahead is usually the way to find better fares to Italy.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

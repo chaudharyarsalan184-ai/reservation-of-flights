@@ -1,0 +1,131 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "BOM",
+  "updated": "2026-12-01",
+  "summary": "Chhatrapati Shivaji Maharaj International Airport (BOM) is Mumbai's main airport, in the suburbs of Santacruz and Sahar about 15 miles north of South Mumbai. It is a major hub for Air India and IndiGo. Prepaid taxis, app cabs and Mumbai Metro lines connect it to the city, though traffic can be heavy.",
+  "overview": "Mumbai's airport is one of India's two busiest and the main gateway to western India, including Goa and Pune. It is run by **Mumbai International Airport Limited**, part of the Adani Group. The airport is squeezed between dense neighborhoods, so its runways and terminals are crowded at peak times.\n\nIt has two terminals on opposite sides of the airfield. **Terminal 2**, opened in 2014, handles all international flights and many domestic ones, and is known for its four-story art wall, the **Jaya He** museum, displaying thousands of works of Indian art. **Terminal 1** handles domestic flights. Mumbai's second airport, **Navi Mumbai International Airport**, has begun operations across the harbor, and some airlines are moving flights there. See our [Mumbai guide](/destinations/asia/india/mumbai/).",
+  "address": "Chhatrapati Shivaji Maharaj International Airport, Sahar Road, Andheri East, Mumbai, Maharashtra 400099, India",
+  "website": "https://www.csmia.adaniairports.com/",
+  "terminals": [
+    {
+      "name": "Terminal 2",
+      "airlines": [
+        "Air India",
+        "IndiGo international flights",
+        "United Airlines",
+        "Emirates",
+        "British Airways",
+        "Other international airlines"
+      ],
+      "notes": "All international flights and many domestic flights, including Air India's. Home of the Jaya He art museum."
+    },
+    {
+      "name": "Terminal 1",
+      "airlines": ["IndiGo", "Akasa Air", "Air India Express"],
+      "notes": "Domestic flights for low-cost airlines. A free shuttle bus runs to Terminal 2 for connecting passengers; the drive can take 20 to 45 minutes."
+    }
+  ],
+  "airlines": ["AI", "6E", "UA", "EK", "EY", "QR", "BA", "VS", "LH", "AF", "KL", "SQ", "TK", "SV"],
+  "topDestinations": [
+    "Delhi",
+    "Bengaluru",
+    "Goa",
+    "Hyderabad",
+    "Chennai",
+    "Kolkata",
+    "Dubai",
+    "London",
+    "Singapore",
+    "Abu Dhabi",
+    "Doha",
+    "New York"
+  ],
+  "transport": [
+    {
+      "mode": "Prepaid or app-based taxi",
+      "details": "Prepaid taxi counters in arrivals give a fixed price; Uber and Ola pick up at marked areas outside. Traffic on the Western Express Highway and the Bandra-Worli Sea Link route can be very slow.",
+      "time": "About 30 minutes to Bandra, 60–120 minutes to South Mumbai depending on traffic",
+      "cost": "Fixed or app-quoted price"
+    },
+    {
+      "mode": "Mumbai Metro Line 3 (Aqua Line)",
+      "details": "The underground **Aqua Line** has stations at both terminals and runs south through Bandra-Kurla Complex to central and South Mumbai, avoiding road traffic.",
+      "time": "About 45–60 minutes to South Mumbai",
+      "cost": "Low cost"
+    },
+    {
+      "mode": "Metro Line 1 and suburban trains",
+      "details": "From Terminal 1, a short taxi or auto-rickshaw ride reaches **Vile Parle** or **Andheri** stations on Mumbai's suburban rail network and Metro Line 1. Suburban trains are very crowded at rush hour and not suitable with large bags.",
+      "time": "About 45–75 minutes to South Mumbai"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport (with mobile number verification)",
+    "Jaya He art museum along Terminal 2",
+    "Currency exchange and ATMs",
+    "Duty-free shopping in Terminal 2",
+    "Free shuttle bus between Terminals 1 and 2 for connecting passengers",
+    "Hotels next to Terminal 2, including one connected to the terminal"
+  ],
+  "lounges": [
+    {
+      "name": "Adani lounges",
+      "location": "Terminal 2 (international and domestic) and Terminal 1",
+      "access": "Paid entry, premium-cabin passengers of some airlines and some credit cards"
+    },
+    {
+      "name": "Air India lounge",
+      "location": "Terminal 2",
+      "access": "Eligible Air India and Star Alliance premium-cabin and elite passengers"
+    },
+    {
+      "name": "Airline lounges",
+      "location": "Terminal 2 (international)",
+      "access": "Varies by airline; mostly premium-cabin and elite passengers"
+    }
+  ],
+  "tips": [
+    "Monsoon rains from June to September can cause flight delays and flooded roads; leave extra time to reach the airport.",
+    "Check whether your flight is from Terminal 1, Terminal 2 or the new Navi Mumbai airport; they are far apart.",
+    "Carry your ticket and passport to enter the terminal; security staff check them at the door.",
+    "Get your Indian e-Visa or visa before you fly; US citizens cannot get a visa on arrival.",
+    "Late-night arrivals are common on flights from the US and Europe; pre-book your hotel transfer to avoid waiting."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Mumbai airport from South Mumbai?",
+      "a": "The airport is about 15 miles north of South Mumbai areas such as Colaba and Nariman Point. By car it takes about 60 to 120 minutes depending on traffic; Metro Line 3 takes about 45 to 60 minutes."
+    },
+    {
+      "q": "Which terminal is international at Mumbai airport?",
+      "a": "Terminal 2 handles all international flights. Terminal 1 is used for domestic flights by low-cost airlines."
+    },
+    {
+      "q": "How do I transfer between Terminal 1 and Terminal 2 in Mumbai?",
+      "a": "A free shuttle bus runs between the terminals for connecting passengers. The ride takes about 20 to 45 minutes, so allow plenty of time between flights."
+    },
+    {
+      "q": "Can I fly nonstop from the US to Mumbai?",
+      "a": "Yes. Air India and United Airlines have offered nonstop flights between the New York area and Mumbai. Check current schedules, as routes change. You can also connect through Europe or the Gulf on [Air India](/airlines/air-india/) or [Emirates](/airlines/emirates/)."
+    },
+    {
+      "q": "What is Mumbai airport's code?",
+      "a": "Chhatrapati Shivaji Maharaj International Airport's IATA code is BOM and its ICAO code is VABB. The code comes from Bombay, the city's former name."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Mumbai Airport website (Adani Airports)",
+      "url": "https://www.csmia.adaniairports.com/"
+    },
+    { "label": "Mumbai Metro Rail Corporation (Line 3)", "url": "https://mmrcl.com/" }
+  ],
+  "todo": [
+    "TODO-VERIFY: Metro Line 3 (Aqua Line) stations at both terminals and journey time to South Mumbai.",
+    "TODO-VERIFY: Navi Mumbai International Airport (NMI) opening status and which airlines have moved flights there.",
+    "TODO-VERIFY: Terminal 1 airline list (IndiGo, Akasa Air, Air India Express).",
+    "TODO-VERIFY: US nonstop flights to Mumbai (Air India, United) currently operating.",
+    "TODO-VERIFY: lounge names (Adani lounges) and access.",
+    "TODO-VERIFY: official website URL and MMRCL URL."
+  ]
+}

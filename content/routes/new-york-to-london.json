@@ -1,0 +1,75 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-london",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from New York (JFK) to London Heathrow (LHR) take about 7 hours eastbound and around 8 hours returning, covering roughly 3,450 miles. British Airways, Virgin Atlantic, American Airlines, Delta and JetBlue fly the route nonstop, with many daily departures, most of them overnight from New York.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "VS", "AA", "DL", "B6"],
+    "typicalMinutes": { "outbound": 415, "return": 485 }
+  },
+  "connectingVia": ["DUB", "KEF", "BOS"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest when booked two to four months ahead. For July, August and the Christmas holidays, book four to six months ahead because demand on this route peaks.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to London?",
+      "body": "A nonstop flight from New York to London takes around **6 hours 45 minutes to 7 hours 15 minutes**. The return trip is longer, usually **7 hours 45 minutes to 8 hours 15 minutes**, because westbound flights fly into the jet stream, the strong west-to-east wind over the North Atlantic.\n\nMost departures from New York leave in the evening and land in London the next morning, so you arrive at the start of a working day. A few daytime flights leave New York in the morning and land in London late in the evening, which some travelers prefer because it makes jet lag easier to manage. London is 5 hours ahead of New York for most of the year."
+    },
+    {
+      "heading": "Which New York and London airports should you use?",
+      "body": "Most nonstop flights use [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/) in New York and [London Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), the airport with the widest choice of airlines and the fastest rail links into central London.\n\n- **Newark (EWR)** also has nonstop flights to Heathrow, mainly with United Airlines, British Airways and Virgin Atlantic. It can be more convenient if you live in New Jersey or west Manhattan.\n- **London Gatwick (LGW)** is served from New York by a smaller number of airlines. Gatwick is south of London and connects to the city by train.\n- **LaGuardia (LGA)** has no transatlantic flights, so it is not an option for this route."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to London?",
+      "body": "Fares are generally lowest from **January to March** and in **November**, outside school holidays. Prices rise sharply in **June, July and August** and around **Christmas and New Year**, when both vacation and family travel peak.\n\nMidweek departures (Tuesday or Wednesday) are often cheaper than Friday or Sunday flights. Prices on this route change daily, so compare dates using the live search above rather than relying on past fares."
+    }
+  ],
+  "tips": [
+    "Choose an evening departure, try to sleep on board, and stay awake until local bedtime on your first day to adjust faster to the 5-hour time difference.",
+    "The Heathrow Express reaches London Paddington in about 15 minutes; the Elizabeth line is slower but much cheaper and serves central London directly.",
+    "Compare JFK and Newark: the same airline can price the two airports very differently on the same day.",
+    "If your fare does not include a checked bag, check the airline's baggage fees before you book, as they vary widely on transatlantic routes.",
+    "US travelers need an Electronic Travel Authorisation (ETA) for the UK; apply before you leave, not at the airport."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the UK, but they **must have an Electronic Travel Authorisation (ETA)** approved before travel. You apply online through the official UK government website or app. Rules can change, so always check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to London?",
+      "a": "About 7 hours from New York to London and about 8 hours from London back to New York. The difference comes from the jet stream, which speeds up eastbound flights and slows westbound ones."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to London?",
+      "a": "British Airways, Virgin Atlantic, American Airlines, Delta and JetBlue fly nonstop from JFK. United Airlines, British Airways and Virgin Atlantic also fly nonstop from Newark (EWR) to Heathrow."
+    },
+    {
+      "q": "What time do flights from New York arrive in London?",
+      "a": "Most overnight flights leave New York between about 6 pm and 11 pm and land in London between about 6 am and 11 am the next day. Daytime flights leave in the morning and land in the late evening."
+    },
+    {
+      "q": "Do I need a visa to fly from New York to London?",
+      "a": "US citizens do not need a visa for short visits, but they need an approved UK Electronic Travel Authorisation (ETA) before boarding. Travelers with other passports should check the [UK government website](https://www.gov.uk/check-uk-visa)."
+    },
+    {
+      "q": "Is it cheaper to fly into Heathrow or Gatwick?",
+      "a": "It depends on the date and airline. Gatwick has fewer New York flights, so Heathrow often has more choice and competitive fares. Search both airports for your dates to compare."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: nonstop airline list for JFK-LHR and EWR-LHR against current schedules (sampled API data on 2026-12-01 showed BA182 JFK-LHR 6h50).",
+    "TODO-VERIFY: typical block times 415/485 minutes against current published schedules.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

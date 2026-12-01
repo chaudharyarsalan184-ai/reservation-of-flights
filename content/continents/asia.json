@@ -1,0 +1,43 @@
+{
+  "$schema": "../schemas/continents.schema.json",
+  "slug": "asia",
+  "updated": "2026-12-01",
+  "summary": "Our Asia guides cover Japan, India and the United Arab Emirates, with city pages for Tokyo, Delhi, Mumbai and Dubai. Nonstop flights from the US take roughly 11 to 16 hours. Entry rules differ widely: Japan is visa-free for short stays, the UAE offers visa on arrival, and India requires a visa.",
+  "overview": "Asia is the longest-haul region for most US travelers, so the gateway you choose matters:\n\n- **[Japan](/destinations/asia/japan/)**: [Tokyo](/destinations/asia/japan/tokyo/) is closest to the West Coast, about 11 to 12 hours from Los Angeles.\n- **[India](/destinations/asia/india/)**: [Delhi](/destinations/asia/india/delhi/) and [Mumbai](/destinations/asia/india/mumbai/) have nonstops from the East Coast and Chicago.\n- **[United Arab Emirates](/destinations/asia/united-arab-emirates/)**: [Dubai](/destinations/asia/united-arab-emirates/dubai/), in Western Asia (the Middle East), is both a destination and a major connecting hub for the rest of Asia.",
+  "sections": [
+    {
+      "heading": "How long are flights from the US to Asia?",
+      "body": "Approximate nonstop times:\n\n- [Los Angeles to Tokyo](/flights/los-angeles-to-tokyo/): about 11.5 to 12 hours\n- [New York to Dubai](/flights/new-york-to-dubai/): about 12 to 13 hours\n- [New York to Delhi](/flights/new-york-to-delhi/) and [Chicago to Delhi](/flights/chicago-to-delhi/): about 14 to 15 hours\n\nReturn flights can be shorter or longer depending on winds and the routing airlines are allowed to fly."
+    },
+    {
+      "heading": "Do US citizens need a visa for Asia?",
+      "body": "Each country sets its own rules:\n\n- **Japan**: visa-free for short tourist stays.\n- **United Arab Emirates**: visa on arrival for US citizens.\n- **India**: a visa is required; most tourists apply online for an e-Visa before they travel.\n\nCheck the entry section on each country page for official sources before you book."
+    },
+    {
+      "heading": "Is it better to fly nonstop or connect through a hub?",
+      "body": "Nonstops save time, but one-stop itineraries can be much cheaper and open up more departure cities. Common connecting points include [Dubai (DXB)](/airports/dubai-international-airport-dxb/), Doha and European hubs for India, and West Coast airports for Japan. [Tokyo Haneda (HND)](/airports/tokyo-haneda-airport-hnd/), [Delhi (DEL)](/airports/indira-gandhi-international-airport-del/) and [Mumbai (BOM)](/airports/chhatrapati-shivaji-maharaj-international-airport-bom/) are the main arrival airports for our destinations."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Is Dubai in Asia?",
+      "a": "Yes. The United Arab Emirates is on the Arabian Peninsula in Western Asia, a region usually called the Middle East."
+    },
+    {
+      "q": "What is the shortest flight from the US to Asia?",
+      "a": "Among our destinations, West Coast to Tokyo is the shortest, at roughly 11 to 12 hours nonstop from Los Angeles."
+    },
+    {
+      "q": "When should I book flights to India for Diwali or December?",
+      "a": "As early as you can. Flights to India around Diwali and the December holidays are in high demand from US travelers visiting family, and fares tend to rise as dates approach."
+    },
+    {
+      "q": "When is the best time to visit Japan, India and Dubai?",
+      "a": "Spring and autumn suit Japan, while October to March is the most comfortable season for both India and Dubai."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: nonstop flight-time ranges (LAX-HND, JFK-DXB, JFK/ORD-DEL) against schedules.",
+    "TODO-VERIFY: entry rules summarized here match the country pages' sources at launch."
+  ]
+}

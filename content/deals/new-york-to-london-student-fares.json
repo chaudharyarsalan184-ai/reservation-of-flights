@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-london-student-fares",
+  "category": "student-flights",
+  "route": "new-york-to-london",
+  "sample": "advance",
+  "title": "Budget flights to London for students",
+  "blurb": "The lowest regular economy fare we found from New York to London about three months out. These are standard fares, not student discounts; a long stay may need a visa.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

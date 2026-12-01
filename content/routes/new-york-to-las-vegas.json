@@ -1,0 +1,63 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-las-vegas",
+  "updated": "2026-12-01",
+  "summary": "Nonstop flights from New York (JFK) to Las Vegas (LAS) take about 5 hours 40 minutes heading west and roughly 5 hours returning east, covering about 2,250 miles. JetBlue and Delta fly the route nonstop from JFK, and more nonstops leave from Newark and LaGuardia, including late-night red-eye flights back to New York.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["B6", "DL"],
+    "typicalMinutes": { "outbound": 340, "return": 305 }
+  },
+  "connectingVia": ["DEN", "PHX", "ORD", "ATL", "CLT"],
+  "cheapestMonths": ["Feb", "Jun", "Jul", "Aug"],
+  "bestTimeToBook": "Booking about one to three months ahead usually works well. Fares, and especially hotel rates, jump around big conventions, holiday weekends, New Year's Eve and major sports events, so check the event calendar first and book three to four months ahead for those dates.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Las Vegas?",
+      "body": "A nonstop flight from [JFK](/airports/john-f-kennedy-international-airport-jfk/) to Las Vegas Harry Reid International Airport (LAS) takes about **5 hours 20 minutes to 5 hours 50 minutes**. Flying back east is quicker, around **4 hours 50 minutes to 5 hours 15 minutes**, helped by tailwinds.\n\nLas Vegas is **3 hours behind** New York all year. Many travelers take a morning flight out and arrive before lunch, then fly home on a **red-eye** that leaves Las Vegas around 10 pm to midnight and lands in New York early the next morning."
+    },
+    {
+      "heading": "What should you know about Las Vegas Harry Reid Airport?",
+      "body": "LAS is just a few miles south of the Las Vegas Strip, so the ride to most hotels takes about **10 to 25 minutes** by taxi or rideshare, depending on traffic and which end of the Strip you are staying at. There is no rail link to the airport.\n\n- The airport has two passenger terminals, **Terminal 1** and **Terminal 3**. Check which one your airline uses before you head back to the airport, because the two terminals have separate roadways and drop-off areas.\n- Rental cars are at an off-airport center reached by shuttle bus.\n- Slot machines are in the gates area, but give yourself time: TSA lines can be long on Sunday and Monday mornings after big weekends.\n\nFor where to stay and what to do off the Strip, see our [Las Vegas city guide](/destinations/north-america/united-states/las-vegas/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Las Vegas?",
+      "body": "Las Vegas is busy all year, but flights and rooms are often cheaper in **February** (outside Super Bowl and Presidents' Day weekends) and in **summer, June to August**, when daytime highs are often above 100°F. Midweek stays are usually much cheaper than weekends.\n\nPrices rise sharply for large conventions such as **CES in early January**, for **New Year's Eve**, major boxing and sports events and long holiday weekends. Spring and fall bring the most comfortable weather, with highs in the 70s and 80s °F. To combine a trip with the West Coast, look at [New York to Los Angeles](/flights/new-york-to-los-angeles/), which is a short hop from Las Vegas."
+    }
+  ],
+  "tips": [
+    "Check the Las Vegas convention calendar before you book; a large trade show can double hotel rates for the same dates.",
+    "Fly midweek and stay Sunday to Thursday for lower fares and much lower hotel rates than Friday and Saturday.",
+    "Hotel resort fees are charged on top of the room rate in most Strip hotels; include them when comparing stays.",
+    "In summer, drink plenty of water and avoid long walks between Strip resorts in the afternoon heat.",
+    "Search Newark and LaGuardia as well as JFK; several airlines, including low-cost carriers, fly to Las Vegas from those airports."
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from New York to Las Vegas?",
+      "a": "About 5 hours 40 minutes nonstop from JFK to Las Vegas, and about 5 hours from Las Vegas back to New York."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Las Vegas?",
+      "a": "JetBlue and Delta fly nonstop from JFK. More airlines, including low-cost carriers, fly nonstop from Newark and LaGuardia. Check the live search for your dates."
+    },
+    {
+      "q": "What is the main airport in Las Vegas?",
+      "a": "Harry Reid International Airport (LAS), formerly McCarran International. It is about 5 miles from the center of the Las Vegas Strip."
+    },
+    {
+      "q": "What is the time difference between New York and Las Vegas?",
+      "a": "Las Vegas is 3 hours behind New York all year. Both cities change their clocks for daylight saving time on the same dates."
+    },
+    {
+      "q": "Are there red-eye flights from Las Vegas to New York?",
+      "a": "Yes. Several airlines schedule late-night departures from Las Vegas that land in the New York area early the next morning, typically between about 5 am and 8 am."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-LAS nonstop carriers (B6, DL; AA?) and EWR/LGA options (UA, NK, F9?) against current schedules.",
+    "TODO-VERIFY: typical block times 340/305 minutes against current published schedules.",
+    "TODO-VERIFY: LAS terminal setup (T1/T3, airside connectivity) and distance to Strip (~5 miles).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

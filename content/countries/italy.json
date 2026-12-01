@@ -1,0 +1,68 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "italy",
+  "updated": "2026-12-01",
+  "summary": "Italy draws US travelers with Rome, Florence, Venice and the Amalfi Coast. Most transatlantic flights land at Rome Fiumicino or Milan Malpensa, with nonstops from several major US cities. US citizens can stay visa-free for up to 90 days in any 180-day period under Schengen rules. Italy uses the euro.",
+  "overview": "A first trip to Italy often links [Rome](/destinations/europe/italy/rome/), Florence and Venice by high-speed train, with Rome to Florence taking roughly an hour and a half. Others head south to Naples, Pompeii and the Amalfi Coast, or north to Milan and the lakes.\n\nItaly is part of the **Schengen Area**, so it combines easily with France or Spain on the same trip without extra border checks.",
+  "essentials": {
+    "currency": "Euro (EUR, €)",
+    "languages": "Italian; English is common in hotels and major tourist sites but less so in rural areas",
+    "plugTypes": "Types C, F and L, 230 V",
+    "timeZones": "Central European Time (UTC+1); Central European Summer Time (UTC+2) from late March to late October. Rome is usually six hours ahead of New York"
+  },
+  "entry": {
+    "summary": "US citizens can visit Italy **without a visa for up to 90 days in any 180-day period** within the Schengen Area. Your passport should be valid for at least **three months beyond your planned departure** from the Schengen Area. The EU's **Entry/Exit System (EES)** began in October 2025 and registers fingerprints and a photo at the border; the **ETIAS** travel authorization is expected to start later. Italy may also require visitors to declare their presence, which hotels normally handle when you check in.",
+    "sources": [
+      {
+        "label": "US Department of State: Italy travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Italy.html"
+      },
+      {
+        "label": "Italian Ministry of Foreign Affairs: Visa for Italy",
+        "url": "https://vistoperitalia.esteri.it/"
+      },
+      {
+        "label": "European Union: Travel to Europe (EES and ETIAS)",
+        "url": "https://travel-europe.europa.eu/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Italian airports have flights from the US?",
+      "body": "[Rome Fiumicino (FCO)](/airports/rome-fiumicino-airport-fco/) and Milan Malpensa (MXP) have the most transatlantic service. Venice, Naples and a few other airports have seasonal nonstops from the US in summer. Compare [New York to Rome](/flights/new-york-to-rome/) or browse all [flights to Rome](/flights/to-rome/)."
+    },
+    {
+      "heading": "When is the best time to visit Italy?",
+      "body": "**April to June** and **September to October** are ideal for sightseeing, with warm days and fewer crowds than summer. July and August are hot and crowded, and many locals take vacation around mid-August. November to March brings the lowest airfares, apart from the Christmas holidays."
+    },
+    {
+      "heading": "Are there city taxes in Italy?",
+      "body": "Many Italian cities, including Rome, charge a **tourist tax** per person per night, usually collected by your hotel and sometimes not included in the booked price. Venice also charges a day-tripper access fee on selected dates. Amounts change, so check with your hotel or the city's official website."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Italy?",
+      "a": "No visa is needed for tourist or business stays of up to 90 days in any 180-day period within the Schengen Area."
+    },
+    {
+      "q": "How long is the flight from New York to Rome?",
+      "a": "Nonstop flights take about 8.5 to 9 hours to Rome, and roughly 10 hours on the return to New York."
+    },
+    {
+      "q": "What plug adapter do I need for Italy?",
+      "a": "Italy uses Type C, F and L plugs at 230 volts. A Type C adapter fits most sockets, and most phone and laptop chargers handle 230 V."
+    },
+    {
+      "q": "Do I need ETIAS to travel to Italy?",
+      "a": "Not yet. ETIAS is planned for visa-exempt visitors, including US citizens, but had not started as of our last update. Check the [EU's official travel website](https://travel-europe.europa.eu/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Schengen rules, passport validity and Italy's declaration-of-presence rule on travel.state.gov Italy page.",
+    "TODO-VERIFY: EES start date and phase-in; ETIAS expected start date.",
+    "TODO-VERIFY: Venice access-fee status and US seasonal nonstops to VCE/NAP.",
+    "TODO-VERIFY: JFK-FCO block times and Rome-Florence train time."
+  ]
+}

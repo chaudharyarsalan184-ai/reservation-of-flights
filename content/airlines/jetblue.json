@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "jetblue",
+  "updated": "2026-12-01",
+  "summary": "JetBlue is a New York-based US airline known for free Wi-Fi, seatback entertainment and its Mint business class. Its main bases are New York JFK, Boston, Fort Lauderdale and Orlando. It flies across the US, to the Caribbean and Latin America, and to several European cities. It is not in a global alliance.",
+  "overview": "JetBlue (B6) is the largest carrier at [New York JFK](/airports/john-f-kennedy-international-airport-jfk/), where it operates from Terminal 5, and it has a big presence in Boston and Florida. Its network leans toward leisure: Florida, the Caribbean, Puerto Rico and Mexico are core markets.\n\nJetBlue does not belong to oneworld, SkyTeam or Star Alliance. Instead it has individual partnerships, including a cooperation with [United Airlines](/airlines/united-airlines/) announced in 2025 that links the two airlines' loyalty programs.",
+  "facts": {
+    "iata": "B6",
+    "icao": "JBU",
+    "alliance": "None",
+    "hubs": ["JFK", "BOS", "FLL", "MCO", "SJU"],
+    "headquarters": "Long Island City, Queens, New York, United States",
+    "loyaltyProgram": "TrueBlue",
+    "website": "https://www.jetblue.com/"
+  },
+  "cabins": [
+    {
+      "name": "Core (economy)",
+      "description": "JetBlue's economy cabin, with seatback screens, free Wi-Fi and free snacks on most flights. Sold in fare levels such as Blue Basic and Blue."
+    },
+    {
+      "name": "Even More Space",
+      "description": "Economy seats with extra legroom and early boarding, sold as an upgrade or included in some fares."
+    },
+    {
+      "name": "Mint",
+      "description": "JetBlue's premium cabin on many transcontinental, Caribbean and transatlantic flights, with lie-flat seats and, on newer aircraft, suites with doors."
+    }
+  ],
+  "baggage": {
+    "summary": "JetBlue's lowest Blue Basic fares carry the most restrictions, and most economy fares do not include a free checked bag. Mint fares include checked bags. Fees and allowances can vary by route and travel date, so check JetBlue's baggage page for your booking before you fly.",
+    "source": "https://www.jetblue.com/help/baggage"
+  },
+  "sections": [
+    {
+      "heading": "Where does JetBlue fly?",
+      "body": "JetBlue's network covers the US East Coast, Florida, the West Coast, the Caribbean and Latin America, plus transatlantic flights to cities such as London, Paris and Dublin. Routes in our guides that JetBlue has served include [New York to San Juan](/flights/new-york-to-san-juan/), [New York to Cancún](/flights/new-york-to-cancun/), [New York to Los Angeles](/flights/new-york-to-los-angeles/) and [New York to London](/flights/new-york-to-london/)."
+    },
+    {
+      "heading": "Is JetBlue Mint worth it?",
+      "body": "Mint is often priced well below legacy-carrier business class on routes such as New York to Los Angeles, while offering a lie-flat seat, restaurant-style dining and amenity kits. It is worth comparing against Delta One, American Flagship and United Polaris on the same route."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which terminal does JetBlue use at JFK?",
+      "a": "JetBlue operates from Terminal 5 at JFK. Some flights may move as the airport's new terminals open, so check your booking."
+    },
+    {
+      "q": "Is JetBlue in an airline alliance?",
+      "a": "No. JetBlue is not in oneworld, SkyTeam or Star Alliance, but it has partnerships with individual airlines, including United."
+    },
+    {
+      "q": "Does JetBlue have free Wi-Fi?",
+      "a": "Yes. JetBlue offers free Wi-Fi on its aircraft, along with seatback entertainment."
+    },
+    {
+      "q": "What is the JetBlue airline code?",
+      "a": "JetBlue's IATA code is B6 and its ICAO code is JBU."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JetBlue cabin/fare names (Core, Blue Basic, Blue, Even More Space), and any 2025-26 premium/first class changes.",
+    "TODO-VERIFY: 'Blue Sky' United partnership scope and status.",
+    "TODO-VERIFY: focus-city list (JFK, BOS, FLL, MCO, SJU) and HQ.",
+    "TODO-VERIFY: current transatlantic destinations and JFK-LHR/JFK-CUN/JFK-SJU service; Terminal 5 vs new JFK Terminal 6 move.",
+    "TODO-VERIFY: free Wi-Fi availability on all aircraft; baggage URL; Mint fares include checked bags; date-based bag pricing."
+  ]
+}

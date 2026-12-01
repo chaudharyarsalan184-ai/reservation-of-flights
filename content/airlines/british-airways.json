@@ -1,0 +1,71 @@
+{
+  "$schema": "../schemas/airlines.schema.json",
+  "slug": "british-airways",
+  "updated": "2026-12-01",
+  "summary": "British Airways is the United Kingdom's flag carrier and a founding member of the oneworld alliance. Its main hub is London Heathrow, and it flies nonstop to Heathrow from more than 20 US cities. It offers four cabins on long-haul flights and partners with American Airlines on transatlantic routes.",
+  "overview": "British Airways (BA) flies to around 200 destinations from its bases at London Heathrow and London Gatwick. For US travelers, its key strength is the number of nonstop transatlantic routes, which, together with American Airlines, Iberia, Aer Lingus and Finnair through a joint business, gives a wide choice of flight times.\n\nAt Heathrow, BA operates mainly from **Terminal 5**, which is designed around BA's operation and makes connections within its network straightforward.",
+  "facts": {
+    "iata": "BA",
+    "icao": "BAW",
+    "alliance": "oneworld",
+    "hubs": ["LHR", "LGW"],
+    "headquarters": "Waterside, Harmondsworth, near London Heathrow, United Kingdom",
+    "loyaltyProgram": "The British Airways Club (Avios)",
+    "website": "https://www.britishairways.com/"
+  },
+  "cabins": [
+    {
+      "name": "Euro Traveller / World Traveller (economy)",
+      "description": "Economy cabin on short-haul and long-haul flights. Long-haul fares include a meal and seatback entertainment."
+    },
+    {
+      "name": "World Traveller Plus (premium economy)",
+      "description": "Wider seats with more legroom, a larger meal and an extra baggage allowance on long-haul flights."
+    },
+    {
+      "name": "Club World / Club Suite (business)",
+      "description": "Lie-flat beds on long-haul flights; the newer Club Suite has a door and direct aisle access from every seat."
+    },
+    {
+      "name": "First",
+      "description": "BA's top cabin on selected long-haul aircraft, with a private suite, dining on demand and access to First lounges."
+    }
+  ],
+  "baggage": {
+    "summary": "Baggage allowances depend on your route, cabin and fare type. Long-haul economy fares usually include at least one checked bag, but some basic fares include hand baggage only. Check the allowance for your specific booking on the British Airways website before you fly.",
+    "source": "https://www.britishairways.com/en-us/information/baggage-essentials"
+  },
+  "sections": [
+    {
+      "heading": "Where does British Airways fly from the US?",
+      "body": "BA flies nonstop to London Heathrow from cities across the US, including New York (JFK and Newark), Los Angeles, Chicago, Miami, Boston, Washington and San Francisco. From London it connects to destinations across Europe, Africa, the Middle East and Asia. See [New York to London flights](/flights/new-york-to-london/) and [Chicago to London flights](/flights/chicago-to-london/)."
+    },
+    {
+      "heading": "Can you earn American Airlines miles on British Airways?",
+      "body": "Yes. As oneworld partners, BA flights can earn and redeem miles in American Airlines AAdvantage, and American flights can earn Avios in The British Airways Club. Earning rates depend on the fare class."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Which terminal does British Airways use at Heathrow?",
+      "a": "British Airways operates mainly from Terminal 5 at London Heathrow. A small number of flights may use other terminals, so check your booking."
+    },
+    {
+      "q": "Is British Airways part of an airline alliance?",
+      "a": "Yes. British Airways is a founding member of the oneworld alliance, together with American Airlines, Qantas, Cathay Pacific and others."
+    },
+    {
+      "q": "Does British Airways include checked bags?",
+      "a": "Most long-haul fares include at least one checked bag, but some lower fares are hand-baggage only. Your allowance is shown on your booking and on the [British Airways baggage page](https://www.britishairways.com/en-us/information/baggage-essentials)."
+    },
+    {
+      "q": "What is the British Airways airline code?",
+      "a": "British Airways' IATA code is BA and its ICAO code is BAW."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: 'more than 20 US cities' and 'around 200 destinations' against BA's current network.",
+    "TODO-VERIFY: loyalty program name (The British Airways Club) and baggage URL.",
+    "TODO-VERIFY: US gateway list in the first section."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "../schemas/deals.schema.json",
+  "slug": "new-york-to-miami-last-minute",
+  "category": "last-minute-flights",
+  "route": "new-york-to-miami",
+  "sample": "soon",
+  "title": "Last-minute flights from New York to Miami",
+  "blurb": "The lowest round-trip fare we found for a week in Miami departing in about two weeks. Nonstop flights take around three hours, so it works well for a short-notice trip.",
+  "status": "active",
+  "updated": "2026-12-01",
+  "todo": []
+}

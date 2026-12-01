@@ -1,0 +1,8 @@
+{
+  "editorial-team": {
+    "name": "Reservation of Flights Editorial Team",
+    "role": "Travel editors",
+    "bio": "Our editors research routes, airports and destinations using airline schedules, official airport and government websites, and fare data from our own flight search. Every guide is reviewed and updated when rules or schedules change.",
+    "confirmed": false
+  }
+}

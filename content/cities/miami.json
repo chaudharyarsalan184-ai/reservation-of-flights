@@ -1,0 +1,98 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "miami",
+  "updated": "2026-12-01",
+  "summary": "Miami is best visited from December to April, the dry season, when highs are in the upper 70s to low 80s °F with low humidity. Most travelers fly into Miami International Airport (MIA), about 8 miles from downtown, and get around by ride-share, rental car, Metrorail and free trolleys and people movers.",
+  "overview": "Miami is a tropical, multicultural city shaped by Cuban, Caribbean and Latin American communities. Spanish is widely spoken, and the food, music and art reflect it.\n\nVisitors usually split time between **Miami Beach**, a separate city on a barrier island with the famous South Beach and its Art Deco hotels, and mainland neighborhoods such as Downtown, Brickell, Wynwood and Little Havana. Day trips to the Everglades and the Florida Keys are easy from here.",
+  "bestTimeToVisit": "**December to April** is the dry season and peak time to visit, with warm days, cooler nights and lower humidity. It is also the most expensive, especially around the holidays, spring break in March and Art Basel Miami Beach in early December.\n\n**May and November** are good shoulder months. **June to October** is hot, humid and rainy, with short, heavy afternoon storms. The Atlantic hurricane season officially runs from June 1 to November 30, with the highest risk typically from August to October; consider travel insurance if you visit then.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Miami International Airport",
+    "months": [
+      { "month": "Jan", "highF": 76, "lowF": 61, "rainyDays": 6 },
+      { "month": "Feb", "highF": 78, "lowF": 63, "rainyDays": 6 },
+      { "month": "Mar", "highF": 80, "lowF": 66, "rainyDays": 6 },
+      { "month": "Apr", "highF": 83, "lowF": 70, "rainyDays": 6 },
+      { "month": "May", "highF": 87, "lowF": 74, "rainyDays": 10 },
+      { "month": "Jun", "highF": 89, "lowF": 77, "rainyDays": 17 },
+      { "month": "Jul", "highF": 91, "lowF": 78, "rainyDays": 17 },
+      { "month": "Aug", "highF": 91, "lowF": 78, "rainyDays": 19 },
+      { "month": "Sep", "highF": 89, "lowF": 77, "rainyDays": 18 },
+      { "month": "Oct", "highF": 86, "lowF": 74, "rainyDays": 13 },
+      { "month": "Nov", "highF": 82, "lowF": 68, "rainyDays": 8 },
+      { "month": "Dec", "highF": 78, "lowF": 64, "rainyDays": 7 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "South Beach and the Art Deco Historic District",
+      "description": "Wide sandy beach backed by pastel 1930s hotels along Ocean Drive and Collins Avenue. Walking tours explain the architecture."
+    },
+    {
+      "name": "Wynwood Walls",
+      "description": "An outdoor gallery of large murals in the Wynwood arts district, surrounded by street art, galleries, breweries and restaurants."
+    },
+    {
+      "name": "Little Havana and Calle Ocho",
+      "description": "The heart of Miami's Cuban community, with cafecito windows, cigar shops, Domino Park and live music on SW 8th Street."
+    },
+    {
+      "name": "Vizcaya Museum and Gardens",
+      "description": "An Italian Renaissance-style villa and formal gardens on Biscayne Bay, built in the 1910s as a winter estate."
+    },
+    {
+      "name": "Everglades National Park",
+      "description": "A vast subtropical wetland about an hour from the city. Look for alligators and wading birds on the Anhinga Trail or take a boat or tram tour."
+    },
+    {
+      "name": "Pérez Art Museum Miami",
+      "description": "Modern and contemporary art in a striking building on Biscayne Bay, with hanging gardens on its terrace."
+    },
+    {
+      "name": "Key Biscayne",
+      "description": "A quieter island south of downtown with calm beaches and the historic Cape Florida Lighthouse in Bill Baggs Cape Florida State Park."
+    }
+  ],
+  "gettingAround": "Many visitors use **ride-shares** and walk within neighborhoods. A **rental car** helps for the Everglades and Keys, but parking in South Beach is expensive.\n\n- **From MIA:** the free MIA Mover links the terminals to the Miami Intermodal Center, where you can pick up rental cars or the Metrorail Orange Line to Downtown and Brickell. Express buses run to Miami Beach. See our [MIA airport guide](/airports/miami-international-airport-mia/).\n- **Metromover** is a free automated people mover around Downtown and Brickell.\n- **Free trolleys** operate in Miami Beach and several other neighborhoods.\n- **Taxis and ride-shares** are the easiest way between the mainland and the beach.",
+  "costs": [
+    { "item": "Metrorail or Metrobus ride", "cost": "About $2.25" },
+    { "item": "Cuban coffee (cafecito) at a window", "cost": "About $1.50–3" },
+    { "item": "Mid-range dinner for one (before tip)", "cost": "About $40–70" },
+    { "item": "Mid-range hotel, per night", "cost": "About $200–400 in winter, lower in summer" },
+    { "item": "Hotel parking in South Beach, per night", "cost": "Roughly $35–50" }
+  ],
+  "tips": [
+    "Check your restaurant bill before tipping; many Miami Beach restaurants automatically add a service charge of around 18–20%.",
+    "Wear reef-safe sunscreen and drink plenty of water; the sun is strong even in winter.",
+    "Plan outdoor sightseeing for mornings in summer, since afternoon thunderstorms are common.",
+    "Book hotels early for Art Basel (December), spring break and major events, when prices rise sharply.",
+    "A few words of Spanish go a long way, especially in Little Havana and Hialeah."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Miami?",
+      "a": "March and April combine dry, sunny weather with fewer holiday crowds. November is a good-value shoulder month as hurricane season winds down."
+    },
+    {
+      "q": "When is hurricane season in Miami?",
+      "a": "The Atlantic hurricane season runs from June 1 to November 30, with most storm activity typically from August through October. Most days are fine, but monitor forecasts and consider flexible bookings."
+    },
+    {
+      "q": "Is South Beach the same as Miami?",
+      "a": "South Beach is the southern part of the City of Miami Beach, a separate city across Biscayne Bay from mainland Miami. It is about 20–30 minutes by car from Downtown or the airport, traffic permitting."
+    },
+    {
+      "q": "How do I get from Miami airport to South Beach?",
+      "a": "Taxis and ride-shares are the simplest options. Public express buses also run from the airport to Miami Beach. See our [MIA airport guide](/airports/miami-international-airport-mia/)."
+    },
+    {
+      "q": "Where can I fly from Miami?",
+      "a": "Miami is a major gateway to Latin America and Europe, with routes such as [Miami to Madrid](/flights/miami-to-madrid/) and [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/). See [all flights from Miami](/flights/from-miami/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for MIA.",
+    "TODO-VERIFY: Metrorail fare, airport express bus route to Miami Beach and free trolley coverage.",
+    "TODO-VERIFY: typical automatic service charge practice in Miami Beach restaurants.",
+    "TODO-VERIFY: cost estimates (hotel, parking, dining)."
+  ]
+}

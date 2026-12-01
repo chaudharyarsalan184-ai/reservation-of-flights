@@ -1,0 +1,141 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "FCO",
+  "updated": "2026-12-01",
+  "summary": "Rome Fiumicino Airport (FCO), officially Leonardo da Vinci International Airport, is Italy's largest airport, near the coast about 18 miles southwest of central Rome. It is the main hub for ITA Airways. The nonstop Leonardo Express train reaches Roma Termini in about 32 minutes, and regional trains, buses and flat-fare taxis are also available.",
+  "overview": "Fiumicino is the main arrival point for US travelers visiting Rome and much of central and southern Italy. It is run by **Aeroporti di Roma (ADR)** and is the home base of ITA Airways, Italy's national airline. Rome's second airport, Ciampino (CIA), is used mainly by low-cost European airlines.\n\nFiumicino has two terminals in use for passengers: **Terminal 1** for most flights within Italy and the Schengen area, and **Terminal 3** for most international flights, including to the US. Non-Schengen flights board from the modern **Area E** gates, reached by a short airside train from Terminal 3. Because both terminals sit in one connected building, you can walk between them landside. See our [Rome guide](/destinations/europe/italy/rome/).",
+  "address": "Via dell'Aeroporto di Fiumicino, 00054 Fiumicino RM, Italy",
+  "website": "https://www.adr.it/web/aeroporti-di-roma-en/",
+  "terminals": [
+    {
+      "name": "Terminal 1",
+      "airlines": ["ITA Airways", "Air France", "KLM", "Other SkyTeam and European airlines"],
+      "notes": "Mainly domestic and Schengen flights, including ITA Airways' flights within Europe. Pier A is a newer boarding area."
+    },
+    {
+      "name": "Terminal 3",
+      "airlines": [
+        "Delta Air Lines",
+        "American Airlines",
+        "United Airlines",
+        "Emirates",
+        "Ryanair",
+        "easyJet",
+        "Most international airlines"
+      ],
+      "notes": "The largest terminal, used for international flights and many low-cost airlines. US flights board at the Area E gates."
+    }
+  ],
+  "airlines": ["AZ", "DL", "AA", "UA", "AF", "LH", "BA", "EK", "QR", "TK", "FR", "U2", "W6", "VY"],
+  "topDestinations": [
+    "Milan",
+    "Catania",
+    "Palermo",
+    "Paris",
+    "London",
+    "Madrid",
+    "Barcelona",
+    "Amsterdam",
+    "New York",
+    "Atlanta",
+    "Dubai",
+    "Tel Aviv"
+  ],
+  "transport": [
+    {
+      "mode": "Leonardo Express train",
+      "details": "Trenitalia's **Leonardo Express** runs nonstop from the airport station (a short walk from Terminals 1 and 3) to **Roma Termini**, Rome's main station.",
+      "time": "About 32 minutes",
+      "cost": "Fixed fare, more than the regional train"
+    },
+    {
+      "mode": "FL1 regional train",
+      "details": "Regional **FL1** trains stop at **Trastevere**, **Ostiense** and **Tiburtina** stations, which can be closer to your hotel than Termini. They do not go to Termini.",
+      "time": "About 25–50 minutes depending on the station",
+      "cost": "Cheaper than the Leonardo Express"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Licensed white Rome taxis wait at the ranks outside arrivals. A **flat fare** applies to destinations inside the ancient Aurelian Walls, which covers most of central Rome. Ignore drivers who approach you inside the terminal.",
+      "time": "About 40–60 minutes depending on traffic",
+      "cost": "Flat fare to central Rome"
+    },
+    {
+      "mode": "Airport bus",
+      "details": "Several private bus companies run from Terminal 3 to **Roma Termini** and the Vatican area. Tickets are sold online and at counters in arrivals.",
+      "time": "About 55–75 minutes",
+      "cost": "Low cost; the cheapest way into Rome"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Currency exchange, ATMs and VAT refund (tax-free) counters",
+    "Wide choice of Italian food, wine and fashion shops in Area E",
+    "Hilton Rome Airport hotel, connected by a covered walkway",
+    "Baggage storage, pharmacy and medical services",
+    "Rest areas and family rooms"
+  ],
+  "lounges": [
+    {
+      "name": "ITA Airways lounges",
+      "location": "Terminal 1 and Area E",
+      "access": "Eligible ITA Airways and partner premium-cabin and elite passengers"
+    },
+    {
+      "name": "Airport-run and independent lounges",
+      "location": "Terminals 1 and 3, including Area E",
+      "access": "Paid entry and some lounge memberships; check access at each lounge"
+    },
+    {
+      "name": "Airline lounges",
+      "location": "Area E",
+      "access": "Varies by airline; mostly premium-cabin and elite passengers"
+    }
+  ],
+  "tips": [
+    "Allow time for passport control on the way to the Area E gates, and for the Entry/Exit System registration on your first arrival in Europe.",
+    "Buy Leonardo Express tickets from the machines or the Trenitalia app; paper tickets must be validated before boarding.",
+    "Use only white licensed taxis with the Rome city crest; the flat fare to central Rome is displayed in the taxi.",
+    "Check whether your flight is from Fiumicino or Ciampino; they are on opposite sides of Rome.",
+    "Rail strikes happen from time to time in Italy; check for planned strikes before relying on the train."
+  ],
+  "faqs": [
+    {
+      "q": "How far is Fiumicino Airport from central Rome?",
+      "a": "Fiumicino is about 18 miles southwest of central Rome. The Leonardo Express train takes about 32 minutes to Roma Termini, and a taxi takes about 40 to 60 minutes."
+    },
+    {
+      "q": "How much is a taxi from Fiumicino to Rome?",
+      "a": "Licensed Rome taxis charge a set flat fare from Fiumicino to anywhere inside the Aurelian Walls, which covers most of central Rome. The current fare is shown in the taxi and on the [Aeroporti di Roma website](https://www.adr.it/web/aeroporti-di-roma-en/)."
+    },
+    {
+      "q": "Which terminal do US flights use at Fiumicino?",
+      "a": "Most flights to and from the US use Terminal 3, boarding from the Area E gates. Check your boarding pass, as assignments can change."
+    },
+    {
+      "q": "Can I fly nonstop from New York to Rome?",
+      "a": "Yes. Several US and Italian airlines fly nonstop from New York to Fiumicino. See our [New York to Rome flights](/flights/new-york-to-rome/) page."
+    },
+    {
+      "q": "What is Rome Fiumicino's airport code?",
+      "a": "Rome Fiumicino Airport's IATA code is FCO and its ICAO code is LIRF."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official Aeroporti di Roma website",
+      "url": "https://www.adr.it/web/aeroporti-di-roma-en/"
+    },
+    {
+      "label": "Trenitalia (Leonardo Express and regional trains)",
+      "url": "https://www.trenitalia.com/en.html"
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: terminal assignments (which airlines use Terminal 1 vs Terminal 3; ITA long-haul gate area).",
+    "TODO-VERIFY: Leonardo Express journey time and whether paper tickets still need validation.",
+    "TODO-VERIFY: current taxi flat fare to the Aurelian Walls zone.",
+    "TODO-VERIFY: lounge names and locations.",
+    "TODO-VERIFY: Hilton Rome Airport walkway access and official ADR website URL."
+  ]
+}

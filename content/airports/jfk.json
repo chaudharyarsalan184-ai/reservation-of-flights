@@ -1,0 +1,144 @@
+{
+  "$schema": "../schemas/airports.schema.json",
+  "iata": "JFK",
+  "updated": "2026-12-01",
+  "summary": "John F. Kennedy International Airport (JFK) is New York City's main international airport, in Queens about 15 miles southeast of Midtown Manhattan. It handles flights to more than 200 destinations, is a hub for Delta, American and JetBlue, and connects to the city by AirTrain, subway, Long Island Rail Road and taxi.",
+  "overview": "JFK is the busiest international gateway in the United States and the airport most New Yorkers use for long-haul flights to Europe, Asia, the Middle East, Africa and Latin America. It is run by the Port Authority of New York and New Jersey.\n\nThe airport is in the middle of a major redevelopment. Two large new terminals, **New Terminal One** and a new **Terminal 6**, are opening in phases, and some airlines are moving between terminals as a result. **Always check your terminal on your airline's website or app shortly before you fly.**",
+  "address": "Queens, NY 11430, United States",
+  "website": "https://www.jfkairport.com/",
+  "terminals": [
+    {
+      "name": "Terminal 4",
+      "airlines": ["Delta Air Lines", "Virgin Atlantic", "Emirates", "Many international airlines"],
+      "notes": "JFK's largest terminal and Delta's main base, with a wide choice of shops, restaurants and lounges."
+    },
+    {
+      "name": "Terminal 5",
+      "airlines": ["JetBlue"],
+      "notes": "JetBlue's home terminal, with a rooftop terrace (seasonal) and a good range of food options."
+    },
+    {
+      "name": "Terminal 8",
+      "airlines": ["American Airlines", "British Airways", "Other oneworld airlines"],
+      "notes": "Shared by American Airlines and its oneworld partners, which makes connections between them easier."
+    },
+    {
+      "name": "Terminals 1 and 7, New Terminal One and Terminal 6",
+      "airlines": [],
+      "notes": "Older Terminals 1 and 7 are being replaced by New Terminal One and the new Terminal 6, which open in phases. Airlines that used Terminals 1 and 7 are moving, so confirm your terminal before you travel."
+    }
+  ],
+  "airlines": ["DL", "AA", "B6", "BA", "VS", "EK", "AF", "LH", "QR", "TK", "AI", "JL"],
+  "topDestinations": [
+    "London",
+    "Los Angeles",
+    "Paris",
+    "San Francisco",
+    "Miami",
+    "Rome",
+    "Madrid",
+    "Dubai",
+    "Delhi",
+    "Tokyo",
+    "Cancún",
+    "San Juan"
+  ],
+  "transport": [
+    {
+      "mode": "AirTrain JFK + subway",
+      "details": "The AirTrain links all terminals with **Jamaica** station (subway E, J and Z lines) and **Howard Beach** station (A line). The cheapest way to Manhattan; you pay the AirTrain fee when you exit at Jamaica or Howard Beach.",
+      "time": "About 50–75 minutes to Midtown",
+      "cost": "AirTrain fee plus a subway fare"
+    },
+    {
+      "mode": "AirTrain JFK + Long Island Rail Road (LIRR)",
+      "details": "Take the AirTrain to **Jamaica**, then the LIRR to Penn Station or Grand Central Madison. Faster than the subway, especially at rush hour.",
+      "time": "About 35–50 minutes to Midtown",
+      "cost": "AirTrain fee plus an LIRR ticket"
+    },
+    {
+      "mode": "Taxi",
+      "details": "Yellow cabs wait at official taxi stands outside every terminal. Trips between JFK and Manhattan use a **flat fare**, plus surcharges, tolls and tip. Only use the official taxi line; ignore drivers offering rides inside the terminal.",
+      "time": "About 45–90 minutes depending on traffic",
+      "cost": "Flat fare to Manhattan plus extras"
+    },
+    {
+      "mode": "Ride-share",
+      "details": "Uber and Lyft pick up at designated areas at each terminal; follow the signs. Prices rise at busy times.",
+      "time": "About 45–90 minutes"
+    }
+  ],
+  "facilities": [
+    "Free Wi-Fi throughout the airport",
+    "Charging points in all terminals",
+    "Baggage storage and lost-and-found services",
+    "Currency exchange and ATMs",
+    "Nursing rooms and pet relief areas",
+    "TSA PreCheck and CLEAR lanes at most checkpoints",
+    "TWA Hotel, a hotel inside the airport next to Terminal 5"
+  ],
+  "lounges": [
+    {
+      "name": "Delta Sky Club",
+      "location": "Terminal 4",
+      "access": "Delta Sky Club members and eligible Delta and partner passengers"
+    },
+    {
+      "name": "Centurion Lounge",
+      "location": "Terminal 4",
+      "access": "Eligible American Express card members"
+    },
+    {
+      "name": "Chase Sapphire Lounge",
+      "location": "Terminal 4",
+      "access": "Eligible Chase cardholders and Priority Pass members, subject to capacity"
+    },
+    {
+      "name": "Admirals Club and partner lounges",
+      "location": "Terminal 8",
+      "access": "Admirals Club members and eligible oneworld premium passengers"
+    }
+  ],
+  "tips": [
+    "Check your terminal the day before you fly: airlines are moving terminals while JFK is redeveloped.",
+    "Allow at least 3 hours for international departures, and more on summer and holiday weekends.",
+    "The AirTrain plus LIRR is usually faster than a taxi during weekday rush hours.",
+    "Terminals are not all connected airside; if you change terminals you take the AirTrain and clear security again.",
+    "If you are picking someone up, use the free cell phone waiting lot instead of circling the terminals."
+  ],
+  "faqs": [
+    {
+      "q": "How far is JFK Airport from Manhattan?",
+      "a": "JFK is about 15 miles (24 km) from Midtown Manhattan. Depending on traffic, the trip takes about 45 to 90 minutes by taxi, or 35 to 75 minutes by AirTrain and train."
+    },
+    {
+      "q": "What is the cheapest way from JFK to Manhattan?",
+      "a": "The AirTrain to Jamaica or Howard Beach and then the subway is the cheapest option. You pay the AirTrain fee plus a normal subway fare."
+    },
+    {
+      "q": "How early should I arrive at JFK for an international flight?",
+      "a": "Arrive at least 3 hours before an international departure and 2 hours before a domestic one. Allow more time on busy holiday weekends and check your airline's own advice."
+    },
+    {
+      "q": "Which terminal does my airline use at JFK?",
+      "a": "Delta uses Terminal 4, JetBlue Terminal 5, and American and British Airways Terminal 8. Because JFK is opening new terminals, other airlines are moving, so check your airline's website or the [official JFK website](https://www.jfkairport.com/) before you fly."
+    },
+    {
+      "q": "What is JFK's airport code?",
+      "a": "JFK's IATA code is JFK and its ICAO code is KJFK."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Official JFK Airport website (Port Authority of NY & NJ)",
+      "url": "https://www.jfkairport.com/"
+    },
+    { "label": "JFK Airport redevelopment program", "url": "https://www.anewjfk.com/" }
+  ],
+  "todo": [
+    "TODO-VERIFY: terminal assignments (Terminal 4/5/8 airline lists, opening status of New Terminal One and Terminal 6) on jfkairport.com shortly before launch.",
+    "TODO-VERIFY: lounge list and access rules.",
+    "TODO-VERIFY: 'more than 200 destinations' claim against current Port Authority figures.",
+    "TODO-VERIFY: anewjfk.com is still the official redevelopment site."
+  ]
+}

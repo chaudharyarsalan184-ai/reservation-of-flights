@@ -1,0 +1,105 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "cancun",
+  "updated": "2026-12-01",
+  "summary": "Cancún is best visited from December to April, the dry season, when highs are in the low to mid 80s °F and humidity is lower. Flights land at Cancún International Airport (CUN), roughly 20 minutes from the Hotel Zone, and visitors get around by pre-booked transfer, taxi and inexpensive local buses.",
+  "overview": "Cancún, on Mexico's Caribbean coast in the state of Quintana Roo, is one of the most popular beach destinations for US travelers. Most resorts sit along the **Hotel Zone**, a narrow strip of land between the turquoise sea and the Nichupté Lagoon. Downtown Cancún, on the mainland, is where locals live and eat, and it is cheaper and more authentically Mexican.\n\nCancún is also the gateway to the **Riviera Maya**: Playa del Carmen, Tulum, Mayan ruins such as Chichén Itzá, and hundreds of freshwater cenotes.",
+  "bestTimeToVisit": "**December to April** is the dry season and peak time to visit, with sunny days, calmer seas and the highest hotel prices, especially around Christmas, New Year and US spring break in March.\n\n**May and November** are good shoulder months with fewer crowds. **June to October** is hotter, more humid and rainier, and falls in the Atlantic hurricane season (June 1 to November 30), with the highest risk typically from August to October.\n\nSince the mid-2010s, **sargassum seaweed** has washed onto Caribbean beaches in varying amounts, often most between roughly spring and late summer. Conditions change week to week, so check recent reports before you go.",
+  "climate": {
+    "source": "Approximate averages based on Mexico's National Meteorological Service (SMN) climate normals for Cancún",
+    "months": [
+      { "month": "Jan", "highF": 83, "lowF": 67 },
+      { "month": "Feb", "highF": 84, "lowF": 68 },
+      { "month": "Mar", "highF": 86, "lowF": 70 },
+      { "month": "Apr", "highF": 88, "lowF": 73 },
+      { "month": "May", "highF": 90, "lowF": 76 },
+      { "month": "Jun", "highF": 90, "lowF": 77 },
+      { "month": "Jul", "highF": 91, "lowF": 77 },
+      { "month": "Aug", "highF": 91, "lowF": 77 },
+      { "month": "Sep", "highF": 90, "lowF": 76 },
+      { "month": "Oct", "highF": 88, "lowF": 74 },
+      { "month": "Nov", "highF": 86, "lowF": 71 },
+      { "month": "Dec", "highF": 84, "lowF": 68 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Hotel Zone beaches",
+      "description": "Miles of white sand along the Hotel Zone. Playa Delfines is a popular public beach with a big Cancún sign; beaches facing north toward Isla Mujeres tend to have calmer water."
+    },
+    {
+      "name": "Isla Mujeres",
+      "description": "A small, relaxed island a short ferry ride from Cancún. Rent a golf cart, swim at Playa Norte and visit Punta Sur at the island's southern tip."
+    },
+    {
+      "name": "Chichén Itzá",
+      "description": "One of the most famous Mayan archaeological sites, with the El Castillo pyramid, roughly a 2.5–3 hour drive inland. Arrive early to beat heat and tour buses."
+    },
+    {
+      "name": "Tulum ruins",
+      "description": "A walled Mayan site on a cliff above the Caribbean, about two hours south of Cancún. Combine with the beaches and restaurants of Tulum town."
+    },
+    {
+      "name": "Cenotes",
+      "description": "Natural limestone sinkholes filled with clear freshwater, ideal for swimming and snorkeling. Many lie along the Ruta de los Cenotes near Puerto Morelos."
+    },
+    {
+      "name": "Museo Maya de Cancún",
+      "description": "A modern museum of Mayan archaeology in the Hotel Zone, with the small San Miguelito ruins on its grounds."
+    },
+    {
+      "name": "MUSA underwater museum",
+      "description": "Hundreds of submerged sculptures that form an artificial reef, seen by snorkeling, diving or glass-bottom boat."
+    }
+  ],
+  "gettingAround": "Most visitors book a **private or shared transfer** from the airport to their hotel. Within the Hotel Zone, **local buses** (often marked R-1 or R-2) run frequently along Kukulcán Boulevard and are very cheap.\n\n- **From CUN:** pre-booked transfers, official airport taxis, rental cars and ADO buses to downtown Cancún and Playa del Carmen are all available. Ignore unofficial touts in the arrivals hall. See our [Cancún airport guide](/airports/cancun-international-airport-cun/).\n- **Taxis** do not use meters; agree on the fare before getting in.\n- **ADO buses** are comfortable and reliable for trips to Playa del Carmen, Tulum and Chichén Itzá.\n- **A rental car** is practical for exploring cenotes and ruins at your own pace.",
+  "costs": [
+    { "item": "Hotel Zone local bus ride", "cost": "About MXN 12–15 (under $1)" },
+    { "item": "Street tacos in downtown Cancún", "cost": "About MXN 20–40 each ($1–2)" },
+    { "item": "Mid-range dinner for one in the Hotel Zone", "cost": "About MXN 500–900 ($25–50)" },
+    {
+      "item": "Mid-range Hotel Zone hotel, per night",
+      "cost": "Roughly $150–300; all-inclusives are usually higher"
+    },
+    {
+      "item": "Chichén Itzá entrance (federal and state fees combined)",
+      "cost": "Roughly MXN 600–700 ($30–40) for foreign visitors"
+    }
+  ],
+  "tips": [
+    "Pay in Mexican pesos when you can; prices quoted in dollars often use a poor exchange rate.",
+    "Quintana Roo charges a state visitor fee (Visitax) for foreign tourists; check the current amount and how to pay before you leave.",
+    "Drink bottled or purified water rather than tap water.",
+    "Use reef-safe or mineral sunscreen; some cenotes and parks require it and may ask you to rinse off sunscreen before swimming.",
+    "Book Chichén Itzá or Tulum tours for an early start to avoid midday heat and crowds."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Cancún?",
+      "a": "December through April has the driest, sunniest weather. Late April and May, after spring break, can offer good weather with fewer crowds."
+    },
+    {
+      "q": "Do US citizens need a passport to visit Cancún?",
+      "a": "Yes. A valid passport book is required to fly to Mexico. Check current entry rules with the US State Department before you travel."
+    },
+    {
+      "q": "How far is the Cancún airport from the Hotel Zone?",
+      "a": "Roughly 20–30 minutes by car, depending on where your hotel is. Playa del Carmen is about 45–60 minutes south. See our [Cancún airport guide](/airports/cancun-international-airport-cun/)."
+    },
+    {
+      "q": "When is seaweed season in Cancún?",
+      "a": "Sargassum varies greatly from year to year and week to week, but it has often been heaviest between spring and late summer. Check recent local reports close to your trip."
+    },
+    {
+      "q": "Can I fly nonstop to Cancún from the US?",
+      "a": "Yes, Cancún has nonstop flights from many US cities. See [New York to Cancún](/flights/new-york-to-cancun/), [Chicago to Cancún](/flights/chicago-to-cancun/) or [all flights to Cancún](/flights/to-cancun/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against SMN normals for Cancún; rainy days omitted pending a reliable source.",
+    "TODO-VERIFY: Visitax current fee and payment process.",
+    "TODO-VERIFY: Chichén Itzá combined entry fee for foreigners.",
+    "TODO-VERIFY: Hotel Zone bus fare and route names; cost estimates in MXN and USD exchange rate.",
+    "TODO-VERIFY: sargassum seasonality wording."
+  ]
+}
