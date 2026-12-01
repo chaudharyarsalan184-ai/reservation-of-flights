@@ -1,10 +1,12 @@
 import type { Metadata } from 'next';
 import { connection } from 'next/server';
 import { Suspense } from 'react';
-import { PageHero } from '@/components/content/blocks';
-import { QuickSearchForm } from '@/components/search/quick-search-form';
-import { Callout } from '@/components/ui/primitives';
-import { urls } from '@/lib/catalog';
+import { SearchResults } from '@/components/results/search-results';
+import { CollapsibleSearch } from '@/components/search/collapsible-search';
+import { SearchWidget } from '@/components/search/search-widget';
+import { Callout, Skeleton } from '@/components/ui/primitives';
+import { airportCityName } from '@/lib/catalog';
+import { shortDate } from '@/lib/dates';
 import { CABIN_LABELS, parseSearchParams } from '@/lib/search/params';
 
 export const metadata: Metadata = {
@@ -14,54 +16,87 @@ export const metadata: Metadata = {
 
 type Props = { searchParams: Promise<Record<string, string | string[] | undefined>> };
 
-/** Placeholder until Phase 5 builds live results, filters and booking on /search/. */
-async function SearchSummary({ searchParams }: Props) {
+async function SearchContent({ searchParams }: Props) {
   await connection();
-  const parsed = parseSearchParams(await searchParams);
+  const raw = await searchParams;
+  const parsed = parseSearchParams(raw);
+  const first = (k: string) => {
+    const v = raw[k];
+    return Array.isArray(v) ? v[0] : v;
+  };
+
   if (!parsed.success) {
+    const hasInput = ['from', 'to', 'depart'].some((k) => first(k));
     return (
-      <Callout tone="warning" title="Please check your search">
-        <ul className="list-disc pl-5">
-          {parsed.error.issues.map((i) => (
-            <li key={i.path.join('.') + i.message}>{i.message}</li>
-          ))}
-        </ul>
-      </Callout>
+      <>
+        <section className="w-full bg-band py-8">
+          <div className="container-page">
+            <h1 className="mb-5 text-h2 text-white">Search flights</h1>
+            <SearchWidget
+              layout="bar"
+              initial={{ from: first('from')?.toUpperCase(), to: first('to')?.toUpperCase() }}
+            />
+          </div>
+        </section>
+        {hasInput ? (
+          <div className="container-page py-8">
+            <Callout tone="warning" title="Please check your search">
+              <ul className="list-disc pl-5">
+                {[...new Set(parsed.error.issues.map((i) => i.message))].map((m) => (
+                  <li key={m}>{m}</li>
+                ))}
+              </ul>
+            </Callout>
+          </div>
+        ) : null}
+      </>
     );
   }
+
   const s = parsed.data;
+  const travelers = s.adults + s.children + s.infants;
+  const key = JSON.stringify(s);
+
   return (
-    <Callout
-      tone="info"
-      title={`${s.from} → ${s.to}, ${s.depart}${s.return ? ` to ${s.return}` : ''}`}
-    >
-      {s.adults} adult{s.adults > 1 ? 's' : ''}
-      {s.children ? `, ${s.children} child${s.children > 1 ? 'ren' : ''}` : ''}
-      {s.infants ? `, ${s.infants} infant${s.infants > 1 ? 's' : ''}` : ''} ·{' '}
-      {CABIN_LABELS[s.cabin]}. Live results, filters and booking requests arrive in the next build
-      phase.
-    </Callout>
+    <>
+      <section className="w-full bg-band pt-6 pb-8">
+        <div className="container-wide">
+          <h1 className="text-h3 text-white">
+            {airportCityName(s.from)} ({s.from}) to {airportCityName(s.to)} ({s.to})
+          </h1>
+          <p className="mt-1 text-navy-100">
+            {shortDate(s.depart)}
+            {s.return ? ` – ${shortDate(s.return)}` : ' · One way'} · {travelers} traveler
+            {travelers > 1 ? 's' : ''} · {CABIN_LABELS[s.cabin]}
+          </p>
+          <CollapsibleSearch>
+            <SearchWidget
+              key={key}
+              layout="bar"
+              initial={s}
+              className="mt-5"
+              title="Change your search"
+            />
+          </CollapsibleSearch>
+        </div>
+      </section>
+      <div className="container-wide py-8">
+        <SearchResults key={key} search={s} />
+      </div>
+    </>
   );
 }
 
 export default function SearchPage(props: Props) {
   return (
-    <>
-      <PageHero
-        tone="subtle"
-        crumbs={[
-          { label: 'Home', href: urls.home() },
-          { label: 'Search', href: urls.search() },
-        ]}
-        title="Flight search"
-        summary="Live flight results are being built. Your search parameters are shown below so links from route and deal pages can be checked end to end."
-      />
-      <div className="container-page grid gap-8 py-12 lg:grid-cols-[minmax(0,1fr)_28rem]">
-        <Suspense fallback={null}>
-          <SearchSummary {...props} />
-        </Suspense>
-        <QuickSearchForm id="search-again" title="Change search" />
-      </div>
-    </>
+    <Suspense
+      fallback={
+        <div className="container-wide py-10">
+          <Skeleton className="h-40 w-full" />
+        </div>
+      }
+    >
+      <SearchContent {...props} />
+    </Suspense>
   );
 }

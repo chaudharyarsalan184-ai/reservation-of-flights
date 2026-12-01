@@ -13,7 +13,7 @@ import {
   TipList,
 } from '@/components/content/blocks';
 import { FromPrice, RouteFares, RouteFaresSkeleton } from '@/components/fares/route-fares';
-import { QuickSearchForm } from '@/components/search/quick-search-form';
+import { SearchWidget } from '@/components/search/search-widget';
 import { ButtonLink } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
 import { Card, FactList, type Fact } from '@/components/ui/primitives';
@@ -182,9 +182,8 @@ function RoutePage({ page }: { page: Extract<FlightsPage, { kind: 'route' }> }) 
         summary={c.summary}
         updated={c.updated}
         aside={
-          <QuickSearchForm
-            from={route.fromIata}
-            to={route.toIata}
+          <SearchWidget
+            initial={{ from: route.fromIata, to: route.toIata }}
             title={`Search ${from.name} to ${to.name}`}
           />
         }
@@ -428,10 +427,7 @@ function CityFlightsPage({ page }: { page: Extract<FlightsPage, { kind: 'from' |
         title={`Cheap flights ${isFrom ? 'from' : 'to'} ${city.name}`}
         summary={summary}
         aside={
-          <QuickSearchForm
-            from={isFrom ? city.airports[0] : undefined}
-            to={isFrom ? undefined : city.airports[0]}
-          />
+          <SearchWidget initial={isFrom ? { from: city.airports[0] } : { to: city.airports[0] }} />
         }
       />
       <ContentLayout>

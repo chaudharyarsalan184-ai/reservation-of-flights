@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { QuickSearchForm } from '@/components/search/quick-search-form';
+import { SearchWidget } from '@/components/search/search-widget';
 import { Icon, type IconName } from '@/components/ui/icon';
 import { ROUTES, routeLabel, urls } from '@/lib/catalog';
 
@@ -61,7 +61,7 @@ export default function NotFound() {
             ))}
           </ul>
         </div>
-        <QuickSearchForm id="not-found-search" />
+        <SearchWidget id="not-found-search" />
       </div>
     </div>
   );

@@ -4,7 +4,7 @@ import { Suspense } from 'react';
 import { airlineName } from '@content/airline-index';
 import { ContentLayout, PageHero, RelatedLinks, SectionTitle } from '@/components/content/blocks';
 import { FromPrice } from '@/components/fares/route-fares';
-import { QuickSearchForm } from '@/components/search/quick-search-form';
+import { SearchWidget } from '@/components/search/search-widget';
 import { Card } from '@/components/ui/primitives';
 import {
   DESTINATION_CITIES,
@@ -39,7 +39,7 @@ export default function FlightsHubPage() {
         ]}
         title="Cheap flights on popular routes"
         summary={`Compare flights on ${ROUTES.length} popular routes from New York, Los Angeles, Chicago and Miami to cities across the US, Europe, Asia and Latin America. Each route guide shows typical nonstop flight times, the airlines that fly it, recently checked fares and entry rules, so you can choose dates before searching live prices.`}
-        aside={<QuickSearchForm />}
+        aside={<SearchWidget />}
       />
       <ContentLayout>
         {byOrigin.map(({ city, routes }) => (

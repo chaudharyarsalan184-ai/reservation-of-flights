@@ -5,12 +5,13 @@ import { searchFlights } from './skyfares.server';
 
 /**
  * In-memory store of recent searches (per server instance).
- *  - de-duplicates identical searches for 5 minutes (each upstream call takes ~7 s)
+ *  - de-duplicates identical searches for 20 minutes (each upstream call takes ~7 s)
  *  - keeps raw supplier offers server-side so a booking request can reference
  *    `searchId + offerId` instead of trusting a price sent back by the browser.
  * One container on Dokploy, so in-memory is sufficient; move to Redis if scaled out.
  */
-const TTL_MS = 5 * 60_000;
+// Long enough to browse results and pick a flight; the agent re-confirms the fare by phone.
+const TTL_MS = 20 * 60_000;
 const MAX_ENTRIES = 200;
 
 interface Entry {

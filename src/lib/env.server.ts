@@ -11,6 +11,7 @@ const schema = z.object({
   ALLOW_INDEXING: z.enum(['true', 'false']).default('false'),
   NEWSLETTER_WEBHOOK_URL: z.url().optional(),
   CONTACT_WEBHOOK_URL: z.url().optional(),
+  BOOKING_MODE: z.enum(['dry-run', 'live']).default('dry-run'),
 });
 
 const parsed = schema.parse({
@@ -19,6 +20,7 @@ const parsed = schema.parse({
   ALLOW_INDEXING: process.env.ALLOW_INDEXING || undefined,
   NEWSLETTER_WEBHOOK_URL: process.env.NEWSLETTER_WEBHOOK_URL || undefined,
   CONTACT_WEBHOOK_URL: process.env.CONTACT_WEBHOOK_URL || undefined,
+  BOOKING_MODE: process.env.BOOKING_MODE || undefined,
 });
 
 export const serverEnv = {
@@ -27,4 +29,6 @@ export const serverEnv = {
   allowIndexing: parsed.ALLOW_INDEXING === 'true',
   newsletterWebhookUrl: parsed.NEWSLETTER_WEBHOOK_URL,
   contactWebhookUrl: parsed.CONTACT_WEBHOOK_URL,
+  /** dry-run: validate and log booking requests without sending them to the CRM. */
+  bookingLive: parsed.BOOKING_MODE === 'live',
 };

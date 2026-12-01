@@ -103,7 +103,12 @@ async function waitForLoad(url: string) {
 }
 
 await send('Page.enable');
-const slug = path.replace(/^\/|\/$/g, '').replace(/\//g, '_') || 'home';
+// File-name safe: drop the query string and replace slashes.
+const slug =
+  path
+    .split('?')[0]!
+    .replace(/^\/|\/$/g, '')
+    .replace(/\//g, '_') || 'home';
 let failures = 0;
 
 for (const width of WIDTHS) {

@@ -13,7 +13,7 @@ import {
 import { CityVisual } from '@/components/content/city-visual';
 import { Markdown } from '@/components/content/markdown';
 import { FromPrice } from '@/components/fares/route-fares';
-import { QuickSearchForm } from '@/components/search/quick-search-form';
+import { SearchWidget } from '@/components/search/search-widget';
 import { Icon } from '@/components/ui/icon';
 import { Card } from '@/components/ui/primitives';
 import {
@@ -167,7 +167,9 @@ export default async function CityPage({ params }: Props) {
         }
       />
       <ContentLayout
-        sidebar={<QuickSearchForm to={city.airports[0]} title={`Find flights to ${city.name}`} />}
+        sidebar={
+          <SearchWidget initial={{ to: city.airports[0] }} title={`Find flights to ${city.name}`} />
+        }
       >
         <section aria-labelledby="overview">
           <SectionTitle id="overview">Why visit {city.name}?</SectionTitle>

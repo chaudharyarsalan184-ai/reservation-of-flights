@@ -13,7 +13,7 @@ import {
   TipList,
 } from '@/components/content/blocks';
 import { Markdown } from '@/components/content/markdown';
-import { QuickSearchForm } from '@/components/search/quick-search-form';
+import { SearchWidget } from '@/components/search/search-widget';
 import { Icon } from '@/components/ui/icon';
 import { Card, FactList, type Fact } from '@/components/ui/primitives';
 import { AIRPORTS, airportCityName, getCity, routeLabel, urls } from '@/lib/catalog';
@@ -131,7 +131,7 @@ export default async function AirportPage({ params }: Props) {
         title={`${a.name} (${a.iata})`}
         summary={c.summary}
         updated={c.updated}
-        aside={<QuickSearchForm from={a.iata} title={`Search flights from ${a.iata}`} />}
+        aside={<SearchWidget initial={{ from: a.iata }} title={`Search flights from ${a.iata}`} />}
       />
       <ContentLayout
         sidebar={

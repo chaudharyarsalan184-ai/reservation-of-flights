@@ -6,7 +6,7 @@ import { FaqList } from '@/components/content/blocks';
 import { CityCards } from '@/components/content/destination-cards';
 import { DealGrid, DealGridSkeleton, NoDealsMessage } from '@/components/fares/deal-cards';
 import { FromPrice } from '@/components/fares/route-fares';
-import { QuickSearchForm } from '@/components/search/quick-search-form';
+import { SearchWidget } from '@/components/search/search-widget';
 import { ButtonLink } from '@/components/ui/button';
 import { Icon, type IconName } from '@/components/ui/icon';
 import { Badge, Card, CardGrid, Section, SectionHeading } from '@/components/ui/primitives';
@@ -123,7 +123,7 @@ export default function HomePage() {
               )}
             </ul>
           </div>
-          <QuickSearchForm />
+          <SearchWidget />
         </div>
       </section>
 
