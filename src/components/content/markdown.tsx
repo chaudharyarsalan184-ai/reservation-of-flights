@@ -43,7 +43,7 @@ export function Markdown({ text, className }: { text: string; className?: string
       {groupMarkdown(text).map((g, b) => {
         if (g.kind === 'ul') {
           return (
-            <ul key={b} className="flex list-disc flex-col gap-2 pl-5 marker:text-primary">
+            <ul key={b} className="flex list-disc flex-col gap-2 pl-5 marker:text-link">
               {g.lines.map((l, i) => (
                 <li key={i}>{inline(l.slice(2), `${b}-${i}`)}</li>
               ))}
@@ -54,7 +54,7 @@ export function Markdown({ text, className }: { text: string; className?: string
           return (
             <ol
               key={b}
-              className="flex list-decimal flex-col gap-2 pl-5 marker:font-semibold marker:text-primary"
+              className="flex list-decimal flex-col gap-2 pl-5 marker:font-semibold marker:text-link"
             >
               {g.lines.map((l, i) => (
                 <li key={i}>{inline(l.replace(ORDERED, ''), `${b}-${i}`)}</li>

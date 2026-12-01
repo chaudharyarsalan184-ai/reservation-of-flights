@@ -132,7 +132,7 @@ export function PageHero({
             <p
               className={cn(
                 'mt-6 text-sm font-semibold tracking-wide uppercase',
-                band ? 'text-sky-300' : 'text-primary',
+                band ? 'text-sky-300' : 'text-link',
               )}
             >
               {eyebrow}
@@ -329,15 +329,15 @@ export function RelatedLinks({
               href={l.href}
               className="group flex h-full min-h-14 items-center gap-3 rounded-2xl border border-border bg-surface px-4 py-3 transition-[border-color,box-shadow] hover:border-primary/40 hover:shadow-card"
             >
-              <Icon name={l.icon ?? 'plane'} size={20} className="shrink-0 text-primary" />
+              <Icon name={l.icon ?? 'plane'} size={20} className="shrink-0 text-link" />
               <span className="min-w-0 flex-1">
-                <span className="block font-semibold group-hover:text-primary">{l.label}</span>
+                <span className="block font-semibold group-hover:text-link">{l.label}</span>
                 {l.meta ? <span className="block text-sm text-fg-muted">{l.meta}</span> : null}
               </span>
               <Icon
                 name="chevron-right"
                 size={18}
-                className="shrink-0 text-fg-subtle group-hover:text-primary"
+                className="shrink-0 text-fg-subtle group-hover:text-link"
               />
             </Link>
           </li>

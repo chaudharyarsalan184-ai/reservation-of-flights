@@ -56,7 +56,7 @@ function Stepper({
           aria-label={`Fewer ${label.toLowerCase()}`}
           disabled={value <= min}
           onClick={() => onChange(value - 1)}
-          className="grid size-11 place-items-center rounded-full border border-border-strong text-lg font-bold hover:border-primary hover:text-primary disabled:opacity-30"
+          className="grid size-11 place-items-center rounded-full border border-border-strong text-lg font-bold hover:border-primary hover:text-link disabled:opacity-30"
         >
           −
         </button>
@@ -71,7 +71,7 @@ function Stepper({
           aria-label={`More ${label.toLowerCase()}`}
           disabled={value >= max}
           onClick={() => onChange(value + 1)}
-          className="grid size-11 place-items-center rounded-full border border-border-strong text-lg font-bold hover:border-primary hover:text-primary disabled:opacity-30"
+          className="grid size-11 place-items-center rounded-full border border-border-strong text-lg font-bold hover:border-primary hover:text-link disabled:opacity-30"
         >
           +
         </button>
@@ -163,7 +163,7 @@ export function TravelersPicker({
                     className={clsx(
                       'flex min-h-11 cursor-pointer items-center justify-center rounded-xl border px-3 text-center text-sm font-semibold',
                       value.cabin === c
-                        ? 'border-primary bg-primary-soft text-primary'
+                        ? 'border-primary bg-primary-soft text-link'
                         : 'border-border-strong hover:border-primary',
                     )}
                   >

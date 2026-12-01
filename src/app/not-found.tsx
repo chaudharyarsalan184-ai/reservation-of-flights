@@ -23,7 +23,7 @@ export default function NotFound() {
     <div className="w-full bg-bg-subtle">
       <div className="container-page grid gap-10 py-[clamp(2.5rem,2rem+4vw,6rem)] lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)] lg:items-start">
         <div>
-          <p className="text-sm font-semibold text-primary">Error 404</p>
+          <p className="text-sm font-semibold text-link">Error 404</p>
           <h1 className="mt-2 text-h1">We couldn&apos;t find that page</h1>
           <p className="mt-4 max-w-xl text-lead text-fg-muted">
             The link may be out of date or the page may have moved. Search for flights, or pick up
@@ -53,7 +53,7 @@ export default function NotFound() {
               <li key={s.href}>
                 <Link
                   href={s.href}
-                  className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border bg-surface px-4 text-sm font-semibold hover:border-primary hover:text-primary"
+                  className="inline-flex min-h-11 items-center gap-2 rounded-full border border-border bg-surface px-4 text-sm font-semibold hover:border-primary hover:text-link"
                 >
                   <Icon name={s.icon} size={16} /> {s.label}
                 </Link>

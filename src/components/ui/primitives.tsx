@@ -125,9 +125,7 @@ export function SectionHeading({
     >
       <div className={cn('max-w-3xl', align === 'center' && 'mx-auto')}>
         {eyebrow ? (
-          <p className="mb-2 text-sm font-semibold tracking-wide text-primary uppercase">
-            {eyebrow}
-          </p>
+          <p className="mb-2 text-sm font-semibold tracking-wide text-link uppercase">{eyebrow}</p>
         ) : null}
         <Heading id={id} className={Heading === 'h1' ? 'text-h1' : 'text-h2'}>
           {title}
@@ -209,21 +207,30 @@ export function FactList({
       )}
     >
       {facts.map((f) => (
-        <div key={f.label} className="flex gap-3 bg-surface p-4 md:p-5">
-          {f.icon ? (
-            <Icon name={f.icon} size={20} className="mt-0.5 shrink-0 text-primary" />
-          ) : null}
-          <div className="min-w-0">
-            <dt className="text-sm text-fg-muted">{f.label}</dt>
-            <dd className="mt-0.5 font-semibold text-fg">
-              {f.value}
-              {f.estimate ? (
-                <span className="ml-2 align-middle text-xs font-medium text-fg-subtle">
-                  (estimate)
-                </span>
-              ) : null}
-            </dd>
-          </div>
+        // dt/dd must be direct children of the group <div> (WCAG / HTML validity), so the
+        // decorative icon lives inside the <dt>.
+        <div
+          key={f.label}
+          className={cn('relative min-w-0 bg-surface p-4 md:p-5', f.icon && 'pl-12 md:pl-13')}
+        >
+          <dt className="text-sm text-fg-muted">
+            {f.icon ? (
+              <Icon
+                name={f.icon}
+                size={20}
+                className="absolute top-4.5 left-4 text-link md:top-5.5 md:left-5"
+              />
+            ) : null}
+            {f.label}
+          </dt>
+          <dd className="mt-0.5 min-w-0 font-semibold text-fg">
+            {f.value}
+            {f.estimate ? (
+              <span className="ml-2 align-middle text-xs font-medium text-fg-subtle">
+                (estimate)
+              </span>
+            ) : null}
+          </dd>
         </div>
       ))}
     </dl>

@@ -42,7 +42,7 @@ async function Booking({ params }: Props) {
     <>
       <section className="w-full border-b border-border bg-bg-subtle">
         <div className="container-wide py-6">
-          <p className="text-sm font-semibold text-primary">Booking request</p>
+          <p className="text-sm font-semibold text-link">Booking request</p>
           <h1 className="mt-1 text-h2">
             {airportCityName(search.from)} to {airportCityName(search.to)}
           </h1>

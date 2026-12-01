@@ -170,7 +170,7 @@ export function DateRangePicker({
                             'cursor-not-allowed text-fg-subtle/50 line-through decoration-fg-subtle/40',
                           !off && !isStart && !isEnd && 'hover:bg-bg-muted',
                           (isStart || isEnd) && 'bg-primary font-bold text-primary-fg',
-                          iso === today && !isStart && !isEnd && 'font-bold text-primary',
+                          iso === today && !isStart && !isEnd && 'font-bold text-link',
                         )}
                       >
                         {Number(iso.slice(8))}
@@ -267,7 +267,7 @@ export function DateRangePicker({
             >
               <Icon name="chevron-left" size={20} />
             </button>
-            <p className="text-sm font-semibold text-primary">
+            <p className="text-sm font-semibold text-link">
               {picking === 'depart' ? 'Select departure date' : 'Select return date'}
             </p>
             <button

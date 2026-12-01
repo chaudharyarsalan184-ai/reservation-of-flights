@@ -89,7 +89,7 @@ function FlightLeg({ offer, index }: { offer: FlightOffer; index: number }) {
           <Icon
             name="plane"
             size={16}
-            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rotate-45 bg-surface text-primary"
+            className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 rotate-45 bg-surface text-link"
           />
         </span>
         <span

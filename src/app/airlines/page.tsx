@@ -54,7 +54,7 @@ export default function AirlinesHubPage() {
                         </span>
                         <Link
                           href={urls.airline(a.slug)}
-                          className="mt-3 font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                          className="mt-3 font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                         >
                           {a.name}
                         </Link>

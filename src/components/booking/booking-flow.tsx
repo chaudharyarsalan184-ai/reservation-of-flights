@@ -231,7 +231,7 @@ export function BookingFlow({
               aria-current={i === step ? 'step' : undefined}
               className={clsx(
                 'flex flex-1 flex-col gap-2 text-sm font-semibold',
-                i <= step ? 'text-primary' : 'text-fg-subtle',
+                i <= step ? 'text-link' : 'text-fg-subtle',
               )}
             >
               <span

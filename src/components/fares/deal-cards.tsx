@@ -17,7 +17,7 @@ export function DealCard({ d, showCategory }: { d: LiveDeal; showCategory?: bool
   return (
     <Card interactive className="flex h-full flex-col p-5">
       <div className="flex items-center justify-between gap-3">
-        <span className="font-mono text-sm font-bold text-primary">
+        <span className="font-mono text-sm font-bold text-link">
           {d.fromIata} → {d.toIata}
         </span>
         {showCategory && category ? (
@@ -28,7 +28,7 @@ export function DealCard({ d, showCategory }: { d: LiveDeal; showCategory?: bool
       </div>
       <Link
         href={urls.deal(d.deal.category, d.deal.slug)}
-        className="mt-2 font-display text-lg leading-snug font-bold hover:text-primary"
+        className="mt-2 font-display text-lg leading-snug font-bold hover:text-link"
       >
         {d.fromName} to {d.toName}
       </Link>

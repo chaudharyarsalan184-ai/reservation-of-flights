@@ -170,7 +170,7 @@ export function SearchWidget({
         ).map(([value, text]) => (
           <label
             key={value}
-            className="relative inline-flex min-h-11 cursor-pointer items-center rounded-full border border-border-strong px-4 text-sm font-semibold has-checked:border-primary has-checked:bg-primary-soft has-checked:text-primary has-focus-visible:ring-4 has-focus-visible:ring-primary/25"
+            className="relative inline-flex min-h-11 cursor-pointer items-center rounded-full border border-border-strong px-4 text-sm font-semibold has-checked:border-primary has-checked:bg-primary-soft has-checked:text-link has-focus-visible:ring-4 has-focus-visible:ring-primary/25"
           >
             <input
               type="radio"
@@ -228,7 +228,7 @@ export function SearchWidget({
                 onClick={swap}
                 aria-label="Swap origin and destination"
                 className={clsx(
-                  'grid size-11 place-items-center self-end justify-self-center rounded-full border border-border-strong bg-surface text-fg-muted hover:border-primary hover:text-primary',
+                  'grid size-11 place-items-center self-end justify-self-center rounded-full border border-border-strong bg-surface text-fg-muted hover:border-primary hover:text-link',
                   bar && '@[90rem]:mt-7',
                   !bar && '@md:mb-0.5',
                 )}
@@ -286,7 +286,7 @@ export function SearchWidget({
                   <li key={`${r.from}-${r.to}-${r.depart}`}>
                     <Link
                       href={buildSearchUrl(r)}
-                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-border px-3 text-sm hover:border-primary hover:text-primary"
+                      className="inline-flex min-h-11 items-center gap-1.5 rounded-full border border-border px-3 text-sm hover:border-primary hover:text-link"
                       title={travelersSummary(r)}
                     >
                       <span className="font-semibold">

@@ -7,7 +7,8 @@ import { SearchWidget } from '@/components/search/search-widget';
 import { Callout, Skeleton } from '@/components/ui/primitives';
 import { airportCityName } from '@/lib/catalog';
 import { shortDate } from '@/lib/dates';
-import { CABIN_LABELS, parseSearchParams } from '@/lib/search/params';
+import { CABIN_LABELS } from '@/lib/search/params';
+import { parseSearchParams } from '@/lib/search/parse';
 
 export const metadata: Metadata = {
   title: 'Flight search results',

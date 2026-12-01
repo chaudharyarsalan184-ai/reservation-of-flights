@@ -24,8 +24,7 @@ const variants: Record<ButtonVariant, string> = {
   cta: 'bg-cta text-cta-fg shadow-[0_6px_16px_-6px_rgb(214_58_26/0.55)] hover:bg-cta-hover',
   primary:
     'bg-primary text-primary-fg shadow-[0_6px_16px_-6px_rgb(30_107_255/0.5)] hover:bg-primary-hover',
-  secondary:
-    'border border-border-strong bg-surface text-fg hover:border-primary hover:text-primary',
+  secondary: 'border border-border-strong bg-surface text-fg hover:border-primary hover:text-link',
   ghost: 'text-fg hover:bg-bg-muted',
   inverse: 'bg-white text-navy-900 hover:bg-sky-50',
 };

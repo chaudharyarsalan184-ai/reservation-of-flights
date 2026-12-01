@@ -11,13 +11,14 @@ import type { MegaMenu, NavLink, NavTile } from '@/lib/nav.server';
 /**
  * Desktop mega-menu (>=1024px). Radix NavigationMenu gives hover + click + full keyboard
  * support (arrow keys between triggers, Tab into panels, Escape to close).
- * Panels are force-mounted and hidden with CSS when closed, so every menu link is in the
- * server-rendered HTML for crawlers.
+ * Panels render only when opened (Phase 7 performance pass: force-mounting all four panels cost
+ * ~1,000 DOM nodes and noticeable hydration time on every page). Crawlers reach the same pages
+ * through the footer links and the hub pages.
  */
 
 const triggerClasses =
   'group inline-flex min-h-11 items-center gap-1 rounded-full px-2.5 text-[0.9375rem] font-semibold whitespace-nowrap text-fg ' +
-  'transition-colors hover:bg-bg-muted data-[state=open]:bg-primary-soft data-[state=open]:text-primary ' +
+  'transition-colors hover:bg-bg-muted data-[state=open]:bg-primary-soft data-[state=open]:text-link ' +
   'xl:px-4';
 
 function MenuLink({ link, dense }: { link: NavLink; dense?: boolean }) {
@@ -27,13 +28,13 @@ function MenuLink({ link, dense }: { link: NavLink; dense?: boolean }) {
         href={link.href}
         className={cn(
           'group/link -mx-2 flex items-center justify-between gap-3 rounded-lg px-2 text-[0.9375rem] text-fg',
-          'transition-colors hover:bg-bg-subtle hover:text-primary focus-visible:bg-bg-subtle',
+          'transition-colors hover:bg-bg-subtle hover:text-link focus-visible:bg-bg-subtle',
           dense ? 'min-h-10' : 'min-h-11',
         )}
       >
         <span className="min-w-0 py-1.5 leading-snug">{link.label}</span>
         {link.meta ? (
-          <span className="shrink-0 font-mono text-xs font-medium text-fg-subtle group-hover/link:text-primary">
+          <span className="shrink-0 font-mono text-xs font-medium text-fg-subtle group-hover/link:text-link">
             {link.meta}
           </span>
         ) : null}
@@ -171,9 +172,9 @@ function DestinationsPanel({ menu }: { menu: MegaMenu }) {
               <NavigationMenu.Link asChild>
                 <Link
                   href={l.href}
-                  className="-mx-2 flex min-h-11 items-center gap-3 rounded-lg px-2 font-medium hover:bg-bg-subtle hover:text-primary"
+                  className="-mx-2 flex min-h-11 items-center gap-3 rounded-lg px-2 font-medium hover:bg-bg-subtle hover:text-link"
                 >
-                  <Icon name="globe" size={18} className="text-primary" />
+                  <Icon name="globe" size={18} className="text-link" />
                   {l.label}
                 </Link>
               </NavigationMenu.Link>
@@ -213,9 +214,7 @@ function DealsPanel({ menu }: { menu: MegaMenu }) {
                   <Icon name={l.icon ?? 'tag'} size={20} />
                 </span>
                 <span>
-                  <span className="block font-semibold group-hover/deal:text-primary">
-                    {l.label}
-                  </span>
+                  <span className="block font-semibold group-hover/deal:text-link">{l.label}</span>
                   {l.description ? (
                     <span className="mt-0.5 block text-sm text-fg-muted">{l.description}</span>
                   ) : null}
@@ -283,13 +282,12 @@ export function DesktopNav({ menus, topLinks }: { menus: MegaMenu[]; topLinks: N
                 <Icon
                   name="chevron-down"
                   size={16}
-                  className="text-fg-subtle transition-transform duration-200 group-data-[state=open]:rotate-180 group-data-[state=open]:text-primary"
+                  className="text-fg-subtle transition-transform duration-200 group-data-[state=open]:rotate-180 group-data-[state=open]:text-link"
                 />
               </NavigationMenu.Trigger>
               <NavigationMenu.Content
-                forceMount
-                // Radix routes Escape to the top-most layer (the last panel), not necessarily
-                // the open one, so return focus to whichever menu is currently open.
+                // Return focus to the open menu trigger on Escape (Radix also does this; kept as a
+                // safeguard for keyboard users).
                 onEscapeKeyDown={() => {
                   if (value) returnFocus(value);
                 }}

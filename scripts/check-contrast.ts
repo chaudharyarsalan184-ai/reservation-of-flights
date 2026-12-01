@@ -31,6 +31,8 @@ const pairs: [string, string, string, number][] = [
   ['muted text on subtle bg', token('ink-600'), token('ink-50'), 4.5],
   ['subtle text on white', token('ink-500'), W, 4.5],
   ['link (sky-600) on white', token('sky-600'), W, 4.5],
+  ['link on selected pill (sky-50)', token('sky-600'), token('sky-50'), 4.5],
+  ['link on subtle bg (ink-50)', token('sky-600'), token('ink-50'), 4.5],
   ['white on primary (sky-500)', W, token('sky-500'), 4.5],
   ['white on CTA (coral-600)', W, token('coral-600'), 4.5],
   ['white on CTA hover (coral-700)', W, token('coral-700'), 4.5],

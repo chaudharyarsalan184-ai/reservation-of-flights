@@ -144,12 +144,12 @@ export default function HomePage() {
             return (
               <li key={r.slug}>
                 <Card interactive className="relative flex h-full flex-col p-5">
-                  <p className="font-mono text-sm font-bold text-primary">
+                  <p className="font-mono text-sm font-bold text-link">
                     {r.fromIata} → {r.toIata}
                   </p>
                   <Link
                     href={urls.route(r.slug)}
-                    className="mt-1 font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                    className="mt-1 font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                   >
                     {routeLabel(r)}
                   </Link>
@@ -255,7 +255,7 @@ export default function HomePage() {
                     <Badge tone="primary">{TOPIC_LABELS[g.topic]}</Badge>
                     <Link
                       href={urls.guide(g.slug)}
-                      className="mt-2 block font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                      className="mt-2 block font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                     >
                       {g.title}
                     </Link>

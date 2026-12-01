@@ -51,7 +51,7 @@ export function SiteFooter() {
         <ul className="container-page grid gap-6 py-10 sm:grid-cols-2 lg:grid-cols-4">
           {TRUST.map((t) => (
             <li key={t.title} className="flex gap-3">
-              <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-surface text-primary shadow-card">
+              <span className="grid size-11 shrink-0 place-items-center rounded-xl bg-surface text-link shadow-card">
                 <Icon name={t.icon} size={22} />
               </span>
               <span>

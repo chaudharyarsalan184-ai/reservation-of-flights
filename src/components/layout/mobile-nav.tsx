@@ -96,7 +96,7 @@ export function MobileNav({
                                 >
                                   <span className="flex items-center gap-2.5">
                                     {l.icon ? (
-                                      <Icon name={l.icon} size={18} className="text-primary" />
+                                      <Icon name={l.icon} size={18} className="text-link" />
                                     ) : null}
                                     {l.label}
                                   </span>

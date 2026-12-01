@@ -167,7 +167,7 @@ export function AirportCombobox({
                   </span>
                   <span className="block truncate text-sm text-fg-muted">{r.name}</span>
                 </span>
-                <span className="font-mono text-sm font-bold text-primary">{r.iata}</span>
+                <span className="font-mono text-sm font-bold text-link">{r.iata}</span>
               </li>
             ))
           ) : (

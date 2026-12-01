@@ -37,7 +37,7 @@ export default function GuidesHubPage() {
                 </Badge>
                 <Link
                   href={urls.guide(g.slug)}
-                  className="mt-3 font-display text-xl font-bold after:absolute after:inset-0 hover:text-primary"
+                  className="mt-3 font-display text-xl font-bold after:absolute after:inset-0 hover:text-link"
                 >
                   {g.title}
                 </Link>

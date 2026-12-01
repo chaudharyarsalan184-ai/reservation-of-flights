@@ -219,7 +219,7 @@ export default async function CityPage({ params }: Props) {
                   key={iata}
                   className="flex items-center gap-3 rounded-2xl border border-border bg-surface p-4"
                 >
-                  <span className="font-mono text-sm font-bold text-primary">{iata}</span>
+                  <span className="font-mono text-sm font-bold text-link">{iata}</span>
                   {page ? (
                     <Link
                       href={urls.airport(page.slug)}
@@ -267,12 +267,12 @@ export default async function CityPage({ params }: Props) {
               {inbound.map((ro) => (
                 <li key={ro.slug}>
                   <Card interactive className="relative flex h-full flex-col p-5">
-                    <p className="text-sm font-semibold text-primary">
+                    <p className="text-sm font-semibold text-link">
                       {ro.fromIata} → {ro.toIata}
                     </p>
                     <Link
                       href={urls.route(ro.slug)}
-                      className="mt-1 font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                      className="mt-1 font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                     >
                       {routeLabel(ro)}
                     </Link>

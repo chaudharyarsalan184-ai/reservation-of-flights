@@ -1,5 +1,5 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { parseSearchParams } from '@/lib/search/params';
+import { parseSearchParams } from '@/lib/search/parse';
 import { runSearch } from '@/lib/api/search-store.server';
 import { FlightApiError } from '@/lib/api/types';
 import { clientIp, rateLimit } from '@/lib/rate-limit.server';

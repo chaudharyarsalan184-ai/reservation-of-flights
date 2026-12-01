@@ -25,7 +25,7 @@ export function CityCards({ cities }: { cities: readonly City[] }) {
                 <p className="text-sm text-fg-muted">{getCountry(city.country)?.name}</p>
                 <Link
                   href={urls.city(city.slug)}
-                  className="mt-0.5 font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                  className="mt-0.5 font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                 >
                   {city.name}
                 </Link>

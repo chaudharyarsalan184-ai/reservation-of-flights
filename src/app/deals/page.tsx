@@ -48,7 +48,7 @@ export default function DealsHubPage() {
                   <span>
                     <Link
                       href={urls.dealCategory(c.slug)}
-                      className="font-semibold after:absolute after:inset-0 hover:text-primary"
+                      className="font-semibold after:absolute after:inset-0 hover:text-link"
                     >
                       {c.name}
                     </Link>

@@ -48,12 +48,12 @@ export default function AirportsHubPage() {
                     <li key={a.iata}>
                       <Card interactive className="relative flex h-full flex-col p-5">
                         <div className="flex items-center justify-between gap-3">
-                          <span className="font-mono text-sm font-bold text-primary">{a.iata}</span>
+                          <span className="font-mono text-sm font-bold text-link">{a.iata}</span>
                           <span className="text-sm text-fg-muted">{airportCityName(a.iata)}</span>
                         </div>
                         <Link
                           href={urls.airport(a.slug)}
-                          className="mt-2 font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                          className="mt-2 font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                         >
                           {a.name}
                         </Link>

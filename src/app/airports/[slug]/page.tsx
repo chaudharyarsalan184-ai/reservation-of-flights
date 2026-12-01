@@ -13,6 +13,7 @@ import {
   SourceList,
   TipList,
 } from '@/components/content/blocks';
+import { MapFacade } from '@/components/content/map-facade';
 import { Markdown } from '@/components/content/markdown';
 import { SearchWidget } from '@/components/search/search-widget';
 import { Icon } from '@/components/ui/icon';
@@ -54,13 +55,7 @@ function MapEmbed({ iata, name }: { iata: string; name: string }) {
   const src = `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${g.lat},${g.lon}`;
   return (
     <figure className="overflow-hidden rounded-[var(--radius-card)] border border-border bg-bg-muted">
-      <iframe
-        title={`Map of ${name}`}
-        src={src}
-        loading="lazy"
-        className="aspect-[16/9] w-full"
-        referrerPolicy="no-referrer"
-      />
+      <MapFacade title={`Map of ${name}`} src={src} />
       <figcaption className="flex flex-wrap items-center justify-between gap-2 px-4 py-3 text-sm text-fg-muted">
         <span>
           {g.lat.toFixed(4)}, {g.lon.toFixed(4)} · Map © OpenStreetMap contributors
@@ -203,7 +198,7 @@ export default async function AirportPage({ params }: Props) {
               <Card key={t.name} className="p-5">
                 <p className="font-display text-lg font-bold">{t.name}</p>
                 {t.airlines.length ? (
-                  <p className="mt-1 text-sm font-medium text-primary">{t.airlines.join(' · ')}</p>
+                  <p className="mt-1 text-sm font-medium text-link">{t.airlines.join(' · ')}</p>
                 ) : null}
                 {t.notes ? (
                   <Markdown text={t.notes} className="mt-2 text-[0.9375rem] text-fg-muted" />

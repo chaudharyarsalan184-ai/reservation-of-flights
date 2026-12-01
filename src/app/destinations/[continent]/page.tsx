@@ -78,7 +78,7 @@ export default async function ContinentPage({ params }: Props) {
                   <Card interactive className="relative h-full p-5">
                     <Link
                       href={urls.country(co.slug)}
-                      className="font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                      className="font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                     >
                       {co.name}
                     </Link>

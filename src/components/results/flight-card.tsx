@@ -88,7 +88,7 @@ function LegDetails({ it, label }: { it: Itinerary; label: string }) {
         {it.segments.map((s, i) => (
           <li key={s.flightNumber + s.departLocal}>
             <div className="flex gap-3 rounded-xl bg-bg-subtle p-3 text-sm">
-              <Icon name="plane" size={18} className="mt-0.5 shrink-0 text-primary" />
+              <Icon name="plane" size={18} className="mt-0.5 shrink-0 text-link" />
               <div className="min-w-0">
                 <p className="font-semibold">
                   {formatLocalTime(s.departLocal)} {s.from} → {formatLocalTime(s.arriveLocal)}{' '}

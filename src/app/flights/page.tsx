@@ -59,12 +59,12 @@ export default function FlightsHubPage() {
                 return (
                   <li key={r.slug}>
                     <Card interactive className="relative flex h-full flex-col p-5">
-                      <p className="text-sm font-semibold text-primary">
+                      <p className="text-sm font-semibold text-link">
                         {r.fromIata} → {r.toIata}
                       </p>
                       <Link
                         href={urls.route(r.slug)}
-                        className="mt-1 font-display text-lg font-bold after:absolute after:inset-0 hover:text-primary"
+                        className="mt-1 font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
                       >
                         {routeLabel(r)}
                       </Link>
