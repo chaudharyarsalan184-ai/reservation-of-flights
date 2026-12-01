@@ -23,6 +23,8 @@ import {
   urls,
 } from '@/lib/catalog';
 import { content } from '@/lib/content/load.server';
+import { JsonLd } from '@/components/seo/json-ld';
+import { destinationLd, withContext } from '@/lib/seo/schema';
 import { pageMetadata } from '@/lib/seo/metadata';
 
 export const generateStaticParams = () =>
@@ -61,6 +63,17 @@ export default async function CountryPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={withContext(
+          destinationLd({
+            kind: 'Country',
+            name: country.name,
+            url: urls.country(country.slug),
+            description: c.summary,
+            containedIn: continent.name,
+          }),
+        )}
+      />
       <PageHero
         crumbs={[
           { label: 'Home', href: urls.home() },

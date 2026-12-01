@@ -1,5 +1,26 @@
 import { NextResponse } from 'next/server';
 import type { NextRequest } from 'next/server';
+import manifest from './generated/route-manifest.json';
+
+/** Permanently removed URLs (scripts/build-manifest.ts): 410 tells search engines to drop them fast. */
+const GONE = new Set<string>(manifest.gone);
+
+/**
+ * Every page path the site serves (scripts/build-manifest.ts). With Cache Components, an unknown
+ * dynamic param streams the route's static shell before notFound() runs, so the page would answer
+ * 200 (a "soft 404"). Rejecting unknown paths here returns a real 404 status before rendering.
+ */
+const KNOWN = new Set<string>(manifest.known);
+/** Paths with runtime-only segments (booking session ids, Phase 5) bypass the manifest. */
+const isDynamicAllowed = (path: string) => path.startsWith('/booking/');
+
+function goneResponse() {
+  const html = `<!doctype html><html lang="en-US"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>This page has been removed | Reservation of Flights</title><style>body{font-family:system-ui,sans-serif;max-width:40rem;margin:4rem auto;padding:0 1.25rem;color:#0b1b33;line-height:1.6}a{color:#0f55e0;font-weight:600}</style></head><body><p style="color:#536177;font-weight:600">410 Gone</p><h1>This page has been removed</h1><p>The deal or page you were looking for is no longer available.</p><p><a href="/deals/">See today's flight deals</a> · <a href="/flights/">Browse flight routes</a> · <a href="/">Search flights</a></p></body></html>`;
+  return new NextResponse(html, {
+    status: 410,
+    headers: { 'Content-Type': 'text/html; charset=utf-8' },
+  });
+}
 
 /**
  * URL canonicalisation. Every non-canonical URL reaches its final form in ONE 301:
@@ -99,7 +120,14 @@ export function proxy(request: NextRequest) {
     changed = true;
   }
 
-  return changed ? NextResponse.redirect(target, 301) : NextResponse.next();
+  if (changed) return NextResponse.redirect(target, 301);
+  if (GONE.has(path)) return goneResponse();
+  // Only page paths are checked; files (share images, feeds) are served by their own routes.
+  if (!FILE_LIKE.test(path) && !KNOWN.has(path) && !isDynamicAllowed(path)) {
+    // Two segments so no dynamic route (e.g. /[page]/) matches: the prerendered 404 page is served.
+    return NextResponse.rewrite(new URL('/__not-found__/__/', request.url), { status: 404 });
+  }
+  return NextResponse.next();
 }
 
 export const config = {

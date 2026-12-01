@@ -3,6 +3,8 @@ import type { ReactNode } from 'react';
 import { SiteFooter } from '@/components/layout/site-footer';
 import { SiteHeader } from '@/components/layout/site-header';
 import { IconSprite } from '@/components/ui/icon-sprite';
+import { JsonLd } from '@/components/seo/json-ld';
+import { organization, website } from '@/lib/seo/schema';
 import { serverEnv } from '@/lib/env.server';
 import { SITE } from '@/lib/site';
 import { inter, jakarta } from './fonts';
@@ -33,6 +35,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en-US" className={`${inter.variable} ${jakarta.variable}`}>
       <body className="flex min-h-dvh flex-col">
         <IconSprite />
+        <JsonLd data={[organization(), website()]} />
         <a
           href="#main"
           className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-lg focus:bg-surface focus:px-4 focus:py-3 focus:font-semibold focus:shadow-raised"

@@ -1,6 +1,7 @@
 # Reservation of Flights: Next.js standalone server (Dokploy).
-# Runtime env (set in Dokploy, NOT build args; they are server-only and never inlined into JS):
-#   SKYFARES_API_URL, SKYFARES_WEBSITE_ID, SITE_URL, ALLOW_INDEXING
+# Runtime env (set in Dokploy as runtime variables; server-only, never inlined into JS):
+#   SKYFARES_API_URL, SKYFARES_WEBSITE_ID, NEWSLETTER_WEBHOOK_URL, CONTACT_WEBHOOK_URL, FARE_SAMPLING
+# Build argument: ALLOW_INDEXING (true only for the production launch build)
 
 FROM node:22-alpine AS deps
 WORKDIR /app
@@ -10,6 +11,10 @@ RUN npm ci
 FROM node:22-alpine AS builder
 WORKDIR /app
 ENV NEXT_TELEMETRY_DISABLED=1
+# Baked into static pages and robots.txt at build time: set as a Dokploy BUILD argument,
+# and rebuild to switch indexing on at launch.
+ARG ALLOW_INDEXING=false
+ENV ALLOW_INDEXING=$ALLOW_INDEXING
 COPY --from=deps /app/node_modules ./node_modules
 COPY . .
 RUN npm run build

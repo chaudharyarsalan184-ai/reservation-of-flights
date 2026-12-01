@@ -14,6 +14,8 @@ import { Badge } from '@/components/ui/primitives';
 import { CITIES, ROUTES, routeLabel, urls } from '@/lib/catalog';
 import { content, getAuthor } from '@/lib/content/load.server';
 import { pageMetadata } from '@/lib/seo/metadata';
+import { JsonLd } from '@/components/seo/json-ld';
+import { articleLd, howToLd } from '@/lib/seo/schema';
 import { TOPIC_LABELS } from '@/lib/content/topics';
 
 export const generateStaticParams = () => content.guides().map((g) => ({ slug: g.slug }));
@@ -23,7 +25,14 @@ type Props = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const g = content.guide((await params).slug);
   if (!g) return {};
-  return pageMetadata({ title: g.title, description: g.description, path: urls.guide(g.slug) });
+  return pageMetadata({
+    title: g.title,
+    description: g.description,
+    path: urls.guide(g.slug),
+    type: 'article',
+    publishedTime: g.published,
+    modifiedTime: g.updated,
+  });
 }
 
 const slugify = (s: string) =>
@@ -64,6 +73,22 @@ export default async function GuidePage({ params }: Props) {
 
   return (
     <article>
+      <JsonLd
+        data={[
+          articleLd({
+            title: g.title,
+            description: g.description,
+            url: urls.guide(g.slug),
+            published: g.published,
+            updated: g.updated,
+            author: {
+              name: author?.name ?? 'Editorial team',
+              confirmed: author?.confirmed ?? false,
+            },
+          }),
+          ...(g.howTo ? [howToLd(g.howTo)] : []),
+        ]}
+      />
       <header className="w-full border-b border-border bg-bg-subtle">
         <div className="container-prose py-[clamp(2rem,1.5rem+3vw,4rem)]">
           <Breadcrumbs

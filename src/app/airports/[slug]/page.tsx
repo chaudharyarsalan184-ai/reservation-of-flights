@@ -19,6 +19,8 @@ import { Card, FactList, type Fact } from '@/components/ui/primitives';
 import { AIRPORTS, airportCityName, getCity, routeLabel, urls } from '@/lib/catalog';
 import { content } from '@/lib/content/load.server';
 import { routesForAirport, airlineByIata } from '@/lib/routes-data';
+import { JsonLd } from '@/components/seo/json-ld';
+import { airportLd, withContext } from '@/lib/seo/schema';
 import { pageMetadata } from '@/lib/seo/metadata';
 
 export function generateStaticParams() {
@@ -105,6 +107,20 @@ export default async function AirportPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={withContext(
+          airportLd({
+            name: a.name,
+            iata: a.iata,
+            icao: geo?.icao,
+            url: urls.airport(a.slug),
+            description: c.summary,
+            address: c.address,
+            website: c.website,
+            geo: geo ? { lat: geo.lat, lon: geo.lon } : undefined,
+          }),
+        )}
+      />
       <PageHero
         crumbs={[
           { label: 'Home', href: urls.home() },

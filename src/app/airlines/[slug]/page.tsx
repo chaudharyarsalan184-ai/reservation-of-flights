@@ -21,6 +21,8 @@ import {
   urls,
 } from '@/lib/catalog';
 import { content } from '@/lib/content/load.server';
+import { JsonLd } from '@/components/seo/json-ld';
+import { airlineLd, withContext } from '@/lib/seo/schema';
 import { pageMetadata } from '@/lib/seo/metadata';
 
 export const generateStaticParams = () => AIRLINES.map((a) => ({ slug: a.slug }));
@@ -47,6 +49,17 @@ export default async function AirlinePage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={withContext(
+          airlineLd({
+            name: a.name,
+            iata: a.iata,
+            url: urls.airline(a.slug),
+            description: c.summary,
+            website: c.facts.website,
+          }),
+        )}
+      />
       <PageHero
         crumbs={[
           { label: 'Home', href: urls.home() },

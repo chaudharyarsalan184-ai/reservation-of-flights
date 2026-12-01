@@ -1,0 +1,54 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "about-us",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "About Reservation of Flights",
+  "metaTitle": "About Us | Reservation of Flights",
+  "description": "Learn who we are, how our callback booking works and why we never take card details online. Search live fares and let an agent confirm.",
+  "summary": "Reservation of Flights is a US-focused online travel agency. You search live economy fares on our website, choose a flight and send your passenger and contact details. A travel agent then calls you to confirm the fare, seats and details and completes the booking with you. We never collect card details on our website.",
+  "sections": [
+    {
+      "heading": "What does Reservation of Flights do?",
+      "body": "We are an online travel agency for travelers in the United States. Our website lets you search live flight fares, compare routes and read travel information, and our travel agents help you complete the booking by phone. Prices are shown in **US dollars**.\n\nReservation of Flights is operated by **[COMPANY LEGAL NAME]**, registered in **[STATE OF INCORPORATION]**, with its registered address at **[REGISTERED ADDRESS]**.\n\nYou can start by browsing [popular flights](/flights/), current [flight deals](/deals/) or our [travel guides](/travel-guides/)."
+    },
+    {
+      "heading": "How does callback booking work?",
+      "body": "Booking with us takes three steps:\n\n1. **Search and choose.** Search live fares on our website and pick the flight that suits you.\n2. **Send your details.** Enter each passenger's full name exactly as it appears on their passport, date of birth and gender, plus an email address and phone number where we can reach you.\n3. **Talk to an agent.** A travel agent calls you, usually within **[CALLBACK TIME]**, to confirm the fare, seats and passenger details, answer your questions and complete the booking with you.\n\nNothing is booked until you have spoken with an agent and agreed to the fare. How payment is taken after the call is explained by the agent; accepted payment methods are **[PAYMENT METHODS]**."
+    },
+    {
+      "heading": "Why do we book by phone instead of online checkout?",
+      "body": "Flight fares change often, and small details such as the spelling of a name, a connection time or a baggage rule can cause problems later. Speaking with an agent before anything is booked gives you a chance to check those details, ask questions and hear about alternatives.\n\nOur online search shows **economy fares only**. If you want business class, premium economy or first class, our agents can quote those by phone. See our [business class deals page](/deals/business-class/) for how that works."
+    },
+    {
+      "heading": "Where do our prices come from?",
+      "body": "Fares in our search come from a **live flight search**. Prices shown on route and deal pages are sampled daily from that same search and are labelled with the date they were checked. Fares can change at any time until a ticket is issued, so the agent will always confirm the current price with you before booking."
+    },
+    {
+      "heading": "How do we choose and check our travel information?",
+      "body": "Our guides and destination pages are based on official government, airport and airline sources, airline schedules and our own fare data. Facts we cannot verify are held back or clearly worded as estimates. Read our [editorial policy](/editorial-policy/) for the full details, including how we date prices and correct mistakes."
+    },
+    {
+      "heading": "What don't we do?",
+      "body": "- **We never ask for card or payment details on our website.** Our booking form only collects passenger and contact details.\n- **We don't publish fake reviews** or invented customer testimonials.\n- **We don't show made-up prices.** Fares on our pages come from our live search and show the date they were checked.\n- **We don't claim memberships or accreditations we don't hold.**"
+    },
+    {
+      "heading": "Are we registered as a seller of travel?",
+      "body": "Some US states, including California, Florida, Washington and Hawaii, require sellers of travel to register. Our registration details: **[SELLER OF TRAVEL REGISTRATIONS]**."
+    },
+    {
+      "heading": "How can you reach us?",
+      "body": "Call us at **[SUPPORT PHONE]** or email **[SUPPORT EMAIL]** during **[SUPPORT HOURS]**, or use our [contact page](/contact-us/). Answers to common questions are on our [FAQ page](/faq/)."
+    }
+  ],
+  "faqGroups": [],
+  "todo": [
+    "TODO-OWNER: confirm company legal name [COMPANY LEGAL NAME], state of incorporation [STATE OF INCORPORATION] and registered address [REGISTERED ADDRESS].",
+    "TODO-OWNER: confirm typical callback time [CALLBACK TIME].",
+    "TODO-OWNER: decide how payment is taken after the call and list accepted [PAYMENT METHODS].",
+    "TODO-OWNER: provide seller-of-travel registration numbers [SELLER OF TRAVEL REGISTRATIONS] (California, Florida, Washington, Hawaii) or remove the section after legal advice.",
+    "TODO-OWNER: provide [SUPPORT PHONE], [SUPPORT EMAIL] and [SUPPORT HOURS].",
+    "TODO-OWNER: optionally add a factual founding story and team (real people only); none is included because none was provided.",
+    "TODO-OWNER: confirm agents quote premium economy and first class as well as business class."
+  ]
+}

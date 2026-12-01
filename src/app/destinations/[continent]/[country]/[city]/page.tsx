@@ -30,6 +30,9 @@ import type { CityContent } from '@/lib/content/schema';
 import { content } from '@/lib/content/load.server';
 import { routesForCity } from '@/lib/routes-data';
 import { pageMetadata } from '@/lib/seo/metadata';
+import { JsonLd } from '@/components/seo/json-ld';
+import { destinationLd, withContext } from '@/lib/seo/schema';
+import { CITY_GEO } from '@content/city-geo';
 import { AIRPORT_INDEX } from '@content/airport-index';
 
 export const generateStaticParams = () =>
@@ -129,6 +132,18 @@ export default async function CityPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={withContext(
+          destinationLd({
+            kind: 'City',
+            name: city.name,
+            url: urls.city(city.slug),
+            description: c.summary,
+            geo: CITY_GEO[city.slug],
+            containedIn: country.name,
+          }),
+        )}
+      />
       <PageHero
         crumbs={[
           { label: 'Home', href: urls.home() },

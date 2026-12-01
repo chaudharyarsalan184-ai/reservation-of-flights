@@ -42,6 +42,17 @@ while (queue.length) {
   await Promise.all(batch.map(visit));
 }
 
+// Unknown URLs must answer a real 404 (not a streamed 200 "soft 404").
+for (const path of [
+  '/this-page-does-not-exist/',
+  '/flights/no-such-route/',
+  '/destinations/europe/no-such-country/',
+  '/deals/no-such-category/',
+]) {
+  const res = await fetch(base + path, { redirect: 'manual' });
+  if (res.status !== 404) problems.push(`${res.status} for unknown URL ${path} (expected 404)`);
+}
+
 for (const p of problems) console.log(`PROBLEM ${p}`);
 console.log(
   `\nCrawled ${pages} HTML pages, ${seen.size} internal URLs, ${problems.length} problems`,

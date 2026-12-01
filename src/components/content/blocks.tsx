@@ -4,6 +4,8 @@ import { Icon, type IconName } from '@/components/ui/icon';
 import { Callout } from '@/components/ui/primitives';
 import { cn } from '@/lib/cn';
 import type { FaqItem, Section, SourceLink } from '@/lib/content/schema';
+import { JsonLd } from '@/components/seo/json-ld';
+import { breadcrumbList, faqPage, withContext } from '@/lib/seo/schema';
 import { Markdown } from './markdown';
 
 /* ------------------------------------------------------------ Breadcrumbs */
@@ -23,6 +25,7 @@ export function Breadcrumbs({
 }) {
   return (
     <nav aria-label="Breadcrumb" className="text-sm">
+      <JsonLd data={withContext(breadcrumbList(items))} />
       <ol className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
         {items.map((c, i) => {
           const last = i === items.length - 1;
@@ -196,14 +199,18 @@ export function FaqList({
   faqs,
   title = 'Frequently asked questions',
   id = 'faq',
+  jsonLd = true,
 }: {
   faqs: FaqItem[];
   title?: string;
   id?: string;
+  /** Emit FAQPage structured data (only one FAQPage per page). */
+  jsonLd?: boolean;
 }) {
   if (!faqs.length) return null;
   return (
     <section aria-labelledby={id}>
+      {jsonLd ? <JsonLd data={withContext(faqPage(faqs))} /> : null}
       <SectionTitle id={id}>{title}</SectionTitle>
       <div className="mt-6 divide-y divide-border overflow-hidden rounded-[var(--radius-card)] border border-border bg-surface">
         {faqs.map((f) => (

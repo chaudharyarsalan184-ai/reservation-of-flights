@@ -13,6 +13,7 @@ import {
   type DealCategoryContent,
   type DealContent,
   type GuideContent,
+  type PageContent,
   type RouteContent,
 } from './schema';
 
@@ -59,6 +60,7 @@ export const content = {
   guide: (slug: string) => read<GuideContent>('guides', slug),
   dealCategory: (slug: string) => read<DealCategoryContent>('deal-categories', slug),
   deal: (slug: string) => read<DealContent>('deals', slug),
+  page: (slug: string) => read<PageContent>('pages', slug),
   guides: () =>
     keys('guides')
       .map((k) => read<GuideContent>('guides', k)!)

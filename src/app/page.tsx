@@ -16,13 +16,14 @@ import type { FaqItem } from '@/lib/content/schema';
 import { TOPIC_LABELS } from '@/lib/content/topics';
 import { formatDuration } from '@/lib/format';
 import { SITE } from '@/lib/site';
+import { pageMetadata } from '@/lib/seo/metadata';
 
-export const metadata: Metadata = {
-  title: { absolute: 'Cheap Flights & Airline Tickets | Reservation of Flights' },
+export const metadata: Metadata = pageMetadata({
+  title: 'Cheap Flights & Airline Tickets',
   description:
     'Compare cheap flights from hundreds of airlines, see fares checked daily on popular routes, and book with a real travel agent who confirms every detail.',
-  alternates: { canonical: '/' },
-};
+  path: '/',
+});
 
 const WHY: { icon: IconName; title: string; body: string }[] = [
   {

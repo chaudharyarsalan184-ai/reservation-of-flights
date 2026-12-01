@@ -37,6 +37,8 @@ import {
 } from '@/lib/routes-data';
 import { pageMetadata } from '@/lib/seo/metadata';
 import { buildSearchUrl } from '@/lib/search/params';
+import { JsonLd } from '@/components/seo/json-ld';
+import { routeTripLd, withContext } from '@/lib/seo/schema';
 import type { City } from '@content/catalog';
 
 export function generateStaticParams() {
@@ -155,6 +157,20 @@ function RoutePage({ page }: { page: Extract<FlightsPage, { kind: 'route' }> }) 
 
   return (
     <>
+      <JsonLd
+        data={withContext(
+          routeTripLd({
+            name: `Flights from ${from.name} to ${to.name}`,
+            url: urls.route(route.slug),
+            description: c.summary,
+            from: {
+              name: fromAirport?.name ?? airportCityName(route.fromIata),
+              iata: route.fromIata,
+            },
+            to: { name: toAirport?.name ?? airportCityName(route.toIata), iata: route.toIata },
+          }),
+        )}
+      />
       <PageHero
         crumbs={[
           { label: 'Home', href: urls.home() },

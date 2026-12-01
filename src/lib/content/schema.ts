@@ -267,6 +267,39 @@ export const dealContentSchema = z.object({
   status: z.enum(['active', 'removed']).default('active'),
 });
 
+/* ------------------------------------------------- Company / legal pages */
+
+export const PAGE_SLUGS = [
+  'about-us',
+  'contact-us',
+  'faq',
+  'editorial-policy',
+  'privacy-policy',
+  'terms-and-conditions',
+  'refund-policy',
+  'cookie-policy',
+] as const;
+
+export const pageContentSchema = z.object({
+  ...meta,
+  slug: z.enum(PAGE_SLUGS),
+  /** Visible H1. */
+  title: z.string().min(5).max(70),
+  /** Meta title (≤60 chars incl. " | Reservation of Flights" if it fits). */
+  metaTitle: z.string().min(10).max(60),
+  /** Meta description, ≤155 chars, ends with a benefit or call to action. */
+  description: z.string().min(70).max(155),
+  summary,
+  /**
+   * true until the owner (and, for legal pages, a lawyer) has approved the text.
+   * Draft pages show a visible "draft, pending review" notice.
+   */
+  draft: z.boolean(),
+  sections: z.array(section).max(20).default([]),
+  /** FAQ page: grouped questions (rendered as FAQPage structured data). */
+  faqGroups: z.array(z.object({ title: z.string(), faqs: z.array(faq).min(2) })).default([]),
+});
+
 export const authorsSchema = z.record(
   z.string(),
   z.object({
@@ -288,6 +321,7 @@ export const CONTENT_TYPES = {
   guides: guideContentSchema,
   'deal-categories': dealCategoryContentSchema,
   deals: dealContentSchema,
+  pages: pageContentSchema,
 } as const;
 
 export type ContentType = keyof typeof CONTENT_TYPES;
@@ -300,6 +334,7 @@ export type AirlineContent = z.infer<typeof airlineContentSchema>;
 export type GuideContent = z.infer<typeof guideContentSchema>;
 export type DealCategoryContent = z.infer<typeof dealCategoryContentSchema>;
 export type DealContent = z.infer<typeof dealContentSchema>;
+export type PageContent = z.infer<typeof pageContentSchema>;
 export type FaqItem = z.infer<typeof faq>;
 export type Section = z.infer<typeof section>;
 export type SourceLink = z.infer<typeof source>;

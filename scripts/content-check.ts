@@ -15,7 +15,12 @@ import {
   ROUTES,
   urls,
 } from '../src/lib/catalog.ts';
-import { CONTENT_TYPES, authorsSchema, type ContentType } from '../src/lib/content/schema.ts';
+import {
+  CONTENT_TYPES,
+  PAGE_SLUGS,
+  authorsSchema,
+  type ContentType,
+} from '../src/lib/content/schema.ts';
 
 const strict = process.argv.includes('--strict');
 const root = new URL('../content/', import.meta.url);
@@ -63,6 +68,7 @@ for (const c of COUNTRIES) need('countries', c.slug, 'country page');
 for (const c of CONTINENTS) need('continents', c.slug, 'continent page');
 for (const a of AIRLINES) need('airlines', a.slug, 'airline page');
 for (const d of DEAL_CATEGORIES) need('deal-categories', d.slug, 'deal category page');
+for (const p of PAGE_SLUGS) need('pages', p, 'company page');
 
 // Cross-references
 const knownAirline = (code: string) => code in AIRLINE_NAMES;

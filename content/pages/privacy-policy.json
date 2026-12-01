@@ -1,0 +1,69 @@
+{
+  "$schema": "../schemas/pages.schema.json",
+  "slug": "privacy-policy",
+  "updated": "2026-12-01",
+  "draft": true,
+  "title": "Privacy Policy",
+  "metaTitle": "Privacy Policy | Reservation of Flights",
+  "description": "What personal information we collect, why we use it, who we share it with and the choices you have. Read how we handle your data.",
+  "summary": "We collect the information you give us through our contact form, newsletter sign-up and booking requests, plus basic server logs for security. We use it to answer you and arrange your booking, and share it with airlines and ticketing partners only as needed. We never collect card details on our website and do not sell your information.",
+  "sections": [
+    {
+      "heading": "Who we are",
+      "body": "This website, www.reservationofflights.com, is operated by **[COMPANY LEGAL NAME]**, [REGISTERED ADDRESS] (\"we\", \"us\"). This policy explains how we handle personal information collected through the website and when you speak with our travel agents.\n\nThis policy is a **draft pending legal review** and may change before it takes effect."
+    },
+    {
+      "heading": "What information do we collect?",
+      "body": "### Information you give us\n\n- **Contact form:** your name, email address, phone number and message.\n- **Newsletter sign-up:** your email address.\n- **Booking requests:** for each passenger, full name as on their passport, date of birth and gender; your email address and phone number; and the itinerary you selected.\n- **Phone calls with our agents:** details you share to complete or change a booking, such as seat preferences or special assistance needs.\n\n### Information collected automatically\n\n- **Server logs:** your IP address, browser user agent and the pages requested, used for security and rate limiting.\n\n### What we do not collect on the website\n\nWe **never collect card or other payment details on our website**. How payment is taken after your call with an agent is described here: [PAYMENT METHODS]."
+    },
+    {
+      "heading": "How do we use your information?",
+      "body": "We use personal information to:\n\n- respond to your messages and booking requests;\n- call you to confirm fares and passenger details and complete your booking;\n- book flights with airlines and ticketing partners and send you booking confirmations and updates;\n- send our newsletter if you signed up for it;\n- protect the website against abuse, fraud and excessive requests;\n- meet legal, tax and accounting obligations."
+    },
+    {
+      "heading": "Who do we share it with?",
+      "body": "We share personal information only as needed for the purposes above:\n\n- **Airlines and ticketing partners**, to make, change or cancel your booking. Airlines may also share passenger data with government authorities as required for international travel.\n- **Service providers** that host our website, run our booking and customer relationship management (CRM) system, and send email, including our email-marketing provider [EMAIL MARKETING PROVIDER] for newsletter subscribers.\n- **Authorities or advisers**, when required by law or to protect our rights and our customers.\n\nWe **do not sell** your personal information and do not share it for cross-context behavioral advertising."
+    },
+    {
+      "heading": "Cookies and similar technologies",
+      "body": "The website currently uses only strictly necessary storage and sets **no analytics or advertising cookies**. See our [cookie policy](/cookie-policy/) for details."
+    },
+    {
+      "heading": "How long do we keep your information?",
+      "body": "We keep booking records for **[RETENTION PERIOD]**, contact messages for **[RETENTION PERIOD]**, and server logs for **[RETENTION PERIOD]**. Newsletter addresses are kept until you unsubscribe. We may keep some information longer where the law requires it."
+    },
+    {
+      "heading": "How do we protect it?",
+      "body": "We use reasonable technical and organizational measures to protect personal information, including encrypted connections (HTTPS) and limited staff access. No system is completely secure, so please never send card numbers by email or through our forms."
+    },
+    {
+      "heading": "What choices and rights do you have?",
+      "body": "- **Newsletter:** you can unsubscribe at any time using the link in any newsletter email.\n- **Access, correction and deletion:** you can ask us what personal information we hold about you and ask us to correct or delete it, subject to legal and booking-related exceptions.\n- **State privacy rights:** depending on where you live, US state laws may give you additional rights. We will respond to requests as required by applicable law.\n\nTo make a request, contact us using the details below. We may need to verify your identity first."
+    },
+    {
+      "heading": "Children's privacy",
+      "body": "Our website is not directed at children under 13, and we do not knowingly collect their information online. Passenger details for children are provided by the adult making the booking request."
+    },
+    {
+      "heading": "Changes to this policy",
+      "body": "We will update this policy when our practices change, for example before adding analytics tools or choosing a new service provider, and will change the Last updated date above."
+    },
+    {
+      "heading": "Contact us about this policy",
+      "body": "Email **[PRIVACY EMAIL]**, call **[SUPPORT PHONE]** during [SUPPORT HOURS], or write to [COMPANY LEGAL NAME], [REGISTERED ADDRESS]. You can also use our [contact page](/contact-us/)."
+    }
+  ],
+  "faqGroups": [],
+  "todo": [
+    "TODO-OWNER: legal review required before launch",
+    "TODO-OWNER: provide [COMPANY LEGAL NAME] and [REGISTERED ADDRESS].",
+    "TODO-OWNER: decide how payment is taken after the call ([PAYMENT METHODS]) and update the collection and sharing sections (e.g. payment processor).",
+    "TODO-OWNER: choose the email-marketing provider [EMAIL MARKETING PROVIDER].",
+    "TODO-OWNER: name the booking/CRM and hosting providers if legal review requires it.",
+    "TODO-OWNER: set [RETENTION PERIOD] values for booking records, contact messages and server logs.",
+    "TODO-OWNER: provide [PRIVACY EMAIL], [SUPPORT PHONE] and [SUPPORT HOURS].",
+    "TODO-VERIFY: which US state privacy laws (e.g. California CCPA/CPRA) apply given company size and data volumes, and whether specific disclosures, request methods or a 'Do Not Sell or Share' link are required.",
+    "TODO-VERIFY: COPPA wording for under-13s and handling of child passenger data.",
+    "TODO-VERIFY: whether recorded calls are made and need disclosure; whether data of non-US travelers triggers other laws (e.g. GDPR)."
+  ]
+}

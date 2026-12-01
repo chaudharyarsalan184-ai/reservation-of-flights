@@ -1,0 +1,114 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "updated": {
+      "type": "string",
+      "format": "date",
+      "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+      "description": "Last substantive update, shown as \"Last updated\""
+    },
+    "todo": {
+      "default": [],
+      "description": "Internal notes, never rendered. Use \"TODO-VERIFY: ...\"",
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "slug": {
+      "type": "string",
+      "enum": [
+        "about-us",
+        "contact-us",
+        "faq",
+        "editorial-policy",
+        "privacy-policy",
+        "terms-and-conditions",
+        "refund-policy",
+        "cookie-policy"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 70
+    },
+    "metaTitle": {
+      "type": "string",
+      "minLength": 10,
+      "maxLength": 60
+    },
+    "description": {
+      "type": "string",
+      "minLength": 70,
+      "maxLength": 155
+    },
+    "summary": {
+      "type": "string",
+      "description": "40–60 word direct answer to the main question of the page"
+    },
+    "draft": {
+      "type": "boolean"
+    },
+    "sections": {
+      "default": [],
+      "maxItems": 20,
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "heading": {
+            "type": "string",
+            "minLength": 5,
+            "description": "Prefer question form, e.g. \"How long is the flight?\""
+          },
+          "body": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+          }
+        },
+        "required": ["heading", "body"]
+      }
+    },
+    "faqGroups": {
+      "default": [],
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "faqs": {
+            "minItems": 2,
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "q": {
+                  "type": "string",
+                  "minLength": 10,
+                  "format": "ends_with",
+                  "pattern": ".*\\?$"
+                },
+                "a": {
+                  "type": "string",
+                  "minLength": 1,
+                  "description": "Markdown (paragraphs, **bold**, [links](/x/), - lists, ### headings)"
+                }
+              },
+              "required": ["q", "a"]
+            }
+          }
+        },
+        "required": ["title", "faqs"]
+      }
+    }
+  },
+  "required": ["updated", "slug", "title", "metaTitle", "description", "summary", "draft"]
+}

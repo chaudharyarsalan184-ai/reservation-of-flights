@@ -13,6 +13,8 @@ import { Markdown } from '@/components/content/markdown';
 import { Card } from '@/components/ui/primitives';
 import { CITIES, CONTINENTS, COUNTRIES, getContinent, urls } from '@/lib/catalog';
 import { content } from '@/lib/content/load.server';
+import { JsonLd } from '@/components/seo/json-ld';
+import { destinationLd, withContext } from '@/lib/seo/schema';
 import { pageMetadata } from '@/lib/seo/metadata';
 
 export const generateStaticParams = () => CONTINENTS.map((c) => ({ continent: c.slug }));
@@ -41,6 +43,16 @@ export default async function ContinentPage({ params }: Props) {
 
   return (
     <>
+      <JsonLd
+        data={withContext(
+          destinationLd({
+            kind: 'Continent',
+            name: continent.name,
+            url: urls.continent(continent.slug),
+            description: c.summary,
+          }),
+        )}
+      />
       <PageHero
         crumbs={[
           { label: 'Home', href: urls.home() },

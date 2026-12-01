@@ -16,6 +16,8 @@ import { SAMPLE_LABELS } from '@/lib/fares/sample-dates';
 import { formatCheckedDate, formatLocalDate, formatPrice } from '@/lib/format';
 import { buildSearchUrl } from '@/lib/search/params';
 import { pageMetadata } from '@/lib/seo/metadata';
+import { JsonLd } from '@/components/seo/json-ld';
+import { offerLd, withContext } from '@/lib/seo/schema';
 
 export const generateStaticParams = () =>
   content
@@ -64,44 +66,63 @@ async function DealPrice({ slug }: { slug: string }) {
     );
   }
   return (
-    <Card className="overflow-hidden">
-      <div className="bg-band p-6 text-band-fg">
-        <p className="text-sm text-navy-200">Lowest fare we found, per adult, round trip</p>
-        <p className="mt-1 font-display text-[clamp(2rem,1.6rem+1.5vw,2.75rem)] font-extrabold text-white tabular-nums">
-          {formatPrice(live.price, live.currency)}
-        </p>
-        <p className="mt-1 text-sm text-navy-100">
-          Checked <time dateTime={live.checkedAt}>{formatCheckedDate(live.checkedAt)}</time>. Prices
-          change constantly; the live search shows today&apos;s fare.
-        </p>
-      </div>
-      <div className="p-6">
-        <FactList
-          columns={2}
-          facts={[
-            {
-              label: 'Route',
-              value: `${live.fromName} (${live.fromIata}) → ${live.toName} (${live.toIata})`,
-              icon: 'plane',
-            },
-            {
-              label: 'Travel dates',
-              value: `${formatLocalDate(live.depart)} – ${formatLocalDate(live.return)}`,
-              icon: 'calendar',
-            },
-            {
-              label: 'Airline',
-              value: `${airlineName(live.carrier)} · ${live.stops === 0 ? 'nonstop' : `${live.stops} stop${live.stops > 1 ? 's' : ''}`}`,
-              icon: 'takeoff',
-            },
-            { label: 'Cabin and passengers', value: 'Economy · 1 adult', icon: 'users' },
-          ]}
-        />
-        <Link href={live.searchUrl} className={buttonClasses('cta', 'lg', 'mt-6 w-full')}>
-          <Icon name="search" /> See live fares for these dates
-        </Link>
-      </div>
-    </Card>
+    <>
+      <JsonLd
+        data={withContext(
+          offerLd({
+            name: deal.title,
+            url: urls.deal(deal.category, deal.slug),
+            searchUrl: live.searchUrl,
+            price: live.price,
+            currency: live.currency,
+            validFrom: live.checkedAt,
+            validThrough: live.validThrough,
+            from: { name: live.fromName, iata: live.fromIata },
+            to: { name: live.toName, iata: live.toIata },
+            depart: live.depart,
+            ret: live.return,
+          }),
+        )}
+      />
+      <Card className="overflow-hidden">
+        <div className="bg-band p-6 text-band-fg">
+          <p className="text-sm text-navy-200">Lowest fare we found, per adult, round trip</p>
+          <p className="mt-1 font-display text-[clamp(2rem,1.6rem+1.5vw,2.75rem)] font-extrabold text-white tabular-nums">
+            {formatPrice(live.price, live.currency)}
+          </p>
+          <p className="mt-1 text-sm text-navy-100">
+            Checked <time dateTime={live.checkedAt}>{formatCheckedDate(live.checkedAt)}</time>.
+            Prices change constantly; the live search shows today&apos;s fare.
+          </p>
+        </div>
+        <div className="p-6">
+          <FactList
+            columns={2}
+            facts={[
+              {
+                label: 'Route',
+                value: `${live.fromName} (${live.fromIata}) → ${live.toName} (${live.toIata})`,
+                icon: 'plane',
+              },
+              {
+                label: 'Travel dates',
+                value: `${formatLocalDate(live.depart)} – ${formatLocalDate(live.return)}`,
+                icon: 'calendar',
+              },
+              {
+                label: 'Airline',
+                value: `${airlineName(live.carrier)} · ${live.stops === 0 ? 'nonstop' : `${live.stops} stop${live.stops > 1 ? 's' : ''}`}`,
+                icon: 'takeoff',
+              },
+              { label: 'Cabin and passengers', value: 'Economy · 1 adult', icon: 'users' },
+            ]}
+          />
+          <Link href={live.searchUrl} className={buttonClasses('cta', 'lg', 'mt-6 w-full')}>
+            <Icon name="search" /> See live fares for these dates
+          </Link>
+        </div>
+      </Card>
+    </>
   );
 }
 

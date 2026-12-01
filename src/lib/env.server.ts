@@ -10,6 +10,7 @@ const schema = z.object({
   SKYFARES_WEBSITE_ID: z.string().min(1).optional(),
   ALLOW_INDEXING: z.enum(['true', 'false']).default('false'),
   NEWSLETTER_WEBHOOK_URL: z.url().optional(),
+  CONTACT_WEBHOOK_URL: z.url().optional(),
 });
 
 const parsed = schema.parse({
@@ -17,6 +18,7 @@ const parsed = schema.parse({
   SKYFARES_WEBSITE_ID: process.env.SKYFARES_WEBSITE_ID || undefined,
   ALLOW_INDEXING: process.env.ALLOW_INDEXING || undefined,
   NEWSLETTER_WEBHOOK_URL: process.env.NEWSLETTER_WEBHOOK_URL || undefined,
+  CONTACT_WEBHOOK_URL: process.env.CONTACT_WEBHOOK_URL || undefined,
 });
 
 export const serverEnv = {
@@ -24,4 +26,5 @@ export const serverEnv = {
   websiteId: parsed.SKYFARES_WEBSITE_ID,
   allowIndexing: parsed.ALLOW_INDEXING === 'true',
   newsletterWebhookUrl: parsed.NEWSLETTER_WEBHOOK_URL,
+  contactWebhookUrl: parsed.CONTACT_WEBHOOK_URL,
 };

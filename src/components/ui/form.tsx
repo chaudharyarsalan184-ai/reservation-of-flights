@@ -1,5 +1,7 @@
 import { useId, type ComponentProps, type ReactNode } from 'react';
-import { cn } from '@/lib/cn';
+// clsx, not tailwind-merge: these controls are used in client components (keeps ~8 KB off the
+// client bundle). Padding and min-height live per control, so extra classes never conflict.
+import { clsx as cn } from 'clsx';
 import { Icon } from './icon';
 
 /**
@@ -8,7 +10,7 @@ import { Icon } from './icon';
  */
 
 export const controlClasses =
-  'block w-full min-h-12 rounded-[var(--radius-control)] border border-border-strong bg-surface px-4 text-base text-fg ' +
+  'block w-full rounded-[var(--radius-control)] border border-border-strong bg-surface text-base text-fg ' +
   'placeholder:text-fg-subtle transition-[border-color,box-shadow] duration-150 ' +
   'hover:border-ink-500 focus:border-primary focus:outline-none focus:ring-4 focus:ring-primary/15 ' +
   'aria-[invalid=true]:border-danger-600 aria-[invalid=true]:focus:ring-danger-600/15 ' +
@@ -81,17 +83,20 @@ export function Field({
 }
 
 export function Input({ className, ...props }: ComponentProps<'input'>) {
-  return <input className={cn(controlClasses, className)} {...props} />;
+  return <input className={cn(controlClasses, 'min-h-12 px-4', className)} {...props} />;
 }
 
 export function Textarea({ className, ...props }: ComponentProps<'textarea'>) {
-  return <textarea className={cn(controlClasses, 'min-h-32 py-3', className)} {...props} />;
+  return <textarea className={cn(controlClasses, 'min-h-32 px-4 py-3', className)} {...props} />;
 }
 
 export function Select({ className, children, ...props }: ComponentProps<'select'>) {
   return (
     <div className="relative">
-      <select className={cn(controlClasses, 'appearance-none pr-11', className)} {...props}>
+      <select
+        className={cn(controlClasses, 'min-h-12 appearance-none pr-11 pl-4', className)}
+        {...props}
+      >
         {children}
       </select>
       <Icon
