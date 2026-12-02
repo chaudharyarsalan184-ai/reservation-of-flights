@@ -115,6 +115,10 @@ Only use photos you own or have licensed. `docs/IMAGES.md` lists every photo slo
   show a price only if it was checked in the last 36 hours. Snapshots live in `.data/fares.json`.
 - **Search**: `/search/` calls `/api/search/`, which calls the flight API from the server (website ID never
   leaves the server). Results are kept 20 minutes in memory so a booking uses the server's copy of the fare.
+- **Airport autocomplete**: the bundled 182-airport index answers instantly; the worldwide list of about
+  4,000 airports with scheduled service (`src/generated/airports-all.json`, ~100 KB compressed) loads the
+  first time a field is focused. Rebuild it from the public-domain OurAirports CSVs with
+  `node scripts/airports-dataset.ts <folder with airports.csv + countries.csv>`.
 - **Booking**: `/booking/<id>/` collects passenger and contact details and sends a booking request in the
   CRM's existing format, without payment fields (the server refuses any card-like field). Payment is a
   pluggable step in `src/components/booking/payment-step.tsx`; add a tokenising provider (e.g. Stripe

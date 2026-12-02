@@ -1,18 +1,19 @@
 import { NextResponse, type NextRequest } from 'next/server';
-import { searchAirports } from '@/lib/search/airports';
+import { WORLD_AIRPORTS } from '@/lib/search/airports-all.server';
 import { searchLocationsRemote } from '@/lib/api/skyfares.server';
 import type { LocationSuggestion } from '@/lib/api/types';
 
 /**
  * GET /api/locations/?q=lon
- * Local 180-airport index first (instant); the remote /citySearch endpoint is tried only
- * when local results are thin. Remote is currently returning 500, so failures are silent.
+ * Searches the worldwide airport list (about 4,000 airports with scheduled service). The remote
+ * /citySearch endpoint is tried only when local results are thin; it currently returns 500, so
+ * failures are silent.
  */
 export async function GET(request: NextRequest) {
   const q = (request.nextUrl.searchParams.get('q') ?? '').trim().slice(0, 50);
   if (q.length < 2) return NextResponse.json({ results: [] });
 
-  const local = searchAirports(q, 8);
+  const local = WORLD_AIRPORTS.search(q, 8);
   let results: LocationSuggestion[] = local;
 
   if (local.length < 3 && q.length >= 3) {
