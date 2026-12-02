@@ -9,8 +9,9 @@
   "topic": "travel-documents",
   "summary": "Before any trip, US travelers should confirm that their passport is valid for long enough, check whether the destination needs a visa or electronic travel authorization such as the UK ETA, and use a REAL ID or passport for domestic flights. Entry rules change, so always confirm with official government websites before you book.",
   "image": {
-    "src": "/images/guides/us-passport-and-entry-requirements-checklist/us-passport-and-boarding-pass.webp",
-    "alt": "US passport and boarding pass ready for an international flight"
+    "src": "/images/guides/us-passport-and-entry-requirements-checklist/us-passport-with-travel-visa-and-flag.webp",
+    "alt": "US passport with a travel visa and a small American flag",
+    "credit": "Photo: Cytis (CC0), via Wikimedia Commons"
   },
   "sections": [
     {
@@ -147,7 +148,13 @@
       "new-york-to-san-juan",
       "miami-to-rio-de-janeiro"
     ],
-    "cities": ["london", "paris", "delhi", "san-juan", "sydney"]
+    "cities": [
+      "london",
+      "paris",
+      "delhi",
+      "san-juan",
+      "sydney"
+    ]
   },
   "todo": [
     "TODO-VERIFY: ETIAS launch status and date on travel-europe.europa.eu/etias_en (was scheduled for the last quarter of 2026; text deliberately avoids a date).",

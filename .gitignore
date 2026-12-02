@@ -39,3 +39,4 @@ scripts/screenshots/
 # Original photos (large); only the optimised WebP output in public/images is committed
 images-src/*
 !images-src/README.md
+public/img/

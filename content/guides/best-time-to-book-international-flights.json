@@ -9,8 +9,9 @@
   "topic": "booking-tips",
   "summary": "For most international trips from the US, aim to book economy flights roughly two to six months before departure, and earlier for summer, Christmas and other peak periods. Short trips to Mexico and the Caribbean can usually be booked closer in. Flexible dates and shoulder-season travel matter more than the exact day you book.",
   "image": {
-    "src": "/images/guides/best-time-to-book-international-flights/passport-and-calendar-planning-international-trip.webp",
-    "alt": "Passport and calendar on a desk while planning an international trip"
+    "src": "/images/guides/best-time-to-book-international-flights/airliners-queuing-for-takeoff-at-sunset.webp",
+    "alt": "Airliners queuing for takeoff at sunset",
+    "credit": "Photo: Tony Webster (CC BY 2.0), via Wikimedia Commons"
   },
   "sections": [
     {
@@ -86,7 +87,12 @@
       "los-angeles-to-tokyo",
       "miami-to-madrid"
     ],
-    "cities": ["london", "paris", "tokyo", "delhi"]
+    "cities": [
+      "london",
+      "paris",
+      "tokyo",
+      "delhi"
+    ]
   },
   "todo": [
     "TODO-VERIFY: booking windows (2-6 months international, 1-3 months Mexico/Caribbean) are general guidance, not from our own fare data; replace with route data once enough samples exist.",

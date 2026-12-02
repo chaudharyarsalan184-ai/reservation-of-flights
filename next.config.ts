@@ -1,4 +1,5 @@
 import type { NextConfig } from 'next';
+import imageSizes from './src/lib/image-sizes.json';
 
 const securityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
@@ -26,18 +27,28 @@ const nextConfig: NextConfig = {
   cacheLife: {
     // Sampled route prices: refreshed once a day (owner decision, Phase 1).
     fares: { stale: 3600, revalidate: 86_400, expire: 172_800 },
+    // Reads of the fare snapshot store (deal grids, "from" prices): re-read every 15 minutes.
+    liveFares: { stale: 300, revalidate: 900, expire: 3600 },
     // Editorial content changes rarely.
     content: { stale: 3600, revalidate: 86_400, expire: 604_800 },
   },
+  // Images are resized at build time (scripts/image-sizes.ts) and served as static files by a
+  // custom loader, so the server never resizes or re-encodes an image at request time.
   images: {
-    formats: ['image/avif', 'image/webp'],
-    deviceSizes: [360, 414, 640, 768, 1024, 1280, 1440, 1920, 2560],
-    imageSizes: [32, 48, 64, 96, 128, 256, 384],
-    minimumCacheTTL: 2_678_400,
+    loader: 'custom',
+    loaderFile: './src/lib/image-loader.ts',
+    deviceSizes: imageSizes.deviceSizes,
+    imageSizes: imageSizes.imageSizes,
   },
   async headers() {
     return [
       { source: '/:path*', headers: securityHeaders },
+      {
+        source: '/img/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=2592000, stale-while-revalidate=604800' },
+        ],
+      },
       { source: '/search/:path*', headers: [{ key: 'X-Robots-Tag', value: 'noindex, follow' }] },
       {
         source: '/booking/:path*',

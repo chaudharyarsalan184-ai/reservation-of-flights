@@ -260,20 +260,34 @@ const gridPresets = {
   compact: 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 3xl:grid-cols-6',
 } as const;
 
+// Below sm: a horizontal scroll-snap row that bleeds to the screen edges (matches container-page gutter).
+const mobileScroll =
+  'max-sm:grid-cols-none max-sm:grid-flow-col max-sm:auto-cols-[82%] max-sm:overflow-x-auto max-sm:snap-x max-sm:snap-mandatory max-sm:-mx-[clamp(1rem,4vw,2.5rem)] max-sm:px-[clamp(1rem,4vw,2.5rem)] max-sm:scroll-px-[clamp(1rem,4vw,2.5rem)] max-sm:pb-3 max-sm:[scrollbar-width:none] max-sm:[&>li]:snap-start';
+
 /** Responsive grid that adds columns on wide screens instead of leaving empty space. */
 export function CardGrid({
   preset = 'cards',
   as: Tag = 'ul',
+  scrollOnMobile,
   className,
   children,
 }: {
   preset?: keyof typeof gridPresets;
   as?: 'ul' | 'div' | 'ol';
+  /** On phones, show one swipeable row (with the next card peeking) instead of a long stack. */
+  scrollOnMobile?: boolean;
   className?: string;
   children: ReactNode;
 }) {
   return (
-    <Tag className={cn('grid gap-4 md:gap-5 3xl:gap-6', gridPresets[preset], className)}>
+    <Tag
+      className={cn(
+        'grid gap-4 md:gap-5 3xl:gap-6',
+        gridPresets[preset],
+        scrollOnMobile && mobileScroll,
+        className,
+      )}
+    >
       {children}
     </Tag>
   );
