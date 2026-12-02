@@ -5,7 +5,8 @@ import { buttonClasses } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
 import { Skeleton } from '@/components/ui/primitives';
 import { SAMPLE_KEYS, SAMPLE_LABELS } from '@/lib/fares/sample-dates';
-import { getCheapestSample, getRouteSnapshot } from '@/lib/fares/store.server';
+import { cachedCheapestSample } from '@/lib/fares/cached.server';
+import { getRouteSnapshot } from '@/lib/fares/store.server';
 import { formatCheckedDate, formatDuration, formatLocalDate, formatPrice } from '@/lib/format';
 import { buildSearchUrl } from '@/lib/search/params';
 import type { Route } from '@content/catalog';
@@ -145,8 +146,7 @@ export function RouteFaresSkeleton() {
 
 /** "From $412" for route cards; renders nothing when there's no fresh sample. */
 export async function FromPrice({ route, className }: { route: string; className?: string }) {
-  await connection();
-  const best = getCheapestSample(route);
+  const best = await cachedCheapestSample(route);
   if (!best?.cheapest) return null;
   return (
     <span className={className}>

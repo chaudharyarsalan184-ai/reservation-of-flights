@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import type { ReactNode } from 'react';
+import { PlaneGlyph } from '@/components/home/hero-sky';
 import { Icon, type IconName } from '@/components/ui/icon';
 import { Callout } from '@/components/ui/primitives';
 import { cn } from '@/lib/cn';
@@ -26,15 +27,19 @@ export function Breadcrumbs({
   return (
     <nav aria-label="Breadcrumb" className="text-sm">
       <JsonLd data={withContext(breadcrumbList(items))} />
-      <ol className="flex flex-wrap items-center gap-x-1.5 gap-y-1">
+      {/* Phones: one scrollable line with the current page truncated; wider: wraps. */}
+      <ol className="flex items-center gap-x-1.5 max-sm:-mx-1 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-1 max-sm:whitespace-nowrap max-sm:[scrollbar-width:none] sm:flex-wrap sm:gap-y-1">
         {items.map((c, i) => {
           const last = i === items.length - 1;
           return (
-            <li key={c.href} className="flex items-center gap-1.5">
+            <li key={c.href} className="flex shrink-0 items-center gap-1.5">
               {last ? (
                 <span
                   aria-current="page"
-                  className={tone === 'inverse' ? 'text-white' : 'font-medium text-fg'}
+                  className={cn(
+                    'max-sm:max-w-[62vw] max-sm:truncate',
+                    tone === 'inverse' ? 'text-white' : 'font-medium text-fg',
+                  )}
                 >
                   {c.label}
                 </span>
@@ -118,11 +123,13 @@ export function PageHero({
         <div
           aria-hidden
           className="pointer-events-none absolute inset-0 bg-[radial-gradient(60%_90%_at_90%_0%,rgb(30_107_255/0.4),transparent_60%),radial-gradient(40%_70%_at_0%_100%,rgb(255_91_58/0.18),transparent_60%)]"
-        />
+        >
+          <PlaneGlyph className="absolute -top-4 -right-6 size-[clamp(7rem,22vw,16rem)] -rotate-[24deg] text-white/[0.06]" />
+        </div>
       ) : null}
       <div
         className={cn(
-          'relative container-page grid gap-10 py-[clamp(2rem,1.5rem+3vw,4.5rem)]',
+          'relative container-page grid gap-8 py-[clamp(1.75rem,1rem+3vw,4.5rem)] sm:gap-10',
           aside && 'lg:grid-cols-[minmax(0,1fr)_minmax(0,28rem)] lg:items-center xl:gap-16',
         )}
       >
@@ -131,25 +138,34 @@ export function PageHero({
           {eyebrow ? (
             <p
               className={cn(
-                'mt-6 text-sm font-semibold tracking-wide uppercase',
+                'mt-5 text-xs font-bold tracking-[0.12em] uppercase sm:mt-6 sm:text-sm sm:tracking-wide',
                 band ? 'text-sky-300' : 'text-link',
               )}
             >
               {eyebrow}
             </p>
           ) : null}
-          <h1 className={cn('text-h1', eyebrow ? 'mt-2' : 'mt-6', band && 'text-white')}>
+          <h1
+            className={cn(
+              'text-h1 text-balance',
+              eyebrow ? 'mt-2' : 'mt-5 sm:mt-6',
+              band && 'text-white',
+            )}
+          >
             {title}
           </h1>
           <p
-            className={cn('mt-5 max-w-[68ch] text-lead', band ? 'text-navy-100' : 'text-fg-muted')}
+            className={cn(
+              'mt-4 max-w-[68ch] text-[1.0625rem] leading-relaxed sm:mt-5 sm:text-lead',
+              band ? 'text-navy-100' : 'text-fg-muted',
+            )}
           >
             {summary}
           </p>
           {updated ? (
             <LastUpdated
               date={updated}
-              className={cn('mt-5', band ? 'text-navy-200' : 'text-fg-subtle')}
+              className={cn('mt-4 sm:mt-5', band ? 'text-navy-200' : 'text-fg-subtle')}
             />
           ) : null}
         </div>
@@ -169,7 +185,7 @@ export function ContentSections({ sections, idPrefix }: { sections: Section[]; i
           <h2 id={`${idPrefix}-${i}`} className="text-h2">
             {s.heading}
           </h2>
-          <Markdown text={s.body} className="mt-4 max-w-[72ch]" />
+          <Markdown text={s.body} className="mt-4 max-w-[72ch] text-[1.0625rem] leading-[1.7]" />
         </section>
       ))}
     </>

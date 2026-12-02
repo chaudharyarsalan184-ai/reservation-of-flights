@@ -113,6 +113,11 @@ async function refreshStale() {
   }
 }
 
+/** Start the background sampler (called from instrumentation at server boot). */
+export function startFareSampler() {
+  ensureStarted();
+}
+
 function ensureStarted() {
   if (state.started || !samplingEnabled()) return;
   state.started = true;

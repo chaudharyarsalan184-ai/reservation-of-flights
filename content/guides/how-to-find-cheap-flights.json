@@ -9,8 +9,9 @@
   "topic": "money-saving",
   "summary": "The most reliable way to find cheap flights is to stay flexible: compare several travel dates, check nearby airports, book international trips a few months ahead and avoid peak holiday weeks. Always compare the total price, including bags and seat fees, and read the fare rules before you commit.",
   "image": {
-    "src": "/images/guides/how-to-find-cheap-flights/traveler-comparing-flight-prices-on-laptop.webp",
-    "alt": "Traveler comparing flight prices on a laptop"
+    "src": "/images/guides/how-to-find-cheap-flights/airport-departures-board.webp",
+    "alt": "Departures board listing flights in an airport terminal",
+    "credit": "Photo: w_lemay (CC0), via Wikimedia Commons"
   },
   "sections": [
     {
@@ -110,7 +111,10 @@
       "chicago-to-delhi",
       "new-york-to-cancun"
     ],
-    "cities": ["london", "cancun"]
+    "cities": [
+      "london",
+      "cancun"
+    ]
   },
   "todo": [
     "TODO-VERIFY: DOT 24-hour hold/cancel rule wording (14 CFR 259.5) and that the transportation.gov/individuals/aviation-consumer-protection/refunds URL still resolves.",

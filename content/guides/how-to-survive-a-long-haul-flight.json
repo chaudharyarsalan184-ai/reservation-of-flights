@@ -9,8 +9,9 @@
   "topic": "booking-tips",
   "summary": "To get through a long-haul flight comfortably, choose your flight and seat carefully, pack a small comfort kit, drink water, move around regularly to reduce the risk of blood clots, and shift your sleep toward your destination's time zone. Plan your first day so you stay awake until local bedtime.",
   "image": {
-    "src": "/images/guides/how-to-survive-a-long-haul-flight/passenger-resting-on-long-haul-flight.webp",
-    "alt": "Passenger resting with a neck pillow on a long-haul flight"
+    "src": "/images/guides/how-to-survive-a-long-haul-flight/view-from-airplane-window-above-the-clouds.webp",
+    "alt": "View from an airplane window above a bright sea of clouds",
+    "credit": "Photo: Tim Gouw (CC0), via Wikimedia Commons"
   },
   "sections": [
     {
@@ -77,7 +78,12 @@
       "los-angeles-to-tokyo",
       "new-york-to-dubai"
     ],
-    "cities": ["sydney", "tokyo", "delhi", "dubai"]
+    "cities": [
+      "sydney",
+      "tokyo",
+      "delhi",
+      "dubai"
+    ]
   },
   "todo": [
     "TODO-VERIFY: link a specific CDC page on blood clots and travel, and the CDC Yellow Book jet lag chapter, once exact URLs are confirmed.",

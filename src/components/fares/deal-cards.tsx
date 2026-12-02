@@ -1,11 +1,11 @@
 import Link from 'next/link';
-import { connection } from 'next/server';
 import { airlineName } from '@content/airline-index';
 import { buttonClasses } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
 import { Badge, Card, CardGrid, Skeleton } from '@/components/ui/primitives';
 import { DEAL_CATEGORIES, urls } from '@/lib/catalog';
-import { liveDeals, type LiveDeal } from '@/lib/fares/deals.server';
+import { cachedLiveDeals } from '@/lib/fares/cached.server';
+import type { LiveDeal } from '@/lib/fares/deals.server';
 import { formatCheckedDate, formatLocalDate, formatPrice } from '@/lib/format';
 
 /**
@@ -59,23 +59,24 @@ export function DealCard({ d, showCategory }: { d: LiveDeal; showCategory?: bool
   );
 }
 
-/** Live deal grid. Renders `empty` when no deal currently has a fresh price. */
+/** Live deal grid (cached, refreshed every 15 minutes; see cached.server.ts). Renders `empty` when no deal currently has a fresh price. */
 export async function DealGrid({
   category,
   limit,
   showCategory,
+  scrollOnMobile,
   empty,
 }: {
   category?: string;
   limit?: number;
   showCategory?: boolean;
+  scrollOnMobile?: boolean;
   empty?: React.ReactNode;
 }) {
-  await connection();
-  const deals = liveDeals(category).slice(0, limit);
+  const deals = (await cachedLiveDeals(category)).slice(0, limit);
   if (!deals.length) return <>{empty ?? null}</>;
   return (
-    <CardGrid preset="cards">
+    <CardGrid preset="cards" scrollOnMobile={scrollOnMobile}>
       {deals.map((d) => (
         <li key={d.deal.slug}>
           <DealCard d={d} showCategory={showCategory} />

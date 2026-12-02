@@ -144,15 +144,18 @@ export default function HomePage() {
       <div className="relative z-10 container-page -mt-6 sm:-mt-10">
         <ul className="grid grid-cols-2 gap-px overflow-hidden rounded-[var(--radius-card)] border border-border bg-border shadow-raised lg:grid-cols-4">
           {FACTS.map((f) => (
-            <li key={f.title} className="flex items-center gap-3 bg-surface p-4 sm:gap-4 sm:p-5">
-              <span className="grid size-11 shrink-0 place-items-center rounded-2xl bg-primary-soft text-link">
-                <Icon name={f.icon} size={22} />
+            <li
+              key={f.title}
+              className="flex flex-col items-start gap-2.5 bg-surface p-4 sm:flex-row sm:items-center sm:gap-4 sm:p-5"
+            >
+              <span className="grid size-9 shrink-0 place-items-center rounded-xl bg-primary-soft text-link sm:size-11 sm:rounded-2xl">
+                <Icon name={f.icon} size={20} />
               </span>
               <span className="min-w-0">
-                <span className="block font-display text-lg leading-tight font-extrabold sm:text-xl">
+                <span className="block font-display text-base leading-tight font-extrabold sm:text-xl">
                   {f.title}
                 </span>
-                <span className="block text-sm text-fg-muted">{f.body}</span>
+                <span className="mt-0.5 block text-sm leading-snug text-fg-muted">{f.body}</span>
               </span>
             </li>
           ))}
@@ -170,7 +173,7 @@ export default function HomePage() {
             </ButtonLink>
           }
         />
-        <CardGrid preset="compact">
+        <CardGrid preset="compact" scrollOnMobile>
           {popular.map((r) => {
             const rc = content.route(r.slug);
             return (
@@ -215,6 +218,7 @@ export default function HomePage() {
           <DealGrid
             limit={8}
             showCategory
+            scrollOnMobile
             empty={<NoDealsMessage text="We're re-checking today's fares." />}
           />
         </Suspense>

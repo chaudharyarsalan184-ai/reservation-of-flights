@@ -216,11 +216,39 @@
     "blurDataURL": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAQAgCdASoQAAoAA4BaJQBOgB09Tuz1RpQAAP7B7ijSoZtHiadLd+SVVnOaPEfrZ91BQX5ka9XdOjyMRDm7BE8NEWAMqFT5d80UC9MCFL96lTRNKXNl2WE3xALyMI18hvnPpAAA",
     "sourceHash": "c98e4fd8bd800b0e"
   },
+  "/images/guides/best-time-to-book-international-flights/airliners-queuing-for-takeoff-at-sunset.webp": {
+    "width": 1920,
+    "height": 1440,
+    "bytes": 144950,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAwAA4BaJZgCdAEPgvs00gAA/sSyHv+UvS9qvr1PYkFjSXguvDn0vW4qakrla1K8oyZEEd6wAA==",
+    "sourceHash": "191f1a24db6a48fe"
+  },
+  "/images/guides/how-to-find-cheap-flights/airport-departures-board.webp": {
+    "width": 1920,
+    "height": 1440,
+    "bytes": 333006,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQAAwAA4BaJYwCdAYtpafN7xNwAP5Jcln7qNFjV5Pp6zbm/5mBiDWxgZ90r1vICx6y/yOQdyRSCfWXPgNpJ0GWEsmzfkSdmumTQWV4KhUsUyPnuHwFV4EAAAA=",
+    "sourceHash": "a1dbf2efda2a00c2"
+  },
+  "/images/guides/how-to-survive-a-long-haul-flight/view-from-airplane-window-above-the-clouds.webp": {
+    "width": 1920,
+    "height": 1280,
+    "bytes": 117302,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAsAA4BaJYwCdAEDfWk+HAAA/u+bj0fVBZUlj/f5AmYTJq/SCpwSlQAtZ0NLKXnwpdKwqprpHP6WCF+qdcVnWAH9elIfWLAAAA==",
+    "sourceHash": "3a7c226a87b6e7b2"
+  },
   "/images/guides/navigating-jfk-airport/jfk-airport-departures-hall.webp": {
     "width": 1920,
     "height": 1280,
     "bytes": 224328,
     "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAQCdASoQAAsAA4BaJZQAAj2uzbmIAPiyQ32TT/giNXKRiFrJeVMsvKOjDlsTWdCeocSrk548pmzq2iUqUeg5Qkds8EvV7D+HLKmkjb3WAQMAAAA=",
     "sourceHash": "a25d2da296ae1624"
+  },
+  "/images/guides/us-passport-and-entry-requirements-checklist/us-passport-with-travel-visa-and-flag.webp": {
+    "width": 1920,
+    "height": 1280,
+    "bytes": 438796,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAsAA4BaJaACdAE131pu+0sAAP7wdnfjOlPsPIxns3uXgOOPmYmF850yOa+5AjOAfNOlzZtzVAtS9UlijB3ffQkF4WxnRVkvUqahe+tnvEAAAAA=",
+    "sourceHash": "e77c53c63a7365fa"
   }
 }

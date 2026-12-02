@@ -73,11 +73,11 @@ Recommended size: landscape, at least 1800 × 1000.
 
 | Status | Page | Put the original at | Alt text | Credit |
 |---|---|---|---|---|
-| Needed | Best Time to Book International Flights | `images-src/guides/best-time-to-book-international-flights/passport-and-calendar-planning-international-trip.jpg` | Passport and calendar on a desk while planning an international trip | — |
-| Needed | How to Find Cheap Flights: A Practical Guide | `images-src/guides/how-to-find-cheap-flights/traveler-comparing-flight-prices-on-laptop.jpg` | Traveler comparing flight prices on a laptop | — |
-| Needed | How to Survive a Long-Haul Flight | `images-src/guides/how-to-survive-a-long-haul-flight/passenger-resting-on-long-haul-flight.jpg` | Passenger resting with a neck pillow on a long-haul flight | — |
+| Done | Best Time to Book International Flights | `images-src/guides/best-time-to-book-international-flights/airliners-queuing-for-takeoff-at-sunset.jpg` | Airliners queuing for takeoff at sunset | Photo: Tony Webster (CC BY 2.0), via Wikimedia Commons |
+| Done | How to Find Cheap Flights: A Practical Guide | `images-src/guides/how-to-find-cheap-flights/airport-departures-board.jpg` | Departures board listing flights in an airport terminal | Photo: w_lemay (CC0), via Wikimedia Commons |
+| Done | How to Survive a Long-Haul Flight | `images-src/guides/how-to-survive-a-long-haul-flight/view-from-airplane-window-above-the-clouds.jpg` | View from an airplane window above a bright sea of clouds | Photo: Tim Gouw (CC0), via Wikimedia Commons |
 | Done | Navigating JFK Airport: Terminals, Transit and Tips | `images-src/guides/navigating-jfk-airport/jfk-airport-departures-hall.jpg` | Departures hall at JFK Airport in New York | Photo: Quintin Soloviev (CC BY 4.0), via Wikimedia Commons |
-| Needed | US Passport and Entry Requirements Checklist | `images-src/guides/us-passport-and-entry-requirements-checklist/us-passport-and-boarding-pass.jpg` | US passport and boarding pass ready for an international flight | — |
+| Done | US Passport and Entry Requirements Checklist | `images-src/guides/us-passport-and-entry-requirements-checklist/us-passport-with-travel-visa-and-flag.jpg` | US passport with a travel visa and a small American flag | Photo: Cytis (CC0), via Wikimedia Commons |
 
 Recommended size: landscape, at least 1600 × 900 (16:9).
 
