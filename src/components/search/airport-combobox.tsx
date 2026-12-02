@@ -1,10 +1,15 @@
 'use client';
 
 import { clsx } from 'clsx';
-import { useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useId, useMemo, useRef, useState, type KeyboardEvent } from 'react';
 import { Icon, type IconName } from '@/components/ui/icon';
 import type { LocationSuggestion } from '@/lib/api/types';
-import { findAirport, searchAirports } from '@/lib/search/airports';
+import {
+  findAirport,
+  loadAllAirports,
+  searchAirports,
+  type AirportSearch,
+} from '@/lib/search/airports';
 
 export interface AirportValue {
   iata: string;
@@ -24,7 +29,9 @@ const label = (v: AirportValue) => `${v.city} (${v.iata})`;
 
 /**
  * Accessible airport autocomplete (WAI-ARIA combobox with listbox popup).
- * Searches the 182-airport index instantly in the browser by city, airport name or IATA code.
+ * Searches in the browser by city, airport name, IATA code or old name: the bundled 182-airport
+ * index answers instantly, and the worldwide list (~4,000 airports) is fetched the first time a
+ * field is focused and takes over as soon as it arrives.
  * Keyboard: ArrowUp/Down to move, Enter to choose, Escape to close.
  */
 export function AirportCombobox({
@@ -50,10 +57,30 @@ export function AirportCombobox({
   const [query, setQuery] = useState<string | null>(null); // null = showing the selected value
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(0);
+  const [full, setFull] = useState<AirportSearch | null>(null);
+  const ensureFull = () => {
+    if (!full) void loadAllAirports().then(setFull);
+  };
 
+  // A code from the URL that the bundled index does not know (name === ''): fetch the full
+  // list straight away so the field shows the city instead of the bare code.
+  const unresolved = value !== null && value.name === '';
+  useEffect(() => {
+    if (unresolved) ensureFull();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [unresolved]);
+  useEffect(() => {
+    if (!full || !value || value.name !== '') return;
+    const a = full.find(value.iata);
+    if (a) onChange({ iata: a.iata, city: a.city, name: a.name });
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [full, value?.iata]);
+
+  const search = full?.search ?? searchAirports;
+  const find = full?.find ?? findAirport;
   const results: LocationSuggestion[] = useMemo(
-    () => (query ? searchAirports(query, 8) : []),
-    [query],
+    () => (query ? search(query, 8) : []),
+    [query, search],
   );
   const showList = open && query !== null && query.trim().length >= 2;
 
@@ -111,11 +138,13 @@ export function AirportCombobox({
           placeholder={placeholder}
           value={display}
           onChange={(e) => {
+            ensureFull();
             setQuery(e.target.value);
             setActive(0);
             setOpen(true);
           }}
           onFocus={(e) => {
+            ensureFull();
             // Select the current text so typing replaces it.
             e.currentTarget.select();
           }}
@@ -124,7 +153,7 @@ export function AirportCombobox({
             setTimeout(() => {
               setOpen(false);
               if (query !== null) {
-                const exact = query.trim().length === 3 ? findAirport(query.trim()) : null;
+                const exact = query.trim().length === 3 ? find(query.trim()) : null;
                 if (exact) onChange({ iata: exact.iata, city: exact.city, name: exact.name });
                 setQuery(null);
               }

@@ -7,7 +7,7 @@ import { BookingFlowClient } from '@/components/booking/booking-flow-client';
 import { buttonClasses } from '@/components/ui/button';
 import { Skeleton } from '@/components/ui/primitives';
 import { getSession } from '@/lib/booking/session.server';
-import { airportCityName } from '@/lib/catalog';
+import { airportCityLabel } from '@/lib/search/airports-all.server';
 import { buildSearchUrl } from '@/lib/search/params';
 
 export const metadata: Metadata = {
@@ -44,7 +44,7 @@ async function Booking({ params }: Props) {
         <div className="container-wide py-6">
           <p className="text-sm font-semibold text-link">Booking request</p>
           <h1 className="mt-1 text-h2">
-            {airportCityName(search.from)} to {airportCityName(search.to)}
+            {airportCityLabel(search.from)} to {airportCityLabel(search.to)}
           </h1>
           <Link
             href={buildSearchUrl(search)}
