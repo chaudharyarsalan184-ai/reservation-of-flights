@@ -61,6 +61,10 @@ export default function DealsHubPage() {
         </section>
         <section aria-labelledby="all-deals">
           <SectionTitle id="all-deals">Today&apos;s lowest fares</SectionTitle>
+          <p className="mt-2 max-w-[72ch] text-fg-muted">
+            Round-trip economy fares for one adult. Open a deal to see live prices for the same
+            dates.
+          </p>
           <div className="mt-6">
             <Suspense fallback={<DealGridSkeleton count={8} />}>
               <DealGrid

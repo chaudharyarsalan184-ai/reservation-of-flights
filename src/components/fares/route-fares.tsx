@@ -5,7 +5,7 @@ import { buttonClasses } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
 import { Badge, Skeleton } from '@/components/ui/primitives';
 import { cachedCheapestSample } from '@/lib/fares/cached.server';
-import { SAMPLE_KEYS, SAMPLE_LABELS } from '@/lib/fares/sample-dates';
+import { SAMPLE_KEYS, SAMPLE_LABELS, sampleDates } from '@/lib/fares/sample-dates';
 import { getRouteSnapshot } from '@/lib/fares/store.server';
 import { formatCheckedDate, formatDuration, formatLocalDate, formatPrice } from '@/lib/format';
 import { buildSearchUrl } from '@/lib/search/params';
@@ -14,7 +14,8 @@ import type { Route } from '@content/catalog';
 /**
  * Deals on a route page: the cheapest fare we saw for each of the three sampled date pairs,
  * as cards whose "View deal" opens live search for exactly those dates. Rendered at request
- * time (connection()) inside <Suspense>. No fresh data -> no price, never a stale or made-up one.
+ * time (connection()) inside <Suspense>. The three cards always show; without fresh data a card
+ * has no price (never a stale or made-up one) and "View deal" still opens live search for its dates.
  */
 export async function RouteFares({
   route,
@@ -28,46 +29,38 @@ export async function RouteFares({
   await connection();
   const snap = getRouteSnapshot(route.slug);
 
-  if (!snap) {
-    return (
-      <div className="rounded-[var(--radius-card)] border border-border bg-surface p-6">
-        <p className="font-semibold">We haven&apos;t checked fares for this route in the last day.</p>
-        <p className="mt-1 text-fg-muted">
-          Search your dates to see live prices from {fromName} to {toName}.
-        </p>
-        <Link
-          href={buildSearchUrl({ from: route.fromIata, to: route.toIata })}
-          className={buttonClasses('cta', 'md', 'mt-4')}
-        >
-          <Icon name="search" /> Search live fares
-        </Link>
-      </div>
-    );
-  }
-
-  const rows = SAMPLE_KEYS.map((key) => ({ key, s: snap.samples[key] })).filter((r) => r.s);
-  const carriers = [...new Set(rows.flatMap((r) => r.s!.carriers))].slice(0, 8);
-  const lowest = Math.min(...rows.map((r) => r.s!.cheapest?.price ?? Infinity));
+  const today = new Date().toISOString().slice(0, 10);
+  const rows = SAMPLE_KEYS.map((key) => {
+    const s = snap?.samples[key];
+    const fresh = s && s.depart > today ? s : null;
+    return { key, s: fresh, dates: fresh ?? sampleDates(key) };
+  });
+  const sampled = rows.flatMap((r) => (r.s ? [r.s] : []));
+  const carriers = [...new Set(sampled.flatMap((s) => s.carriers))].slice(0, 8);
+  const lowest = Math.min(...sampled.map((s) => s.cheapest?.price ?? Infinity));
+  const nonstop = Math.min(...sampled.map((s) => s.fastestNonstopMinutes ?? Infinity));
 
   return (
     <div className="flex flex-col gap-4">
       <ul className="grid gap-4 md:grid-cols-3">
-        {rows.map(({ key, s }) => {
-          const c = s!.cheapest;
+        {rows.map(({ key, s, dates }) => {
+          const c = s?.cheapest ?? null;
           const best = c !== null && c.price === lowest;
           return (
             <li key={key}>
               <article
                 className={`relative flex h-full flex-col rounded-[var(--radius-card)] border bg-surface p-5 shadow-card ${best ? 'border-primary ring-2 ring-primary/15' : 'border-border'}`}
               >
-                <div className="flex items-center justify-between gap-2">
-                  <p className="text-sm font-semibold text-fg-muted">{SAMPLE_LABELS[key]}</p>
-                  {best ? <Badge tone="coral">Lowest fare</Badge> : null}
-                </div>
+                {best ? (
+                  <Badge tone="coral" className="absolute -top-3 left-5 shadow-card">
+                    Lowest fare
+                  </Badge>
+                ) : null}
+                <p className="text-sm font-semibold text-fg-muted">{SAMPLE_LABELS[key]}</p>
                 <p className="mt-2 flex items-center gap-1.5 text-sm text-fg-muted">
                   <Icon name="calendar" size={16} />
-                  {formatLocalDate(s!.depart, { weekday: undefined })} –{' '}
-                  {formatLocalDate(s!.return, { weekday: undefined })}
+                  {formatLocalDate(dates.depart, { weekday: undefined })} –{' '}
+                  {formatLocalDate(dates.return, { weekday: undefined })}
                 </p>
                 {c ? (
                   <>
@@ -82,14 +75,20 @@ export async function RouteFares({
                     </p>
                   </>
                 ) : (
-                  <p className="mt-3 flex-1 text-sm text-fg-muted">No fare found for these dates.</p>
+                  <>
+                    <p className="mt-3 text-xs text-fg-subtle">Round trip, per adult</p>
+                    <p className="font-display text-xl font-extrabold">See today&apos;s price</p>
+                    <p className="mt-1 flex-1 text-sm text-fg-muted">
+                      {fromName} to {toName} · 7 nights
+                    </p>
+                  </>
                 )}
                 <Link
                   href={buildSearchUrl({
                     from: route.fromIata,
                     to: route.toIata,
-                    depart: s!.depart,
-                    return: s!.return,
+                    depart: dates.depart,
+                    return: dates.return,
                   })}
                   className={buttonClasses(best ? 'cta' : 'primary', 'md', 'mt-4 w-full')}
                 >
@@ -101,9 +100,16 @@ export async function RouteFares({
         })}
       </ul>
       <p className="text-sm text-fg-muted">
-        Lowest round-trip economy fare for 1 adult, taxes included, for a 7-night trip. Prices last
-        checked on <time dateTime={snap.checkedAt}>{formatCheckedDate(snap.checkedAt)}</time>; fares
-        change constantly and the live search shows what is bookable now.
+        {snap && sampled.length ? (
+          <>
+            Lowest round-trip economy fare for 1 adult, taxes included, for a 7-night trip. Prices
+            last checked on{' '}
+            <time dateTime={snap.checkedAt}>{formatCheckedDate(snap.checkedAt)}</time>; fares change
+            constantly and the live search shows what is bookable now.
+          </>
+        ) : (
+          'Round-trip economy deals for 1 adult on a 7-night trip. Open a deal to see live prices; fares change constantly.'
+        )}
         {carriers.length ? (
           <>
             {' '}
@@ -111,9 +117,7 @@ export async function RouteFares({
             {carriers.map((c) => airlineName(c)).join(', ')}.
           </>
         ) : null}
-        {rows.some((r) => r.s!.fastestNonstopMinutes)
-          ? ` Fastest nonstop we saw: ${formatDuration(Math.min(...rows.map((r) => r.s!.fastestNonstopMinutes ?? Infinity)))}.`
-          : ''}
+        {Number.isFinite(nonstop) ? ` Fastest nonstop we saw: ${formatDuration(nonstop)}.` : ''}
       </p>
     </div>
   );
