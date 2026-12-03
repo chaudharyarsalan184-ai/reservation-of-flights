@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "atlanta",
+  "updated": "2026-12-03",
+  "summary": "Atlanta is best visited from late March to May and September to early November, when highs range from the 60s to the low 80s °F and dogwoods or fall colors are out. Flights land at Hartsfield-Jackson (ATL), the world's busiest airport, linked to downtown and Midtown by MARTA rail in about 20 minutes.",
+  "overview": "Atlanta is the capital of Georgia and the economic heart of the Southeast, a leafy city of hills, skyscrapers and distinct neighborhoods. It is the birthplace of Martin Luther King Jr. and a center of the civil rights movement, the home of Coca-Cola and CNN, and a hub for hip-hop, film production and Southern food from fried chicken to modern farm-to-table dining.\n\n**Hartsfield-Jackson Atlanta International Airport (ATL)** is the world's busiest airport by passengers and Delta's main hub, with nonstop flights to London, Paris, Cancún and more than 70 other international destinations. It is also one of the easiest big airports to reach from downtown, thanks to a MARTA rail station inside the Domestic Terminal. Two to three days covers Atlanta's main sights.",
+  "bestTimeToVisit": "**Late March to May** is the prettiest season, when dogwoods and azaleas bloom across the city, the Atlanta Dogwood Festival fills Piedmont Park and highs sit in the 70s °F. Pollen counts are very high in early April, so allergy sufferers should pack medication. **September to early November** brings warm, drier days, college football weekends and fall color along the BeltLine.\n\n**June to August** is hot and humid, with highs around 90 °F and frequent afternoon thunderstorms, though the Georgia Aquarium and the many museums are air-conditioned escapes. **Winter (December to February)** is mild, with highs in the 50s °F, few crowds and the occasional cold snap or rare ice storm.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Hartsfield-Jackson Atlanta International Airport",
+    "months": [
+      { "month": "Jan", "highF": 53, "lowF": 35, "rainyDays": 11 },
+      { "month": "Feb", "highF": 58, "lowF": 38, "rainyDays": 10 },
+      { "month": "Mar", "highF": 66, "lowF": 45, "rainyDays": 10 },
+      { "month": "Apr", "highF": 74, "lowF": 52, "rainyDays": 9 },
+      { "month": "May", "highF": 81, "lowF": 61, "rainyDays": 9 },
+      { "month": "Jun", "highF": 87, "lowF": 69, "rainyDays": 11 },
+      { "month": "Jul", "highF": 90, "lowF": 72, "rainyDays": 12 },
+      { "month": "Aug", "highF": 88, "lowF": 71, "rainyDays": 10 },
+      { "month": "Sep", "highF": 83, "lowF": 65, "rainyDays": 7 },
+      { "month": "Oct", "highF": 73, "lowF": 54, "rainyDays": 7 },
+      { "month": "Nov", "highF": 63, "lowF": 44, "rainyDays": 8 },
+      { "month": "Dec", "highF": 55, "lowF": 38, "rainyDays": 11 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Georgia Aquarium",
+      "description": "One of the largest aquariums in the world, with whale sharks and manta rays in a 6.3-million-gallon tank, beluga whales and a dolphin show. Book timed tickets online, especially on weekends."
+    },
+    {
+      "name": "Martin Luther King Jr. National Historical Park",
+      "description": "Dr. King's birth home, the original Ebenezer Baptist Church where he preached, his and Coretta Scott King's tomb and a visitor center on Auburn Avenue in the Sweet Auburn district. Free to visit."
+    },
+    {
+      "name": "World of Coca-Cola",
+      "description": "A museum of the hometown brand next to the aquarium at Centennial Olympic Park, with vintage advertising, the vault said to hold the secret formula and a tasting room of sodas from around the world."
+    },
+    {
+      "name": "Atlanta BeltLine Eastside Trail and Ponce City Market",
+      "description": "A converted rail corridor turned walking and cycling trail lined with murals, breweries and restaurants, leading to the huge food hall and rooftop amusement park at Ponce City Market."
+    },
+    {
+      "name": "Piedmont Park and the Atlanta Botanical Garden",
+      "description": "Midtown's main park, with skyline views across Lake Clara Meer, the Dogwood Festival in April and, next door, the Botanical Garden's canopy walk and giant plant sculptures."
+    },
+    {
+      "name": "High Museum of Art",
+      "description": "The Southeast's leading art museum, in a Richard Meier-designed building in Midtown, with strong American, African and folk art collections and a popular Friday evening series."
+    },
+    {
+      "name": "Centennial Olympic Park and downtown attractions",
+      "description": "The legacy park from the 1996 Olympics, with the Fountain of Rings, the SkyView Ferris wheel, the College Football Hall of Fame and the National Center for Civil and Human Rights all within a few blocks."
+    },
+    {
+      "name": "Stone Mountain Park",
+      "description": "About 16 miles east, a granite monolith you can hike or ride a cable car up for views across the metro area, with lakes, trails and a seasonal laser show."
+    }
+  ],
+  "gettingAround": "**MARTA** rail is Atlanta's biggest advantage for visitors: four lines (Red, Gold, Blue and Green) link the airport, downtown, Midtown, Buckhead and the eastern neighborhoods. Pay with a Breeze card or Breeze ticket, or tap a contactless card or phone at the gate. MARTA buses and the Atlanta Streetcar loop downtown fill some gaps.\n\n- **From ATL:** the **MARTA station is inside the Domestic Terminal**; Red and Gold line trains reach Five Points downtown in about 20 minutes and Midtown in about 25. If you arrive at the International Terminal, take the free Plane Train or the terminal shuttle to the Domestic Terminal first. Taxis and ride-shares to downtown take 20–30 minutes. See our [Hartsfield-Jackson Atlanta International Airport guide](/airports/hartsfield-jackson-atlanta-international-airport-atl/).\n- **Walking** works in downtown, Midtown and along the BeltLine, but many neighborhoods are hilly and spread out.\n- **Ride-shares** are the practical way to reach Buckhead restaurants, Little Five Points or Decatur in the evening.\n- A **rental car** is only needed for Stone Mountain or trips into the North Georgia mountains; Atlanta traffic is notoriously heavy at rush hour.",
+  "costs": [
+    {
+      "item": "MARTA rail or bus single ride",
+      "cost": "About $2.50 (estimate), including from the airport"
+    },
+    {
+      "item": "Taxi or ride-share from ATL to downtown",
+      "cost": "Roughly $35–50 (estimate); MARTA from the terminal is far cheaper"
+    },
+    {
+      "item": "Georgia Aquarium adult ticket",
+      "cost": "About $45–60 depending on date (estimate)"
+    },
+    {
+      "item": "High Museum of Art adult ticket",
+      "cost": "About $23 (estimate); the King historical park is free"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $30–55 (estimate)"
+    },
+    {
+      "item": "Mid-range hotel in Midtown or downtown, per night",
+      "cost": "About $150–280 (estimate), higher during major conventions and sporting events"
+    }
+  ],
+  "tips": [
+    "Take MARTA from the airport: the station is inside the Domestic Terminal and a single fare gets you downtown or to Midtown in about 20–25 minutes, avoiding traffic on I-85.",
+    "Book Georgia Aquarium tickets online for a timed slot, and visit on a weekday morning for the smallest crowds.",
+    "Stay in Midtown for the best mix of MARTA access, walkable restaurants, Piedmont Park and the High Museum.",
+    "Check the events calendar: Dragon Con, major college football games and large conventions can double hotel rates.",
+    "Allow for Atlanta's famously heavy traffic if you are driving, especially on the Downtown Connector between 4 and 7 pm.",
+    "If you have an international connection at ATL, remember that the International Terminal (Concourse F) is a long train ride from the domestic concourses; allow plenty of time."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Atlanta?",
+      "a": "April and October are usually the best months, with comfortable temperatures, blooming dogwoods or fall color and plenty of festivals. Summer is hot and humid."
+    },
+    {
+      "q": "How do I get from Atlanta Airport to downtown?",
+      "a": "MARTA Red and Gold line trains leave from the station inside the Domestic Terminal and reach downtown in about 20 minutes. Taxis and ride-shares take 20–30 minutes. See our [ATL airport guide](/airports/hartsfield-jackson-atlanta-international-airport-atl/)."
+    },
+    {
+      "q": "How many days do you need in Atlanta?",
+      "a": "Two to three days covers the aquarium, World of Coca-Cola, the King historical park, the BeltLine and Midtown's museums. Add a day for Stone Mountain or a Braves game."
+    },
+    {
+      "q": "Which nonstop international flights leave from Atlanta?",
+      "a": "ATL is Delta's largest hub and a major international gateway. Popular nonstop routes include [Atlanta to London](/flights/atlanta-to-london/), [Atlanta to Paris](/flights/atlanta-to-paris/) and [Atlanta to Cancún](/flights/atlanta-to-cancun/), plus many destinations across Europe, Latin America, Africa and Asia. Browse [all flights](/flights/) for more."
+    },
+    {
+      "q": "Is Atlanta a good connecting airport?",
+      "a": "Yes. ATL is the busiest airport in the world and connects to almost every US city, which is why so many trips route through it. Connections between domestic and international concourses take time, so avoid very short layovers. See our [United States](/destinations/north-america/united-states/) guide."
+    },
+    {
+      "q": "Is Atlanta walkable without a car?",
+      "a": "Downtown, Midtown and the BeltLine corridor are walkable and well served by MARTA, so a car is unnecessary for a short city break. For Stone Mountain or the suburbs, rent a car or use ride-shares."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for Atlanta Hartsfield-Jackson.",
+    "TODO-VERIFY: MARTA fare and Airport–Five Points and Airport–Midtown journey times; Plane Train/shuttle access from the International Terminal to the MARTA station.",
+    "TODO-VERIFY: Georgia Aquarium and High Museum ticket prices; aquarium tank volume.",
+    "TODO-VERIFY: ATL international destination count and 'world's busiest airport' status for the current year.",
+    "TODO-VERIFY: hotel, dining and taxi cost estimates.",
+    "TODO-VERIFY: Stone Mountain distance from downtown."
+  ]
+}

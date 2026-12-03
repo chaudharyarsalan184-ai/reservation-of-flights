@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "tel-aviv",
+  "updated": "2026-12-03",
+  "summary": "Tel Aviv is best visited from April to June and September to November, when highs are in the 70s and low 80s °F with little rain. Flights land at Ben Gurion Airport (TLV), about 20 minutes from the center by train, and visitors get around on foot, by bus, light rail and shared e-scooters.",
+  "overview": "Tel Aviv is Israel's cultural and business capital, a Mediterranean city known for its beaches, nightlife, Bauhaus architecture and food scene. The modern city sits next to **Jaffa (Yafo)**, an ancient port with a flea market, stone alleys and a working harbor. Neighborhoods such as **Neve Tzedek**, **Florentin** and the **Rothschild Boulevard** area are walkable and packed with cafés, bars and small galleries.\n\nThe city is compact: most visitors spend their days between the beachfront promenade, Carmel Market and the old town of Jaffa, and use Tel Aviv as a base for day trips to Jerusalem, Caesarea and the Dead Sea. Read more about the country on our [Israel page](/destinations/asia/israel/).",
+  "bestTimeToVisit": "**April to June** and **September to November** are the most comfortable months, with warm, mostly dry weather and sea temperatures pleasant for swimming from roughly May onward.\n\n**July and August** are hot and humid, with highs near 90 °F and very warm nights, but the beaches are at their liveliest. **December to February** is the rainy season, with highs in the mid 60s °F; rain usually comes in short, heavy bursts between sunny days.\n\nMajor Jewish holidays affect prices and opening hours: **Passover** (March or April), **Rosh Hashanah and Yom Kippur** (September or October) and **Sukkot**. Hotels fill and public transport stops entirely on Yom Kippur. Check the holiday dates for your travel year before booking.",
+  "climate": {
+    "source": "Approximate averages based on Israel Meteorological Service climate normals for the Tel Aviv coast",
+    "months": [
+      { "month": "Jan", "highF": 65, "lowF": 50, "rainyDays": 11 },
+      { "month": "Feb", "highF": 66, "lowF": 50, "rainyDays": 9 },
+      { "month": "Mar", "highF": 70, "lowF": 54, "rainyDays": 6 },
+      { "month": "Apr", "highF": 76, "lowF": 58, "rainyDays": 2 },
+      { "month": "May", "highF": 81, "lowF": 64, "rainyDays": 1 },
+      { "month": "Jun", "highF": 85, "lowF": 70, "rainyDays": 0 },
+      { "month": "Jul", "highF": 88, "lowF": 75, "rainyDays": 0 },
+      { "month": "Aug", "highF": 89, "lowF": 76, "rainyDays": 0 },
+      { "month": "Sep", "highF": 87, "lowF": 73, "rainyDays": 0 },
+      { "month": "Oct", "highF": 83, "lowF": 67, "rainyDays": 2 },
+      { "month": "Nov", "highF": 76, "lowF": 59, "rainyDays": 6 },
+      { "month": "Dec", "highF": 68, "lowF": 53, "rainyDays": 10 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Old Jaffa and the Jaffa Flea Market",
+      "description": "The ancient port city at the southern end of the beachfront, with restored stone lanes, artists' studios, the Clock Tower, St. Peter's Church and the lively Shuk HaPishpeshim flea market."
+    },
+    {
+      "name": "Tel Aviv beaches and the Tayelet promenade",
+      "description": "About eight miles of sandy beach along a continuous promenade. Gordon and Frishman beaches are central and busy; Hilton Beach is popular with surfers; Metzitzim is calmer and family-friendly."
+    },
+    {
+      "name": "Carmel Market (Shuk HaCarmel)",
+      "description": "The city's main open-air market, selling produce, spices, halva, baked goods and street food. Come hungry and visit before midday on Friday for the pre-Shabbat rush."
+    },
+    {
+      "name": "Rothschild Boulevard and the White City",
+      "description": "A tree-lined boulevard through the heart of the UNESCO-listed White City, home to the world's largest concentration of 1930s Bauhaus-style buildings. Independence Hall is at number 16."
+    },
+    {
+      "name": "Neve Tzedek",
+      "description": "Tel Aviv's oldest neighborhood, now a quiet quarter of boutiques, cafés and restored houses. The Suzanne Dellal Centre hosts dance performances and the HaTachana old railway station complex sits nearby."
+    },
+    {
+      "name": "Tel Aviv Museum of Art",
+      "description": "Israel's leading collection of modern and contemporary art, including Israeli artists and European masters, in a striking building near the Sarona district."
+    },
+    {
+      "name": "Sarona Market and the Sarona complex",
+      "description": "Restored Templer-era houses turned into a park-like district of restaurants and shops, with an indoor food hall offering everything from fresh pasta to Yemenite breads."
+    },
+    {
+      "name": "Day trip to Jerusalem",
+      "description": "Jerusalem's Old City, Western Wall and Church of the Holy Sepulchre are roughly an hour away by train or bus. Trains run from HaHagana, HaShalom and Savidor Center stations to Jerusalem's Yitzhak Navon station."
+    }
+  ],
+  "gettingAround": "Tel Aviv is flat, compact and easy to cover **on foot or by bike and e-scooter**; the beachfront promenade and many boulevards have dedicated bike lanes.\n\n- **From TLV:** Israel Railways trains leave from the station beneath Terminal 3 and reach Tel Aviv HaHagana, HaShalom and Savidor Center stations in about 15–25 minutes. Trains do not run from Friday afternoon until Saturday evening (Shabbat); taxis from the official stand and Gett ride-hail take roughly 25–45 minutes depending on traffic.\n- **Buses and light rail:** the Red Line light rail runs from Petah Tikva through central Tel Aviv to Bat Yam and Jaffa. Pay with the Rav-Kav card, the Moovit or HopOn app, or by tapping a contactless card where available.\n- **Shabbat:** most public transport stops from about an hour before sunset on Friday until after sunset on Saturday. Shared taxis (sherut) run limited routes and regular taxis operate at a higher tariff.\n- **Taxis:** insist on the meter (moneh) or book through the Gett app, which shows the fare up front.",
+  "costs": [
+    {
+      "item": "Bus or light rail single ride",
+      "cost": "About ₪6 ($1.60) (estimate)"
+    },
+    {
+      "item": "Train from Ben Gurion Airport to central Tel Aviv",
+      "cost": "About ₪14–16 ($4) (estimate)"
+    },
+    {
+      "item": "Falafel or sabich pita from a street stand",
+      "cost": "About ₪25–35 ($7–10) (estimate)"
+    },
+    {
+      "item": "Mid-range dinner for one with a drink",
+      "cost": "About ₪120–200 ($32–55) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel near the beach, per night",
+      "cost": "Roughly ₪600–1,000 ($160–270), higher in summer and around holidays (estimate)"
+    },
+    {
+      "item": "Tel Aviv Museum of Art admission",
+      "cost": "Roughly ₪50–60 ($14–16) (estimate)"
+    }
+  ],
+  "tips": [
+    "Plan around Shabbat: from Friday afternoon until Saturday night trains and most buses stop and many shops close, though Tel Aviv restaurants, beaches and bars stay busy. Arriving on a Friday evening or Saturday means a taxi from the airport.",
+    "Tel Aviv is expensive by regional standards; eating at markets, hummus bars and falafel stands keeps food costs down without missing out.",
+    "Allow extra time at Ben Gurion: security questioning before check-in is routine and thorough, so arrive about three hours before an international departure.",
+    "Israel uses Type C and Type H plugs at 230 volts, so US travelers need an adapter and devices that handle 230 V.",
+    "Check the US State Department travel advisory for Israel before you book and again before you fly; the security situation can change and airline schedules may shift at short notice.",
+    "Tap water is safe to drink, sunscreen is essential most of the year, and lifeguarded beaches use a flag system worth following because of rip currents."
+  ],
+  "faqs": [
+    {
+      "q": "Which US cities have nonstop flights to Tel Aviv?",
+      "a": "New York is the main gateway, with nonstop flights from JFK and Newark. Airlines including El Al, United and Delta have also served Tel Aviv nonstop from cities such as Boston, Miami, Los Angeles and Chicago, though schedules change. See [New York to Tel Aviv flights](/flights/new-york-to-tel-aviv/) or [all flights](/flights/)."
+    },
+    {
+      "q": "How do you get from Ben Gurion Airport to Tel Aviv?",
+      "a": "The train from the station under Terminal 3 reaches central Tel Aviv in about 15–25 minutes and is the cheapest option. On Friday afternoon and Saturday (Shabbat) trains do not run, so take an official taxi or a Gett ride, roughly 25–45 minutes."
+    },
+    {
+      "q": "What is the best month to visit Tel Aviv?",
+      "a": "May, June, September and October offer warm, dry weather and swimmable sea without the peak heat of July and August. Expect higher prices and closures around Passover and the September–October holidays."
+    },
+    {
+      "q": "Do US citizens need a visa for Israel?",
+      "a": "US passport holders can visit Israel for short tourist stays without a visa, but Israel has introduced an electronic travel authorization (ETA-IL) that visitors must obtain before flying. Check the current rules with the Israeli government and the US State Department before you travel."
+    },
+    {
+      "q": "What happens in Tel Aviv on Shabbat?",
+      "a": "From Friday afternoon until Saturday evening public transport stops and many shops close, but Tel Aviv is Israel's most secular city: beaches, cafés, restaurants and nightlife carry on. Saturday is a good day for the beach or Jaffa."
+    },
+    {
+      "q": "Is Tel Aviv a good base for Jerusalem?",
+      "a": "Yes. Trains and buses connect Tel Aviv to Jerusalem in roughly an hour, so many visitors stay by the beach and visit Jerusalem's Old City on a day trip, or split their trip between the two cities."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against Israel Meteorological Service normals for Tel Aviv (station and rainy-day threshold).",
+    "TODO-VERIFY: current list of US cities with nonstop service to TLV and which airlines operate them.",
+    "TODO-VERIFY: ETA-IL requirement, cost and process for US citizens at time of publication.",
+    "TODO-VERIFY: train and bus fares, Rav-Kav and contactless payment options, light rail Red Line operating details.",
+    "TODO-VERIFY: cost estimates in ILS and the USD exchange rate used; Tel Aviv Museum of Art admission.",
+    "TODO-VERIFY: current US State Department advisory level for Israel."
+  ]
+}

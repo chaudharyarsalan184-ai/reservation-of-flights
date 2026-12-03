@@ -1,0 +1,91 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "boston-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Boston Logan (BOS) to London Heathrow (LHR) take about 6 hours 40 minutes eastbound and roughly 7 hours 40 minutes coming back. British Airways, Virgin Atlantic, Delta, American Airlines and JetBlue all fly the route nonstop, with most departures leaving Boston in the evening and landing in London early the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "VS", "DL", "AA", "B6"],
+    "typicalMinutes": { "outbound": 400, "return": 460 }
+  },
+  "connectingVia": ["JFK", "DUB", "KEF", "EWR"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest when booked two to four months ahead. For June to August and the two weeks around Christmas, book four to six months ahead, as five airlines compete on the route but seats on the convenient evening departures still sell out early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Boston to London?",
+      "body": "A nonstop flight from Boston to London takes about **6 hours 30 minutes to 6 hours 50 minutes**, making it one of the shortest transatlantic crossings from the US mainland. The return is longer, usually **7 hours 30 minutes to 7 hours 55 minutes**, because westbound flights push against the jet stream.\n\nLondon is **5 hours ahead** of Boston for most of the year. Nearly every flight is an overnight: departures between about 6 pm and 11 pm land at Heathrow between roughly 6 am and 11 am. With such a short flight you get only four to five hours of possible sleep, so eat before you board and settle in quickly. Return flights leave London from morning to late afternoon and land in Boston the same afternoon or evening. If you are comparing East Coast departure points, see our [New York to London](/flights/new-york-to-london/) guide, and read [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) for sleep tips."
+    },
+    {
+      "heading": "Which airports and terminals do Boston to London flights use?",
+      "body": "In Boston, all London flights use **Logan International (BOS)**, about 3 miles from downtown. British Airways and Virgin Atlantic depart from **Terminal E**, Logan's international terminal, while Delta and JetBlue typically depart from their own terminals (A and C) and arriving international passengers clear customs at Terminal E. Check your terminal the day before, because the walk between terminals is long. The MBTA Silver Line SL1 bus is free from the airport to South Station, and the Blue Line is a short shuttle ride away.\n\nIn London, flights land at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), west of the city. The Elizabeth line, the Piccadilly line and the Heathrow Express all run into central London. **Gatwick (LGW)** has occasionally had seasonal Boston service from low-cost carriers, so check the live search if you prefer a south London arrival. Our [London city guide](/destinations/europe/united-kingdom/london/) covers the best areas to stay."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Boston to London?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, outside the Thanksgiving week. **Late June to August** and the **Christmas and New Year** period are the most expensive, and London hotels are busiest then too.\n\nFor weather, **May, June and September** are the sweet spot, with London highs mostly in the 60s and low 70s °F and long daylight hours. Early May and late September often combine good weather with moderate fares. Boston's own peak travel dates, such as college move-in and graduation weekends in late May and early September, can push up fares on the Boston end as well. See our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) for a month-by-month approach, and compare live dates in the search above."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Boston to London, and is a connection worth it?",
+      "body": "Five airlines fly nonstop: [British Airways](/airlines/british-airways/) and [American Airlines](/airlines/american-airlines/), which sell seats on each other's flights through their transatlantic joint venture; Virgin Atlantic and [Delta Air Lines](/airlines/delta-air-lines/), which do the same; and [JetBlue](/airlines/jetblue/), whose Mint cabin offers lie-flat seats at often lower fares than the legacy business cabins. Between them there are typically six to nine departures a day in summer, fewer in winter.\n\nA one-stop itinerary rarely saves much time on such a short route, but it can save money. Common options connect through **New York JFK**, **Dublin** with Aer Lingus, **Reykjavik** with Icelandair or **Newark** with United. Dublin and Reykjavik connections can also let you add a stopover for little or no extra fare. Compare both in the live search before deciding."
+    },
+    {
+      "heading": "What should first-time visitors to London know?",
+      "body": "Before you fly, apply for the **UK Electronic Travel Authorisation (ETA)** online; US citizens need one even for a weekend trip, and airlines check it at boarding. Your passport should be valid for your whole stay.\n\nIn London, pay for the Tube and buses by tapping a contactless card or phone; daily fare caps apply automatically, so you rarely need a paper ticket. Traffic drives on the left, so look right first when crossing. Tipping is modest: 10 to 12.5 percent in restaurants if service is not already added, and nothing expected in pubs. The UK uses **Type G** three-pin plugs at 230 volts, so bring an adapter. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you leave, and see the [United Kingdom](/destinations/europe/united-kingdom/) page for more."
+    }
+  ],
+  "tips": [
+    "Apply for your UK ETA as soon as you book; approval is usually quick but can take a few days, and you cannot board without it.",
+    "The overnight flight is short, so eat dinner at the airport, skip the onboard meal if you can and try to sleep as soon as the cabin lights dim.",
+    "Confirm your Logan terminal the day before: foreign carriers use Terminal E, while Delta and JetBlue may depart from Terminals A and C.",
+    "The Silver Line SL1 from Logan to South Station is free in the airport-bound direction and connects to the Red Line downtown.",
+    "At Heathrow, the Elizabeth line is usually the best value into central London; the Heathrow Express is faster but costs considerably more.",
+    "In winter, pick an early-evening Boston departure so that a snow delay still leaves later flights to rebook onto the same night."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for tourist or business visits to the UK of up to six months, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding. Apply through the official UK government website or the UK ETA app; an ETA is linked to your passport and valid for multiple trips over two years. Rules and fees can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Boston to London?",
+      "a": "About 6 hours 40 minutes from Boston to London Heathrow and about 7 hours 40 minutes on the way back, since westbound flights face jet-stream headwinds. It is one of the shortest transatlantic routes from the US."
+    },
+    {
+      "q": "Which airlines fly nonstop from Boston to London?",
+      "a": "British Airways, Virgin Atlantic, Delta, American Airlines and JetBlue all fly nonstop from Boston Logan to London Heathrow. Frequencies are highest in summer, when there are typically six to nine departures a day between them."
+    },
+    {
+      "q": "What is the cheapest month to fly from Boston to London?",
+      "a": "January and February are usually the cheapest months, followed by March and November. Late June to August and the Christmas holidays are the most expensive. Fares change daily, so compare dates in the live search."
+    },
+    {
+      "q": "Which London airport do flights from Boston use?",
+      "a": "Nearly all nonstop flights from Boston land at London Heathrow (LHR). Gatwick (LGW) has had seasonal Boston service from low-cost carriers in some years, so check current schedules if you prefer Gatwick."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from Boston to London?",
+      "a": "No visa is needed for short visits, but US citizens must have an approved UK Electronic Travel Authorisation (ETA) before they fly. Apply online or through the UK ETA app before your trip."
+    },
+    {
+      "q": "What is the time difference between Boston and London?",
+      "a": "London is 5 hours ahead of Boston for most of the year, and 4 hours ahead for a few weeks in spring and fall when the US and UK change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: BOS-LHR nonstop operators (BA, VS, DL, AA, B6) and current daily frequencies by season.",
+    "TODO-VERIFY: typical block times 400/460 minutes against current published schedules.",
+    "TODO-VERIFY: Logan terminal assignments for London departures (BA/VS at Terminal E; Delta Terminal A; JetBlue Terminal C) and where international arrivals are processed.",
+    "TODO-VERIFY: whether any carrier (e.g. Norse Atlantic) currently flies BOS-LGW seasonally.",
+    "TODO-VERIFY: UK ETA validity (two years) and current fee.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

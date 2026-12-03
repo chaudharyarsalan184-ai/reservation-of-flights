@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "germany",
+  "updated": "2026-12-03",
+  "summary": "Frankfurt Airport (FRA) and Munich (MUC) are Germany's main gateways from the US, with Lufthansa and United nonstops from New York, Chicago, Washington, DC and many other cities. US citizens can visit Germany visa-free for up to 90 days in any 180-day period under Schengen rules. Germany uses the euro.",
+  "overview": "Germany is Europe's largest economy and its busiest transatlantic connecting point, but it is also a varied destination in its own right. [Frankfurt](/destinations/europe/germany/frankfurt/) is the financial center and the arrival city for most US visitors, with a rebuilt old town, a riverside museum row and fast trains in every direction. Munich pairs beer halls and the Alps; Berlin has the history, nightlife and museums; the Rhine and Mosel valleys have castles and vineyards; and the Romantic Road, Black Forest and Bavarian castles such as Neuschwanstein round out the classic first trip.\n\nGermany is in the **Schengen Area** and borders nine countries, so it combines easily with Austria, Switzerland, France or the Netherlands by train.",
+  "essentials": {
+    "currency": "Euro (EUR, €). Cards are widely accepted, but Germany is still more cash-oriented than the US, so carry some euros for small restaurants, bakeries and markets",
+    "languages": "German; English is widely spoken in cities, airports and hotels, less so in rural areas",
+    "plugTypes": "Types C and F, 230 V",
+    "timeZones": "Central European Time (UTC+1, UTC+2 in summer), 6 hours ahead of US Eastern Time for most of the year"
+  },
+  "entry": {
+    "summary": "US citizens can enter Germany **without a visa for up to 90 days in any 180-day period** across the Schengen Area. Your passport should be valid for at least **three months beyond your planned departure** from Schengen and have been issued within the past ten years. Officers may ask for proof of onward travel, accommodation and funds. The EU's **Entry/Exit System (EES)** has been live since October 2025, replacing passport stamps with fingerprints and a photo, and the **ETIAS** online authorization is expected to follow. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Germany travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Germany.html"
+      },
+      {
+        "label": "German Federal Foreign Office: entry and visa information",
+        "url": "https://www.auswaertiges-amt.de/en/visa-service"
+      },
+      {
+        "label": "European Union: Travel to Europe (EES and ETIAS)",
+        "url": "https://travel-europe.europa.eu/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which German airports have flights from the US?",
+      "body": "**Frankfurt Airport (FRA)** is [Lufthansa](/airlines/lufthansa/)'s main hub and one of the best-connected airports in the world, with nonstops from New York JFK and Newark, Boston, Washington, DC, Philadelphia, Atlanta, Chicago, Detroit, Dallas, Houston, Denver, Los Angeles, San Francisco, Seattle and more, on Lufthansa, [United](/airlines/united-airlines/), [Delta](/airlines/delta-air-lines/), [American](/airlines/american-airlines/) and Condor. Lufthansa and its Star Alliance partners use Terminal 1; most other airlines use Terminal 2. The airport has its own long-distance rail station, so you can step off a flight and onto an ICE train to Cologne, Stuttgart or Munich.\n\n**Munich (MUC)** is Lufthansa's second hub, with nonstops from New York, Boston, Washington, DC, Chicago, Denver, Los Angeles, San Francisco and others. **Berlin Brandenburg (BER)** has a smaller number of US nonstops, mainly from Newark and New York. Compare [New York to Frankfurt](/flights/new-york-to-frankfurt/) and [Chicago to Frankfurt](/flights/chicago-to-frankfurt/), or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit Germany?",
+      "body": "**May to September** is the main season, with long days and highs typically in the 70s°F. **Late September to early October** brings Oktoberfest, when Munich hotels fill up and prices jump, while **late November to Christmas Eve** is Christmas-market season in nearly every town, a popular reason to visit despite the cold.\n\nSpring (April to May) and early fall (September) offer good weather with fewer crowds and lower fares. **January to March** is the cheapest time to fly from the US; expect highs in the 30s and 40s°F, gray skies and good skiing in the Bavarian Alps."
+    },
+    {
+      "heading": "How do you get around Germany?",
+      "body": "**Deutsche Bahn** trains are the backbone. ICE high-speed services link Frankfurt with Cologne in about an hour, Munich in roughly 3 to 3.5 hours and Berlin in about 4 hours; book ahead online for the lowest Sparpreis fares, and build in buffer time because delays are common. Regional trains and city transit are covered by the monthly **Deutschland-Ticket**, which can be worthwhile even for a two-week trip that uses local transport heavily.\n\nRenting a car makes sense for the Romantic Road, the Black Forest or Alpine villages. Germany drives on the right, many autobahn stretches have no fixed speed limit (130 km/h is recommended), and most city centers are low-emission zones with limited parking. For planning the long flight, see [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Germany?",
+      "a": "Not for tourist or business stays of up to 90 days in any 180-day period across the Schengen Area. Your passport should be valid at least three months beyond your departure from Schengen."
+    },
+    {
+      "q": "Should I fly into Frankfurt or Munich?",
+      "a": "Frankfurt has the most US nonstops and a train station in the terminal, making it the best start for the Rhine, Cologne or Berlin. Munich is the better arrival for Bavaria, the Alps, Salzburg or Oktoberfest."
+    },
+    {
+      "q": "How long is the flight from New York to Frankfurt?",
+      "a": "Nonstop flights take about 7.5 to 8 hours eastbound, usually overnight, and roughly 8.5 to 9 hours back to New York."
+    },
+    {
+      "q": "Can I use credit cards everywhere in Germany?",
+      "a": "In hotels, chain stores and most restaurants, yes. Smaller bakeries, cafés and market stalls may be cash-only or take only German debit cards, so keep some euros on hand."
+    },
+    {
+      "q": "What plug adapter do I need for Germany?",
+      "a": "Germany uses Type C and F plugs at 230 volts, so bring a standard European two-pin adapter."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: German Federal Foreign Office visa-service URL and EES/ETIAS status.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to FRA, MUC and BER.",
+    "TODO-VERIFY: JFK-FRA block times and ICE journey times Frankfurt-Cologne, Frankfurt-Munich, Frankfurt-Berlin.",
+    "TODO-VERIFY: Deutschland-Ticket current price and availability to short-term visitors."
+  ]
+}

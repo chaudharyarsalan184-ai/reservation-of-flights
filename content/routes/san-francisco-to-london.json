@@ -1,0 +1,93 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "san-francisco-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from San Francisco (SFO) to London Heathrow (LHR) take about 10 hours 30 minutes eastbound and roughly 11 hours 15 minutes returning. British Airways, Virgin Atlantic and United fly the route nonstop, mostly as afternoon and evening departures that land in London the next morning or around midday after an overnight crossing.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "VS", "UA"],
+    "typicalMinutes": { "outbound": 630, "return": 675 }
+  },
+  "connectingVia": ["JFK", "ORD", "DUB", "KEF"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest when booked about two to five months ahead. For June to August and the Christmas holidays, book five to six months out, because the Bay Area's strong business and tech travel keeps the nonstops full for much of the year.",
+  "sections": [
+    {
+      "heading": "How long is the flight from San Francisco to London?",
+      "body": "A nonstop flight from San Francisco to London Heathrow usually takes **10 hours 15 minutes to 10 hours 45 minutes**. Coming home takes longer, typically **11 to 11 hours 30 minutes**, because westbound flights push against the jet stream over the North Atlantic.\n\nThe route arcs north over Canada, Hudson Bay and Greenland, which looks like a detour on a flat map but is the shortest path on a globe. London is **8 hours ahead** of San Francisco for most of the year. Most flights leave SFO in the afternoon or evening and land in London between about 9 am and 3 pm the next day. Flights back usually depart London late morning or early afternoon and arrive at SFO in the afternoon or evening of the same calendar day, so you gain the day back. For tips on sleeping and eating on a flight this long, see our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    },
+    {
+      "heading": "Which airports and terminals do you use, and how do you get into the city?",
+      "body": "All nonstops leave from the International Terminal at [San Francisco International Airport (SFO)](/airports/san-francisco-international-airport-sfo/). British Airways and Virgin Atlantic typically use Boarding Area A, while United uses Boarding Area G, so check your departure terminal before you leave home. BART trains run from the airport station to downtown San Francisco in about 30 minutes, and the AirTrain links the terminals, parking and the rental-car center.\n\nIn London you land at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), about 15 miles west of the center. British Airways uses **Terminal 5**, Virgin Atlantic **Terminal 3** and United **Terminal 2**. The Elizabeth line and the Piccadilly line both run from Heathrow into central London; the Elizabeth line is faster to the West End and the City, while the Piccadilly line is the cheapest option. Heathrow Express reaches Paddington in about 15 minutes but costs more. Plan your stay with our [London city guide](/destinations/europe/united-kingdom/london/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from San Francisco to London?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, outside the holiday weeks. The most expensive periods are **mid-June to August** and **mid-December to early January**, when leisure travelers, students and families visiting relatives all compete for seats. Easter week and late May can also be pricey.\n\nLondon in the cheaper months is cool and gray, with highs mostly in the 40s and 50s °F, but it is a good winter city for theater, museums and pubs, and hotel rates drop too. **April to May** and **September to October** are the sweet spot for mild weather and moderate demand. Prices change daily, so compare dates in the live search above and read our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) before you commit."
+    },
+    {
+      "heading": "Should you fly nonstop or connect on the way to London?",
+      "body": "A nonstop with [British Airways](/airlines/british-airways/), Virgin Atlantic or [United Airlines](/airlines/united-airlines/) is the easiest choice: roughly 10 and a half hours door to door with no risk of a missed connection. British Airways and American Airlines cooperate on transatlantic flights, as do Virgin Atlantic and Delta, which can give you more departure times on one ticket.\n\nOne-stop itineraries add three to six hours but can be noticeably cheaper when nonstop fares spike:\n\n- **Via New York (JFK) or Chicago (ORD)**: a domestic leg plus a shorter Atlantic crossing, with many daily departures. See our [New York to London](/flights/new-york-to-london/) and [Chicago to London](/flights/chicago-to-london/) guides.\n- **Via Dublin (DUB)**: Aer Lingus connections, and US preclearance in Dublin on the way home means you arrive at SFO as a domestic passenger.\n- **Via Reykjavík (KEF)**: Icelandair, sometimes with an optional stopover in Iceland.\n\nIf you are flying from Southern California instead, see [Los Angeles to London](/flights/los-angeles-to-london/)."
+    },
+    {
+      "heading": "What should Bay Area travelers know before a first trip to London?",
+      "body": "Bring a US passport valid for your whole stay and apply for the **UK Electronic Travel Authorisation (ETA)** online before you fly; airlines check it at the gate. London uses the pound, not the euro, and contactless credit cards or phones work on every bus, Tube and Elizabeth line train, so you rarely need cash. Traffic drives on the left, so look right first when stepping off a curb.\n\nThe 8-hour time shift is the hardest part of this trip. Try to sleep for at least a few hours on the overnight flight, then stay outside in daylight and stay awake until about 10 pm London time on day one. Most US phone plans offer UK roaming, but an eSIM is often cheaper for a week or more. For the paperwork side, run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/), and see the [United Kingdom page](/destinations/europe/united-kingdom/) for trips beyond London."
+    }
+  ],
+  "tips": [
+    "Arrive at SFO about three hours before an evening transatlantic departure; the International Terminal security lines peak between 3 pm and 7 pm.",
+    "Pick the latest evening departure if you want to sleep; the earlier afternoon flights land in London close to midnight San Francisco time, when you will feel the lag most.",
+    "Check which Heathrow terminal you arrive at: British Airways is Terminal 5, Virgin Atlantic Terminal 3 and United Terminal 2, and transfers between terminals can take 20 to 40 minutes.",
+    "Take the Elizabeth line into town from Heathrow: it is far cheaper than the Heathrow Express and reaches Paddington, Bond Street and Liverpool Street directly.",
+    "Apply for your UK ETA days or weeks ahead, not at the airport; it is tied to the passport you travel on, so reapply if you renew your passport.",
+    "On the way home, the daytime westbound flight lands in the afternoon or evening; stay awake on board as much as you can so you sleep at a normal Bay Area hour.",
+    "Compare London (all airports) in the search: a cheaper fare into Gatwick or a one-stop via Dublin can be worth it if your dates are flexible."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the United Kingdom, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding, applied for online or through the official UK ETA app. Your passport should be valid for the whole stay. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from San Francisco to London?",
+      "a": "About 10 hours 30 minutes from San Francisco to London Heathrow and about 11 hours 15 minutes on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from San Francisco to London?",
+      "a": "British Airways, Virgin Atlantic and United Airlines fly nonstop between SFO and London Heathrow. Frequencies vary by season, with the most daily departures in summer, so check the live search for your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from San Francisco to London?",
+      "a": "January and February are usually cheapest, followed by early March and November. Mid-June to August and the Christmas holidays are the most expensive times to fly this route."
+    },
+    {
+      "q": "Which London airport do flights from San Francisco use?",
+      "a": "All current nonstops from San Francisco land at London Heathrow (LHR). Gatwick, Stansted and the other London airports are reached only with a connection, usually through a European or East Coast hub."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from San Francisco to London?",
+      "a": "US citizens do not need a visa for short visits, but they must get a UK Electronic Travel Authorisation (ETA) online before travel. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) well before your flight."
+    },
+    {
+      "q": "What is the time difference between San Francisco and London?",
+      "a": "London is 8 hours ahead of San Francisco for most of the year, and 7 hours ahead for a few weeks in March and late October or early November, when the US and UK change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: SFO-LHR nonstop operators (BA, VS, UA) and current daily frequencies by season.",
+    "TODO-VERIFY: typical block times 630/675 minutes against current published schedules.",
+    "TODO-VERIFY: SFO International Terminal boarding areas for BA and VS (Area A) and United (Area G).",
+    "TODO-VERIFY: Heathrow terminal assignments (BA T5, VS T3, UA T2).",
+    "TODO-VERIFY: UK ETA requirement, cost and application channels for US citizens.",
+    "TODO-VERIFY: Dublin US preclearance still operating for SFO-bound flights.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

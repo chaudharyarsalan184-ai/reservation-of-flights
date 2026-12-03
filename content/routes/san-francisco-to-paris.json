@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "san-francisco-to-paris",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from San Francisco (SFO) to Paris Charles de Gaulle (CDG) take about 10 hours 50 minutes eastbound and roughly 11 hours 40 minutes returning. Air France and United fly the route nonstop, with afternoon and evening departures from San Francisco that arrive in Paris the next morning or early afternoon after an overnight crossing.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AF", "UA"],
+    "typicalMinutes": { "outbound": 650, "return": 700 }
+  },
+  "connectingVia": ["JFK", "ORD", "AMS", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually best when booked two to five months ahead. For June to August, Easter week and the Christmas holidays, book five to six months out; with only two airlines flying nonstop, the cheapest seats on peak dates disappear early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from San Francisco to Paris?",
+      "body": "A nonstop flight from San Francisco to Paris usually takes **10 hours 30 minutes to 11 hours**. The return is longer, typically **11 hours 30 minutes to 12 hours**, because westbound flights fight the jet stream over the Atlantic.\n\nParis is **9 hours ahead** of San Francisco for most of the year, one of the biggest time shifts on any US–Europe route. Flights leave SFO in the afternoon or evening and land at Charles de Gaulle between late morning and mid-afternoon the next day. Flights home depart Paris around late morning or early afternoon and land at SFO in the afternoon or evening of the same day. Because you lose most of a night eastbound, try to sleep after the first meal service. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has more on seat choice, hydration and jet lag."
+    },
+    {
+      "heading": "Which airports do you use, and how do you get from CDG into Paris?",
+      "body": "Nonstops leave from the International Terminal at [San Francisco International Airport (SFO)](/airports/san-francisco-international-airport-sfo/), with United typically in Boarding Area G and Air France in Boarding Area A. BART reaches downtown San Francisco from the airport station in about 30 minutes.\n\nYou arrive at [Paris Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/), about 16 miles northeast of the city. Air France uses **Terminal 2** (mainly 2E for long-haul flights), while United typically uses **Terminal 1**. The **RER B** train runs from both terminals to Gare du Nord, Châtelet–Les Halles and Saint-Michel in about 35 to 45 minutes. The Roissybus goes to Opéra, and taxis charge a flat fare to the Right Bank or Left Bank. Paris Orly (ORY), south of the city, has seen some low-cost service from San Francisco in the past, so search Paris (all airports) if your dates are flexible. See our [Paris city guide](/destinations/europe/france/paris/) for neighborhoods and sights."
+    },
+    {
+      "heading": "When is the cheapest time to fly from San Francisco to Paris?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** is the most expensive stretch, and the **Christmas and New Year** period is also high. Paris hotel rates follow the same pattern, so a winter trip saves twice.\n\nWinter in Paris means highs in the 40s °F and short days, but museums are quieter and the Christmas markets and January sales are a draw. **April to early June** and **September to October** offer mild weather, highs mostly in the 60s and low 70s °F, and fares that sit between the extremes. Many Parisians leave the city in August, when some neighborhood shops and restaurants close. Compare live fares above, and read our tips on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) before locking in dates."
+    },
+    {
+      "heading": "Should you fly nonstop or connect to Paris?",
+      "body": "With only [Air France](/airlines/air-france/) and [United Airlines](/airlines/united-airlines/) flying nonstop, seats on peak dates sell quickly and fares can jump. Air France works with Delta and KLM in a joint venture, and United with Lufthansa and other Star Alliance partners, so connecting itineraries on the same ticket are common and sometimes much cheaper.\n\nUseful one-stop options include:\n\n- **Via New York (JFK)**: many daily flights onward to Paris; see [New York to Paris](/flights/new-york-to-paris/).\n- **Via Chicago (ORD)**: a short domestic hop then a shorter Atlantic crossing.\n- **Via Amsterdam (AMS)**: KLM connections with a quick 1-hour onward flight to Paris.\n- **Via London Heathrow (LHR)**: more nonstop choice from SFO, then a short hop; see [San Francisco to London](/flights/san-francisco-to-london/).\n\nA connection adds three to six hours, so it is worth it mainly when the savings are large or the nonstops are sold out."
+    },
+    {
+      "heading": "What should first-time visitors from the Bay Area know about Paris?",
+      "body": "US citizens need a passport valid for at least **three months beyond** the planned departure from the Schengen Area, and most airlines want six months to be safe. No visa is needed for stays of up to 90 days, but expect the EU's **Entry/Exit System** to record your fingerprints and photo at passport control, and watch for the launch of **ETIAS**, a small pre-travel authorization. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) covers the details.\n\nParis runs on the euro, and cards are accepted almost everywhere, though small bakeries sometimes set a minimum. Buy a Navigo Easy card or use contactless tickets for the Métro. Pickpockets work the RER B from the airport and busy sights, so keep bags zipped and in front of you. The 9-hour time difference is tough; a morning arrival followed by a walk in daylight and an early night helps most people adjust within two days. For trips beyond Paris, see the [France page](/destinations/europe/france/)."
+    }
+  ],
+  "tips": [
+    "Choose the later evening departure from SFO if you want to sleep on board; the earlier flights land in Paris when your body still thinks it is 2 am.",
+    "Air France and United use different terminals at both SFO and CDG, so check your terminal before you book ground transport or meet travel companions.",
+    "Buy RER B tickets from the machines or tap a contactless card at the gate; avoid anyone offering to help at the ticket machines, a common scam at CDG.",
+    "Paris is 9 hours ahead of San Francisco; schedule nothing important for the afternoon of arrival day and let your body catch up.",
+    "If you are flexible, compare Paris (all airports): a cheaper fare into Orly or a one-stop via Amsterdam can save a lot in peak season.",
+    "Keep your passport valid at least six months beyond your return; some airlines refuse boarding with less, even though France's official minimum is three months."
+  ],
+  "entry": {
+    "summary": "France is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid at least three months beyond the planned departure date. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began rolling out in October 2025, and the **ETIAS** pre-travel authorization is expected to follow. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from San Francisco to Paris?",
+      "a": "About 10 hours 50 minutes from San Francisco to Paris Charles de Gaulle and about 11 hours 40 minutes on the way back, which is longer because of the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from San Francisco to Paris?",
+      "a": "Air France and United Airlines fly nonstop between SFO and Paris Charles de Gaulle. Air France's partner Delta and United's Star Alliance partners sell connecting options as well. Check the live search for current schedules."
+    },
+    {
+      "q": "What is the cheapest month to fly from San Francisco to Paris?",
+      "a": "January and February are usually the cheapest, with November and early March close behind. Mid-June to August and the Christmas holidays are the most expensive times for this route."
+    },
+    {
+      "q": "Which Paris airport do flights from San Francisco use?",
+      "a": "Nonstop flights from San Francisco land at Paris Charles de Gaulle (CDG). Orly (ORY) has had limited low-cost service from SFO at times, so search Paris (all airports) to see every option for your dates."
+    },
+    {
+      "q": "Do US citizens need a visa for France?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and the ETIAS authorization is expected to become mandatory in the future."
+    },
+    {
+      "q": "What is the time difference between San Francisco and Paris?",
+      "a": "Paris is 9 hours ahead of San Francisco for most of the year, and 8 hours ahead for a few weeks in March and late October or early November, when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: SFO-CDG nonstop operators (AF, UA) and whether either flight is seasonal or reduced in winter.",
+    "TODO-VERIFY: any current SFO-Orly (ORY) low-cost service (e.g. French bee) before naming a carrier; BF is not in airline-index.ts.",
+    "TODO-VERIFY: typical block times 650/700 minutes against current published schedules.",
+    "TODO-VERIFY: SFO boarding areas for Air France (Area A) and United (Area G); CDG terminals for Air France (2E) and United (Terminal 1).",
+    "TODO-VERIFY: RER B journey time (35-45 minutes) and current Roissybus route.",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "bogota",
+  "updated": "2026-12-03",
+  "summary": "Bogotá is best visited from December to March or in July and August, the drier months, with highs around 65 °F year-round at 8,660 feet. Flights land at El Dorado International Airport (BOG), about 30–45 minutes from the center by authorized taxi or ride-hail, and TransMilenio buses and taxis cover the city.",
+  "overview": "Bogotá is Colombia's capital and largest city, spread across a high Andean plateau at about 8,660 feet (2,640 meters) with the green wall of the eastern mountains as a backdrop. Its colonial heart, **La Candelaria**, holds the Gold Museum, Botero Museum and Plaza de Bolívar, while northern districts such as **Chapinero**, **Zona G**, **Zona Rosa (Zona T)** and **Usaquén** are where the city's celebrated restaurants, coffee shops and nightlife are found.\n\nThe city is a cultural powerhouse, with more than 50 museums, a huge street-art scene, a famous Sunday ciclovía that closes 75 miles of streets to cars, and easy access to the Zipaquirá Salt Cathedral and the Andean countryside. Read more on our [Colombia page](/destinations/south-america/colombia/).",
+  "bestTimeToVisit": "Bogotá's altitude keeps temperatures remarkably steady all year: highs in the mid 60s °F and lows in the mid 40s °F in every month. What changes is the rain.\n\n**December to March** is the main dry season and the most popular time to visit, with clearer skies and the festive December lights. **July and August** form a second, shorter dry period. **April to May** and **October to November** are the wettest months, with frequent afternoon showers and gray skies, though rain rarely lasts all day.\n\nBring layers whatever the season: mornings can start near 45 °F, afternoons feel warm in the sun at this altitude, and evenings turn cool quickly. Many museums are closed on Mondays.",
+  "climate": {
+    "source": "Approximate averages based on IDEAM (Instituto de Hidrología, Meteorología y Estudios Ambientales) climate normals for Bogotá",
+    "months": [
+      { "month": "Jan", "highF": 67, "lowF": 44, "rainyDays": 9 },
+      { "month": "Feb", "highF": 67, "lowF": 46, "rainyDays": 12 },
+      { "month": "Mar", "highF": 67, "lowF": 48, "rainyDays": 15 },
+      { "month": "Apr", "highF": 66, "lowF": 49, "rainyDays": 19 },
+      { "month": "May", "highF": 66, "lowF": 49, "rainyDays": 19 },
+      { "month": "Jun", "highF": 65, "lowF": 48, "rainyDays": 15 },
+      { "month": "Jul", "highF": 64, "lowF": 47, "rainyDays": 14 },
+      { "month": "Aug", "highF": 65, "lowF": 46, "rainyDays": 13 },
+      { "month": "Sep", "highF": 66, "lowF": 46, "rainyDays": 14 },
+      { "month": "Oct", "highF": 65, "lowF": 47, "rainyDays": 21 },
+      { "month": "Nov", "highF": 66, "lowF": 47, "rainyDays": 19 },
+      { "month": "Dec", "highF": 66, "lowF": 45, "rainyDays": 12 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Museo del Oro (Gold Museum)",
+      "description": "One of the world's great museums, with some 34,000 pre-Hispanic gold pieces including the famous Muisca raft. Allow two hours; free on Sundays."
+    },
+    {
+      "name": "La Candelaria and Plaza de Bolívar",
+      "description": "The colonial old town of steep cobbled streets, colorful houses and the city's main square, framed by the cathedral, Congress and Palace of Justice. Best explored by day with a walking tour."
+    },
+    {
+      "name": "Monserrate",
+      "description": "A 10,340-foot mountaintop church reached by cable car or funicular, with sweeping views over the whole city, especially at sunset. Go slowly if you have just arrived at altitude."
+    },
+    {
+      "name": "Museo Botero",
+      "description": "Free museum in a colonial mansion holding works donated by Fernando Botero, Colombia's most famous artist, alongside pieces by Picasso, Monet and Dalí."
+    },
+    {
+      "name": "Usaquén Sunday flea market",
+      "description": "A former village absorbed by the city, with a leafy plaza, brunch restaurants and a popular Sunday craft and antiques market."
+    },
+    {
+      "name": "Zipaquirá Salt Cathedral",
+      "description": "An underground cathedral carved inside a salt mine about an hour north of Bogotá, with illuminated chambers and stations of the cross. Reachable by tour, bus or the weekend tourist train."
+    },
+    {
+      "name": "Paloquemao Market",
+      "description": "Bogotá's biggest food market, bursting with tropical fruit, flowers and breakfast stalls. Join a guided fruit-tasting tour early in the morning."
+    },
+    {
+      "name": "Street art and graffiti tours",
+      "description": "Bogotá is one of Latin America's street-art capitals; guided walks through La Candelaria and Chapinero explain the murals and the artists behind them."
+    }
+  ],
+  "gettingAround": "Bogotá has no metro yet (the first line is under construction), so the city relies on **TransMilenio** bus rapid transit, regular buses (SITP), taxis and ride-hail. Load a **Tullave** card to ride TransMilenio and SITP buses.\n\n- **From BOG:** authorized yellow taxis from the official rank charge a fixed or metered fare to most hotel districts, roughly 30–45 minutes to Chapinero or La Candelaria outside rush hour. Ride-hail apps (Uber, DiDi, Cabify) operate in a legal gray area but are widely used; pick-up is usually from the parking level. TransMilenio feeder buses also connect the airport to the Portal El Dorado station.\n- **Taxis:** book through an app (Cabify, Uber, DiDi or the taxi apps Taxis Libres and EasyTaxi) rather than hailing on the street, especially at night.\n- **TransMilenio** is fast on its dedicated lanes but very crowded at rush hour; avoid it with luggage.\n- **Cycling:** Bogotá has about 370 miles of bike lanes and the Sunday Ciclovía, when major avenues close to cars from 7 am to 2 pm.",
+  "costs": [
+    {
+      "item": "TransMilenio or SITP bus ride",
+      "cost": "About COP 3,200–3,500 ($0.80–0.90) (estimate)"
+    },
+    {
+      "item": "Taxi or ride-hail from El Dorado Airport to Chapinero",
+      "cost": "About COP 40,000–65,000 ($10–16) (estimate)"
+    },
+    {
+      "item": "Set lunch (almuerzo corriente) with soup, main and juice",
+      "cost": "About COP 15,000–25,000 ($4–6) (estimate)"
+    },
+    {
+      "item": "Mid-range dinner for one in Zona G or Chapinero",
+      "cost": "About COP 60,000–120,000 ($15–30) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel in Chapinero or Usaquén, per night",
+      "cost": "Roughly COP 300,000–550,000 ($75–140) (estimate)"
+    },
+    {
+      "item": "Monserrate cable car or funicular, round trip",
+      "cost": "Roughly COP 30,000–35,000 ($7.50–9), higher on Sundays and holidays (estimate)"
+    }
+  ],
+  "tips": [
+    "Take the altitude seriously for the first day or two: drink water, go easy on alcohol and heavy meals, and save Monserrate for day two or three. Headaches and shortness of breath on stairs are normal at 8,660 feet.",
+    "Use common-sense city precautions: don't flash phones or jewelry on the street (locals say 'no dar papaya'), book taxis through an app at night, and stick to well-lit, busy areas in La Candelaria after dark.",
+    "Pack layers and a light rain jacket for every season; days swing from chilly mornings to warm sun to cool, often wet, evenings.",
+    "Colombia uses Type A and B plugs at 110 volts, the same as the US, so no adapter is needed.",
+    "Carry small bills in pesos for markets, buses and taxis; cards are accepted at most restaurants and shops, and ATMs inside malls are the safest place to withdraw cash.",
+    "Plan around Sunday: the Ciclovía, the Usaquén market and free museum entry make it a great day, but many restaurants in business districts close."
+  ],
+  "faqs": [
+    {
+      "q": "Which US cities have nonstop flights to Bogotá?",
+      "a": "El Dorado has nonstop flights from Miami, Fort Lauderdale, Orlando, New York (JFK), Atlanta, Houston, Dallas/Fort Worth and Los Angeles on airlines including Avianca, American, Delta, United, JetBlue and Spirit. See [Miami to Bogotá flights](/flights/miami-to-bogota/) or [all flights](/flights/)."
+    },
+    {
+      "q": "How do you get from El Dorado Airport to the city?",
+      "a": "An authorized taxi from the official rank or a ride-hail car reaches Chapinero or La Candelaria in about 30–45 minutes outside rush hour. TransMilenio feeder buses are the budget option but awkward with luggage."
+    },
+    {
+      "q": "Will I feel the altitude in Bogotá?",
+      "a": "Most visitors notice mild effects at 8,660 feet: shortness of breath on hills, a slight headache or poor sleep the first night. Take it easy, hydrate and avoid heavy drinking on day one. Serious symptoms are rare at this elevation."
+    },
+    {
+      "q": "What is the best month to visit Bogotá?",
+      "a": "December to February offers the driest weather plus the holiday lights, while July and August give a second dry window. Temperatures barely change through the year, so timing is mostly about avoiding the April–May and October–November rains."
+    },
+    {
+      "q": "Do US citizens need a visa for Colombia?",
+      "a": "US passport holders can visit Colombia for tourism without a visa for short stays, and travelers now complete the online Check-Mig form before arrival. Confirm the current rules with Migración Colombia and the US State Department before you fly."
+    },
+    {
+      "q": "Is Bogotá safe for visitors?",
+      "a": "Millions visit safely each year by taking sensible precautions: use app-booked taxis at night, keep valuables out of sight, and stay in established neighborhoods such as Chapinero, Zona Rosa, Usaquén and the main streets of La Candelaria. Check the US State Department advisory before you go."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against IDEAM normals for Bogotá (El Dorado or Observatorio station); rainy-day threshold.",
+    "TODO-VERIFY: current list of US cities with nonstop service to BOG and operating airlines.",
+    "TODO-VERIFY: Check-Mig requirement and Colombia visa-free stay length for US citizens.",
+    "TODO-VERIFY: TransMilenio fare, Tullave card, airport taxi fares and ride-hail legal status.",
+    "TODO-VERIFY: cost estimates in COP and the USD exchange rate used; Monserrate ticket prices; Gold Museum free day.",
+    "TODO-VERIFY: Bogotá metro construction status and opening date."
+  ]
+}

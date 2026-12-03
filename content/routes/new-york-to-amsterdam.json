@@ -1,0 +1,95 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-amsterdam",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Amsterdam Schiphol (AMS) take about 7 hours 15 minutes eastbound and roughly 8 hours 30 minutes returning. KLM and its partner Delta fly the route nonstop, with both overnight and daytime departures from New York, and United flies nonstop from Newark (EWR). Trains link Schiphol to central Amsterdam in about 15 minutes.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["KL", "DL"],
+    "typicalMinutes": { "outbound": 435, "return": 510 }
+  },
+  "connectingVia": ["DUB", "LHR", "CDG", "KEF"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book four to six months ahead for tulip season in April, King's Day (April 27), the June to August peak and the Christmas holidays, when flights fill early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Amsterdam?",
+      "body": "A nonstop flight from New York to Amsterdam takes about **7 hours to 7 hours 30 minutes**. The return takes longer, typically **8 hours 15 minutes to 8 hours 45 minutes**, because westbound flights fly against the jet stream over the North Atlantic.\n\nAmsterdam is **6 hours ahead** of New York for most of the year. Most departures leave JFK between about 5 pm and 11 pm and land at Schiphol between roughly 6 am and noon the next day. KLM and Delta also usually offer a **daytime flight** that leaves New York in the morning and arrives in the late evening, a pattern some travelers prefer because they can sleep in a real bed on arrival. Flights home generally leave Amsterdam between late morning and mid-afternoon and land at JFK in the afternoon or early evening.\n\nFor tips on sleeping on board and resetting your body clock, read our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Amsterdam?",
+      "body": "The route is dominated by the **KLM and Delta joint venture**. **KLM**, the Dutch flag carrier, and **[Delta](/airlines/delta-air-lines/)** sell seats on each other's flights, so the same departure often appears under both airlines' flight numbers; compare both when you search. Between them they operate several daily nonstops from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/).\n\nFrom the New York area, **[United](/airlines/united-airlines/)** flies nonstop from **Newark (EWR)**, and KLM and Delta serve Newark as well. Check both airports on the same dates, as fares can differ noticeably.\n\nIf you connect, common one-stop options include **Dublin** with Aer Lingus, **London Heathrow** with British Airways or Virgin Atlantic, **Paris** with Air France, and **Reykjavik (KEF)** with Icelandair. Because Schiphol is a major hub, a nonstop to Amsterdam can also be the first leg of a one-stop trip to dozens of smaller European cities. For another nearby gateway, see [New York to Paris](/flights/new-york-to-paris/)."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Amsterdam?",
+      "body": "New York nonstops use **JFK** and **Amsterdam Airport Schiphol (AMS)**, the Netherlands' main airport and one of Europe's busiest hubs. Schiphol has a **single terminal** building divided into departure halls and lettered piers, which makes connections simple, though walks between gates can be long. Expect a security screening and passport control on arrival that can take a while on busy summer mornings.\n\nSchiphol is about 11 miles southwest of the center and has one of the easiest city links in Europe: the **train station sits directly beneath the terminal**, and NS trains reach Amsterdam Centraal in about 15 to 20 minutes, running every few minutes by day and hourly overnight. Buses, taxis and ride-hailing are also available, but the train is usually fastest.\n\nPlan your stay with our [Amsterdam city guide](/destinations/europe/netherlands/amsterdam/), and if you are touring further afield, the [Netherlands](/destinations/europe/netherlands/) is small enough that Rotterdam, Utrecht and The Hague are all under an hour away by train."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Amsterdam?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Amsterdam is cool and gray, with highs in the 40s °F, and demand is quiet. **June to August** is the most expensive period, and prices also spike during **tulip season in April**, especially around **King's Day on April 27**, and over the **Christmas and New Year** holidays.\n\nFor a good mix of weather and price, consider **May**, when the city is green and highs reach the 60s °F, or **September to early October**. Amsterdam gets rain in every month, so pack a compact umbrella or waterproof jacket whenever you go.\n\nMidweek departures tend to be cheaper than Friday or Sunday flights, and fares on this route change daily, so compare dates in the live search above. For more strategies, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What should first-time visitors to Amsterdam know?",
+      "body": "The Netherlands is in the **Schengen Area**, so US citizens enter visa-free for up to 90 days in any 180-day period. At passport control the EU's **Entry/Exit System (EES)** records your fingerprints and photo at your first entry, which can add time on busy mornings, and the **ETIAS** pre-travel authorization is expected to become mandatory later. See the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nOn the ground, Amsterdam is a cycling city: stay out of the red-painted bike lanes when walking, and look both ways for bikes and trams before crossing. Many museums, including the Anne Frank House and the Van Gogh Museum, sell **timed tickets that sell out days or weeks ahead**, so book before you fly.\n\nThe Netherlands uses the euro and Type C/F plugs. Cards are accepted almost everywhere, but some shops and supermarkets take only debit cards, so carry a little cash as a backup. Tap water is safe to drink."
+    }
+  ],
+  "tips": [
+    "Consider KLM or Delta's daytime flight if you struggle to sleep on planes: you land in the evening and can go straight to bed.",
+    "The train from Schiphol to Amsterdam Centraal takes about 15 to 20 minutes and leaves from directly beneath the terminal; buy a ticket or tap a contactless card at the gates.",
+    "Compare JFK and Newark on the same dates, since United, KLM and Delta all fly from Newark and prices between the two airports can differ.",
+    "Book timed-entry tickets for the Anne Frank House and the Rijksmuseum before you fly; popular slots sell out weeks ahead.",
+    "Expect fingerprint and photo registration under the EU Entry/Exit System at your first Schengen entry; allow extra time at passport control.",
+    "Watch for bikes and trams when crossing the street, and never walk in the bike lanes.",
+    "Check whether your fare includes a checked bag, since basic economy fares on transatlantic routes often charge extra."
+  ],
+  "entry": {
+    "summary": "The Netherlands is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to become mandatory later. Your passport should be valid for at least three months beyond your planned departure from the Schengen Area. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Netherlands travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Netherlands.html"
+      },
+      {
+        "label": "Government of the Netherlands: visas for the Netherlands",
+        "url": "https://www.netherlandsworldwide.nl/visa-the-netherlands"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Amsterdam?",
+      "a": "About 7 hours 15 minutes from New York to Amsterdam and roughly 8 hours 30 minutes from Amsterdam back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Amsterdam?",
+      "a": "KLM and Delta, which operate as a joint venture, fly nonstop from JFK. United, KLM and Delta also fly nonstop from Newark (EWR). Frequencies vary by season."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Amsterdam?",
+      "a": "January and February are usually the cheapest months, followed by March and November. Tulip season in April, summer and the Christmas holidays are the most expensive times to fly."
+    },
+    {
+      "q": "Which airport do flights from New York to Amsterdam use?",
+      "a": "All nonstops land at Amsterdam Airport Schiphol (AMS), the Netherlands' main airport. It has a single terminal and a train station directly beneath it, with trains to Amsterdam Centraal in about 15 to 20 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa for the Netherlands?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between New York and Amsterdam?",
+      "a": "Amsterdam is 6 hours ahead of New York for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-AMS nonstop operators (KL, DL) and whether a daytime departure is currently scheduled; confirm United flies only from Newark.",
+    "TODO-VERIFY: typical block times 435/510 minutes against current published schedules.",
+    "TODO-VERIFY: Schiphol train frequency (every few minutes by day, hourly overnight) and journey time to Amsterdam Centraal.",
+    "TODO-VERIFY: Government of the Netherlands visa page URL (netherlandsworldwide.nl) and EES/ETIAS timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

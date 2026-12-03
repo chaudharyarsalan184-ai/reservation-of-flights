@@ -94,6 +94,16 @@ export const COUNTRIES: readonly Country[] = [
   },
   { slug: 'brazil', name: 'Brazil', continent: 'south-america', kind: 'country' },
   { slug: 'australia', name: 'Australia', continent: 'oceania', kind: 'country' },
+  { slug: 'ireland', name: 'Ireland', continent: 'europe', kind: 'country' },
+  { slug: 'netherlands', name: 'Netherlands', continent: 'europe', kind: 'country' },
+  { slug: 'germany', name: 'Germany', continent: 'europe', kind: 'country' },
+  { slug: 'portugal', name: 'Portugal', continent: 'europe', kind: 'country' },
+  { slug: 'greece', name: 'Greece', continent: 'europe', kind: 'country' },
+  { slug: 'israel', name: 'Israel', continent: 'asia', kind: 'country' },
+  { slug: 'south-korea', name: 'South Korea', continent: 'asia', kind: 'country' },
+  { slug: 'colombia', name: 'Colombia', continent: 'south-america', kind: 'country' },
+  { slug: 'jamaica', name: 'Jamaica', continent: 'north-america', kind: 'country' },
+  { slug: 'dominican-republic', name: 'Dominican Republic', continent: 'north-america', kind: 'country' },
 ];
 
 export const CITIES: readonly City[] = [
@@ -109,6 +119,13 @@ export const CITIES: readonly City[] = [
   { slug: 'miami', name: 'Miami', country: 'united-states', airports: ['MIA'] },
   { slug: 'las-vegas', name: 'Las Vegas', country: 'united-states', airports: ['LAS'] },
   { slug: 'orlando', name: 'Orlando', country: 'united-states', airports: ['MCO'] },
+  { slug: 'boston', name: 'Boston', country: 'united-states', airports: ['BOS'] },
+  { slug: 'san-francisco', name: 'San Francisco', country: 'united-states', airports: ['SFO'] },
+  { slug: 'washington-dc', name: 'Washington, DC', country: 'united-states', airports: ['IAD', 'DCA'] },
+  { slug: 'dallas', name: 'Dallas', country: 'united-states', airports: ['DFW'] },
+  { slug: 'houston', name: 'Houston', country: 'united-states', airports: ['IAH'] },
+  { slug: 'atlanta', name: 'Atlanta', country: 'united-states', airports: ['ATL'] },
+  { slug: 'seattle', name: 'Seattle', country: 'united-states', airports: ['SEA'] },
   {
     slug: 'cancun',
     name: 'Cancún',
@@ -118,6 +135,8 @@ export const CITIES: readonly City[] = [
   },
   { slug: 'mexico-city', name: 'Mexico City', country: 'mexico', airports: ['MEX'] },
   { slug: 'san-juan', name: 'San Juan', country: 'puerto-rico', airports: ['SJU'] },
+  { slug: 'montego-bay', name: 'Montego Bay', country: 'jamaica', airports: ['MBJ'] },
+  { slug: 'punta-cana', name: 'Punta Cana', country: 'dominican-republic', airports: ['PUJ'] },
   {
     slug: 'london',
     name: 'London',
@@ -141,6 +160,12 @@ export const CITIES: readonly City[] = [
   },
   { slug: 'barcelona', name: 'Barcelona', country: 'spain', airports: ['BCN'] },
   { slug: 'madrid', name: 'Madrid', country: 'spain', airports: ['MAD'] },
+  { slug: 'milan', name: 'Milan', country: 'italy', airports: ['MXP', 'LIN'] },
+  { slug: 'dublin', name: 'Dublin', country: 'ireland', airports: ['DUB'] },
+  { slug: 'amsterdam', name: 'Amsterdam', country: 'netherlands', airports: ['AMS'] },
+  { slug: 'frankfurt', name: 'Frankfurt', country: 'germany', airports: ['FRA'] },
+  { slug: 'lisbon', name: 'Lisbon', country: 'portugal', airports: ['LIS'] },
+  { slug: 'athens', name: 'Athens', country: 'greece', airports: ['ATH'] },
   {
     slug: 'tokyo',
     name: 'Tokyo',
@@ -150,6 +175,8 @@ export const CITIES: readonly City[] = [
   },
   { slug: 'delhi', name: 'Delhi', country: 'india', airports: ['DEL'] },
   { slug: 'mumbai', name: 'Mumbai', country: 'india', airports: ['BOM'] },
+  { slug: 'tel-aviv', name: 'Tel Aviv', country: 'israel', airports: ['TLV'] },
+  { slug: 'seoul', name: 'Seoul', country: 'south-korea', airports: ['ICN'] },
   {
     slug: 'dubai',
     name: 'Dubai',
@@ -158,6 +185,8 @@ export const CITIES: readonly City[] = [
     featured: true,
   },
   { slug: 'rio-de-janeiro', name: 'Rio de Janeiro', country: 'brazil', airports: ['GIG'] },
+  { slug: 'sao-paulo', name: 'São Paulo', country: 'brazil', airports: ['GRU'] },
+  { slug: 'bogota', name: 'Bogotá', country: 'colombia', airports: ['BOG'] },
   {
     slug: 'sydney',
     name: 'Sydney',
@@ -290,7 +319,10 @@ const route = (
   priceTracked,
 });
 
-/** 20 seed routes, all price-tracked (owner decision: top 20 routes, 3 sampled dates, daily). */
+/**
+ * Published route pages. Every route is price-tracked (owner decision 2026-12-03: daily sample of
+ * 3 date pairs for all routes). Order matters: the first routes appear in menus and the footer.
+ */
 export const ROUTES: readonly Route[] = [
   route('new-york', 'london', 'JFK', 'LHR'),
   route('new-york', 'paris', 'JFK', 'CDG'),
@@ -312,6 +344,67 @@ export const ROUTES: readonly Route[] = [
   route('chicago', 'cancun', 'ORD', 'CUN'),
   route('miami', 'madrid', 'MIA', 'MAD'),
   route('miami', 'rio-de-janeiro', 'MIA', 'GIG'),
+  // Transatlantic
+  route('new-york', 'dublin', 'JFK', 'DUB'),
+  route('new-york', 'madrid', 'JFK', 'MAD'),
+  route('new-york', 'amsterdam', 'JFK', 'AMS'),
+  route('new-york', 'frankfurt', 'JFK', 'FRA'),
+  route('new-york', 'lisbon', 'JFK', 'LIS'),
+  route('new-york', 'milan', 'JFK', 'MXP'),
+  route('new-york', 'barcelona', 'JFK', 'BCN'),
+  route('new-york', 'athens', 'JFK', 'ATH'),
+  route('new-york', 'tel-aviv', 'JFK', 'TLV'),
+  route('boston', 'london', 'BOS', 'LHR'),
+  route('boston', 'dublin', 'BOS', 'DUB'),
+  route('boston', 'paris', 'BOS', 'CDG'),
+  route('boston', 'rome', 'BOS', 'FCO'),
+  route('chicago', 'dublin', 'ORD', 'DUB'),
+  route('chicago', 'paris', 'ORD', 'CDG'),
+  route('chicago', 'frankfurt', 'ORD', 'FRA'),
+  route('miami', 'london', 'MIA', 'LHR'),
+  route('miami', 'paris', 'MIA', 'CDG'),
+  route('los-angeles', 'paris', 'LAX', 'CDG'),
+  route('san-francisco', 'london', 'SFO', 'LHR'),
+  route('san-francisco', 'paris', 'SFO', 'CDG'),
+  route('washington-dc', 'london', 'IAD', 'LHR'),
+  route('washington-dc', 'paris', 'IAD', 'CDG'),
+  route('dallas', 'london', 'DFW', 'LHR'),
+  route('houston', 'london', 'IAH', 'LHR'),
+  route('atlanta', 'london', 'ATL', 'LHR'),
+  route('atlanta', 'paris', 'ATL', 'CDG'),
+  route('seattle', 'london', 'SEA', 'LHR'),
+  route('orlando', 'london', 'MCO', 'LHR'),
+  // Asia, Middle East and the Pacific
+  route('new-york', 'tokyo', 'JFK', 'HND'),
+  route('new-york', 'mumbai', 'JFK', 'BOM'),
+  route('new-york', 'seoul', 'JFK', 'ICN'),
+  route('chicago', 'tokyo', 'ORD', 'HND'),
+  route('los-angeles', 'seoul', 'LAX', 'ICN'),
+  route('san-francisco', 'tokyo', 'SFO', 'HND'),
+  route('san-francisco', 'delhi', 'SFO', 'DEL'),
+  route('washington-dc', 'dubai', 'IAD', 'DXB'),
+  route('seattle', 'tokyo', 'SEA', 'HND'),
+  // Mexico, the Caribbean and Latin America
+  route('new-york', 'sao-paulo', 'JFK', 'GRU'),
+  route('new-york', 'mexico-city', 'JFK', 'MEX'),
+  route('new-york', 'montego-bay', 'JFK', 'MBJ'),
+  route('new-york', 'punta-cana', 'JFK', 'PUJ'),
+  route('chicago', 'mexico-city', 'ORD', 'MEX'),
+  route('miami', 'cancun', 'MIA', 'CUN'),
+  route('miami', 'sao-paulo', 'MIA', 'GRU'),
+  route('miami', 'bogota', 'MIA', 'BOG'),
+  route('miami', 'mexico-city', 'MIA', 'MEX'),
+  route('los-angeles', 'cancun', 'LAX', 'CUN'),
+  route('dallas', 'cancun', 'DFW', 'CUN'),
+  route('houston', 'mexico-city', 'IAH', 'MEX'),
+  route('atlanta', 'cancun', 'ATL', 'CUN'),
+  route('orlando', 'san-juan', 'MCO', 'SJU'),
+  // Within the US
+  route('los-angeles', 'san-francisco', 'LAX', 'SFO'),
+  route('los-angeles', 'las-vegas', 'LAX', 'LAS'),
+  route('chicago', 'new-york', 'ORD', 'LGA'),
+  route('new-york', 'chicago', 'LGA', 'ORD'),
+  route('new-york', 'orlando', 'JFK', 'MCO'),
 ];
 
 export const AIRLINES: readonly Airline[] = [

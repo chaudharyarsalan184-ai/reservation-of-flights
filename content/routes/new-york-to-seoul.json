@@ -1,0 +1,92 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-seoul",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Seoul Incheon (ICN) take about 15 hours westbound and around 14 hours on the return. Korean Air and Asiana fly the route nonstop, mostly as overnight departures that land in Seoul the following afternoon. Incheon is also a convenient one-stop gateway to Tokyo, Southeast Asia and beyond.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["KE", "OZ"],
+    "typicalMinutes": { "outbound": 900, "return": 840 }
+  },
+  "connectingVia": ["ATL", "DTW", "SFO", "HND"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "Book three to five months ahead for economy. Korean holidays (Seollal in January or February and Chuseok in September or October), the US summer break and the Christmas period fill nonstop seats early, so book five to seven months ahead for those dates.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Seoul?",
+      "body": "A nonstop flight from [New York JFK](/airports/john-f-kennedy-international-airport-jfk/) to Seoul Incheon is scheduled at roughly **14 hours 30 minutes to 15 hours** westbound. The return is quicker, usually **13 hours 30 minutes to 14 hours 15 minutes**, thanks to the jet stream over the North Pacific.\n\nSeoul is **14 hours ahead** of New York in winter and **13 hours ahead** in summer; South Korea does not use daylight saving time. You also cross the **International Date Line**, so you lose a day on the way out: most flights leave JFK around midday or in the evening and land at Incheon in the afternoon or early morning of the **next calendar day**. Flying home, a mid-morning departure from Seoul typically lands in New York around late morning on the **same date**.\n\nFifteen hours in the air calls for a plan; see our advice on [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) and on arrival try to stay awake until a normal Seoul bedtime."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Seoul?",
+      "body": "**Korean Air** operates the most nonstops between JFK and Incheon, typically with two departures a day, including a daytime flight and an evening flight. **Asiana Airlines** also flies the route; Asiana is being integrated into Korean Air, so flight numbers and cabins may change as the merger completes.\n\nKorean Air is a SkyTeam partner of Delta, so many Delta-marketed itineraries to Seoul are actually operated by Korean Air. If you want a one-stop option, **Delta** flies nonstop to Incheon from its hubs in Atlanta and Detroit, and **United** connects through San Francisco; Japan Airlines and ANA offer connections via [Tokyo](/flights/new-york-to-tokyo/).\n\nIf you live on the West Coast, see [Los Angeles to Seoul](/flights/los-angeles-to-seoul/) for a shorter crossing. Korean Air's economy cabins are known for generous legroom on its widebodies, and both Korean carriers serve Korean meals such as bibimbap on board. Compare schedules and cabins in the live search above."
+    },
+    {
+      "heading": "How do you get from Incheon Airport into Seoul, and is Incheon good for connections?",
+      "body": "**Incheon International Airport (ICN)** is about **30 miles west of central Seoul**. Korean Air and its partners use **Terminal 2**; Asiana and most other airlines use **Terminal 1**, though this may shift as the two Korean carriers combine. The **AREX Express** train reaches Seoul Station in about **45 minutes**, the cheaper all-stop AREX train takes about an hour, and limousine buses serve most hotel districts in 60 to 90 minutes. Taxis take about an hour depending on traffic.\n\nIncheon is one of Asia's best transit airports. Connections to **Tokyo, Osaka, Taipei, Hanoi, Bangkok, Manila and Singapore** are frequent, immigration is not required for airside transfers, and the terminals have free showers, rest zones and free guided transit tours for layovers of several hours. If your final destination is elsewhere in Asia, a Korean Air itinerary through Incheon is often competitive with a Japanese connection.\n\nOur [Seoul city guide](/destinations/asia/south-korea/seoul/) explains the neighborhoods and the T-money transit card."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Seoul?",
+      "body": "Fares are usually lowest from **January through March**, excluding the Seollal (Lunar New Year) holiday week, and in **November** after the fall color season. The most expensive times are the **US summer break**, **Chuseok** (September or October), **Christmas to New Year** and the **cherry blossom weeks in early April**.\n\nWeather matters. Seoul has a real winter, with January highs around 35 °F, and a hot, rainy summer: the monsoon arrives in late June and July is humid with highs in the mid-80s °F. The best sightseeing seasons are **April to May** and **late September to early November**, when days are mild and the sky is clear. Those are also when demand, and fares, rise.\n\nFor advice on when to buy, read our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/). More on seasons and festivals is in our [South Korea country guide](/destinations/asia/south-korea/)."
+    },
+    {
+      "heading": "What should first-time visitors to Seoul know?",
+      "body": "**Check the K-ETA rule before you fly.** South Korea introduced an online Korea Electronic Travel Authorization (K-ETA) for visa-free visitors, then temporarily exempted US citizens and several other nationalities. The exemption has been extended more than once, so confirm the current status on the official K-ETA site shortly before departure.\n\n**Download Naver Map or Kakao Map.** Google Maps has limited walking and driving directions in Korea. A **T-money card**, sold at airport convenience stores, works on the subway, buses and taxis.\n\n**Cards work almost everywhere**, but keep a little won for street-market food. Tipping is not customary.\n\n**Expect a late first-day arrival.** Most flights land in the afternoon or evening of the next day, so plan light activities, a good dinner and an early night. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) and the [Seoul city guide](/destinations/asia/south-korea/seoul/) before you go."
+    }
+  ],
+  "tips": [
+    "Confirm whether US citizens currently need a K-ETA on the official k-eta.go.kr site a few weeks before departure; the exemption has been time-limited and extended several times.",
+    "Korean Air flights from JFK use Incheon Terminal 2 and Asiana uses Terminal 1; check your boarding pass, because the terminals are a shuttle ride apart.",
+    "Take the AREX Express to Seoul Station, then a taxi or subway; it avoids traffic and is the most predictable way into the city after a 15-hour flight.",
+    "If you are connecting onward in Asia, allow at least 90 minutes at Incheon; transit is efficient but the terminals are large.",
+    "Install Naver Map or Kakao Map and sign up for a T-money card on arrival; Google Maps transit directions are unreliable in Korea.",
+    "Pick the overnight JFK departure if you sleep well on planes, or the daytime departure if you prefer to arrive at Incheon in the early morning and have a full first day.",
+    "Pack layers for autumn and spring; Seoul's mornings can be in the 40s °F while afternoons reach the 60s °F."
+  ],
+  "entry": {
+    "summary": "US citizens can visit South Korea **visa-free for tourism or business for up to 90 days** with a valid passport. South Korea's online **K-ETA** travel authorization has been **temporarily waived for US citizens**, most recently through the end of 2025, and the exemption may be extended or may end. Check the official K-ETA site and the US State Department page before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: South Korea travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/SouthKorea.html"
+      },
+      {
+        "label": "Republic of Korea: K-ETA official website",
+        "url": "https://www.k-eta.go.kr/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from New York to Seoul?",
+      "a": "About 15 hours nonstop from JFK to Seoul Incheon and roughly 14 hours on the return. One-stop itineraries through Atlanta, Detroit, San Francisco or Tokyo usually take 18 to 21 hours."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Seoul?",
+      "a": "Korean Air and Asiana Airlines fly nonstop from JFK to Incheon. Asiana is being merged into Korean Air, so check which carrier operates your flight. Delta flies to Seoul nonstop from Atlanta and Detroit."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Seoul?",
+      "a": "January, February and March are usually the cheapest, apart from the Lunar New Year week, with November also good value. Summer, Chuseok and the Christmas holidays are the most expensive."
+    },
+    {
+      "q": "Which airport in Seoul do flights from New York use?",
+      "a": "Incheon International Airport (ICN), about 30 miles west of the city. Korean Air uses Terminal 2 and Asiana Terminal 1. The AREX Express train reaches Seoul Station in about 45 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa or K-ETA for South Korea?",
+      "a": "No visa is needed for stays of up to 90 days. The K-ETA online authorization has been temporarily waived for US citizens, but the waiver is time-limited, so confirm on the official [K-ETA site](https://www.k-eta.go.kr/) before you travel."
+    },
+    {
+      "q": "Will I arrive in Seoul the next day?",
+      "a": "Yes. Seoul is 13 or 14 hours ahead of New York and you cross the International Date Line, so you land the day after you depart. On the return you land on the same calendar day."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-ICN nonstop operators (KE, OZ) and whether Asiana flights have been renumbered or absorbed into Korean Air after the merger.",
+    "TODO-VERIFY: Delta does not fly JFK-ICN nonstop (only from ATL, DTW, MSP, SEA, LAX); update if service starts.",
+    "TODO-VERIFY: typical block times 900/840 minutes against current published schedules.",
+    "TODO-VERIFY: K-ETA exemption for US citizens - stated as through end of 2025; check whether extended into 2026 or ended, and update entry summary and tips.",
+    "TODO-VERIFY: Incheon terminal assignments (Korean Air T2, Asiana T1) after the merger and AREX Express journey time.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

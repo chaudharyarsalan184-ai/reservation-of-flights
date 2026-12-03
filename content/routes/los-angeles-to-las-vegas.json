@@ -1,0 +1,75 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-las-vegas",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Los Angeles (LAX) to Las Vegas Harry Reid International (LAS) take about 1 hour 10 minutes, and 1 hour 20 minutes back. Southwest, Spirit, Delta, American, United and Frontier fly the route many times a day. It is one of the busiest short routes in the US, with full planes on Friday afternoons and Sunday evenings.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["WN", "NK", "DL", "AA", "UA", "F9", "AS"],
+    "typicalMinutes": { "outbound": 70, "return": 80 }
+  },
+  "connectingVia": [],
+  "cheapestMonths": ["Feb", "Jun", "Jul", "Aug"],
+  "bestTimeToBook": "Two to six weeks ahead is usually enough on a route with this many flights, but check the Las Vegas event calendar first: for CES, big fight weekends, the Grand Prix and New Year's Eve, book two to three months out and lock in the hotel at the same time.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to Las Vegas?",
+      "body": "A nonstop from [LAX](/airports/los-angeles-international-airport-lax/) to Las Vegas is scheduled at about **1 hour 5 minutes to 1 hour 15 minutes**, and the return is usually scheduled a little longer, about **1 hour 20 minutes**, mostly because of taxi and approach times at LAX. Time in the air is around 45 minutes.\n\nLos Angeles and Las Vegas are both on Pacific Time, so there is no time change. Flights run from before 6 am until late evening on several airlines, so you can pick a departure that fits around a half-day of work. The busiest flights are **Friday afternoon out and Sunday evening back**, when both airports and the LAX roadways are at their most congested; Monday and Thursday evenings are also busy with convention traffic. If you can travel Tuesday to Thursday, you get emptier planes, shorter security lines and lower fares."
+    },
+    {
+      "heading": "What should you know about Las Vegas Harry Reid International Airport?",
+      "body": "Las Vegas's airport is **Harry Reid International Airport (LAS)**, renamed from McCarran International in 2021; you will still see the old name on some maps and signs. It sits just south of the Strip, so a taxi or rideshare to most Strip resorts takes **10 to 20 minutes**, and 20 to 30 minutes to downtown Fremont Street. There is no rail link; rideshare pickups are in the parking garages, and taxis queue outside each terminal.\n\nThe airport has two separate passenger terminals. **Terminal 1** is used by Southwest, Spirit and American among others, and **Terminal 3** by United, Delta, Alaska and Frontier along with international flights; check your airline before you head back, as the terminals have separate roadways and drop-off curbs. Rental cars are at a center off the airport reached by shuttle bus. For what to do beyond the casinos, see our [Las Vegas city guide](/destinations/north-america/united-states/las-vegas/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to Las Vegas?",
+      "body": "Fares are often lowest in the **hottest months, June to August**, when daytime highs top 100°F, and in the quieter weeks of **early December** and **late January to February** outside the Super Bowl and Presidents' Day weekends. Midweek travel is far cheaper than weekends, and hotel rates on the Strip drop even more than airfares from Sunday to Thursday.\n\nPrices spike around **CES in early January**, big fights and sporting events, **New Year's Eve**, the Las Vegas Grand Prix in November and major conventions, which can fill every hotel in town. Spring (March to May) and fall (October to November) bring the most comfortable weather, with highs in the 70s and 80s °F, and correspondingly higher demand. Check our [Deals](/deals/) page for current offers and read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) for timing tactics that work well on short, high-frequency routes like this one."
+    },
+    {
+      "heading": "Should you fly or drive from Los Angeles to Las Vegas?",
+      "body": "It is a genuine choice. The drive on Interstate 15 takes about **4 to 4.5 hours** without traffic, but Friday afternoons out and Sunday afternoons back routinely stretch to 6 hours or more through Barstow and Baker. Flying takes about 70 minutes gate to gate plus roughly 2 hours for getting to LAX, security and the ride to your hotel, so **door to door it is about 3 to 3.5 hours**. Flying also avoids the parking fees most Strip resorts now charge, while driving suits groups of three or more and anyone bringing bulky gear.\n\nIf you fly, carry a **REAL ID-compliant license or passport**: TSA has required one at every US airport since May 7, 2025. Low fares from Spirit and Frontier, and basic economy on the big carriers, often exclude a full-size carry-on, so add bags before comparing. Travelers coming from the East Coast can compare [New York to Las Vegas](/flights/new-york-to-las-vegas/) or [New York to Los Angeles](/flights/new-york-to-los-angeles/) and see more of LA in our [Los Angeles city guide](/destinations/north-america/united-states/los-angeles/)."
+    }
+  ],
+  "tips": [
+    "Fly Tuesday to Thursday if you can: Friday afternoon flights out and Sunday evening flights back are the fullest and most expensive of the week.",
+    "Check your Las Vegas terminal before heading back: Terminal 1 and Terminal 3 have separate roadways, so a wrong drop-off means a shuttle ride.",
+    "Spirit and Frontier fares usually exclude carry-on and checked bags, and Southwest now charges for checked bags on most fares too; add bag fees before comparing airlines.",
+    "Bring a REAL ID-compliant driver's license or a passport; TSA has enforced REAL ID at all US airports since May 7, 2025, and TSA PreCheck lanes at LAX and LAS are usually much shorter.",
+    "Check the Las Vegas convention and event calendar before you book; a major trade show or fight weekend can triple hotel rates for the same dates.",
+    "In summer, book a morning flight and schedule outdoor plans for early or late in the day; afternoon highs in Las Vegas routinely exceed 105°F.",
+    "Burbank (BUR), Long Beach (LGB), Orange County (SNA) and Ontario (ONT) all have Las Vegas nonstops and are quicker to get through than LAX."
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from Los Angeles to Las Vegas?",
+      "a": "About 1 hour 10 minutes gate to gate from LAX to Las Vegas and about 1 hour 20 minutes back. Time in the air is roughly 45 minutes."
+    },
+    {
+      "q": "Which airlines fly nonstop from LAX to Las Vegas?",
+      "a": "Southwest, Spirit, Delta, American, United and Frontier all fly LAX–LAS nonstop, and Alaska also serves the pair. Combined, there are dozens of departures a day."
+    },
+    {
+      "q": "What is the cheapest month to fly from Los Angeles to Las Vegas?",
+      "a": "Summer, especially June to August, when heat keeps leisure demand down, plus early December and February outside big event weekends. Midweek fares are lowest in any month."
+    },
+    {
+      "q": "What is the airport in Las Vegas called?",
+      "a": "Harry Reid International Airport (LAS), formerly McCarran International. It is about 5 miles from the center of the Strip, a 10 to 20 minute taxi ride."
+    },
+    {
+      "q": "Is it faster to fly or drive from Los Angeles to Las Vegas?",
+      "a": "Flying is usually faster door to door, about 3 to 3.5 hours including airport time, versus 4 to 6 hours driving depending on traffic. Driving can be cheaper for groups and gives you a car in Las Vegas."
+    },
+    {
+      "q": "Do I need a REAL ID to fly from Los Angeles to Las Vegas?",
+      "a": "Yes. Since May 7, 2025 you need a REAL ID-compliant license or state ID, a passport, or another TSA-approved document to pass security. TSA PreCheck members still need compliant ID."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-LAS nonstop carriers (WN, NK, DL, AA, UA, F9; Alaska AS?) against current schedules.",
+    "TODO-VERIFY: typical block times 70/80 minutes against current published schedules.",
+    "TODO-VERIFY: LAS terminal assignments (T1: WN, NK, AA; T3: UA, DL, AS, F9 and international) and rideshare pickup locations.",
+    "TODO-VERIFY: Southwest checked-bag fee policy (free bags ended 2025?) and Spirit/Frontier carry-on rules.",
+    "TODO-VERIFY: Las Vegas Grand Prix still held in November and Strip resort parking fees still in place.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

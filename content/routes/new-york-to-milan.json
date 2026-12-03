@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-milan",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Milan Malpensa (MXP) take about 8 hours eastbound and roughly 9 hours 15 minutes returning. ITA Airways, Delta, American Airlines and Emirates fly the route nonstop, mostly overnight from New York, landing in Milan the next morning. United flies nonstop from Newark (EWR). Summer and fashion-week dates are busiest.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AZ", "DL", "AA", "EK"],
+    "typicalMinutes": { "outbound": 480, "return": 555 }
+  },
+  "connectingVia": ["FCO", "LHR", "CDG", "AMS"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book four to six months ahead for June to August, the Christmas holidays and Milan's big event weeks, including Fashion Week in late February and September and the Salone del Mobile design fair in April.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Milan?",
+      "body": "A nonstop flight from New York to Milan takes about **7 hours 45 minutes to 8 hours 15 minutes**. The return is longer, typically **9 hours to 9 hours 30 minutes**, because westbound flights fly against the jet stream over the Atlantic.\n\nMilan is **6 hours ahead** of New York for most of the year. Most departures leave JFK between about 4 pm and 11 pm and land at Malpensa between roughly 6 am and 1 pm the next day. Flights home generally leave Milan between late morning and mid-afternoon and arrive at JFK in the afternoon or early evening, which makes the return easier on your body clock.\n\nEmirates' flight continues from Milan to Dubai, so its timing is set around the onward leg, and American's flight has been seasonal in recent years. For ways to sleep better on the overnight leg, read our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Milan?",
+      "body": "**ITA Airways**, Italy's flag carrier, and **[Delta](/airlines/delta-air-lines/)** both fly year-round from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/). **[American Airlines](/airlines/american-airlines/)** operates a nonstop that has been seasonal, and **[Emirates](/airlines/emirates/)** flies JFK to Milan as the first leg of its Dubai service, so you can book the transatlantic segment alone and enjoy a long-haul cabin on a European route.\n\nFrom the New York area, **[United](/airlines/united-airlines/)** flies nonstop from **Newark (EWR)**, and Italian leisure carrier Neos has also served New York in recent seasons. Compare JFK and Newark on the same dates, since fares can differ a lot.\n\nIf you connect, common one-stop options go through **Rome Fiumicino** with ITA, **London Heathrow**, **Paris** or **Amsterdam**. For Italy's capital, see our [New York to Rome](/flights/new-york-to-rome/) guide; the two cities are about three hours apart by high-speed train, so many travelers fly into one and out of the other."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Milan?",
+      "body": "New York nonstops use **JFK** and **Milan Malpensa (MXP)**, the largest of Milan's three airports and the only one with transatlantic flights. Long-haul airlines, including ITA Airways, Delta, American and Emirates, use **Terminal 1**; Terminal 2 is a low-cost terminal used mainly by easyJet. **Linate (LIN)**, the convenient city airport, handles only short European flights, and Bergamo (BGY) is a low-cost base, so neither is an option for this route.\n\nMalpensa is about 30 miles northwest of the center, farther out than most European hub airports. The **Malpensa Express** train runs from both terminals to Milano Cadorna, Centrale and Porta Garibaldi in roughly 40 to 55 minutes. Shuttle buses to Centrale take about an hour, and taxis charge a fixed fare to the city.\n\nPlan your stay with our [Milan city guide](/destinations/europe/italy/milan/), and if you are heading to Lake Como, Venice or Florence, our [Italy](/destinations/europe/italy/) page covers getting around by train."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Milan?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Milan is cold and often foggy, with highs in the 40s °F, and tourism is quiet. **June to August** is the most expensive period, and the city is hot and humid in July and August, when many Milanese leave town. The **Christmas and New Year** holidays are also busy.\n\nMilan's event calendar matters more than in most cities: **Fashion Week** in late February and September, the **Salone del Mobile** design fair in April and major trade shows can double hotel prices and push up airfares for a specific week. Check the dates before you book.\n\nFor a good balance of weather and price, aim for **May** or **late September to October**, when highs are in the 60s and 70s °F. Midweek departures tend to be cheaper, and fares change daily, so compare dates in the live search above. For more strategies, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What should first-time visitors to Milan know?",
+      "body": "Italy is in the **Schengen Area**, so US citizens enter visa-free for up to 90 days in any 180-day period. At passport control the EU's **Entry/Exit System (EES)** records your fingerprints and photo at your first entry, and the **ETIAS** pre-travel authorization is expected to become mandatory later. See the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nTwo of Milan's biggest sights need planning: tickets for **Leonardo da Vinci's The Last Supper** are released in limited numbers and sell out weeks or months ahead, and the **Duomo rooftop** is best booked online to skip the lines. Many shops and restaurants close for part of August.\n\nItaly uses the euro and Type C/F/L plugs. Cards are widely accepted, but carry some cash for small cafes. Validate paper tickets before boarding regional trains and metro, and watch for pickpockets around the Duomo and Centrale station."
+    }
+  ],
+  "tips": [
+    "Choose an evening departure and stay awake until local bedtime on arrival to adjust faster to the 6-hour time difference.",
+    "Book Last Supper tickets as soon as your dates are fixed; they are released in limited numbers and sell out weeks ahead.",
+    "The Malpensa Express train is the most reliable way into Milan; the airport is about 30 miles out, so allow at least 45 minutes.",
+    "Compare JFK and Newark on the same dates, since United flies from Newark and prices between the two airports can differ.",
+    "Check Milan's event calendar before you book: Fashion Week and the Salone del Mobile push up both airfares and hotel rates.",
+    "Consider flying into Milan and home from Rome (or the reverse); high-speed trains link the two cities in about three hours.",
+    "Expect fingerprint and photo registration under the EU Entry/Exit System at your first Schengen entry; allow extra time at passport control."
+  ],
+  "entry": {
+    "summary": "Italy is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to become mandatory later. Your passport should be valid for at least three months beyond your planned departure from the Schengen Area. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Italy travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Italy.html"
+      },
+      {
+        "label": "Italian Ministry of Foreign Affairs: visa for Italy",
+        "url": "https://vistoperitalia.esteri.it/home/en"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Milan?",
+      "a": "About 8 hours from New York to Milan and roughly 9 hours 15 minutes from Milan back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Milan?",
+      "a": "ITA Airways, Delta, American Airlines and Emirates fly nonstop from JFK to Milan Malpensa; American's service has been seasonal. United flies nonstop from Newark (EWR)."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Milan?",
+      "a": "January and February are usually the cheapest months, followed by March and November, as long as you avoid Fashion Week in late February. Summer and the Christmas holidays are the most expensive times to fly."
+    },
+    {
+      "q": "Which Milan airport do flights from New York use?",
+      "a": "All nonstops from New York land at Milan Malpensa (MXP), Terminal 1. Linate (LIN) and Bergamo (BGY) handle only short European flights. The Malpensa Express train reaches central Milan in about 40 to 55 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa for Italy?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between New York and Milan?",
+      "a": "Milan is 6 hours ahead of New York for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-MXP nonstop operators (AZ, DL, AA, EK) and the seasonality of American's flight; check whether Neos (code NO, not in airline-index.ts) currently flies JFK-MXP.",
+    "TODO-VERIFY: typical block times 480/555 minutes against current published schedules.",
+    "TODO-VERIFY: Malpensa Terminal 1 assignment for all long-haul carriers and Malpensa Express journey times.",
+    "TODO-VERIFY: 2027 dates for Milan Fashion Week and the Salone del Mobile.",
+    "TODO-VERIFY: Italian MFA visa page URL and EES/ETIAS timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

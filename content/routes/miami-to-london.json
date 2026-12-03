@@ -1,0 +1,92 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Miami International (MIA) to London Heathrow (LHR) take about 8 hours 30 minutes eastbound and roughly 9 hours 45 minutes returning. British Airways, Virgin Atlantic and American Airlines fly the route nonstop, with several departures a day. Most leave Miami in the evening and land in London the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "VS", "AA"],
+    "typicalMinutes": { "outbound": 510, "return": 585 }
+  },
+  "connectingVia": ["JFK", "ATL", "CLT", "DUB"],
+  "cheapestMonths": ["Sep", "Oct", "Nov", "Feb"],
+  "bestTimeToBook": "For economy, fares are usually lowest two to four months before departure. This route is busy in both directions: book four to six months ahead for June to August, when Miami travelers head to London, and for December to March, when British visitors fill westbound flights to escape winter.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to London?",
+      "body": "A nonstop flight from Miami to London takes about **8 hours 15 minutes to 8 hours 45 minutes**. The return is longer, usually **9 hours 30 minutes to 10 hours**, because westbound flights push against the jet stream over the Atlantic.\n\nLondon is **5 hours ahead** of Miami for most of the year. Most eastbound flights are overnights: a departure from Miami between about 5 and 10 pm lands at Heathrow between roughly 6 and 11 am the next morning. British Airways has also run a daytime departure in some seasons that arrives in London late in the evening. Flights home leave London between morning and mid-afternoon and land in Miami in the afternoon or evening the same day. The overnight is long enough for a proper sleep; see our guide on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/). For a comparison, our [Miami to Madrid](/flights/miami-to-madrid/) guide covers the other main Miami gateway to Europe."
+    },
+    {
+      "heading": "Which airports and terminals do Miami to London flights use?",
+      "body": "All nonstop flights leave from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/), about 8 miles northwest of downtown. American Airlines departs from the **North Terminal (Concourse D)**, while British Airways and Virgin Atlantic use the **South Terminal (Concourse J)**. The free MIA Mover connects the terminals to the Miami Central Station for Metrorail, Tri-Rail and rental cars. Fort Lauderdale (FLL), 30 miles north, has had occasional low-cost London service but no nonstop today. Our [Miami city guide](/destinations/north-america/united-states/miami/) covers getting around.\n\nIn London, flights land at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/). American and British Airways use **Terminal 3** and **Terminal 5** respectively, and Virgin Atlantic uses Terminal 3, so check your booking before arranging a pickup. The Elizabeth line, the Piccadilly line and the Heathrow Express all run into central London. **Gatwick (LGW)** has seen seasonal low-cost Miami flights in some winters, so check the live search if a south London arrival suits you. Plan your stay with our [London city guide](/destinations/europe/united-kingdom/london/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Miami to London?",
+      "body": "This route has **two peak seasons**, which shapes when it is cheap. Americans fly to London most in **June to August**, while British travelers fill westbound flights to Miami from **December to March** and during UK school holidays, so both periods are expensive. Fares are usually lowest in **September to November**, outside Thanksgiving week, and in **late January to February** on the eastbound leg.\n\nFor London weather, **May, June and September** are the most pleasant, with highs in the 60s and low 70s °F and long daylight. Fall fares coincide with Miami's hurricane season, which peaks from August to October; disruptions are uncommon but possible, so travel insurance is sensible. Winter in London is gray and cool, with highs in the 40s °F, but theaters, museums and the January sales are in full swing. Compare live fares in the search above and read our [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) guide."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Miami to London, and should you connect?",
+      "body": "Three airlines fly nonstop. [British Airways](/airlines/british-airways/) typically operates two or three daily flights, and [American Airlines](/airlines/american-airlines/) one or two from its Miami hub; the two are joint-venture partners and sell seats on each other's flights, so compare prices under both. **Virgin Atlantic** flies daily and partners with [Delta Air Lines](/airlines/delta-air-lines/), so Delta also sells the Virgin flight. Between them there are usually four to six departures a day, with premium cabins on every flight.\n\nOne-stop options include **New York JFK**, **Charlotte** or **Philadelphia** on American, **Atlanta** on Delta and Virgin Atlantic, and **Dublin** on Aer Lingus, which has the bonus of US Preclearance on the way home. With this many nonstops, connections are mainly worth it for a lower fare in peak season. If you live closer to Orlando, our [Orlando to London](/flights/orlando-to-london/) guide covers the nonstops from there."
+    },
+    {
+      "heading": "What should first-time visitors to London know?",
+      "body": "Before you fly, apply for the **UK Electronic Travel Authorisation (ETA)** online or in the UK ETA app; US citizens need one even for a short visit, and airlines check it at the gate in Miami. Your passport should be valid for your whole stay.\n\nIn London, tap a contactless card or phone on the Tube and buses; daily fare caps apply automatically. Traffic drives on the left, so look right first when crossing. Tipping is modest: 10 to 12.5 percent in restaurants if service is not already added, and nothing expected in pubs. The UK uses **Type G** plugs at 230 volts, so bring an adapter. Coming from Miami, pack layers: even in July London evenings can drop into the 50s °F. See the [United Kingdom](/destinations/europe/united-kingdom/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you leave."
+    }
+  ],
+  "tips": [
+    "Apply for your UK ETA as soon as you book; approval is usually quick but can take a few days, and you cannot board without it.",
+    "Confirm your MIA concourse: American departs from the North Terminal (Concourse D), while British Airways and Virgin Atlantic use the South Terminal (Concourse J).",
+    "At Heathrow, British Airways uses Terminal 5 while American and Virgin Atlantic use Terminal 3; this matters for pickups and tight connections.",
+    "British Airways and American codeshare on this route, as do Virgin Atlantic and Delta, so compare both airlines' prices for the same physical flight.",
+    "If you travel in September or October, consider travel insurance that covers hurricane disruption at the Miami end.",
+    "The Elizabeth line is usually the best value from Heathrow into central London; the Heathrow Express is faster but costs considerably more.",
+    "Pack a light jacket even in summer: London highs are often 20 degrees cooler than Miami's."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for tourist or business visits to the UK of up to six months, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding. Apply through the official UK government website or the UK ETA app; an ETA is linked to your passport and valid for multiple trips over two years. Rules and fees can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Miami to London?",
+      "a": "About 8 hours 30 minutes from Miami to London Heathrow and about 9 hours 45 minutes from London back to Miami, since westbound flights fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to London?",
+      "a": "British Airways, Virgin Atlantic and American Airlines fly nonstop from Miami International to London Heathrow, usually with four to six departures a day between them. Delta sells seats on the Virgin Atlantic flight, and American and British Airways codeshare."
+    },
+    {
+      "q": "What is the cheapest month to fly from Miami to London?",
+      "a": "September, October and November are usually the cheapest months, along with late January and February. June to August and the December to March British winter-sun season are the most expensive. Compare dates in the live search."
+    },
+    {
+      "q": "Which London airport do flights from Miami use?",
+      "a": "All nonstop flights from Miami land at London Heathrow (LHR). British Airways uses Terminal 5, while American and Virgin Atlantic use Terminal 3. Gatwick (LGW) has had seasonal low-cost Miami service in some winters."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from Miami to London?",
+      "a": "No visa is needed for short visits, but US citizens must have an approved UK Electronic Travel Authorisation (ETA) before they fly. Apply online or through the UK ETA app before your trip."
+    },
+    {
+      "q": "What is the time difference between Miami and London?",
+      "a": "London is 5 hours ahead of Miami for most of the year, and 4 hours ahead for a few weeks in spring and fall when the US and UK change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MIA-LHR nonstop operators (BA, VS, AA) and current daily frequencies by season, including any BA daytime departure.",
+    "TODO-VERIFY: typical block times 510/585 minutes against current published schedules.",
+    "TODO-VERIFY: MIA concourse assignments (American Concourse D; British Airways and Virgin Atlantic Concourse J) and Heathrow terminals (BA T5; AA and VS T3).",
+    "TODO-VERIFY: whether any carrier (e.g. Norse Atlantic) currently flies MIA-LGW seasonally, and whether FLL has any London service.",
+    "TODO-VERIFY: UK ETA validity (two years) and current fee.",
+    "TODO-VERIFY: cheapest months (Sep, Oct, Nov, Feb) and booking-window guidance are general guidance based on the route's two-peak pattern, not derived from our own fare data yet."
+  ]
+}

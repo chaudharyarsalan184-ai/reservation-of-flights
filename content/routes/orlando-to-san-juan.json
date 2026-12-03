@@ -1,0 +1,74 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "orlando-to-san-juan",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Orlando (MCO) to San Juan, Puerto Rico (SJU) take about 2 hours 50 minutes in each direction. JetBlue, Spirit, Frontier and Southwest fly the route nonstop, with many departures a day between them. Puerto Rico is a US territory, so US citizens need no passport, and Orlando's large Puerto Rican community keeps flights busy year-round.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["B6", "NK", "F9", "WN"],
+    "typicalMinutes": { "outbound": 170, "return": 175 }
+  },
+  "connectingVia": ["FLL", "MIA", "CLT", "ATL"],
+  "cheapestMonths": ["May", "Jun", "Sep", "Oct"],
+  "bestTimeToBook": "Booking three to eight weeks ahead usually finds good fares on this frequent route. For Christmas through Three Kings Day (January 6), Easter week and Thanksgiving, book three to four months ahead, as families travelling between Central Florida and the island fill the planes early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Orlando to San Juan?",
+      "body": "A nonstop flight from **Orlando International Airport (MCO)** to San Juan's **Luis Muñoz Marín International Airport (SJU)** is scheduled at about **2 hours 40 minutes to 3 hours**, and the return is about the same. Departures run from early morning to late evening, so it is easy to fit the flight around a theme-park day or a cruise departure.\n\nPuerto Rico uses **Atlantic Standard Time all year** and does not observe daylight saving time. It is **1 hour ahead of Orlando from November to March** and on **the same time as Orlando from March to November**.\n\nThis is one of the busiest routes between the mainland and the Caribbean, thanks to Central Florida's large Puerto Rican community and the popularity of San Juan as a cruise port. Travelers from the Northeast can compare [New York to San Juan](/flights/new-york-to-san-juan/), and our [San Juan guide](/destinations/north-america/puerto-rico/san-juan/) covers Old San Juan, the beaches and day trips."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Orlando to San Juan?",
+      "body": "Four airlines compete on the route, which keeps fares competitive. [JetBlue](/airlines/jetblue/) has the most flights and a long history serving Puerto Rico from Orlando. **Spirit Airlines** and **Frontier Airlines** offer the lowest base fares, with bags, seats and carry-ons priced separately. **Southwest Airlines** flies nonstop as well and includes two checked bags in every fare, which can make it the cheapest option for families with luggage. Check the live search for the exact mix on your dates.\n\nOne-stop itineraries are rarely worth it on a sub-three-hour flight, but connections through **Fort Lauderdale (FLL)**, **Miami (MIA)**, **Charlotte (CLT)** on [American Airlines](/airlines/american-airlines/) or **Atlanta (ATL)** on [Delta Air Lines](/airlines/delta-air-lines/) sometimes undercut nonstop fares on peak dates.\n\nOrlando is also a gateway for flights to Europe; if you are planning a longer trip, see [Orlando to London](/flights/orlando-to-london/). For the home end of this route, read our [Orlando city guide](/destinations/north-america/united-states/orlando/)."
+    },
+    {
+      "heading": "Do you need a passport to fly from Orlando to San Juan?",
+      "body": "No. Puerto Rico is a **US territory**, so this is a **domestic flight**. US citizens do not need a passport, there is no immigration or customs check on arrival, and you do not need to fill in any entry form. You do need the same identification as for any US domestic flight: a **REAL ID-compliant driver's license**, a US passport or another TSA-accepted ID. Children under 18 travelling with an adult generally do not need ID.\n\nA few practical differences from a mainland-to-mainland trip:\n\n- On the way back, the **USDA inspects checked and carry-on bags** at SJU before airline check-in, because certain fruits, plants and soil may not be taken to the mainland.\n- The US dollar is the currency, US cell plans work as at home, and US mail and chain stores are everywhere.\n- Spanish and English are both official; English is widely spoken in San Juan and tourist areas.\n\nNon-US citizens follow the same visa rules as for the mainland United States. See the [Puerto Rico page](/destinations/north-america/puerto-rico/) for more on getting around the island."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Orlando to San Juan?",
+      "body": "Fares are usually lowest in **May and June** and from **September to October**, after the spring crowds and before the holidays. These months fall within the Atlantic **hurricane season (June 1 to November 30)**, which is most active from August to October, so check forecasts and consider flexible tickets or travel insurance; both Orlando and San Juan can be affected by the same storm.\n\nThe most expensive periods are **mid-December through Three Kings Day (January 6)**, when families celebrate the holidays on the island, **Easter week** and **Thanksgiving**. Summer is busy with family travel too, but with four airlines competing, sales are frequent.\n\nSan Juan is warm all year, with highs in the low to upper 80s °F, so winter and spring bring the best weather and the highest prices. Because Orlando and San Juan have so many flights, being flexible by a day or by departure time often saves more than changing the month. Read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) for more."
+    }
+  ],
+  "tips": [
+    "Bring a REAL ID-compliant license or your passport; a standard license without the REAL ID star is no longer accepted at TSA checkpoints.",
+    "Compare total prices across the four nonstop airlines: Spirit and Frontier charge for carry-on bags and seats, while Southwest includes two checked bags.",
+    "Pack food carefully for the trip home; fresh fruit such as mangoes and some plants are restricted by the USDA and are inspected before check-in at SJU.",
+    "Old San Juan is 20 to 30 minutes from the airport by taxi or ride app; Isla Verde hotels are next to the airport and Condado is about 15 minutes away.",
+    "If you are joining a cruise in San Juan, fly in the day before; afternoon thunderstorms in Orlando can delay flights in summer.",
+    "Hurricane season runs from June to November, so buy travel insurance that covers weather disruption if you travel then.",
+    "Check whether a timed reservation is needed for El Yunque National Forest before you drive out; access rules have changed in recent years."
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from Orlando to San Juan?",
+      "a": "About 2 hours 50 minutes nonstop in each direction between Orlando (MCO) and San Juan (SJU), with departures from early morning to late evening."
+    },
+    {
+      "q": "Which airlines fly nonstop from Orlando to San Juan?",
+      "a": "JetBlue, Spirit, Frontier and Southwest fly nonstop, with many daily departures between them. Check the live search to compare schedules and total fares including bags."
+    },
+    {
+      "q": "Do I need a passport to fly from Orlando to San Juan?",
+      "a": "No. Puerto Rico is a US territory, so US citizens need only a REAL ID-compliant license or another TSA-accepted ID. There is no passport control or customs check on arrival."
+    },
+    {
+      "q": "What is the cheapest month to fly from Orlando to San Juan?",
+      "a": "May, June, September and October usually have the lowest fares, outside the Christmas-to-Three Kings Day peak, Easter and Thanksgiving. Prices change daily, so compare dates in the live search."
+    },
+    {
+      "q": "Which airport do flights from Orlando use in Puerto Rico?",
+      "a": "Luis Muñoz Marín International Airport (SJU) in Carolina, next to the Isla Verde hotel strip and about 20 to 30 minutes from Old San Juan. A few flights to Puerto Rico use Aguadilla (BQN) or Ponce (PSE) instead."
+    },
+    {
+      "q": "Is San Juan in the same time zone as Orlando?",
+      "a": "Only in summer. Puerto Rico stays on Atlantic Standard Time all year, so it is 1 hour ahead of Orlando from November to March and the same time from March to November."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MCO-SJU nonstop operators: confirm JetBlue (B6), Spirit (NK), Frontier (F9) and Southwest (WN) current service and frequencies; remove any carrier not operating.",
+    "TODO-VERIFY: typical block times 170/175 minutes against current published schedules.",
+    "TODO-VERIFY: Frontier or Spirit service from MCO to Aguadilla (BQN) or Ponce (PSE).",
+    "TODO-VERIFY: El Yunque reservation requirement is still in place.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

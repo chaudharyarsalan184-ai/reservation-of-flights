@@ -1,0 +1,97 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "boston-to-dublin",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Boston Logan (BOS) to Dublin (DUB) take about 6 hours 20 minutes eastbound and roughly 7 hours 20 minutes returning. Aer Lingus flies year-round, with Delta and JetBlue adding seasonal service. Flights home are easier than most: you clear US immigration and customs at Dublin's US Preclearance facility before boarding.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["EI", "DL", "B6"],
+    "typicalMinutes": { "outbound": 380, "return": 440 }
+  },
+  "connectingVia": ["JFK", "EWR", "PHL", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "For economy, book two to four months ahead for the best fares. For June to August, the weeks around St. Patrick's Day in mid-March and the Christmas season, book four to six months ahead, as Boston's large Irish-American community keeps demand to Dublin strong on those dates.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Boston to Dublin?",
+      "body": "A nonstop flight from Boston to Dublin takes about **6 hours 10 minutes to 6 hours 30 minutes**, the shortest scheduled crossing to Europe from Boston. The return usually takes **7 hours 10 minutes to 7 hours 30 minutes** because westbound flights fly into the jet stream.\n\nDublin is **5 hours ahead** of Boston for most of the year. Most eastbound flights are overnights: a 7 to 10 pm departure from Logan lands in Dublin between about 6 and 9 am. Aer Lingus has also run a daytime departure in peak season that lands in the late evening, which some travelers prefer because they can sleep in a real bed on arrival. Flights home leave Dublin from mid-morning to mid-afternoon and land in Boston the same afternoon or evening. For other Irish gateways, compare our [New York to Dublin](/flights/new-york-to-dublin/) and [Chicago to Dublin](/flights/chicago-to-dublin/) guides."
+    },
+    {
+      "heading": "Which airports do Boston to Dublin flights use, and how do you reach the city?",
+      "body": "All flights leave from **Boston Logan (BOS)**, about 3 miles from downtown. Aer Lingus departs from **Terminal E**, Logan's international terminal; Delta and JetBlue typically use their own terminals (A and C). The free Silver Line SL1 bus runs from every terminal to South Station, and Logan Express buses serve the suburbs. See our [Boston city guide](/destinations/north-america/united-states/boston/) for getting around.\n\n**Dublin Airport (DUB)** is about 6 miles north of the city center. Aer Lingus and the US Preclearance facility are in **Terminal 2**; some other airlines use Terminal 1, a short covered walk away. There is no rail link, so take the Dublin Express or Aircoach buses, which reach the center in about 30 to 45 minutes depending on traffic, or a taxi from the official rank. Our [Dublin city guide](/destinations/europe/ireland/dublin/) has more on where to stay."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Boston to Dublin?",
+      "body": "Fares are usually lowest in **January, February and November**, with early March also reasonable until demand jumps around **St. Patrick's Day (March 17)**. **June to August** is peak season and the most expensive time, and the **Christmas** period is busy with family travel in both directions.\n\nFor weather, Ireland is mild year-round but never hot: Dublin highs reach the mid-60s °F in July and August and sit around the high 40s °F in January, with rain possible in any month. **May and September** are often the best compromise, with long daylight, fewer crowds and fares below the summer peak. Shoulder-season deals appear frequently on this route because Aer Lingus runs several daily flights in summer and keeps capacity high into fall. Our guide on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) explains how to track fares across dates."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Boston to Dublin, and what about connections?",
+      "body": "**Aer Lingus** is the main carrier, flying year-round with up to three departures a day in summer. [Delta Air Lines](/airlines/delta-air-lines/) typically flies seasonally from spring to fall, and [JetBlue](/airlines/jetblue/) has added seasonal summer service. Aer Lingus also sells seats on the route through its partnership with JetBlue, so you may see JetBlue flight numbers on Aer Lingus aircraft; the operating airline determines the terminal, baggage rules and seat map.\n\nOne-stop options include **New York JFK** (Aer Lingus or Delta), **Newark** (United), **Philadelphia** (American) and **London Heathrow** (British Airways). On such a short route a connection adds several hours, so it mainly makes sense when it is much cheaper or when the nonstops are full in peak summer. For the onward trip to Britain, our [Boston to London](/flights/boston-to-london/) guide covers the alternatives."
+    },
+    {
+      "heading": "What should first-time visitors to Dublin know?",
+      "body": "**US Preclearance** is the big practical difference on this route. On the way home you pass Irish airport security, then US Customs and Border Protection in Dublin's Terminal 2, so you land in Boston as a domestic arrival and simply walk out. Arrive at Dublin Airport at least **three hours** before departure to allow for both checks.\n\nIreland is **not in the Schengen Area**, so days spent there do not count toward the 90-day Schengen limit, and there is currently no electronic travel authorization for US visitors. Ireland uses the **euro**, drives on the **left** and uses **Type G** plugs like the UK. A Leap Visitor Card covers Dublin's buses, trams and DART trains. Northern Ireland, a short train ride away, is part of the UK and requires a UK ETA if you cross the border. See the [Ireland](/destinations/europe/ireland/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "tips": [
+    "Allow at least three hours at Dublin Airport for the flight home: you clear Irish security and then US immigration and customs before boarding.",
+    "Because you preclear in Dublin, you land in Boston as a domestic passenger, so a tight onward connection at Logan is far less risky than on other transatlantic routes.",
+    "Aer Lingus departs from Logan's Terminal E, while Delta and JetBlue usually use Terminals A and C; confirm your terminal before you head to the airport.",
+    "Aer Lingus and JetBlue sell seats on each other's flights, so check which airline actually operates yours before you look up baggage rules.",
+    "If you want to visit Northern Ireland from Dublin, apply for a UK Electronic Travel Authorisation in advance, since it is part of the UK.",
+    "Dublin Airport has no train link; the Dublin Express and Aircoach buses are reliable, and the official taxi rank is outside each terminal.",
+    "Book St. Patrick's Day week early; Boston-Dublin fares and Dublin hotel rates both rise sharply in mid-March."
+  ],
+  "entry": {
+    "summary": "Ireland is **not part of the Schengen Area** and does not currently require a visa or electronic travel authorization for US citizens on tourist or business trips. Permission to stay, normally **up to 90 days**, is granted by the immigration officer on arrival, and your passport should be valid for the whole visit. Flights home from Dublin go through **US Preclearance**, where US Customs and Border Protection inspect you before departure. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Ireland travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Ireland.html"
+      },
+      {
+        "label": "Irish Immigration Service: coming to visit Ireland",
+        "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/"
+      },
+      {
+        "label": "US Customs and Border Protection: Preclearance",
+        "url": "https://www.cbp.gov/travel/preclearance"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Boston to Dublin?",
+      "a": "About 6 hours 20 minutes from Boston to Dublin and about 7 hours 20 minutes from Dublin back to Boston. It is the shortest scheduled nonstop route between Boston and Europe."
+    },
+    {
+      "q": "Which airlines fly nonstop from Boston to Dublin?",
+      "a": "Aer Lingus flies nonstop year-round, with several daily departures in summer. Delta and JetBlue typically add seasonal nonstop service from spring to fall. Check current schedules, as seasonal start and end dates change each year."
+    },
+    {
+      "q": "What is the cheapest month to fly from Boston to Dublin?",
+      "a": "January and February are usually the cheapest months, with November and early March close behind. June to August, St. Patrick's Day week and the Christmas holidays are the most expensive periods."
+    },
+    {
+      "q": "Which airport do flights from Boston to Dublin use?",
+      "a": "Flights depart from Boston Logan (BOS) and land at Dublin Airport (DUB), about 6 miles north of the city center. Aer Lingus and the US Preclearance facility are in Dublin's Terminal 2."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Boston to Dublin?",
+      "a": "No. US citizens can visit Ireland for tourism or business without a visa, normally for up to 90 days, and Ireland does not currently require an electronic travel authorization. Ireland is not in the Schengen Area, so Irish days do not count toward the Schengen 90-day limit."
+    },
+    {
+      "q": "What is US Preclearance at Dublin Airport?",
+      "a": "On flights to the US, you go through US Customs and Border Protection inspection at Dublin Airport before boarding. You then arrive in Boston as a domestic passenger with no further immigration or customs queue. Allow at least three hours at Dublin for the process."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: BOS-DUB nonstop operators (EI year-round; DL and B6 seasonal) and current seasonal date ranges.",
+    "TODO-VERIFY: whether Aer Lingus still runs a daytime BOS-DUB departure in peak season.",
+    "TODO-VERIFY: typical block times 380/440 minutes against current published schedules.",
+    "TODO-VERIFY: Logan terminal assignments (Aer Lingus Terminal E; Delta A; JetBlue C) and Dublin terminal use by Delta and JetBlue.",
+    "TODO-VERIFY: Irish Immigration Service URL (https://www.irishimmigration.ie/coming-to-visit-ireland/) still resolves.",
+    "TODO-VERIFY: Dublin Airport recommended arrival time for US Preclearance flights (three hours).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

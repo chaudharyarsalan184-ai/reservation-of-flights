@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "sao-paulo",
+  "updated": "2026-12-03",
+  "summary": "São Paulo is best visited from April to October, the drier, cooler season, with highs in the 70s °F. Flights land at Guarulhos International Airport (GRU), roughly 45–90 minutes from the center by Airport Bus Service coach or ride-hail depending on traffic, and the metro is the fastest way to get around.",
+  "overview": "São Paulo is Brazil's largest city and the business and cultural engine of South America, a metropolis of more than 12 million people (over 20 million in the metro area). It lacks Rio's beaches but makes up for it with the continent's best restaurant scene, world-class museums, huge street-art murals and neighborhoods that reflect waves of Italian, Japanese, Lebanese and Portuguese immigration.\n\nMost visitors base themselves around **Avenida Paulista**, **Jardins**, **Vila Madalena** or **Pinheiros**, where hotels, galleries and nightlife cluster. The historic **Centro** holds the cathedral, the Municipal Market and the Theatro Municipal, while **Liberdade** is the largest Japanese community outside Japan. Read more on our [Brazil page](/destinations/south-america/brazil/).",
+  "bestTimeToVisit": "**April to October** is São Paulo's drier season. Days are mild, often 70–78 °F, with cooler nights in June and July (sometimes in the 50s °F). This is the best stretch for walking the city and for restaurant weeks and cultural festivals.\n\n**November to March** is the warm, wet summer, with highs in the low 80s °F and frequent heavy afternoon downpours that can flood streets and snarl traffic. **Carnival** (February or March) is quieter here than in Rio but still brings parades and closures.\n\nAs a business city, São Paulo hotels are often cheaper on **weekends** than on weekdays, the opposite of beach destinations.",
+  "climate": {
+    "source": "Approximate averages based on INMET (Instituto Nacional de Meteorologia) 1991–2020 climate normals for São Paulo (Mirante de Santana station)",
+    "months": [
+      { "month": "Jan", "highF": 83, "lowF": 67, "rainyDays": 19 },
+      { "month": "Feb", "highF": 84, "lowF": 67, "rainyDays": 16 },
+      { "month": "Mar", "highF": 83, "lowF": 66, "rainyDays": 15 },
+      { "month": "Apr", "highF": 80, "lowF": 63, "rainyDays": 10 },
+      { "month": "May", "highF": 75, "lowF": 58, "rainyDays": 8 },
+      { "month": "Jun", "highF": 74, "lowF": 56, "rainyDays": 6 },
+      { "month": "Jul", "highF": 74, "lowF": 55, "rainyDays": 6 },
+      { "month": "Aug", "highF": 76, "lowF": 56, "rainyDays": 6 },
+      { "month": "Sep", "highF": 77, "lowF": 59, "rainyDays": 10 },
+      { "month": "Oct", "highF": 79, "lowF": 62, "rainyDays": 13 },
+      { "month": "Nov", "highF": 80, "lowF": 63, "rainyDays": 14 },
+      { "month": "Dec", "highF": 82, "lowF": 65, "rainyDays": 18 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Avenida Paulista and MASP",
+      "description": "The city's signature avenue, closed to cars on Sundays for walkers and cyclists. MASP, the São Paulo Museum of Art, hangs its European and Brazilian masterpieces on glass easels under a famous suspended concrete building."
+    },
+    {
+      "name": "Ibirapuera Park",
+      "description": "São Paulo's answer to Central Park, designed with Oscar Niemeyer buildings, lakes and running paths. It houses the Museum of Modern Art and the Afro Brasil Museum."
+    },
+    {
+      "name": "Mercado Municipal (Mercadão)",
+      "description": "A 1933 covered market with stained-glass windows, exotic fruit stalls and the famous giant mortadella sandwich and pastel de bacalhau at the upstairs restaurants."
+    },
+    {
+      "name": "Beco do Batman, Vila Madalena",
+      "description": "An alley covered in constantly changing street art in the bohemian Vila Madalena neighborhood, surrounded by bars, galleries and brunch spots."
+    },
+    {
+      "name": "Pinacoteca do Estado",
+      "description": "Brazil's oldest art museum, in a beautifully restored brick building by Jardim da Luz, with the best collection of 19th- and 20th-century Brazilian art."
+    },
+    {
+      "name": "Liberdade",
+      "description": "The historic Japanese neighborhood, with red torii gates, Asian grocery stores, ramen and sushi restaurants and a lively weekend street fair."
+    },
+    {
+      "name": "Theatro Municipal and historic Centro",
+      "description": "An opulent 1911 opera house inspired by Paris, open for guided tours and performances. Nearby are the São Paulo Cathedral, Pátio do Colégio and the Edifício Martinelli."
+    },
+    {
+      "name": "Museu do Futebol",
+      "description": "An engaging museum of Brazilian soccer history and culture inside the art deco Pacaembu Stadium, with interactive exhibits that work even for non-fans."
+    }
+  ],
+  "gettingAround": "São Paulo's **metro and CPTM commuter trains** are modern, safe and the quickest way across a city famous for traffic jams. Pay with a contactless credit card, a rechargeable Bilhete Único or a single-ride QR ticket.\n\n- **From GRU:** the Airport Bus Service coach runs to Paulista, Congonhas Airport, Tietê bus terminal and major hotels in roughly 45–90 minutes. CPTM Line 13 (Jade) connects the airport to the Engenheiro Goulart station, where you change for the city network. Uber and 99 ride-hail cars pick up from a marked area and take 40–90 minutes depending on traffic; official taxis use fixed zone fares.\n- **From Congonhas (CGH):** the domestic airport is close to the center, about 20–40 minutes by taxi or ride-hail.\n- **Ride-hail** (Uber, 99) is cheap and widely used, often more convenient than street taxis.\n- **Avoid rush hours** (roughly 7–10 am and 5–8 pm) when traffic can double journey times.",
+  "costs": [
+    {
+      "item": "Metro or CPTM single ride",
+      "cost": "About R$5–5.50 ($0.90–1) (estimate)"
+    },
+    {
+      "item": "Airport Bus Service coach from GRU to Paulista",
+      "cost": "About R$50–65 ($9–12) (estimate)"
+    },
+    {
+      "item": "Lunch prato feito (set plate) at a neighborhood restaurant",
+      "cost": "About R$25–40 ($4.50–7) (estimate)"
+    },
+    {
+      "item": "Mid-range dinner for one in Jardins or Pinheiros",
+      "cost": "About R$90–160 ($16–29) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel near Paulista, per night",
+      "cost": "Roughly R$350–700 ($63–125), often lower on weekends (estimate)"
+    },
+    {
+      "item": "MASP or Pinacoteca admission",
+      "cost": "Roughly R$30–75 ($5.50–14); several museums are free one day a week (estimate)"
+    }
+  ],
+  "tips": [
+    "Use the same street sense you would in any big city: keep phones out of sight on busy sidewalks, use ride-hail rather than walking at night in the Centro, and leave passports in the hotel safe.",
+    "Most restaurants and shops take cards and contactless payment, and Pix is the local instant-payment system; carry only small amounts of cash.",
+    "Brazil uses Type N plugs (Type C also fits) at 127 volts in São Paulo, so most US devices work with a plug adapter.",
+    "Learn a few words of Portuguese; Spanish is understood but English is less common outside hotels and upscale restaurants.",
+    "Try a Sunday on Avenida Paulista, when the avenue closes to traffic and fills with musicians, markets and families on bikes.",
+    "Book popular restaurants a few days ahead, especially Thursday to Saturday evenings, and expect dinner to start after 8 pm."
+  ],
+  "faqs": [
+    {
+      "q": "Which US cities have nonstop flights to São Paulo?",
+      "a": "Guarulhos has nonstop flights from New York (JFK), Miami, Atlanta, Houston, Dallas/Fort Worth, Orlando, Newark and other US cities on airlines including American, Delta, United and LATAM. See [New York to São Paulo flights](/flights/new-york-to-sao-paulo/), [Miami to São Paulo flights](/flights/miami-to-sao-paulo/) or [all flights](/flights/)."
+    },
+    {
+      "q": "How do you get from Guarulhos Airport to the city center?",
+      "a": "The Airport Bus Service coach reaches Avenida Paulista and major hotels in roughly 45–90 minutes. Ride-hail (Uber or 99) and official taxis take 40–90 minutes depending on traffic. CPTM Line 13 trains connect to the city rail network for the budget option."
+    },
+    {
+      "q": "What is the best month to visit São Paulo?",
+      "a": "April, May, September and October are the sweet spot: mild, mostly dry weather with highs in the 70s °F and plenty of cultural events. June and July are cooler but still pleasant and dry."
+    },
+    {
+      "q": "Do US citizens need a visa for Brazil?",
+      "a": "Brazil reinstated a visa requirement for US citizens in 2025, issued as an e-visa applied for online before travel. Check the Brazilian consulate's e-visa site and the US State Department for the current requirement and processing times before you book."
+    },
+    {
+      "q": "Is São Paulo safe for tourists?",
+      "a": "The neighborhoods where visitors stay, such as Jardins, Pinheiros, Vila Madalena and around Paulista, are busy and generally safe during the day. Petty theft is the main concern, so stay alert with phones and bags, and take ride-hail at night rather than walking in quiet or unfamiliar areas."
+    },
+    {
+      "q": "Why visit São Paulo instead of Rio de Janeiro?",
+      "a": "São Paulo has Brazil's best food, museums, music and nightlife, and hotels are good value on weekends. Many travelers combine both: São Paulo for culture and dining, then a short flight to Rio for beaches and scenery."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against INMET 1991–2020 normals for São Paulo (Mirante de Santana); rainy-day threshold.",
+    "TODO-VERIFY: current list of US cities with nonstop service to GRU and operating airlines.",
+    "TODO-VERIFY: Brazil e-visa requirement for US citizens, fee and validity at time of publication.",
+    "TODO-VERIFY: Airport Bus Service routes, fare and journey times; CPTM Line 13 connection details; metro fare.",
+    "TODO-VERIFY: cost estimates in BRL and the USD exchange rate used; museum admission prices and free days.",
+    "TODO-VERIFY: São Paulo voltage (127 V in most of the city) and plug type statement."
+  ]
+}

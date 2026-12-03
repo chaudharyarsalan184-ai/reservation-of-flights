@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "boston-to-paris",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Boston Logan (BOS) to Paris Charles de Gaulle (CDG) take about 7 hours eastbound and roughly 8 hours returning. Air France, Delta and JetBlue fly the route nonstop. Most departures leave Boston in the evening and land in Paris the next morning, with the return usually leaving Paris around midday.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AF", "DL", "B6"],
+    "typicalMinutes": { "outbound": 420, "return": 480 }
+  },
+  "connectingVia": ["JFK", "AMS", "LHR", "KEF"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best two to four months before departure. Book four to six months ahead for June to August, the Christmas season and major Paris events such as fashion weeks, when the two or three daily nonstops fill quickly.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Boston to Paris?",
+      "body": "A nonstop flight from Boston to Paris takes about **6 hours 50 minutes to 7 hours 15 minutes**. The return takes longer, typically **7 hours 50 minutes to 8 hours 20 minutes**, because westbound flights face the jet stream over the Atlantic.\n\nParis is **6 hours ahead** of Boston for most of the year. Almost all eastbound flights are overnights: a departure between about 5 pm and 11 pm lands at Charles de Gaulle between roughly 6 am and noon. Flights home leave Paris between late morning and mid-afternoon and arrive in Boston the same afternoon or early evening, which keeps the return easy on your body clock. For a slightly shorter crossing from the same airport, compare our [Boston to London](/flights/boston-to-london/) guide, and read [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) for sleep and jet-lag tips."
+    },
+    {
+      "heading": "Which airports do Boston to Paris flights use, and how do you get into Paris?",
+      "body": "In Boston, flights leave from **Logan International (BOS)**, 3 miles from downtown. Air France uses **Terminal E**, the international terminal; Delta typically departs from Terminal A and JetBlue from Terminal C, with inbound international passengers processed at Terminal E. The free Silver Line SL1 bus runs from the terminals to South Station. Our [Boston city guide](/destinations/north-america/united-states/boston/) has more.\n\nIn Paris, flights land at [Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/), about 16 miles northeast of the center. Air France and Delta use **Terminal 2E**, with easy connections to the rest of the Air France network; JetBlue uses a different terminal, so check your booking. From CDG, the **RER B** train reaches Gare du Nord in about 35 minutes, the Roissybus runs to Opéra, and taxis charge a fixed fare into the city. **Orly (ORY)** has no Boston flights. Plan your stay with our [Paris city guide](/destinations/europe/france/paris/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Boston to Paris?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, outside Thanksgiving week. **Late June to August** is the most expensive period, followed by the **Christmas and New Year** holidays. Paris itself empties out in August as locals leave on vacation, and some neighborhood restaurants and shops close.\n\nFor the best mix of weather and value, aim for **April to early June** or **late September to October**, when highs sit in the 60s and low 70s °F and the city is lively but less crowded. Early spring deals are common on this route because Delta and Air France both run winter capacity year-round. Fares change daily, so compare dates in the live search and see our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Boston to Paris, and is a one-stop cheaper?",
+      "body": "Three airlines fly nonstop. [Air France](/airlines/air-france/) and [Delta Air Lines](/airlines/delta-air-lines/) are joint-venture partners and sell seats on each other's flights, giving you two or three daily departures between them. [JetBlue](/airlines/jetblue/) added Boston-Paris service in 2024, with its Mint lie-flat cabin and often lower fares; check whether it is operating on your travel dates, since JetBlue adjusts transatlantic schedules by season.\n\nOne-stop options include **New York JFK** (Air France, Delta, American), **Amsterdam** (KLM, a Delta partner), **London Heathrow** (British Airways) and **Reykjavik** (Icelandair, which allows free stopovers). A connection adds three to five hours, so it is mainly worth it when the fare gap is large or when you want a stopover city. If you are flexible on the East Coast departure airport, our [New York to Paris](/flights/new-york-to-paris/) guide has more options."
+    },
+    {
+      "heading": "What should first-time visitors to Paris know?",
+      "body": "France is in the **Schengen Area**, so US citizens can visit visa-free for up to **90 days in any 180-day period**, and the EU's **Entry/Exit System** records your fingerprints and photo at the border on your first entry. Allow extra time at passport control at CDG while the system settles in.\n\nIn the city, buy a Navigo Easy card or use contactless payment on the Metro and buses. Many museums, including the Louvre, require a timed online reservation; book popular slots a few weeks ahead in summer. Restaurant prices include service, so tipping is optional and small. France uses **Type C and E** plugs at 230 volts, so bring an adapter. Pickpocketing is common on crowded Metro lines and around major sights, so keep valuables zipped away. See the [France](/destinations/europe/france/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you go."
+    }
+  ],
+  "tips": [
+    "Check your Logan terminal the day before: Air France uses Terminal E, while Delta and JetBlue usually depart from Terminals A and C.",
+    "Choose a later evening departure from Boston if you struggle to sleep on planes; landing at noon gives you a shorter first day to push through.",
+    "From Charles de Gaulle, the RER B train is the fastest value option into central Paris; taxis charge a fixed fare, so there is no meter surprise.",
+    "Air France and Delta codeshare on this route, so compare both airlines' prices for the same physical flight before you book.",
+    "Reserve timed entry for the Louvre, Musée d'Orsay and the Eiffel Tower before you fly, especially between May and September.",
+    "Your passport should have at least three months' validity beyond your planned departure from the Schengen Area, and ideally six months.",
+    "On arrival, stay outdoors in daylight and eat on local time; the 6-hour change is easier to beat from the East Coast than from further west."
+  ],
+  "entry": {
+    "summary": "France is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid for at least three months beyond the planned departure. The EU's **Entry/Exit System (EES)**, which records non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is being introduced for visa-free visitors. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Boston to Paris?",
+      "a": "About 7 hours from Boston to Paris Charles de Gaulle and about 8 hours from Paris back to Boston, because westbound flights fly into the jet stream over the Atlantic."
+    },
+    {
+      "q": "Which airlines fly nonstop from Boston to Paris?",
+      "a": "Air France, Delta and JetBlue fly nonstop from Boston Logan to Paris Charles de Gaulle. Air France and Delta operate year-round as joint-venture partners; JetBlue's schedule can vary by season."
+    },
+    {
+      "q": "What is the cheapest month to fly from Boston to Paris?",
+      "a": "January and February are usually the cheapest months, with March and November close behind. Late June to August and the Christmas holidays are the most expensive times to fly."
+    },
+    {
+      "q": "Which Paris airport do flights from Boston use?",
+      "a": "All nonstop flights from Boston land at Paris Charles de Gaulle (CDG), northeast of the city. Air France and Delta use Terminal 2E. Orly (ORY), south of Paris, has no Boston service."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Boston to Paris?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS pre-travel authorization is being introduced, so check the official sources before you travel."
+    },
+    {
+      "q": "What is the time difference between Boston and Paris?",
+      "a": "Paris is 6 hours ahead of Boston for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: BOS-CDG nonstop operators (AF, DL, B6) and whether JetBlue's service is year-round or seasonal.",
+    "TODO-VERIFY: typical block times 420/480 minutes against current published schedules.",
+    "TODO-VERIFY: Logan terminal assignments for Paris departures (Air France Terminal E; Delta A; JetBlue C) and the CDG terminal used by JetBlue.",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: RER B journey time CDG to Gare du Nord (about 35 minutes) and fixed taxi fare scheme still in place.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

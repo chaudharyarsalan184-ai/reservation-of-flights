@@ -1,0 +1,97 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-paris",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Los Angeles (LAX) to Paris Charles de Gaulle (CDG) take about 10 hours 45 minutes eastbound and roughly 11 hours 45 minutes returning. Air France and Delta fly year-round, with Norse Atlantic and Air Tahiti Nui also nonstop and French bee serving Orly (ORY). Most leave in the afternoon and land in Paris the next day.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AF", "DL", "N0"],
+    "typicalMinutes": { "outbound": 645, "return": 705 }
+  },
+  "connectingVia": ["JFK", "ATL", "AMS", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest two to four months before departure, and the low-cost carriers often price well further out. Book four to six months ahead for June to August and the Christmas season, when the lie-flat and premium economy seats on this long flight sell out first.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to Paris?",
+      "body": "A nonstop flight from Los Angeles to Paris takes about **10 hours 30 minutes to 11 hours**. The return is longer, usually **11 hours 30 minutes to 12 hours**, because westbound flights fly against the jet stream and often route over Greenland and northern Canada.\n\nParis is **9 hours ahead** of Los Angeles for most of the year, one of the largest time changes on any US-Europe route. Most eastbound flights leave LAX between about **1 and 8 pm** and land at Charles de Gaulle between roughly 9 am and 3 pm the next day. Flights home leave Paris in the morning or around midday and land in Los Angeles in the early afternoon or late afternoon the same calendar day, which feels like a very long day. Plan for two or three days of jet lag in each direction; our guide on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has practical steps. For another long West Coast crossing, see [Los Angeles to London](/flights/los-angeles-to-london/)."
+    },
+    {
+      "heading": "Which airports and terminals do Los Angeles to Paris flights use?",
+      "body": "All flights leave from [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/). Air France, Norse Atlantic, Air Tahiti Nui and French bee depart from the **Tom Bradley International Terminal (Terminal B)**, while Delta departs from its own **Terminal 3**, which connects to Tom Bradley behind security. Arriving international passengers clear customs at Tom Bradley. LAX is about 18 miles from downtown; the FlyAway bus to Union Station and the LAX-it rideshare lot are the main options, and the airport's automated people mover to the Metro station is scheduled to open soon. Our [Los Angeles city guide](/destinations/north-america/united-states/los-angeles/) has more.\n\nIn Paris, most flights land at [Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/), where Air France and Delta use **Terminal 2E**; Norse and Air Tahiti Nui use other terminals, so check your booking. The **RER B** train reaches Gare du Nord in about 35 minutes. **French bee** lands at **Orly (ORY)**, now linked to central Paris by Metro line 14. Plan your stay with our [Paris city guide](/destinations/europe/france/paris/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to Paris?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, outside Thanksgiving week. **Late June to August** is the most expensive period, followed by the **Christmas and New Year** holidays. Because low-cost carriers compete on this route, winter and early-spring fares can be very low if you travel light and skip the extras.\n\nFor weather, **April to early June** and **late September to October** are the best time to visit Paris, with highs mostly in the 60s and low 70s °F and lighter crowds at the museums. In August many Parisians leave the city and some neighborhood restaurants close, although flights stay full. Paris winters are gray with highs in the 40s °F, but hotel rates and museum lines are at their lowest. Compare dates in the live search above and read our [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) guide."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Los Angeles to Paris, and is a one-stop better?",
+      "body": "[Air France](/airlines/air-france/) typically flies twice daily and [Delta Air Lines](/airlines/delta-air-lines/) daily; the two are joint-venture partners and sell seats on each other's flights, so compare both. **Norse Atlantic Airways** flies a low-cost nonstop, typically **seasonal** in the warmer months, with bags and meals sold separately. **Air Tahiti Nui** flies between Los Angeles and Paris several times a week as the second leg of its Papeete service and sells the LAX-Paris segment on its own, often at competitive fares with a full-service product. **French bee** flies several times a week to Orly on a low-cost model.\n\nOne-stop options include **New York JFK** or **Atlanta** on Delta and Air France, **Amsterdam** on KLM, and **London Heathrow** on British Airways or American; United also connects through its hubs. A connection adds three or more hours to an already long trip, so it is mainly worth it for a lower fare or an East Coast stopover. Our [San Francisco to Paris](/flights/san-francisco-to-paris/) guide covers the Bay Area alternative."
+    },
+    {
+      "heading": "What should first-time visitors to Paris know?",
+      "body": "France is in the **Schengen Area**, so US citizens can visit visa-free for up to **90 days in any 180-day period**. The EU's **Entry/Exit System** records your fingerprints and photo at passport control on first entry, so allow extra time at Charles de Gaulle, especially when several US flights land together in the morning.\n\nIn Paris, buy a Navigo Easy card or tap a contactless card on the Metro, RER and buses. The Louvre, Musée d'Orsay, Eiffel Tower and Versailles use **timed online tickets**, and popular slots sell out weeks ahead in summer. Restaurant prices include service, so tipping is optional and small. France uses **Type C and E** plugs at 230 volts, so bring an adapter. Pickpockets work the crowded Metro lines and tourist sights, so keep valuables zipped away. With a 9-hour time change, keep your first day light and get outside in daylight. See the [France](/destinations/europe/france/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "tips": [
+    "Check your LAX terminal: Air France, Norse, Air Tahiti Nui and French bee use the Tom Bradley International Terminal, while Delta departs from Terminal 3.",
+    "Compare Air Tahiti Nui and the low-cost carriers against Air France and Delta; on this route the smaller airlines often undercut the big two by a wide margin.",
+    "Low-cost fares on Norse Atlantic and French bee exclude checked bags, seat selection and meals, so add what you need at booking rather than at the airport.",
+    "Air France and Delta codeshare on this route, so compare both airlines' prices for the same physical flight before you book.",
+    "Pick an earlier afternoon departure if you want to land in Paris in the morning and push through the day; a later departure lands mid-afternoon, which some travelers find easier.",
+    "Reserve timed entry for the Louvre, Musée d'Orsay and the Eiffel Tower before you fly, especially between May and September.",
+    "Your passport should be valid for at least three months beyond your planned departure from the Schengen Area; six months is safer."
+  ],
+  "entry": {
+    "summary": "France is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid for at least three months beyond the planned departure. The EU's **Entry/Exit System (EES)**, which records non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is being introduced for visa-free visitors. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Los Angeles to Paris?",
+      "a": "About 10 hours 45 minutes from Los Angeles to Paris Charles de Gaulle and about 11 hours 45 minutes from Paris back to Los Angeles, since westbound flights fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Los Angeles to Paris?",
+      "a": "Air France and Delta fly nonstop year-round to Charles de Gaulle, joined by Norse Atlantic, typically seasonally, and Air Tahiti Nui several times a week. French bee flies nonstop to Paris Orly. Check current schedules, as the smaller carriers adjust frequencies by season."
+    },
+    {
+      "q": "What is the cheapest month to fly from Los Angeles to Paris?",
+      "a": "January and February are usually the cheapest months, with March and November close behind. Late June to August and the Christmas holidays are the most expensive. Fares change daily, so compare dates in the live search."
+    },
+    {
+      "q": "Which Paris airport do flights from Los Angeles use?",
+      "a": "Air France, Delta, Norse Atlantic and Air Tahiti Nui land at Charles de Gaulle (CDG), northeast of Paris. French bee lands at Orly (ORY), south of the city, which is linked to the center by Metro line 14."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Los Angeles to Paris?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS pre-travel authorization is being introduced, so check the official sources before you travel."
+    },
+    {
+      "q": "What is the time difference between Los Angeles and Paris?",
+      "a": "Paris is 9 hours ahead of Los Angeles for most of the year, and 8 hours ahead for a few weeks in spring and fall when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-CDG nonstop operators (AF, DL, N0) and whether Norse Atlantic's service is seasonal; whether United currently flies LAX-CDG (omitted from nonstop.airlines).",
+    "TODO-VERIFY: Air Tahiti Nui (IATA TN) and French bee (IATA BF) LAX-Paris schedules; both codes are missing from content/airline-index.ts so they are omitted from nonstop.airlines and mentioned in text only.",
+    "TODO-VERIFY: typical block times 645/705 minutes against current published schedules.",
+    "TODO-VERIFY: LAX terminal assignments (Air France, Norse, Air Tahiti Nui, French bee at Tom Bradley; Delta at Terminal 3) and CDG terminals used by Norse and Air Tahiti Nui.",
+    "TODO-VERIFY: opening status of the LAX automated people mover and Metro connection.",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

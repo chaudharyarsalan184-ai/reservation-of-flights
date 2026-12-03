@@ -1,0 +1,77 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "ireland",
+  "updated": "2026-12-03",
+  "summary": "Ireland is one of the shortest transatlantic hops from the US, with nonstop flights to Dublin Airport (DUB) from New York, Boston, Chicago and other cities, plus Shannon (SNN). US citizens can visit visa-free for up to 90 days, and Ireland is not in the Schengen Area. Ireland uses the euro.",
+  "overview": "[Dublin](/destinations/europe/ireland/dublin/) is the capital and the arrival point for most US visitors: a compact, walkable city of Georgian squares, Trinity College and the Book of Kells, the Guinness Storehouse and the pubs of Temple Bar. Beyond the capital, the draw is the countryside: the Cliffs of Moher and the Burren in County Clare, the Ring of Kerry and Dingle Peninsula in the southwest, Galway and Connemara on the west coast, and the Wild Atlantic Way that strings them together. Northern Ireland (Belfast, the Giant's Causeway) is part of the United Kingdom and uses the pound, but there are no routine passport checks on the land border.\n\nFlights from the US East Coast are short for a transatlantic trip, typically about 6.5 to 7 hours overnight, and the return is unusually painless thanks to **US Preclearance** at Dublin and Shannon: you clear US immigration and customs before boarding and land in the US as a domestic arrival. Ireland is the only country in Europe with this arrangement.",
+  "essentials": {
+    "currency": "Euro (EUR, €) in the Republic of Ireland; Northern Ireland (UK) uses the pound sterling (GBP, £)",
+    "languages": "English and Irish (Gaeilge) are both official; English is spoken everywhere, and Irish appears on road signs and in Gaeltacht areas of the west",
+    "plugTypes": "Type G (three rectangular pins, the same as the UK), 230 V",
+    "timeZones": "Ireland uses Greenwich Mean Time (UTC+0) in winter and Irish Standard Time (UTC+1) in summer, 5 hours ahead of US Eastern Time for most of the year"
+  },
+  "entry": {
+    "summary": "US citizens can visit Ireland **without a visa for up to 90 days** for tourism or business; the immigration officer decides the exact length of stay and stamps your passport. Your passport should be valid for the whole of your stay, and Irish authorities recommend at least six months of validity. Ireland is **not in the Schengen Area**, so days spent in Ireland do not count toward the 90-in-180-day Schengen limit, and you will pass through passport control again when you fly on to the continent. On the way home, **US Preclearance at Dublin and Shannon** means you complete US immigration and customs in Ireland before boarding, so allow extra time at the airport. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Ireland travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Ireland.html"
+      },
+      {
+        "label": "Irish Immigration Service: visiting Ireland",
+        "url": "https://www.irishimmigration.ie/"
+      },
+      {
+        "label": "US Customs and Border Protection: Preclearance locations",
+        "url": "https://www.cbp.gov/travel/preclearance"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Irish airports have flights from the US?",
+      "body": "**Dublin Airport (DUB)** is Aer Lingus's hub and has by far the most US nonstops, with flights from New York JFK and Newark, Boston, Chicago, Washington, DC, Philadelphia, Miami, Orlando, Los Angeles, San Francisco and Seattle, among others, on Aer Lingus, [American Airlines](/airlines/american-airlines/), [Delta](/airlines/delta-air-lines/), [United](/airlines/united-airlines/) and [JetBlue](/airlines/jetblue/). Most eastbound flights leave in the evening and land in Dublin early the next morning; return flights are daytime and take roughly an hour longer because of the headwinds.\n\n**Shannon Airport (SNN)** in the west has nonstops from New York, Boston and Chicago, mostly on Aer Lingus and United, and is the handiest arrival point for the Cliffs of Moher, Galway and Kerry. Compare [New York to Dublin](/flights/new-york-to-dublin/), [Boston to Dublin](/flights/boston-to-dublin/) and [Chicago to Dublin](/flights/chicago-to-dublin/), or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit Ireland?",
+      "body": "**May to September** has the longest days (sunset after 9 p.m. in June and July) and the mildest weather, with highs typically in the 60s°F. July and August are the busiest and most expensive months, so **May, June and September** are the sweet spot for good weather with fewer crowds. Spring and fall bring lower fares and green landscapes, and St. Patrick's Day (March 17) fills Dublin.\n\nWinter is damp and dark, with daylight ending by about 4:30 p.m. in December, but fares from the US are at their lowest from January to early March. Rain can fall in any month, so pack a waterproof layer whenever you go."
+    },
+    {
+      "heading": "How do you get around Ireland?",
+      "body": "Dublin is best on foot and by public transport: the **Luas** tram, **DART** coastal train and Dublin Bus all take a **Leap Card** or contactless tap-on. There is no rail link to Dublin Airport; the Dublin Express and Aircoach buses reach the city center in about 30 to 45 minutes. **Irish Rail** connects Dublin with Cork, Galway, Limerick and Belfast in roughly 2 to 2.5 hours, and Bus Éireann and private coaches fill the gaps.\n\nTo see the west coast and rural Ireland, most Americans **rent a car**. You drive on the left, roads are narrow, and automatic transmission should be booked early. Note that many US credit-card rental insurance benefits exclude Ireland, so you may be asked to buy local collision coverage. Read the [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you go."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Ireland?",
+      "a": "No. US citizens can visit Ireland visa-free for tourism or business for up to 90 days. The immigration officer sets your permitted stay on arrival, so carry proof of onward travel and accommodation."
+    },
+    {
+      "q": "Is Ireland in the Schengen Area?",
+      "a": "No. Ireland is in the EU but not in Schengen, so time spent in Ireland does not count toward the 90-in-180-day Schengen allowance, and you go through passport control again when flying to France, Spain or Italy."
+    },
+    {
+      "q": "What is US Preclearance at Dublin and Shannon?",
+      "a": "On flights to the US you complete US immigration and customs at Dublin or Shannon before boarding, then land in the US as a domestic passenger with no further checks. Allow at least an hour extra at the airport."
+    },
+    {
+      "q": "How long is the flight from New York to Dublin?",
+      "a": "Nonstop flights from New York take about 6.5 to 7 hours eastbound and roughly 7.5 to 8 hours back. Most eastbound departures are overnight, landing in Dublin early in the morning."
+    },
+    {
+      "q": "Do I need a car in Ireland?",
+      "a": "Not for Dublin, which is walkable with good buses and trams. For the Cliffs of Moher, Ring of Kerry or Connemara, a rental car or an organized tour is the practical choice; trains and buses reach the main towns but not the scenic coast roads."
+    },
+    {
+      "q": "What plug adapter do I need for Ireland?",
+      "a": "Ireland uses Type G plugs (the UK style with three rectangular pins) at 230 volts, so bring a UK/Ireland adapter. Most phone and laptop chargers handle the voltage automatically."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Irish Immigration Service landing-page URL and passport-validity recommendation for US visitors.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to Dublin and Shannon (seasonal routes change each year).",
+    "TODO-VERIFY: JFK-DUB block times and Dublin Airport bus journey times.",
+    "TODO-VERIFY: Irish Rail Dublin-Cork and Dublin-Galway journey times.",
+    "TODO-VERIFY: Credit-card rental insurance exclusions for Ireland (common but varies by issuer)."
+  ]
+}

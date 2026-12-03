@@ -1,0 +1,91 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-montego-bay",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Montego Bay (MBJ) take about 4 hours southbound and roughly 3 hours 45 minutes back. JetBlue and Delta fly the route nonstop from JFK, and American has also served it, with the most flights from December to April. Jamaica stays on Eastern Standard Time all year, matching New York in winter.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["B6", "DL", "AA"],
+    "typicalMinutes": { "outbound": 240, "return": 225 }
+  },
+  "connectingVia": ["FLL", "MIA", "ATL", "CLT"],
+  "cheapestMonths": ["May", "Jun", "Sep", "Oct"],
+  "bestTimeToBook": "Book one to three months ahead for most dates. For Christmas and New Year, Presidents' Day week, spring break (March and April) and Thanksgiving, book three to five months ahead, since nonstop seats from New York sell out early and fares climb steeply.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Montego Bay?",
+      "body": "A nonstop flight from [JFK](/airports/john-f-kennedy-international-airport-jfk/) to **Sangster International Airport (MBJ)** in Montego Bay is scheduled at about **3 hours 50 minutes to 4 hours 10 minutes**. The return to New York is a little quicker, typically **3 hours 40 minutes to 3 hours 55 minutes**.\n\nJamaica uses **Eastern Standard Time all year** and does not observe daylight saving time, so it is on **the same time as New York from November to March** and **1 hour behind New York from March to November**. Most flights leave JFK in the morning and land around lunchtime, leaving the afternoon for the pool or beach; the return flights usually depart in the afternoon and land in New York in the evening.\n\nFlights from **Newark (EWR)** and occasionally LaGuardia are also available on some carriers, so compare all three New York airports. For other short-haul Caribbean escapes from JFK, see [New York to Punta Cana](/flights/new-york-to-punta-cana/) and [New York to San Juan](/flights/new-york-to-san-juan/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Montego Bay?",
+      "body": "[JetBlue](/airlines/jetblue/) is the largest carrier between JFK and Montego Bay, with daily nonstops and extra flights in winter. [Delta Air Lines](/airlines/delta-air-lines/) also flies nonstop from JFK, and [American Airlines](/airlines/american-airlines/) has operated the route seasonally in some years. Caribbean Airlines has flown between New York and Jamaica as well, though mostly to Kingston. Check the live search to see who flies on your dates.\n\nFrom Newark, [United Airlines](/airlines/united-airlines/) flies nonstop to Montego Bay, often seasonally.\n\nIf nonstop fares are high, common one-stop routings include:\n\n- **JetBlue or Spirit via Fort Lauderdale (FLL)**, usually the cheapest option.\n- **American via Miami (MIA)** or **Charlotte (CLT)**.\n- **Delta via Atlanta (ATL)**.\n\nConnections add two to four hours but can open up more departure times, particularly in the fall when nonstop frequencies drop. If you are deciding between Jamaica and Mexico, compare [New York to Cancún](/flights/new-york-to-cancun/)."
+    },
+    {
+      "heading": "How do you get from Montego Bay Airport to your resort?",
+      "body": "**Sangster International (MBJ)** is Jamaica's busiest airport and sits right by the city of Montego Bay, so many resorts on the Hip Strip and in Rose Hall are only **10 to 25 minutes away**. Immigration can take a while when several US flights land together; completing Jamaica's online **C5 immigration and customs form** before you fly speeds things up.\n\nTypical transfer times:\n\n- **Montego Bay hotels**: 10 to 25 minutes.\n- **Negril**: about 1 hour 15 minutes to 1 hour 30 minutes west.\n- **Ocho Rios and Runaway Bay**: 1 hour 30 minutes to 2 hours east along the North Coast Highway.\n- **Kingston**: 3 hours or more; fly into Kingston (KIN) instead if the capital is your destination.\n\nMost all-inclusive resorts include or sell airport transfers; otherwise, use licensed JUTA taxis or pre-booked shuttles rather than unofficial drivers. Club Mobay, a paid fast-track service, can shorten immigration and security lines. Read our [Montego Bay guide](/destinations/north-america/jamaica/montego-bay/) and the [Jamaica country page](/destinations/north-america/jamaica/) for more."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Montego Bay?",
+      "body": "Fares from New York are usually lowest in **May and June** and from **September to October**, the shoulder and low seasons. These months fall within the Atlantic **hurricane season (June 1 to November 30)**, which is most active from August to October, so consider travel insurance and flexible tickets. Rain tends to come in short afternoon bursts rather than all day.\n\nThe most expensive times are **mid-December to early January**, **Presidents' Day week** and **March to mid-April**, when New Yorkers escape the cold and Jamaica enjoys its driest, sunniest weather with highs in the mid-80s °F. Thanksgiving week also sees high fares.\n\nJamaica is warm all year, with sea temperatures in the 80s °F even in winter, so the main difference between seasons is rain and price. For general strategies, read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/), and check your documents against our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "tips": [
+    "Complete Jamaica's online C5 immigration and customs form before departure and save the confirmation; it replaces the paper forms handed out on the plane.",
+    "Book your resort transfer or a licensed JUTA taxi in advance; the arrivals area is busy when several US flights land at once.",
+    "If you are staying in Negril or Ocho Rios, budget 90 minutes or more for the road transfer and avoid the last flight of the day so you arrive before dark.",
+    "US dollars are widely accepted at resorts and tourist areas, but you will get better value paying in Jamaican dollars at local shops and markets.",
+    "Pack reef-safe sunscreen and insect repellent; mosquitoes are most active around dusk, especially in the wetter months.",
+    "Compare JFK and Newark when you search, since United and other carriers fly to Montego Bay from Newark on some schedules.",
+    "Travelling between June and November? Buy insurance that covers hurricane disruption and watch the forecast in the week before departure."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Jamaica (a passport card is not accepted for air travel). No visa is needed for tourist stays, which are typically granted for up to 90 days at the officer's discretion. Travelers complete Jamaica's online **C5 immigration and customs form** before arrival. Rules can change, so check the official sources below before you fly.",
+    "sources": [
+      {
+        "label": "US Department of State: Jamaica travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Jamaica.html"
+      },
+      {
+        "label": "Government of Jamaica: Enter Jamaica (C5 online immigration and customs form)",
+        "url": "https://enterjamaica.com/"
+      },
+      {
+        "label": "Passport, Immigration and Citizenship Agency (PICA), Jamaica",
+        "url": "https://www.pica.gov.jm/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from New York to Montego Bay?",
+      "a": "About 4 hours nonstop from JFK to Montego Bay's Sangster International Airport (MBJ), and roughly 3 hours 45 minutes on the return to New York."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Montego Bay?",
+      "a": "JetBlue and Delta fly nonstop from JFK, and American has served the route seasonally in some years. United flies from Newark on some schedules. Check the live search for carriers on your dates."
+    },
+    {
+      "q": "Do US citizens need a visa for Jamaica?",
+      "a": "No. US citizens need only a valid US passport book for tourist stays in Jamaica. Complete the online C5 immigration and customs form before you arrive. Check travel.state.gov for current rules."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Montego Bay?",
+      "a": "May, June, September and October usually have the lowest fares, outside the winter high season and spring break. They overlap with hurricane season, so consider flexible tickets. Compare dates in the live search."
+    },
+    {
+      "q": "Which airport should I fly into for Montego Bay and Negril?",
+      "a": "Sangster International (MBJ) in Montego Bay. Resorts in Montego Bay are 10 to 25 minutes away, Negril about 1 hour 30 minutes and Ocho Rios up to 2 hours. Kingston (KIN) is better only for the capital."
+    },
+    {
+      "q": "Is Montego Bay in the same time zone as New York?",
+      "a": "In winter, yes. Jamaica stays on Eastern Standard Time all year, so from March to November, when New York is on daylight saving time, Montego Bay is 1 hour behind."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-MBJ nonstop operators: confirm JetBlue (B6) and Delta (DL) frequencies and whether American (AA) currently operates JFK-MBJ (remove AA if not); confirm United EWR-MBJ and any Caribbean Airlines service.",
+    "TODO-VERIFY: typical block times 240/225 minutes against current published schedules.",
+    "TODO-VERIFY: Jamaica C5 online immigration/customs form requirement, official URL (enterjamaica.com) and whether it must be completed before arrival; maximum tourist stay granted.",
+    "TODO-VERIFY: MBJ transfer times to Negril, Ocho Rios and Kingston; Club Mobay fast-track service availability.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

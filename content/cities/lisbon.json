@@ -1,0 +1,127 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "lisbon",
+  "updated": "2026-12-03",
+  "summary": "Lisbon is best visited from March to June and September to October, when highs sit in the 60s and 70s °F and evenings are comfortable. Flights land at Humberto Delgado Airport (LIS), about 20–30 minutes from the center on the red metro line or by Aerobus or taxi, and the hilly city is covered by trams, metro and funiculars.",
+  "overview": "Lisbon, Portugal's capital, spreads over seven hills above the wide Tagus River estuary, a city of tiled facades, yellow trams, viewpoints (miradouros) and some of the mildest weather of any European capital. It is also one of the closest European capitals to the US East Coast, with nonstop flights of about 6.5–7 hours from New York.\n\nThe riverside **Baixa** grid and Praça do Comércio form the center, with the medieval **Alfama** and São Jorge Castle rising to the east and the nightlife of Bairro Alto and Chiado to the west. **Belém**, 20 minutes away by tram or train, holds the monuments of Portugal's Age of Discovery. Three days is a good first visit, with a fourth for the palaces of Sintra. See our [Portugal guide](/destinations/europe/portugal/) for more.",
+  "bestTimeToVisit": "**March to June** and **September to October** are the sweet spot, with highs from the mid-60s to low 80s °F, mostly dry days and manageable crowds. **June** brings the **Festas de Lisboa**, with grilled sardines and street parties in Alfama around St. Anthony's Day on June 13.\n\n**July and August** are hot, typically in the mid-80s °F and occasionally hotter, and the most crowded and expensive, though the Atlantic breeze keeps Lisbon cooler than Madrid or Seville. Beaches at Cascais and Costa da Caparica are an easy escape.\n\n**November to February** is mild, with highs near 60 °F, but it is the rainy season and showers can be heavy. Hotels are cheapest and sunny winter days are common between fronts.",
+  "climate": {
+    "source": "Approximate averages based on Instituto Português do Mar e da Atmosfera (IPMA) 1991–2020 climate normals for Lisbon (Geofísico)",
+    "months": [
+      { "month": "Jan", "highF": 59, "lowF": 47, "rainyDays": 10 },
+      { "month": "Feb", "highF": 61, "lowF": 49, "rainyDays": 9 },
+      { "month": "Mar", "highF": 66, "lowF": 52, "rainyDays": 8 },
+      { "month": "Apr", "highF": 68, "lowF": 54, "rainyDays": 9 },
+      { "month": "May", "highF": 73, "lowF": 58, "rainyDays": 5 },
+      { "month": "Jun", "highF": 79, "lowF": 63, "rainyDays": 2 },
+      { "month": "Jul", "highF": 83, "lowF": 66, "rainyDays": 1 },
+      { "month": "Aug", "highF": 84, "lowF": 67, "rainyDays": 1 },
+      { "month": "Sep", "highF": 81, "lowF": 65, "rainyDays": 3 },
+      { "month": "Oct", "highF": 73, "lowF": 60, "rainyDays": 8 },
+      { "month": "Nov", "highF": 65, "lowF": 53, "rainyDays": 10 },
+      { "month": "Dec", "highF": 60, "lowF": 49, "rainyDays": 11 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Belém Tower and the Monument to the Discoveries",
+      "description": "The 16th-century fortified tower on the Tagus, a UNESCO World Heritage Site, and the nearby monument honoring Portugal's explorers. Lines for the tower interior are long; the exterior and riverside are the main draw."
+    },
+    {
+      "name": "Jerónimos Monastery",
+      "description": "A masterpiece of Manueline architecture in Belém, with intricately carved cloisters and the tomb of Vasco da Gama. Book a timed ticket online and visit early. The original Pastéis de Belém bakery is next door."
+    },
+    {
+      "name": "Alfama and São Jorge Castle",
+      "description": "Lisbon's oldest quarter, a maze of lanes, fado houses and laundry-strung balconies climbing to the Moorish-era castle, whose ramparts give the best panorama of the city and river."
+    },
+    {
+      "name": "Tram 28",
+      "description": "The classic yellow tram rattles from Martim Moniz through Graça, Alfama, Baixa and Estrela. Ride early in the morning to avoid long lines and pickpockets."
+    },
+    {
+      "name": "Praça do Comércio and Baixa",
+      "description": "The grand riverside square and the grid of streets rebuilt after the 1755 earthquake, with the Santa Justa elevator and Rossio square at the top."
+    },
+    {
+      "name": "LX Factory and the MAAT",
+      "description": "A converted industrial complex under the 25 de Abril Bridge with restaurants, shops and a Sunday market, a short walk from the wave-shaped MAAT museum of art, architecture and technology on the riverfront."
+    },
+    {
+      "name": "Time Out Market",
+      "description": "The Mercado da Ribeira food hall in Cais do Sodré, where stalls run by well-known Lisbon chefs serve everything from grilled fish to bifanas under one roof."
+    },
+    {
+      "name": "Sintra",
+      "description": "A 40-minute train ride from Rossio station, this UNESCO-listed hill town has the colorful Pena Palace, the Moorish Castle and the Quinta da Regaleira gardens. Go early and on a weekday."
+    }
+  ],
+  "gettingAround": "Lisbon is **hilly**, so combine walking with the **Metro**, **trams**, buses and the historic **funiculars** and elevators. All are covered by a rechargeable **Viva Viagem** card loaded with 24-hour passes or pay-as-you-go credit; contactless bank cards are also accepted on the Metro and buses.\n\n- **From LIS:** the **Metro red line** runs from the airport station to Saldanha and São Sebastião in about 20 minutes, with one change to reach Baixa or Chiado; allow 30–40 minutes door to door. Taxis and Uber or Bolt take 15–25 minutes to the center and cost roughly €15–25, more at night and with luggage. The dedicated **Aerobus** shuttle has run intermittently in recent years, so check whether it is operating.\n- **Tram 15E** is the easy way to Belém from Praça da Figueira or Cais do Sodré; trains from Cais do Sodré are faster.\n- **Trains** to Sintra leave from Rossio and to Cascais from Cais do Sodré, each about 40 minutes.\n- **Funiculars** (Glória, Bica, Lavra) and the Santa Justa elevator save your legs on the steepest hills and are included in day passes.\n- **Ferries** from Cais do Sodré cross the river to Cacilhas in 10 minutes for riverside seafood and views.",
+  "costs": [
+    {
+      "item": "Metro or bus single ride with Viva Viagem card",
+      "cost": "About €1.80–2 ($2–2.20) (estimate)"
+    },
+    {
+      "item": "24-hour public transport pass",
+      "cost": "About €7 ($7.50) (estimate)"
+    },
+    {
+      "item": "Pastel de nata and an espresso (bica)",
+      "cost": "About €2.50–3 ($2.75–3.30) (estimate)"
+    },
+    {
+      "item": "Lunch at a neighborhood tasca (dish of the day with a drink)",
+      "cost": "About €10–16 ($11–18) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel in the center, per night",
+      "cost": "About €120–230 ($130–250) plus €4 per person per night tourist tax (estimate)"
+    },
+    {
+      "item": "Jerónimos Monastery adult ticket",
+      "cost": "About €12–18 ($13–20) (estimate)"
+    }
+  ],
+  "tips": [
+    "Pickpockets target Tram 28, the airport Metro line and crowded viewpoints. Keep bags in front of you and phones out of sight; ride the tram early morning when it is emptier.",
+    "Lisbon charges a municipal tourist tax, currently about €4 per person per night for up to seven nights, usually collected by the hotel at check-in or checkout.",
+    "Wear shoes with grip: the polished limestone cobbles (calçada) are beautiful but very slippery when wet or worn.",
+    "The bread, olives and cheese placed on your table (couvert) are not free; send them back untouched if you do not want to pay for them.",
+    "Transport and airport workers in Portugal strike occasionally, often announced a week ahead. Check the news before travel days and keep a taxi or ride-hailing app as a backup.",
+    "Tipping is modest: round up for coffee and taxis and leave 5–10% in restaurants for good service."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Lisbon?",
+      "a": "May, June, September and October combine highs in the 70s °F with low rainfall and manageable crowds. June adds the Festas de Lisboa street parties; late September is often the best overall value."
+    },
+    {
+      "q": "How do I get from Lisbon Airport to the city center?",
+      "a": "The Metro red line leaves from inside the terminal and reaches the center in about 30–40 minutes with one change. Taxis, Uber and Bolt take 15–25 minutes and cost roughly €15–25. Check locally whether the Aerobus shuttle is running."
+    },
+    {
+      "q": "Which US cities have nonstop flights to Lisbon?",
+      "a": "TAP Air Portugal, United, Delta and American fly nonstop to Lisbon from [New York](/flights/new-york-to-lisbon/) area airports and from cities including Boston, Chicago, Miami, Newark, Philadelphia, San Francisco and Washington, DC, with some routes seasonal. Flights from the East Coast take about 6.5–7 hours. See [all flights](/flights/)."
+    },
+    {
+      "q": "How many days do you need in Lisbon?",
+      "a": "Three days covers Alfama and the castle, Baixa and Chiado, Belém and an evening of fado. Add a fourth day for Sintra, and a fifth for Cascais or the beaches."
+    },
+    {
+      "q": "Do US citizens need a visa for Portugal?",
+      "a": "No visa is needed for tourist visits of up to 90 days in any 180-day period in the Schengen Area, but your passport should be valid for at least three months beyond your departure. Check the official source before traveling and see our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    },
+    {
+      "q": "Is Lisbon cheaper than other Western European capitals?",
+      "a": "Generally yes. Public transport, coffee, pastries and casual meals cost noticeably less than in Paris, London or Amsterdam, although hotel prices in the center have risen sharply in recent years."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against IPMA 1991–2020 normals for Lisboa/Geofísico.",
+    "TODO-VERIFY: whether the Aerobus airport shuttle is currently operating; Metro red line fare and journey time; taxi fare range.",
+    "TODO-VERIFY: Viva Viagem single fare and 24-hour pass price; Lisbon tourist tax amount (€4) and seven-night cap.",
+    "TODO-VERIFY: Jerónimos Monastery ticket price; Sintra and Cascais train times.",
+    "TODO-VERIFY: current list of US cities with nonstop LIS service and airlines; hotel and dining cost estimates."
+  ]
+}

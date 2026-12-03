@@ -1,0 +1,88 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-bogota",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Miami (MIA) to Bogotá (BOG) take about 3 hours 45 minutes in each direction. American Airlines, Avianca and LATAM fly the route nonstop, with many departures a day between them. Bogotá's El Dorado airport sits at about 8,600 feet, and the city is on the same time as Miami in winter and an hour behind in summer.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "AV", "LA"],
+    "typicalMinutes": { "outbound": 225, "return": 225 }
+  },
+  "connectingVia": ["PTY", "ATL", "IAH"],
+  "cheapestMonths": ["Feb", "May", "Sep", "Oct"],
+  "bestTimeToBook": "Book one to two months ahead for most dates; competition between three nonstop carriers keeps fares reasonable. For Christmas and New Year, Holy Week, and the Colombian school holidays in late June and July, book three to four months ahead, as Colombians in South Florida fly home in large numbers.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to Bogotá?",
+      "body": "A nonstop flight from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/) to Bogotá's **El Dorado International Airport (BOG)** takes about **3 hours 30 minutes to 3 hours 55 minutes**, roughly the same in both directions because the route runs nearly due south. Flights leave Miami from early morning until late at night, including overnight departures that land in Bogotá before dawn.\n\nColombia does not observe daylight saving time and stays on UTC-5 all year. That puts Bogotá on **the same time as Miami from November to March** and **1 hour behind Miami from March to November**, so jet lag is not a factor.\n\nThe adjustment that does matter is altitude. Bogotá sits at about **8,660 feet above sea level**, one of the highest capitals in the world, and El Dorado is one of the highest major airports in the Americas. Expect to feel winded on stairs and possibly a mild headache on your first day; take it easy, drink water and go light on alcohol. Our [Bogotá guide](/destinations/south-america/colombia/bogota/) has suggestions for a gentle first day."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Miami to Bogotá?",
+      "body": "Miami is the busiest US gateway to Colombia, and three airlines fly the route nonstop. [American Airlines](/airlines/american-airlines/) operates several flights a day from its Miami hub. **Avianca**, Colombia's flag carrier, also flies multiple daily nonstops to its Bogotá hub, where you can connect to Medellín, Cartagena and the rest of the country. **LATAM** flies the route as well, usually once or twice a day. Spirit and JetBlue have served Colombia from Fort Lauderdale (FLL), mostly to Bogotá, Medellín and Cartagena, so compare that airport too.\n\nOne-stop options are rarely needed, but **Copa Airlines via Panama City (PTY)**, **Delta via Atlanta (ATL)** or **United via Houston (IAH)** can be cheaper on peak dates.\n\nIf you are continuing to Brazil, see [Miami to São Paulo](/flights/miami-to-sao-paulo/) and [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/); Bogotá is also a common connection point on those routes."
+    },
+    {
+      "heading": "How do you get from El Dorado Airport into Bogotá?",
+      "body": "**El Dorado International (BOG)** is about **9 miles west of Bogotá's historic center (La Candelaria)** and closer to the business and hotel districts along Calle 26. International flights from Miami use **Terminal 1**; Avianca's domestic flights use the adjacent **Puente Aéreo** terminal, linked by a free shuttle, which matters if you are connecting onward.\n\nTypical travel times are **30 to 60 minutes** to the Zona Rosa, Chapinero or La Candelaria, longer during the evening rush.\n\n- **Authorized taxis**: use the official taxi counters or the airport's taxi queue; fares are metered with an airport surcharge.\n- **Ride apps**: Uber, Cabify and DiDi operate in a gray area legally but are widely used; pick-up points are usually on the departures level.\n- **TransMilenio**: feeder buses from the airport connect to the Portal El Dorado station and the bus rapid transit network, cheap but not luggage-friendly.\n\nEntry rules and travel basics are on the [Colombia country page](/destinations/south-america/colombia/). If you are spending time in Miami first, our [Miami city guide](/destinations/north-america/united-states/miami/) covers getting to MIA."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Miami to Bogotá?",
+      "body": "Fares are often lowest in **February**, after the holiday rush, in **May**, and in **September and October**. Bogotá's weather barely changes with the seasons because of its altitude and location near the equator: highs are typically in the mid-60s °F year-round with cool nights in the 40s and 50s °F. The drier months are **December to March** and **July to August**; April to May and October to November are the wettest.\n\nThe most expensive periods are **mid-December to mid-January**, **Holy Week (Semana Santa)** and the **Colombian school holidays from late June to July**, when South Florida's large Colombian community travels home. Long US holiday weekends also push fares up on this short route.\n\nWith many daily flights, departure time affects price: midday and late-night flights are often cheaper than the morning and early-evening business peaks. For more tactics, read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    }
+  ],
+  "tips": [
+    "Plan an easy first day: at about 8,660 feet, Bogotá's altitude can bring headaches and breathlessness, so hydrate, rest and avoid heavy meals and alcohol on arrival.",
+    "Complete Colombia's Check-Mig online form in the window before your flight if it is required for your travel dates, and keep the confirmation on your phone.",
+    "Pack layers and a rain jacket: Bogotá's highs are in the mid-60s °F all year, nights are chilly and showers can come at any time.",
+    "Use the official taxi counters or a ride app from the airport rather than hailing a cab on the street; keep valuables out of sight in the city.",
+    "If you are connecting to Cartagena or Medellín on Avianca, check whether your domestic flight leaves from Terminal 1 or the Puente Aéreo terminal.",
+    "Pay in Colombian pesos with a no-foreign-fee card; ATMs at the airport dispense pesos, and US dollars are not widely accepted outside hotels.",
+    "Fort Lauderdale (FLL) also has nonstops to Colombia on low-cost carriers, so compare both South Florida airports when fares from Miami are high."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Colombia; no visa is required for tourist stays of up to **90 days**, extendable to 180 days in a calendar year. Travelers have been required to complete Migración Colombia's online **Check-Mig** form before arrival and departure; confirm whether it is currently in force for your dates. Check the official sources below before you fly.",
+    "sources": [
+      {
+        "label": "US Department of State: Colombia travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Colombia.html"
+      },
+      {
+        "label": "Migración Colombia (Check-Mig and entry requirements)",
+        "url": "https://www.migracioncolombia.gov.co/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Miami to Bogotá?",
+      "a": "About 3 hours 45 minutes nonstop in each direction between Miami (MIA) and Bogotá's El Dorado International Airport (BOG), with flights from early morning to late night."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to Bogotá?",
+      "a": "American Airlines, Avianca and LATAM fly nonstop between Miami and Bogotá, with many departures a day between them. Low-cost carriers also serve Colombia from nearby Fort Lauderdale."
+    },
+    {
+      "q": "Do US citizens need a visa for Colombia?",
+      "a": "No. US citizens can visit Colombia visa-free for up to 90 days with a valid US passport book. You may need to complete the online Check-Mig form before arrival; check travel.state.gov and Migración Colombia for current rules."
+    },
+    {
+      "q": "What is the cheapest month to fly from Miami to Bogotá?",
+      "a": "February, May, September and October usually have the lowest fares, outside Christmas, Holy Week and the Colombian school holidays in June and July. Compare dates in the live search."
+    },
+    {
+      "q": "Which airport serves Bogotá, and how far is it from the city?",
+      "a": "El Dorado International (BOG), about 9 miles west of the historic center. Allow 30 to 60 minutes by taxi or ride app to most hotel districts, longer in the evening rush."
+    },
+    {
+      "q": "Is Bogotá's altitude a problem for visitors?",
+      "a": "Most visitors adjust within a day or two, but at about 8,660 feet some feel headaches, tiredness or shortness of breath at first. Rest, drink water and limit alcohol on your first day."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MIA-BOG nonstop operators and frequencies: American (AA), Avianca (AV), LATAM (LA); confirm Spirit/JetBlue service from FLL to Colombian cities.",
+    "TODO-VERIFY: typical block times 225/225 minutes against current published schedules.",
+    "TODO-VERIFY: Colombia Check-Mig form: whether it is currently required for arrival and departure, the completion window, and the official URL; visa-free stay (90 days, extendable to 180).",
+    "TODO-VERIFY: BOG Terminal 1 for international flights, Puente Aéreo for Avianca domestic, TransMilenio feeder service and distance to La Candelaria (about 9 miles).",
+    "TODO-VERIFY: Bogotá altitude (about 8,660 ft / 2,640 m) and climate figures (highs mid-60s °F year-round).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,124 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "washington-dc",
+  "updated": "2026-12-03",
+  "summary": "Washington, DC is best visited from late March to May and September to October, when highs sit in the 60s and 70s °F and cherry blossoms or fall colors are out. Reagan National (DCA) is on the Metro minutes from downtown; Dulles (IAD), the main international gateway, is reached by the Silver Line in about an hour.",
+  "overview": "Washington, DC is the US capital and one of the best-value big cities for sightseeing: the Smithsonian museums, the National Gallery of Art, the monuments on the National Mall and the US Capitol are all free to enter. Beyond the Mall, neighborhoods such as Georgetown, Dupont Circle, Capitol Hill and the U Street corridor offer row houses, restaurants and nightlife.\n\nThree airports serve the region. **Reagan National (DCA)** is closest to the city and handles mostly domestic flights; **Dulles International (IAD)** in Virginia is the main long-haul gateway, with nonstops to London, Paris, Dubai and many other cities; and **Baltimore/Washington (BWI)** is a budget-friendly option about an hour away. Three to four days is enough for a first visit.",
+  "bestTimeToVisit": "**Late March to early April** is cherry blossom season around the Tidal Basin, a spectacular but very busy time when hotels fill up quickly; peak bloom usually falls in the last week of March or the first week of April. **April and May** are otherwise ideal, with highs in the 60s and 70s °F. **September and October** bring warm, drier days and fall color in Rock Creek Park.\n\n**June to August** is hot and humid, with highs near 90 °F and frequent afternoon thunderstorms, but it is also when the Smithsonian Folklife Festival and July 4 fireworks take place and when many families visit. **Winter (December to February)** is cool, with highs in the 40s °F and occasional snow; crowds are light and museum-hopping is easy.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Ronald Reagan Washington National Airport",
+    "months": [
+      { "month": "Jan", "highF": 44, "lowF": 30, "rainyDays": 10 },
+      { "month": "Feb", "highF": 47, "lowF": 32, "rainyDays": 9 },
+      { "month": "Mar", "highF": 56, "lowF": 39, "rainyDays": 11 },
+      { "month": "Apr", "highF": 67, "lowF": 48, "rainyDays": 11 },
+      { "month": "May", "highF": 76, "lowF": 58, "rainyDays": 12 },
+      { "month": "Jun", "highF": 85, "lowF": 67, "rainyDays": 11 },
+      { "month": "Jul", "highF": 89, "lowF": 72, "rainyDays": 11 },
+      { "month": "Aug", "highF": 87, "lowF": 70, "rainyDays": 9 },
+      { "month": "Sep", "highF": 80, "lowF": 63, "rainyDays": 8 },
+      { "month": "Oct", "highF": 69, "lowF": 51, "rainyDays": 8 },
+      { "month": "Nov", "highF": 57, "lowF": 41, "rainyDays": 8 },
+      { "month": "Dec", "highF": 48, "lowF": 34, "rainyDays": 10 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "National Mall and memorials",
+      "description": "The two-mile green stretch from the Capitol to the Lincoln Memorial, with the Washington Monument, the World War II, Korean and Vietnam Veterans memorials and the Martin Luther King Jr. Memorial. Free and open around the clock; the monuments are beautiful lit at night."
+    },
+    {
+      "name": "Smithsonian museums",
+      "description": "Nineteen free museums, including the National Air and Space Museum, the National Museum of Natural History, the National Museum of American History and the National Museum of African American History and Culture, which needs a free timed pass."
+    },
+    {
+      "name": "United States Capitol",
+      "description": "Free guided tours of the Capitol Visitor Center, Rotunda and Crypt run on weekdays and Saturdays; book ahead online. The Library of Congress and Supreme Court are across the street."
+    },
+    {
+      "name": "National Gallery of Art",
+      "description": "A free museum with the only Leonardo da Vinci painting in the Americas, strong Impressionist galleries, a modern East Building and a sculpture garden with an ice rink in winter."
+    },
+    {
+      "name": "White House and Lafayette Square",
+      "description": "You can see the north and south facades from Pennsylvania Avenue and the Ellipse. US citizens can request a tour through their member of Congress several weeks ahead."
+    },
+    {
+      "name": "Georgetown",
+      "description": "The oldest neighborhood in the city, with Federal-style townhouses, M Street shopping, the C&O Canal towpath and the waterfront park on the Potomac. Not on the Metro; take the Circulator bus or walk from Foggy Bottom."
+    },
+    {
+      "name": "Arlington National Cemetery",
+      "description": "Across the Potomac in Virginia and on the Metro Blue Line, with the Tomb of the Unknown Soldier changing of the guard, the Kennedy gravesites and views back to the city."
+    },
+    {
+      "name": "Tidal Basin and Jefferson Memorial",
+      "description": "The loop around the Tidal Basin passes the Jefferson, FDR and MLK memorials and is the heart of cherry blossom season in late March and early April."
+    }
+  ],
+  "gettingAround": "The **Metro** (WMATA) is clean, extensive and the easiest way to get around. Six color-coded lines meet downtown; fares depend on distance and time of day and are paid with a SmarTrip card or by tapping a phone wallet. Metrobus and the free-to-cheap DC Circulator routes fill gaps such as Georgetown and the National Mall.\n\n- **From Reagan National (DCA):** the airport has its own Metro station on the Blue and Yellow lines, about 10–15 minutes from downtown stops such as L'Enfant Plaza or Metro Center. Taxis and ride-shares take 15–25 minutes.\n- **From Dulles (IAD):** the **Silver Line** Metro from Washington Dulles International Airport station takes roughly 50–60 minutes to downtown. Taxis and ride-shares take 40–60 minutes depending on traffic.\n- **From BWI:** MARC commuter trains (weekdays) and Amtrak run from the airport rail station to Union Station in about 30–40 minutes.\n- **Walking** is pleasant on the Mall, but distances are longer than they look on a map; **Capital Bikeshare** is a great way to cover the Mall and the monuments.\n- A car is unnecessary and parking is expensive; traffic around the Beltway is heavy at rush hour.",
+  "costs": [
+    {
+      "item": "Metro single ride",
+      "cost": "About $2.25–6.75 depending on distance and time of day (estimate); a one-day pass about $13"
+    },
+    {
+      "item": "Taxi or ride-share from Reagan National (DCA) to downtown",
+      "cost": "Roughly $15–30 (estimate); from Dulles (IAD) roughly $65–90"
+    },
+    {
+      "item": "Smithsonian museums and National Gallery of Art entry",
+      "cost": "Free; some museums require a free timed pass"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $35–65 (estimate)"
+    },
+    {
+      "item": "Mid-range hotel near downtown, per night",
+      "cost": "About $200–350 (estimate), highest during cherry blossom season and when Congress is in session"
+    }
+  ],
+  "tips": [
+    "Reserve free timed passes for the National Museum of African American History and Culture, the Capitol tour and the Holocaust Memorial Museum several weeks ahead, especially in spring.",
+    "If cherry blossoms are the goal, be flexible: peak bloom shifts by a week or two each year, and hotels near the Mall fill months in advance.",
+    "Compare DCA, IAD and BWI when booking; DCA is closest and quickest to downtown, while IAD handles most long-haul international flights.",
+    "Stand to the right on Metro escalators and walk on the left; locals take this seriously during rush hour.",
+    "Visit the monuments after dark, when they are lit and the crowds thin; the Mall is well patrolled and busy with other visitors in the evening.",
+    "Summer afternoons bring heat, humidity and thunderstorms, so plan outdoor sightseeing for the morning and museums for the afternoon."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Washington, DC?",
+      "a": "April and October are usually the best months, with comfortable temperatures and either cherry blossoms or fall color. Late March to early April is the busiest and most expensive period because of the blossoms."
+    },
+    {
+      "q": "Which Washington, DC airport should I fly into?",
+      "a": "Reagan National (DCA) is closest, with a Metro station at the terminal, and serves mostly domestic routes. Dulles (IAD) is the main international airport, about an hour from downtown by Silver Line Metro. BWI is a third option, often cheaper, about an hour away by train or car."
+    },
+    {
+      "q": "How do I get from Dulles Airport to downtown DC?",
+      "a": "The Metro Silver Line runs from the Dulles airport station to downtown in roughly 50–60 minutes. Taxis and ride-shares take 40–60 minutes depending on traffic."
+    },
+    {
+      "q": "Which nonstop international flights leave from Washington, DC?",
+      "a": "Dulles (IAD) is the gateway for long-haul routes such as [Washington, DC to London](/flights/washington-dc-to-london/), [Washington, DC to Paris](/flights/washington-dc-to-paris/) and [Washington, DC to Dubai](/flights/washington-dc-to-dubai/). Browse [all flights](/flights/) for more routes."
+    },
+    {
+      "q": "How many days do you need in Washington, DC?",
+      "a": "Three to four days covers the Mall, two or three Smithsonian museums, the Capitol, Georgetown and Arlington. Museum lovers could easily fill a week."
+    },
+    {
+      "q": "Are the museums in Washington, DC really free?",
+      "a": "Yes. All Smithsonian museums, the National Gallery of Art, the Capitol tour and the monuments are free, which makes DC one of the most affordable big-city trips in the [United States](/destinations/north-america/united-states/). Private museums such as the Spy Museum charge admission."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for Reagan National Airport.",
+    "TODO-VERIFY: current Metro fare range, one-day pass price and Silver Line IAD–downtown journey time.",
+    "TODO-VERIFY: DCA and IAD taxi/ride-share cost estimates; MARC/Amtrak BWI–Union Station times.",
+    "TODO-VERIFY: Capitol tour days and timed-pass requirements for the African American History museum and the Holocaust museum.",
+    "TODO-VERIFY: hotel and dining cost estimates.",
+    "TODO-VERIFY: that BWI is served by routes in the catalog; it is mentioned only as a general alternative."
+  ]
+}

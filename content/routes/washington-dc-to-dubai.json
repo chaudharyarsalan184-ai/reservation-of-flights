@@ -1,0 +1,92 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "washington-dc-to-dubai",
+  "updated": "2026-12-03",
+  "summary": "Emirates and United fly nonstop from Washington Dulles (IAD) to Dubai (DXB), with scheduled times of about 12 hours 45 minutes eastbound and roughly 14 hours 30 minutes on the return. Most flights leave Washington in the late morning or evening and land in Dubai the next day. Dubai is a major connecting hub for India, Africa and Asia.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["EK", "UA"],
+    "typicalMinutes": { "outbound": 765, "return": 870 }
+  },
+  "connectingVia": ["JFK", "LHR", "FRA", "DOH"],
+  "cheapestMonths": ["May", "Jun", "Aug", "Sep"],
+  "bestTimeToBook": "Book two to four months ahead for economy. Dubai's high season runs from November to March, and the Christmas to New Year period, the Dubai Shopping Festival in January and spring break fill flights early, so book four to six months ahead for those dates. Summer, when Dubai is extremely hot, is the easiest time to find seats.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Washington, DC to Dubai?",
+      "body": "A nonstop flight from **Washington Dulles (IAD)** to [Dubai International (DXB)](/airports/dubai-international-airport-dxb/) is scheduled at roughly **12 hours 30 minutes to 13 hours** eastbound. The return is longer, about **14 hours 15 minutes to 14 hours 45 minutes**, because westbound flights fly against the prevailing winds.\n\nDubai is **9 hours ahead** of Washington in winter and **8 hours ahead** in summer; the UAE does not observe daylight saving time. Emirates' daytime departure leaves Dulles in the late morning and lands in Dubai early the **next morning**, while United's evening departure arrives in Dubai in the **evening of the following day**. Both return flights leave Dubai overnight or early in the morning and arrive in Washington the **same morning or around midday**, which makes the trip home feel shorter than it is.\n\nFor a flight of this length, our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) covers sleep timing, hydration and seat choice."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Washington, DC to Dubai?",
+      "body": "[Emirates](/airlines/emirates/) has flown Washington Dulles to Dubai daily for more than a decade, typically with a Boeing 777 that offers first, business and economy cabins, plus premium economy on some aircraft. [United](/airlines/united-airlines/), which has a hub at Dulles, launched its own nonstop to Dubai in 2023 as part of a partnership with Emirates and flydubai, so you can now book United from Dulles and connect in Dubai onto Emirates or flydubai flights on a single ticket.\n\nIf the nonstops do not suit your dates, one-stop options include Emirates via [New York JFK](/flights/new-york-to-dubai/), Qatar Airways via Doha (which also flies nonstop from Dulles to Doha), British Airways via London and Lufthansa via Frankfurt. Etihad flies nonstop from Dulles to Abu Dhabi, about 90 minutes by road from Dubai, which is worth comparing if your plans include both emirates.\n\nCompare schedules and cabins in the live search above, and see our [United Arab Emirates guide](/destinations/asia/united-arab-emirates/) for an overview of the country."
+    },
+    {
+      "heading": "Why is Dubai such a good connecting hub, and how do you get into the city?",
+      "body": "[Dubai International (DXB)](/airports/dubai-international-airport-dxb/) is one of the world's busiest international airports and a natural connecting point from the US East Coast to **India, Pakistan, Sri Lanka, East Africa, the Gulf, Southeast Asia and Australia**. Emirates flies to Mumbai, Delhi, Bengaluru and other Indian cities many times a day, and the Dubai to India leg is only about three hours. Emirates uses **Terminal 3**; United, flydubai and most other airlines use **Terminal 1** or **Terminal 2**, and connections between terminals require extra time.\n\nIf Dubai is your destination, the **Dubai Metro Red Line** runs from Terminals 1 and 3 to Downtown Dubai and the Marina in **30 to 45 minutes**. Taxis are plentiful, metered and reach most hotels in **20 to 40 minutes**, and Careem and Uber operate from marked pickup zones.\n\nLayovers of eight hours or more are long enough for a visit to the Dubai Mall or the Burj Khalifa. Our [Dubai city guide](/destinations/asia/united-arab-emirates/dubai/) covers neighborhoods, desert trips and local customs."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Washington, DC to Dubai?",
+      "body": "Fares are usually lowest in **May, June, August and September**, when Dubai's summer heat (highs of 105 °F or more and high humidity) keeps leisure demand down. The most expensive periods are **Christmas to New Year**, **January during the Dubai Shopping Festival**, **spring break in March** and the **Eid holidays**, whose dates shift each year.\n\nThe best weather is from **November to March**, with sunny days in the 75 to 85 °F range and cool evenings, which is why fares and hotel rates peak then. **October and April** are shoulder months: hot, but manageable, with fares that are often reasonable. If you are using Dubai only as a connecting point to India or Asia, the summer dip in Gulf demand can make the whole itinerary cheaper.\n\nFor timing advice, read our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) and our [tips for finding cheap flights](/travel-guides/how-to-find-cheap-flights/), then compare dates in the live search above."
+    },
+    {
+      "heading": "What should first-time visitors to Dubai know?",
+      "body": "**Entry is straightforward for US citizens.** You receive a visa on arrival at passport control, and Dubai's smart gates make the process quick; make sure your passport has at least six months' validity.\n\n**Dress modestly in public places.** Beachwear is fine at the beach or pool, but malls, markets and government buildings expect shoulders and knees covered. Public displays of affection are frowned upon.\n\n**Alcohol is served in licensed hotels and restaurants** but not sold in supermarkets, and drinking in public is illegal. During **Ramadan**, eating and drinking in public is restricted in some areas during daylight hours.\n\n**Plan for the heat.** Even in winter, midday sun is strong; from May to September, stay indoors between noon and 4 p.m. and plan outdoor activities for early morning or evening. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) and read the [Dubai city guide](/destinations/asia/united-arab-emirates/dubai/) before you go. Washington visitors can start planning at home with our [Washington, DC guide](/destinations/north-america/united-states/washington-dc/)."
+    }
+  ],
+  "tips": [
+    "Emirates uses Terminal 3 at Dubai and United uses Terminal 1; if you are connecting between them, allow at least two to three hours and expect a transfer bus or metro ride.",
+    "Check your passport validity: the UAE generally requires at least six months remaining for visa-on-arrival entry.",
+    "On Emirates' daytime departure from Dulles you land in the early morning; sleep in the second half of the flight and plan a light first day in Dubai.",
+    "If Dubai is only a stopover on the way to India, compare an Emirates or United-plus-Emirates itinerary against Qatar Airways via Doha and Air India's nonstops from other US cities.",
+    "Buy a Nol card at the airport metro station; it covers the metro, trams and buses and is far cheaper than taxis for trips along the Red Line.",
+    "Avoid outdoor sightseeing from May to September between noon and 4 p.m., when temperatures regularly exceed 105 °F.",
+    "Dulles' international departures use Concourses A, B and C via the AeroTrain; allow at least two hours for check-in and security on the evening bank of Middle East flights."
+  ],
+  "entry": {
+    "summary": "US citizens traveling for tourism or business **receive a visa on arrival in the United Arab Emirates**, typically valid for **30 days** and extendable, with a passport valid for at least six months. No advance application is needed for short visits. Entry rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: United Arab Emirates travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedArabEmirates.html"
+      },
+      {
+        "label": "UAE Government portal: entry permits and visas",
+        "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Washington, DC to Dubai?",
+      "a": "About 12 hours 45 minutes nonstop from Dulles to Dubai and roughly 14 hours 30 minutes on the return. One-stop itineraries through New York, London, Frankfurt or Doha typically take 16 to 20 hours."
+    },
+    {
+      "q": "Which airlines fly nonstop from Washington, DC to Dubai?",
+      "a": "Emirates and United both fly nonstop from Washington Dulles (IAD) to Dubai International (DXB). Qatar Airways, British Airways and Lufthansa offer one-stop connections, and Etihad flies nonstop from Dulles to nearby Abu Dhabi."
+    },
+    {
+      "q": "What is the cheapest month to fly from Washington, DC to Dubai?",
+      "a": "May, June, August and September are usually the cheapest, because Dubai's summer heat reduces leisure demand. The Christmas holidays, January and spring break are the most expensive."
+    },
+    {
+      "q": "Which Dubai airport do flights from Washington use?",
+      "a": "Dubai International (DXB), about 20 to 40 minutes from Downtown Dubai by taxi or metro. Emirates uses Terminal 3 and United uses Terminal 1."
+    },
+    {
+      "q": "Do US citizens need a visa for Dubai?",
+      "a": "No advance visa is needed. US citizens receive a visa on arrival for tourism or business, typically for 30 days, with a passport valid for at least six months. Confirm current rules on [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedArabEmirates.html)."
+    },
+    {
+      "q": "What is the time difference between Washington, DC and Dubai?",
+      "a": "Dubai is 9 hours ahead of Washington in winter and 8 hours ahead during US daylight saving time. The UAE does not change its clocks."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: IAD-DXB nonstop operators (EK, UA) and current aircraft types and cabins; confirm United's flight is still operating.",
+    "TODO-VERIFY: typical block times 765/870 minutes against current published schedules.",
+    "TODO-VERIFY: Dubai terminal assignments (Emirates Terminal 3; United Terminal 1) and metro journey time to Downtown.",
+    "TODO-VERIFY: UAE visa-on-arrival terms for US citizens (30 days, extension options, six-month passport validity) on u.ae and travel.state.gov.",
+    "TODO-VERIFY: Qatar Airways IAD-DOH and Etihad IAD-AUH nonstops still operating (mentioned as alternatives).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "boston-to-rome",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Boston Logan (BOS) to Rome Fiumicino (FCO) take about 8 hours 15 minutes eastbound and roughly 9 hours 30 minutes returning. ITA Airways and Delta fly the route nonstop, with Delta's service typically seasonal from spring to fall. Flights leave Boston in the evening and land in Rome the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AZ", "DL"],
+    "typicalMinutes": { "outbound": 495, "return": 570 }
+  },
+  "connectingVia": ["JFK", "CDG", "AMS", "FRA"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "For economy, book two to four months ahead for the best fares. For May to September, Easter week and the Christmas season, book four to six months ahead, as only two airlines fly nonstop and the seasonal Delta flight adds capacity for part of the year only.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Boston to Rome?",
+      "body": "A nonstop flight from Boston to Rome takes about **8 hours to 8 hours 30 minutes**. The return is longer, usually **9 hours 15 minutes to 9 hours 45 minutes**, because westbound flights push against the jet stream over the Atlantic.\n\nRome is **6 hours ahead** of Boston for most of the year. Flights leave Logan in the **late afternoon or evening**, typically between 4 and 9 pm, and land at Fiumicino between about 7 and 11 am the next morning. Flights home leave Rome around late morning or early afternoon and land in Boston in the afternoon or early evening, so you gain back the hours you lost on the way out. On the eastbound overnight, try to sleep after the meal service; see our [long-haul flight guide](/travel-guides/how-to-survive-a-long-haul-flight/) for tips. If you are flexible on departure city, our [New York to Rome](/flights/new-york-to-rome/) guide has more nonstop options."
+    },
+    {
+      "heading": "Which airports do Boston to Rome flights use, and how do you reach the center?",
+      "body": "All flights depart from **Boston Logan (BOS)**, about 3 miles from downtown. ITA Airways uses **Terminal E**, Logan's international terminal; Delta typically departs from Terminal A, with inbound international passengers processed at Terminal E. The free Silver Line SL1 bus connects every terminal to South Station. Our [Boston city guide](/destinations/north-america/united-states/boston/) covers getting around.\n\nIn Rome, flights land at [Fiumicino (FCO)](/airports/rome-fiumicino-airport-fco/), officially Leonardo da Vinci airport, about 20 miles southwest of the center. ITA Airways uses **Terminal 1** and Delta uses **Terminal 3**, so check your booking. The **Leonardo Express** train runs nonstop to Roma Termini in about 32 minutes, the slower FL1 regional train serves Trastevere and Tiburtina, and taxis charge a **fixed fare** to addresses inside the old city walls. **Ciampino (CIA)**, Rome's second airport, handles only short-haul low-cost flights. Plan your stay with our [Rome city guide](/destinations/europe/italy/rome/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Boston to Rome?",
+      "body": "Fares are usually lowest in **January, February and November**, with early March and the first half of December also reasonable. **May to September** is the expensive season, peaking in **June and July**, and **Easter week** and the **Christmas** holidays are busy as well.\n\nFor weather, **April to May** and **late September to October** are the best months to visit: highs are mostly in the 60s and 70s °F and the main sights are crowded but manageable. Rome in **July and August** is hot, with highs often in the 90s °F, and many family-run restaurants close for part of August. Winter is mild, with highs around the 50s °F, and the lines at the Colosseum and Vatican are far shorter. Compare live fares for your dates in the search above and read our [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) guide."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Boston to Rome, and should you connect?",
+      "body": "Two airlines fly nonstop. **ITA Airways**, Italy's national carrier and the successor to Alitalia, operates the route with reduced frequency in winter, and [Delta Air Lines](/airlines/delta-air-lines/) typically flies from **spring through fall**, usually starting around late March or April. Delta and ITA are both SkyTeam members, so frequent flyers can earn and redeem miles across both airlines.\n\nOne-stop itineraries are plentiful and often cheaper, especially in winter when nonstop capacity drops. Common connections are through **New York JFK** (Delta, American or ITA), **Paris** with [Air France](/airlines/air-france/), **Amsterdam** with KLM and **Frankfurt** with [Lufthansa](/airlines/lufthansa/). A European connection also makes it easy to add a second city on an open-jaw ticket, for example flying into Rome and home from Paris; compare with our [Boston to Paris](/flights/boston-to-paris/) guide."
+    },
+    {
+      "heading": "What should first-time visitors to Rome know?",
+      "body": "Italy is in the **Schengen Area**, so US citizens can visit visa-free for up to **90 days in any 180-day period**. The EU's **Entry/Exit System** now records your fingerprints and photo at passport control, so allow extra time at Fiumicino on your first entry.\n\nBook **timed tickets** for the Colosseum, Vatican Museums and Borghese Gallery before you fly; popular slots sell out weeks ahead in high season. Hotels charge a per-night city tourist tax, usually paid at checkout. Public drinking fountains, known as nasoni, dispense free cold water across the city. Much of the historic center is a limited-traffic zone, so rental cars are a liability; walk, take the Metro or use licensed white taxis. Italy uses **Type L, C and F** plugs at 230 volts. See the [Italy](/destinations/europe/italy/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you go."
+    }
+  ],
+  "tips": [
+    "Delta's Boston-Rome nonstop is typically seasonal; if you travel between November and March, expect ITA Airways or a one-stop connection.",
+    "ITA Airways departs from Logan's Terminal E, while Delta usually uses Terminal A; confirm the terminal before you head to the airport.",
+    "At Fiumicino, ITA Airways uses Terminal 1 and Delta uses Terminal 3, which matters if someone is meeting you or you are connecting.",
+    "The Leonardo Express to Termini is the most reliable way into Rome at rush hour; licensed taxis charge a fixed fare to the historic center.",
+    "Reserve timed entry for the Colosseum and Vatican Museums before departure, especially from April to October.",
+    "Dress for the season: Rome summers regularly exceed 90 °F, and churches require covered shoulders and knees regardless of the heat.",
+    "Carry a little cash for small cafés and markets, but use a no-foreign-fee card for most purchases and decline dynamic currency conversion."
+  ],
+  "entry": {
+    "summary": "Italy is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid for at least three months beyond the planned departure. The EU's **Entry/Exit System (EES)**, which records non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is being introduced for visa-free visitors. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Italy travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Italy.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Boston to Rome?",
+      "a": "About 8 hours 15 minutes from Boston to Rome Fiumicino and about 9 hours 30 minutes from Rome back to Boston, since westbound flights fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Boston to Rome?",
+      "a": "ITA Airways and Delta fly nonstop from Boston Logan to Rome Fiumicino. Delta's service is typically seasonal from spring to fall, while ITA operates year-round with fewer flights in winter. Check current schedules for your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from Boston to Rome?",
+      "a": "January and February are usually the cheapest months, followed by November and early March. June and July are the most expensive, with Easter week and Christmas also busy. Fares change daily, so compare dates in the live search."
+    },
+    {
+      "q": "Which Rome airport do flights from Boston use?",
+      "a": "All flights from Boston land at Rome Fiumicino (FCO), about 20 miles southwest of the center, with the Leonardo Express train to Termini station in about 32 minutes. Ciampino (CIA) handles only short-haul European flights."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Boston to Rome?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS pre-travel authorization is being introduced, so check the official sources before you travel."
+    },
+    {
+      "q": "What is the time difference between Boston and Rome?",
+      "a": "Rome is 6 hours ahead of Boston for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: BOS-FCO nonstop operators (AZ, DL), whether ITA Airways flies year-round, and Delta's seasonal date range.",
+    "TODO-VERIFY: whether any other carrier (e.g. American Airlines) has announced BOS-FCO service.",
+    "TODO-VERIFY: typical block times 495/570 minutes against current published schedules.",
+    "TODO-VERIFY: Logan terminal assignments (ITA Terminal E; Delta Terminal A) and Fiumicino terminals (ITA Terminal 1; Delta Terminal 3).",
+    "TODO-VERIFY: Leonardo Express journey time (about 32 minutes) and Rome fixed taxi fare scheme.",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

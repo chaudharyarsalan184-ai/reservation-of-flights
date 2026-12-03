@@ -20,13 +20,15 @@ npm run build           # pages are generated at build time
 1. Make sure both cities exist in `CITIES` in `content/catalog.ts` (add them, plus their country, if not).
 2. Add the airports' coordinates and time zone to `content/airport-geo.ts` (used to calculate distance
    and time difference).
-3. Add the route to `ROUTES`: `route('boston', 'dublin', 'BOS', 'DUB')`. Price-tracked routes are sampled
-   daily (3 dates each); keep the total at 20 unless you have agreed a higher API budget.
+3. Add the route to `ROUTES`: `route('boston', 'dublin', 'BOS', 'DUB')`. Every route is sampled daily
+   (3 date pairs each, one search at a time); each route adds about 3 API searches per day.
 4. Copy `content/routes/new-york-to-london.json` to `content/routes/boston-to-dublin.json` and rewrite it.
    The `summary` must be 40–60 words. Put anything you have not verified in `todo` as `TODO-VERIFY: …`.
 5. `npm run content:check`, then build.
 
-The flights hub, "flights from/to" pages, related routes, menus and footer pick the route up automatically.
+The flights hub, related routes, city and airport pages, menus and footer pick the route up automatically.
+(The old "flights from/to <city>" hub pages were removed on 2026-12-03 and answer 410; link to route pages
+or to `/flights/` instead.)
 
 ## Add an airport, city, country or airline
 

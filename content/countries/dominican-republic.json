@@ -1,0 +1,77 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "dominican-republic",
+  "updated": "2026-12-03",
+  "summary": "Punta Cana Airport (PUJ) is the Dominican Republic's busiest gateway from the US, with nonstop flights from New York, Miami, Boston, Atlanta, Charlotte and other cities; Santo Domingo (SDQ) and Puerto Plata (POP) also have US service. US citizens need no visa for tourist stays but must complete the online e-Ticket form. The currency is the Dominican peso.",
+  "overview": "The Dominican Republic is the most visited country in the Caribbean, and [Punta Cana](/destinations/north-america/dominican-republic/punta-cana/) is the reason: a 30-mile run of white-sand beaches along the east coast, lined with all-inclusive resorts from Cap Cana to Uvero Alto, with warm, calm water on the Caribbean side and livelier surf on the Atlantic side. Most US visitors never leave the resort zone, but the country has much more.\n\nSanto Domingo, the capital, has the oldest colonial city in the Americas, a UNESCO site of 16th-century streets, cathedrals and fortresses. The north coast around Puerto Plata and Cabarete is the place for kitesurfing and a less packaged beach scene, the Samaná Peninsula has humpback whales in winter and the Las Terrenas beaches, and the interior holds the Caribbean's highest mountains around Jarabacoa. Spanish is the language, and US dollars are accepted throughout the resort areas.",
+  "essentials": {
+    "currency": "Dominican peso (DOP, RD$). US dollars are widely accepted at resorts and in tourist areas; pesos are better value in towns and for taxis",
+    "languages": "Spanish; English is spoken in resorts and by tour operators but is limited elsewhere",
+    "plugTypes": "Types A and B, 110 V, the same as the US, so no adapter is needed",
+    "timeZones": "Atlantic Standard Time (UTC-4) year-round with no daylight saving time, so the Dominican Republic is one hour ahead of New York in winter and on the same time during US daylight saving time"
+  },
+  "entry": {
+    "summary": "US citizens do not need a visa for tourist visits to the Dominican Republic. The former paper tourist card is now **included in your airfare**, and it allows a stay of **up to 30 days**; staying longer means paying an overstay fee at the airport when you leave. You need a **valid passport book**, and all travelers must complete the free online **e-Ticket** (combined immigration, customs and health form) at the official Migración site **before both arrival and departure**, saving the QR code to show at the airport. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Dominican Republic travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/DominicanRepublic.html"
+      },
+      {
+        "label": "Dirección General de Migración: e-Ticket for entry and exit",
+        "url": "https://eticket.migracion.gob.do/"
+      },
+      {
+        "label": "Dirección General de Migración (Dominican immigration)",
+        "url": "https://migracion.gob.do/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Dominican airports have flights from the US?",
+      "body": "**Punta Cana International Airport (PUJ)**, with its open-air, thatched-roof terminals, is the busiest in the country and has nonstops from New York JFK and Newark, Boston, Philadelphia, Baltimore, Washington, DC, Charlotte, Atlanta, Miami, Fort Lauderdale, Orlando, Tampa, Chicago, Detroit, Minneapolis, Dallas, Houston and more, on [American](/airlines/american-airlines/), [Delta](/airlines/delta-air-lines/), [United](/airlines/united-airlines/), [JetBlue](/airlines/jetblue/), Southwest, Spirit, Frontier and Sun Country. Flights take about 3.5 to 4 hours from New York and roughly 2 hours from Miami.\n\n**Santo Domingo Las Américas (SDQ)** has nonstops from New York, Newark, Boston, Miami, Fort Lauderdale, Orlando and Atlanta, and is the airport for the colonial city and the south coast. **Puerto Plata (POP)** on the north coast has flights from New York, Miami and a few seasonal cities; **Santiago (STI)** serves the diaspora with New York, Miami and Boston flights; and **La Romana (LRM)** and **Samaná El Catey (AZS)** see occasional seasonal service. Compare [New York to Punta Cana](/flights/new-york-to-punta-cana/), see our guide to [JFK](/airports/john-f-kennedy-international-airport-jfk/) and [Miami (MIA)](/airports/miami-international-airport-mia/), or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit the Dominican Republic?",
+      "body": "**December to April** is the dry season and the peak: highs in the low to mid-80s°F, trade-wind breezes and little rain, with the highest prices over Christmas, New Year, Presidents' Day week and spring break. **Mid-January to March** is also humpback whale season in Samaná Bay. **Late April to June** offers warm weather, fewer crowds and lower resort rates before the summer humidity arrives.\n\n**June to November** is hurricane season, with the highest risk from **August to October**; most days still bring sunshine with short afternoon showers, but a storm can disrupt flights, so consider travel insurance. September and October have the lowest fares and resort rates of the year. The east coast around Punta Cana is somewhat drier than the north coast."
+    },
+    {
+      "heading": "How do you get around the Dominican Republic?",
+      "body": "In **Punta Cana**, almost everyone uses a **pre-arranged resort transfer**; most Bávaro and Cap Cana resorts are 15 to 30 minutes from the airport, and Uvero Alto about 45 minutes. Airport taxis charge fixed zone rates, and ride-hailing apps work in the main resort areas and cities. Resorts and tour operators run excursions to Saona Island, Santo Domingo and the Samaná whales, which is how most visitors leave the resort zone.\n\nFor independent travel, the comfortable **Caribe Tours** and **Metro** coaches link Santo Domingo with Santiago, Puerto Plata, Samaná and other towns, and Santo Domingo has a small modern **metro**. The Autopista del Coral toll highway makes the Punta Cana to Santo Domingo drive about 2 to 2.5 hours. **Rental cars** are available at all the airports, and roads between cities are good, but local driving is aggressive and motorbikes are everywhere, so drive defensively and avoid the roads at night. For planning your trip, see our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for the Dominican Republic?",
+      "a": "No. US citizens need only a valid passport book; the tourist card is built into your airline ticket and allows a stay of up to 30 days. You must also complete the free online e-Ticket form before arrival and before departure."
+    },
+    {
+      "q": "What is the Dominican Republic e-Ticket?",
+      "a": "The e-Ticket is the Dominican Republic's online combined immigration, customs and health form, required for every traveler on entry and again on exit. Complete it on the official eticket.migracion.gob.do site, then save or screenshot the QR code to show at the airport."
+    },
+    {
+      "q": "How long is the flight from New York to Punta Cana?",
+      "a": "Nonstop flights take about 3.5 to 4 hours each way. From Miami it is roughly 2 hours, and from Atlanta or Charlotte about 3 to 3.5 hours."
+    },
+    {
+      "q": "Should I fly into Punta Cana or Santo Domingo?",
+      "a": "Punta Cana (PUJ) for the east-coast resorts, Bávaro, Cap Cana and Uvero Alto; it has by far the most US nonstops. Santo Domingo (SDQ) for the colonial city, the south coast, Juan Dolio and a base for exploring the interior."
+    },
+    {
+      "q": "Can I use US dollars in the Dominican Republic?",
+      "a": "Yes, at resorts, in tourist areas and for excursions, although you may get change in pesos and the exchange rate varies. Pesos from a bank ATM or card payments are better value in towns, supermarkets and local restaurants."
+    },
+    {
+      "q": "Do I need a plug adapter for the Dominican Republic?",
+      "a": "No. The Dominican Republic uses the same Type A and B outlets as the US at 110 volts, so your devices work without an adapter."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: 30-day tourist stay, overstay fee and e-Ticket rules (entry and exit) on travel.state.gov and migracion.gob.do.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to PUJ, SDQ, POP and STI.",
+    "TODO-VERIFY: JFK-PUJ block times and transfer times PUJ-Bávaro/Cap Cana/Uvero Alto.",
+    "TODO-VERIFY: Samaná whale-watching season dates and Autopista del Coral drive time.",
+    "TODO-VERIFY: Ride-hailing app availability in Punta Cana."
+  ]
+}

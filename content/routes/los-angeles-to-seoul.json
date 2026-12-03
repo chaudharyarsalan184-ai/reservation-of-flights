@@ -1,0 +1,93 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-seoul",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Los Angeles (LAX) to Seoul Incheon (ICN) take about 13 hours westbound and roughly 11 hours 30 minutes returning. Korean Air and Asiana fly the route nonstop several times a day, with low-cost carrier Air Premia also offering service. You lose a day crossing the International Date Line and gain it back on the way home.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["KE", "OZ"],
+    "typicalMinutes": { "outbound": 780, "return": 690 }
+  },
+  "connectingVia": ["SFO", "SEA", "HND", "NRT"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "Book two to four months ahead for economy; LAX to Seoul has more seats than any other US route to Korea, which keeps fares competitive. For Seollal (January or February), the US summer break, Chuseok (September or October) and Christmas, book four to six months ahead.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to Seoul?",
+      "body": "A nonstop flight from [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/) to Seoul Incheon is scheduled at roughly **12 hours 45 minutes to 13 hours 15 minutes** westbound. The return is noticeably shorter, typically **11 hours 15 minutes to 11 hours 45 minutes**, because eastbound flights across the Pacific ride the jet stream.\n\nSeoul is **17 hours ahead** of Los Angeles in winter and **16 hours ahead** in summer; Korea does not change its clocks. Add the **International Date Line** and you lose a calendar day going out: a late-morning or midday departure from LAX lands at Incheon in the late afternoon or evening of the **next day**. Flying home, an afternoon departure from Seoul arrives in Los Angeles in the morning or early afternoon of the **same date**, often before you left by the clock.\n\nFor a 13-hour westbound flight, our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) suggests sleeping in the second half so you land ready for an early night."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Los Angeles to Seoul?",
+      "body": "Los Angeles has the most Korea flights of any US city. **Korean Air** flies several nonstops a day from LAX to Incheon, and **Asiana Airlines** adds daily service; Asiana is being integrated into Korean Air, so flight numbers and cabins may change. **Air Premia**, a Korean hybrid low-cost carrier with wide-body jets and a premium economy cabin, also flies LAX to Incheon and is often the lowest fare on the route.\n\n**Delta**, Korean Air's joint-venture partner, sells seats on Korean Air's LAX flights and has at times operated its own; check the operating carrier when you book. If you want a one-stop option, connecting through [Tokyo](/flights/los-angeles-to-tokyo/) on Japan Airlines or ANA, or through [San Francisco](/flights/san-francisco-to-tokyo/) or Seattle, typically adds 3 to 5 hours.\n\nAll Korean carriers depart from LAX's **Tom Bradley International Terminal**. From the East Coast, see [New York to Seoul](/flights/new-york-to-seoul/). Compare fares and cabins in the live search above."
+    },
+    {
+      "heading": "How do you get from Incheon Airport into Seoul, and is Incheon good for connections?",
+      "body": "**Incheon International Airport (ICN)** lies about **30 miles west of central Seoul**. Korean Air uses **Terminal 2**, while Asiana and Air Premia use **Terminal 1**; a free shuttle links them, but check your terminal before you arrive, especially as the two Korean carriers combine.\n\nThe **AREX Express** train reaches Seoul Station in about **45 minutes**, with the cheaper all-stop train taking about an hour. **Airport limousine buses** stop near most major hotels in 60 to 90 minutes, and a taxi takes about an hour outside rush hour.\n\nIncheon is also one of the easiest airports in Asia for connections. Flights to **Tokyo, Osaka, Busan, Taipei, Manila, Hanoi, Bangkok and Singapore** leave hourly or better, airside transfers need no immigration, and the terminals offer free showers, nap zones and short guided transit tours for longer layovers. If your real destination is elsewhere in Asia, a Korean Air itinerary through Seoul is often faster than connecting in Japan. Our [Seoul city guide](/destinations/asia/south-korea/seoul/) covers neighborhoods and the T-money card."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to Seoul?",
+      "body": "Fares are usually lowest from **January through March** (outside the Seollal holiday week) and in **November**. The most expensive periods are the **US summer break**, **Chuseok** (September or October), the **Christmas to New Year** holidays and the **cherry blossom weeks in early April**, when Korean-American family travel and tourism overlap.\n\nSeoul's seasons are distinct. Winter is cold, with January highs around 35 °F, and summer is hot and wet, with a monsoon in late June and July and highs in the mid-80s °F. **April to May** and **late September to early November** are the most pleasant, with mild days and clear skies, and fares rise accordingly.\n\nBecause Los Angeles to Seoul has so many seats, last-minute fares are sometimes more reasonable than on thinner routes, but booking ahead still wins in peak season. See our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) and the [South Korea country guide](/destinations/asia/south-korea/)."
+    },
+    {
+      "heading": "What should first-time visitors to Seoul know?",
+      "body": "**Check K-ETA before you go.** South Korea's online Korea Electronic Travel Authorization has been temporarily waived for US citizens, with the exemption extended more than once; confirm the current rule on the official K-ETA site a few weeks before departure.\n\n**Use Korean map apps.** Naver Map and Kakao Map give reliable transit and walking directions, which Google Maps often cannot. Buy a **T-money card** at an airport convenience store for the subway, buses and taxis.\n\n**Cards are accepted almost everywhere**, but keep a little won for market stalls. Tipping is not expected.\n\n**Plan for an evening arrival.** Most LAX flights land late afternoon or evening local time, so check into your hotel, have a good dinner and sleep at Seoul bedtime; the 16-hour time difference is easier to beat from the West Coast than from the East. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) and the [Seoul city guide](/destinations/asia/south-korea/seoul/) before you fly."
+    }
+  ],
+  "tips": [
+    "Confirm whether US citizens currently need a K-ETA on the official k-eta.go.kr site a few weeks before departure; the waiver is time-limited and has been extended more than once.",
+    "Compare Air Premia's fares against Korean Air and Asiana; its premium economy cabin is often priced close to regular economy on the legacy carriers.",
+    "Korean Air arrives at Incheon Terminal 2 while Asiana and Air Premia use Terminal 1; check your terminal before booking a pickup.",
+    "Take the AREX Express to Seoul Station and then a taxi or subway; it avoids highway traffic and runs until late evening.",
+    "Allow at least two hours at LAX's Tom Bradley International Terminal; security and check-in lines for the afternoon Asia departures are long.",
+    "If you connect onward in Asia through Incheon, keep the connection on a single ticket so your bags are checked through and a delay is protected.",
+    "Pack layers for spring and fall; Seoul mornings can be in the 40s °F while afternoons reach the 60s °F."
+  ],
+  "entry": {
+    "summary": "US citizens can visit South Korea **visa-free for tourism or business for up to 90 days** with a valid passport. South Korea's online **K-ETA** travel authorization has been **temporarily waived for US citizens**, most recently through the end of 2025, and the exemption may be extended or may end. Check the official K-ETA site and the US State Department page before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: South Korea travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/SouthKorea.html"
+      },
+      {
+        "label": "Republic of Korea: K-ETA official website",
+        "url": "https://www.k-eta.go.kr/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Los Angeles to Seoul?",
+      "a": "About 13 hours nonstop from LAX to Seoul Incheon and roughly 11 hours 30 minutes on the return. One-stop itineraries via Tokyo, San Francisco or Seattle usually take 16 to 18 hours."
+    },
+    {
+      "q": "Which airlines fly nonstop from Los Angeles to Seoul?",
+      "a": "Korean Air and Asiana Airlines fly nonstop from LAX to Incheon, and low-cost carrier Air Premia also serves the route. Delta sells seats on Korean Air flights through their joint venture."
+    },
+    {
+      "q": "What is the cheapest month to fly from Los Angeles to Seoul?",
+      "a": "January, February and March are usually cheapest, apart from the Lunar New Year week, with November also good value. Summer, Chuseok and the Christmas holidays are the most expensive."
+    },
+    {
+      "q": "Which airport in Seoul do flights from Los Angeles use?",
+      "a": "Incheon International Airport (ICN), about 30 miles west of central Seoul. Korean Air uses Terminal 2; Asiana and Air Premia use Terminal 1. The AREX Express train takes about 45 minutes to Seoul Station."
+    },
+    {
+      "q": "Do US citizens need a visa or K-ETA for South Korea?",
+      "a": "No visa is needed for stays of up to 90 days. The K-ETA online authorization has been temporarily waived for US citizens, but the waiver is time-limited, so confirm on the official [K-ETA site](https://www.k-eta.go.kr/) before you travel."
+    },
+    {
+      "q": "What is the time difference between Los Angeles and Seoul?",
+      "a": "Seoul is 17 hours ahead of Los Angeles in winter and 16 hours ahead during US daylight saving time. You arrive the day after you depart and land on the same calendar day when flying home."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-ICN nonstop operators (KE, OZ) and current Asiana branding after the Korean Air merger.",
+    "TODO-VERIFY: Air Premia (IATA YP) LAX-ICN service is operating; YP is missing from content/airline-index.ts so it is mentioned in text only - add the code once the index includes it.",
+    "TODO-VERIFY: whether Delta operates its own LAX-ICN flights or only codeshares on Korean Air; add DL to nonstop.airlines if confirmed.",
+    "TODO-VERIFY: typical block times 780/690 minutes against current published schedules.",
+    "TODO-VERIFY: K-ETA exemption for US citizens - stated as through end of 2025; check whether extended into 2026 or ended, and update entry summary and tips.",
+    "TODO-VERIFY: Incheon terminal assignments (Korean Air T2; Asiana and Air Premia T1) and LAX Tom Bradley International Terminal use.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

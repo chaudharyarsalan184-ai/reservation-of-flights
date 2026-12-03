@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "dallas-to-cancun",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Dallas/Fort Worth (DFW) to Cancún (CUN) take about 2 hours 45 minutes in each direction. American Airlines flies the route nonstop many times a day from its DFW hub, Spirit and Frontier offer low-cost nonstops, and Southwest flies to Cancún from Dallas Love Field. Spring break and Christmas are the busiest and most expensive periods.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "NK", "F9"],
+    "typicalMinutes": { "outbound": 165, "return": 170 }
+  },
+  "connectingVia": ["IAH", "MIA", "ATL"],
+  "cheapestMonths": ["May", "Sep", "Oct", "Nov"],
+  "bestTimeToBook": "Booking one to two months ahead is usually enough on this busy route. For spring break (March and early April), Christmas and New Year, and Thanksgiving weekend, book three to five months ahead, as Texas families fill the nonstops early and fares rise sharply.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Dallas to Cancún?",
+      "body": "A nonstop flight from **Dallas/Fort Worth International Airport (DFW)** to [Cancún International Airport (CUN)](/airports/cancun-international-airport-cun/) is scheduled at about **2 hours 35 minutes to 2 hours 55 minutes**, with the return about the same. Flights depart from early morning to evening, so you can leave Dallas after breakfast and be on the beach by mid-afternoon.\n\nCancún uses **Eastern Standard Time all year** and never changes its clocks. Because Dallas is on Central time, Cancún is **1 hour ahead of Dallas from November to March** and on **the same time from March to November**. Lose nothing to jet lag and plan your first evening freely.\n\nThe short hop makes Cancún one of the easiest international trips from North Texas, and the Riviera Maya is often cheaper and quicker to reach than the Florida Keys. Our [Cancún city guide](/destinations/north-america/mexico/cancun/) covers beaches, cenotes and ruins; the [Mexico country page](/destinations/north-america/mexico/) has entry rules and travel basics."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Dallas to Cancún?",
+      "body": "[American Airlines](/airlines/american-airlines/) treats Cancún as one of the busiest international destinations from its DFW hub and flies **many nonstops a day**, with extra frequencies in winter and spring. Low-cost **Spirit Airlines** flies nonstop from DFW, and **Frontier Airlines** has served the route seasonally; their base fares exclude bags and seat selection. **Sun Country** has also flown DFW to Cancún on some winter schedules.\n\n**Southwest Airlines** flies to Cancún from **Dallas Love Field (DAL)**, not DFW, which is handy if you live closer to downtown and want two free checked bags.\n\nWith so many nonstops, one-stop itineraries are rarely worth it, but **United via Houston (IAH)** or American via **Miami (MIA)** can be cheaper on peak dates. Travelers elsewhere in the region can compare [Houston to Mexico City](/flights/houston-to-mexico-city/) and [Atlanta to Cancún](/flights/atlanta-to-cancun/). For the capital instead of the coast, see [Miami to Mexico City](/flights/miami-to-mexico-city/)."
+    },
+    {
+      "heading": "What should you know about arriving at Cancún Airport?",
+      "body": "Cancún Airport has four terminals. American and other US legacy carriers use **Terminal 3 or Terminal 4**, while low-cost airlines may use **Terminal 2 or 4**; check your confirmation because the terminals are a shuttle ride apart. After immigration and customs you walk through a hall of timeshare and tour sellers; if you have booked a transfer, keep walking to the exit, where drivers wait with signs.\n\n- **Hotel Zone**: 20 to 30 minutes by road.\n- **Playa del Carmen**: about 1 hour by ADO bus or shuttle.\n- **Tulum**: 1 hour 45 minutes to 2 hours; Tulum's own airport (TQO) opened in late 2023 and has some US flights.\n- **Isla Mujeres**: ferry from Puerto Juárez, about 30 minutes from the airport.\n\nQuintana Roo charges a visitor tax (**Visitax**), payable online through the official state website. On your return, US Customs is cleared at DFW, not in Mexico. For the city at the other end of this trip, see our [Dallas guide](/destinations/north-america/united-states/dallas/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Dallas to Cancún?",
+      "body": "Fares are generally lowest in **May**, between spring break and summer, and from **September to early November**. These months fall within the Atlantic **hurricane season (June 1 to November 30)**, most active from August to October, so flexible tickets and travel insurance are sensible. Summer and early fall are hot and humid, with highs in the upper 80s to low 90s °F.\n\nThe most expensive dates are **mid-December to early January** and **March to mid-April**, when Texas school districts stagger spring break and Cancún is in its dry, sunny season with highs around 82 °F. Thanksgiving week is also busy. Seaweed (sargassum) can affect some beaches from roughly April to August.\n\nBecause DFW has so many daily nonstops, fares often vary more by departure time than by airline; midday flights are frequently cheaper than early-morning ones. For more tactics, read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/), or compare [Dallas to London](/flights/dallas-to-london/) if you are weighing a longer trip."
+    }
+  ],
+  "tips": [
+    "Check which Dallas airport your flight uses: American, Spirit and Frontier fly from DFW, while Southwest flies to Cancún from Love Field (DAL).",
+    "Pre-book your airport transfer or use the official taxi and shuttle counters, and walk past the timeshare and tour sellers in the arrivals hall.",
+    "Pay Quintana Roo's Visitax online through the official state website before your trip home to avoid lines and third-party fees.",
+    "Low-cost fares exclude carry-on bags larger than a personal item, so compare the all-in price with American or Southwest before booking.",
+    "Pack reef-safe sunscreen, which many cenotes and snorkeling parks require, and bring a rain jacket if you travel between June and November.",
+    "Keep your digital entry stamp or FMM details handy; airlines may ask for them when you check in for the flight home.",
+    "Remember that Cancún is 1 hour ahead of Dallas in winter; set your watch on landing so you do not miss a tour pickup."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Mexico (a passport card is valid only for land and sea crossings). No visa is required for tourist stays; on arrival you receive a tourist entry record (**FMM**), issued digitally at Cancún for most travelers, and the officer decides your permitted stay. Quintana Roo also charges a visitor tax (Visitax). Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Mexico National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Dallas to Cancún?",
+      "a": "About 2 hours 45 minutes nonstop from DFW to Cancún, and roughly the same on the way back. Flights run from early morning to evening."
+    },
+    {
+      "q": "Which airlines fly nonstop from Dallas to Cancún?",
+      "a": "American Airlines flies many daily nonstops from DFW, with Spirit and Frontier offering low-cost nonstops. Southwest flies to Cancún from Dallas Love Field. Check the live search for carriers on your dates."
+    },
+    {
+      "q": "Do I need a passport to fly from Dallas to Cancún?",
+      "a": "Yes. US citizens need a valid US passport book to fly to Mexico; a passport card is not accepted for air travel. No visa is needed for a tourist stay."
+    },
+    {
+      "q": "What is the cheapest month to fly from Dallas to Cancún?",
+      "a": "May, September, October and early November usually have the lowest fares, outside spring break and the winter holidays. These months are in hurricane season, so consider flexible tickets. Compare dates in the live search."
+    },
+    {
+      "q": "Which Cancún terminal do flights from Dallas use?",
+      "a": "American typically uses Terminal 3 or 4 at Cancún, and low-cost carriers may use Terminal 2 or 4. Check your confirmation, since the terminals are a shuttle ride apart."
+    },
+    {
+      "q": "Is Cancún in the same time zone as Dallas?",
+      "a": "Only in summer. Cancún stays on Eastern Standard Time all year, so it is 1 hour ahead of Dallas from November to March and the same time from March to November."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: DFW-CUN nonstop operators: confirm American (AA) and Spirit (NK) frequencies, whether Frontier (F9) currently flies DFW-CUN (remove F9 if not) and whether Sun Country (SY) operates seasonally; confirm Southwest (WN) flies DAL-CUN, not DFW.",
+    "TODO-VERIFY: typical block times 165/170 minutes against current published schedules.",
+    "TODO-VERIFY: CUN terminal assignments for American (T3/T4) and low-cost carriers (T2/T4).",
+    "TODO-VERIFY: Mexico digital FMM issuance at CUN, Visitax requirement and official payment URL, Tulum airport (TQO) US service.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

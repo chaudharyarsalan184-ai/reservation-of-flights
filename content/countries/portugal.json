@@ -1,0 +1,72 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "portugal",
+  "updated": "2026-12-03",
+  "summary": "Lisbon Airport (LIS) is Portugal's main gateway from the US, with nonstop flights from New York (JFK and Newark), Boston, Miami and Washington, DC on TAP Air Portugal, United and others; Porto (OPO) also has US service. US citizens can visit visa-free for up to 90 days in any 180-day period under Schengen rules. Portugal uses the euro.",
+  "overview": "Portugal has become one of the most popular European destinations for Americans, helped by short flights, mild weather and prices that are gentle by Western European standards. [Lisbon](/destinations/europe/portugal/lisbon/) is the capital: a city of hills, tiled façades, yellow trams and viewpoints over the Tagus, with the palaces of Sintra and the beaches of Cascais within a 40-minute train ride. Porto, in the north, pairs a UNESCO-listed riverside with the port-wine lodges of Vila Nova de Gaia and the Douro Valley vineyards upstream.\n\nThe Algarve coast in the south has the beaches and golf; the Alentejo has cork forests and quiet whitewashed towns; and the Azores and Madeira, far out in the Atlantic, offer volcanic hiking and year-round mild weather. Portugal is in the **Schengen Area** and shares its only land border with Spain.",
+  "essentials": {
+    "currency": "Euro (EUR, €)",
+    "languages": "Portuguese; English is widely spoken in Lisbon, Porto and the Algarve, and many Portuguese also speak some Spanish or French",
+    "plugTypes": "Types C and F, 230 V",
+    "timeZones": "Mainland Portugal and Madeira use Western European Time (UTC+0, UTC+1 in summer), the same as the UK and Ireland and 5 hours ahead of US Eastern Time; the Azores are one hour behind the mainland"
+  },
+  "entry": {
+    "summary": "US citizens can enter Portugal **without a visa for up to 90 days in any 180-day period** across the Schengen Area. Your passport should be valid for at least **three months beyond your planned departure** from Schengen and have been issued within the past ten years. Officers may ask for proof of onward travel, accommodation and funds. The EU's **Entry/Exit System (EES)** has been live since October 2025, and the **ETIAS** online authorization is expected to follow. Portugal's immigration agency is now **AIMA**, which replaced SEF in 2023. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Portugal travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Portugal.html"
+      },
+      {
+        "label": "Portuguese Ministry of Foreign Affairs: visa information",
+        "url": "https://vistos.mne.gov.pt/en/"
+      },
+      {
+        "label": "European Union: Travel to Europe (EES and ETIAS)",
+        "url": "https://travel-europe.europa.eu/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Portuguese airports have flights from the US?",
+      "body": "**Lisbon Humberto Delgado Airport (LIS)** is TAP Air Portugal's hub and has nonstops from New York JFK and Newark, Boston, Washington, DC, Miami, Chicago, Philadelphia and San Francisco on TAP, [United](/airlines/united-airlines/), [American](/airlines/american-airlines/) and [Delta](/airlines/delta-air-lines/), with some routes seasonal. The flight from the East Coast is one of the shortest to continental Europe, around 6.5 to 7 hours eastbound. The airport is inside the city: the metro Red Line reaches the center in about 20 to 25 minutes.\n\n**Porto (OPO)** has nonstops from Newark on TAP and United, and **Faro (FAO)** in the Algarve has had seasonal service from Newark. Boston also has nonstops to **Ponta Delgada (PDL)** in the Azores on Azores Airlines, and TAP connects both islands with Lisbon. See [New York to Lisbon](/flights/new-york-to-lisbon/) or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit Portugal?",
+      "body": "**March to May** and **September to October** are ideal: sunny, highs typically in the 60s and 70s°F in Lisbon, and far fewer crowds than midsummer. **June to August** is beach season in the Algarve and brings warm, dry weather everywhere, though Lisbon and Porto are crowded and inland Alentejo can top 100°F. Lisbon's Santo António festival (June 12 to 13) fills the old neighborhoods with grilled sardines and music.\n\n**November to February** is mild (Lisbon highs around 58°F) but the rainiest time of year, especially in Porto and the north. It is also when fares from the US are lowest, and Madeira stays pleasant all winter."
+    },
+    {
+      "heading": "How do you get around Portugal?",
+      "body": "**CP** trains link Lisbon and Porto in about 3 hours on the Alfa Pendular and a little longer on the Intercidades; book online in advance for the best fares. Regional trains reach Sintra, Cascais, Coimbra and the Algarve, and the FlixBus and Rede Expressos coaches cover the rest. In Lisbon, the metro, trams, buses and funiculars all work with a rechargeable **navegante** card or contactless tap, and ride-hailing apps are cheap and plentiful.\n\nA **rental car** is the best way to explore the Algarve coast, the Alentejo and the Douro Valley. Portugal drives on the right; many highways use electronic tolls, so ask the rental company for a transponder. Narrow, steep streets make a car a liability in Lisbon and Porto themselves. For fare-hunting tips, see [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Portugal?",
+      "a": "Not for tourist or business stays of up to 90 days in any 180-day period across the Schengen Area. Your passport should be valid at least three months beyond your departure from Schengen."
+    },
+    {
+      "q": "How long is the flight from New York to Lisbon?",
+      "a": "Nonstop flights take about 6.5 to 7 hours eastbound, usually overnight, and roughly 7.5 to 8 hours back to New York. Lisbon is one of the shortest transatlantic hops to continental Europe."
+    },
+    {
+      "q": "Should I fly into Lisbon or Porto?",
+      "a": "Lisbon has far more US nonstops and is the better base for Sintra, the Alentejo and the Algarve. Fly into Porto for the Douro Valley and northern Portugal, or fly into one city and home from the other."
+    },
+    {
+      "q": "What time zone is Portugal in?",
+      "a": "Mainland Portugal uses Western European Time, the same as the UK and Ireland and one hour behind Spain. It is 5 hours ahead of US Eastern Time for most of the year. The Azores are one hour behind the mainland."
+    },
+    {
+      "q": "What plug adapter do I need for Portugal?",
+      "a": "Portugal uses Type C and F plugs at 230 volts, so bring a standard European two-pin adapter."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Portuguese MFA visa portal URL (vistos.mne.gov.pt) and AIMA transition details.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to Lisbon, Porto, Faro and Ponta Delgada (seasonal routes change).",
+    "TODO-VERIFY: JFK-LIS block times and Lisbon airport metro journey time.",
+    "TODO-VERIFY: Alfa Pendular Lisbon-Porto journey time and Santo António festival dates."
+  ]
+}

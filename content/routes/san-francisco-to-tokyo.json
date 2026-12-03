@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "san-francisco-to-tokyo",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from San Francisco (SFO) to Tokyo Haneda (HND) take about 11 hours westbound and roughly 9 hours 45 minutes on the return, making SFO one of the quickest US gateways to Tokyo. Japan Airlines, ANA and United fly to Haneda nonstop, and United and ZIPAIR also serve Tokyo Narita from San Francisco.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["JL", "NH", "UA"],
+    "typicalMinutes": { "outbound": 660, "return": 585 }
+  },
+  "connectingVia": ["LAX", "SEA", "ICN", "HNL"],
+  "cheapestMonths": ["Jan", "Feb", "Jun", "Nov"],
+  "bestTimeToBook": "Book two to four months ahead for economy; San Francisco has many daily Tokyo flights, which keeps fares competitive outside peak season. For cherry blossom season (late March to early April), Golden Week (late April to early May), mid-August and the year-end holidays, book five to seven months ahead.",
+  "sections": [
+    {
+      "heading": "How long is the flight from San Francisco to Tokyo?",
+      "body": "A nonstop flight from [San Francisco International Airport (SFO)](/airports/san-francisco-international-airport-sfo/) to Tokyo Haneda is scheduled at roughly **10 hours 45 minutes to 11 hours 15 minutes** westbound. The return is quicker, typically **9 hours 30 minutes to 10 hours**, because eastbound flights pick up the jet stream over the Pacific. That makes San Francisco, along with Seattle, one of the shortest US mainland crossings to Japan.\n\nTokyo is **17 hours ahead** of San Francisco in winter and **16 hours ahead** in summer (Japan does not observe daylight saving time). Because you cross the **International Date Line**, a midday departure from SFO lands in Tokyo in the late afternoon of the **next calendar day**, while a late-evening departure arrives early the morning after. Coming home, an afternoon or evening departure from Haneda lands at SFO in the morning or early afternoon of the **same date**.\n\nFor a flight of this length, our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has sleep and hydration tips."
+    },
+    {
+      "heading": "Should you fly into Tokyo Haneda or Narita from San Francisco?",
+      "body": "[Tokyo Haneda (HND)](/airports/tokyo-haneda-airport-hnd/) is the close-in airport, about **30 to 45 minutes** from central Tokyo by Keikyu train or Tokyo Monorail, and most San Francisco nonstops now land there. International arrivals use **Terminal 3**, with rail stations directly beneath the building and 24-hour immigration.\n\n**Narita (NRT)** is roughly 40 miles east of the city, about **an hour** away on the Narita Express or Keisei Skyliner. United has long flown San Francisco to Narita alongside its Haneda flight, and low-cost long-haul carrier **ZIPAIR** flies SFO to Narita with fares that can undercut the legacy airlines, especially if you travel light and pay only for what you need.\n\nChoose Haneda for late-night arrivals and central hotels; consider Narita if the fare gap is large or you are connecting to Southeast Asia or Japanese regional airports. The [Tokyo city guide](/destinations/asia/japan/tokyo/) explains how to reach each neighborhood from both airports."
+    },
+    {
+      "heading": "Which airlines fly nonstop from San Francisco to Tokyo?",
+      "body": "**Japan Airlines** and **ANA** each fly nonstop from SFO to Haneda, and **United**, whose Pacific hub is San Francisco, flies to Haneda and to Narita. **ZIPAIR**, a JAL-owned low-cost carrier, serves Narita. Between them there are typically five or more Tokyo departures a day, which gives SFO some of the most competitive Japan fares in the country.\n\nJAL and ANA are partners of American and United respectively, so you can earn and redeem miles across alliances. For one-stop options, connecting through [Los Angeles](/flights/los-angeles-to-tokyo/), Seattle or Honolulu, or through Seoul Incheon on Korean Air, rarely saves time but can save money at peak periods.\n\nFrom the Midwest and East Coast, compare [Chicago to Tokyo](/flights/chicago-to-tokyo/) and [New York to Tokyo](/flights/new-york-to-tokyo/); from the Pacific Northwest, [Seattle to Tokyo](/flights/seattle-to-tokyo/) is even shorter. Check live schedules and cabins above."
+    },
+    {
+      "heading": "When is the cheapest time to fly from San Francisco to Tokyo?",
+      "body": "Fares from San Francisco are usually lowest in **January and February** after the New Year holidays, in **June** during Japan's rainy season, and in **November** once fall-color crowds thin. The most expensive periods are **late March to early April** for cherry blossoms, **Golden Week** (late April to early May), **Obon in mid-August** and the **Christmas to New Year** holidays.\n\nFor weather, **October and November** are ideal, with highs in the 60s °F and clear skies, and **April to May** is mild but busy. Tokyo summers are hot and humid, with highs near 90 °F, and typhoon season peaks in September. Fog at SFO can delay morning departures year-round, though it rarely affects the midday Tokyo flights.\n\nRead our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) for buying strategy, and the [Japan country guide](/destinations/asia/japan/) for seasons across the country. Compare dates in the live search above."
+    },
+    {
+      "heading": "What should first-time visitors to Tokyo know?",
+      "body": "**Complete Visit Japan Web before you fly.** It is Japan's official pre-arrival system for immigration and customs; its QR codes shorten your time in the arrivals hall at Haneda or Narita.\n\n**Set up a transit card.** Add a Suica or PASMO card to your phone wallet, or buy one on arrival. It works on every train, subway and bus in Tokyo and at convenience stores and vending machines.\n\n**Carry some yen.** Cards are common, but small restaurants, shrines and some ticket machines are cash-only. ATMs at 7-Eleven and post offices accept US cards.\n\n**Pace your first day.** Arrivals from San Francisco land in the late afternoon or evening local time; a walk in daylight and an early dinner help reset your body clock better than a nap. Work through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before departure, and read the [Japan country guide](/destinations/asia/japan/) for etiquette and rail pass advice."
+    }
+  ],
+  "tips": [
+    "Fill in Visit Japan Web before departure; its QR codes let you use the faster immigration and customs lanes at Haneda.",
+    "Compare United's and ZIPAIR's Narita flights with the Haneda nonstops; on peak dates the fare difference can outweigh the longer train ride.",
+    "If you fly ZIPAIR, check what is included: seat selection, checked bags and meals are often extra, so compare the all-in price.",
+    "SFO's International Terminal has Boarding Areas A and G; JAL and ANA depart from Boarding Area A and United from G, so check your gate before you head to security.",
+    "Add a Suica or PASMO card to your phone before leaving San Francisco so you can tap onto the Keikyu train or monorail at Haneda.",
+    "Sleep in the second half of the westbound flight and get outdoors in Tokyo's late-afternoon light; the 16-hour shift is easier from the West Coast than from the East.",
+    "Japan's outlets are Type A at 100 volts, so most US phone and laptop chargers work without an adapter."
+  ],
+  "entry": {
+    "summary": "US citizens can usually visit Japan **without a visa for tourist or business stays of up to 90 days**, with a passport valid for the length of the stay. Japan asks visitors to complete **Visit Japan Web** for immigration and customs before arrival, and an online pre-screening system has been proposed. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Japan travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html"
+      },
+      {
+        "label": "Ministry of Foreign Affairs of Japan: visa exemption arrangements",
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+      },
+      {
+        "label": "Digital Agency of Japan: Visit Japan Web",
+        "url": "https://services.digital.go.jp/en/visit-japan-web/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from San Francisco to Tokyo?",
+      "a": "About 11 hours nonstop from SFO to Tokyo Haneda and roughly 9 hours 45 minutes on the return. One-stop itineraries via Los Angeles, Seattle, Honolulu or Seoul usually take 14 to 17 hours."
+    },
+    {
+      "q": "Which airlines fly nonstop from San Francisco to Tokyo?",
+      "a": "Japan Airlines, ANA and United fly nonstop from SFO to Haneda. United and low-cost carrier ZIPAIR also fly nonstop from SFO to Tokyo Narita."
+    },
+    {
+      "q": "What is the cheapest month to fly from San Francisco to Tokyo?",
+      "a": "January and February are usually cheapest, followed by June and November. Cherry blossom season, Golden Week, mid-August and the New Year holidays are the most expensive."
+    },
+    {
+      "q": "Which Tokyo airport should I fly into from San Francisco?",
+      "a": "Haneda is 30 to 45 minutes from central Tokyo and has the most SFO nonstops. Narita is about an hour from the city but can be cheaper, particularly on ZIPAIR."
+    },
+    {
+      "q": "Do US citizens need a visa for Japan?",
+      "a": "Not for tourist or business stays of up to 90 days. Bring a valid passport and complete Visit Japan Web before arrival. Check [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html) for current rules."
+    },
+    {
+      "q": "What is the time difference between San Francisco and Tokyo?",
+      "a": "Tokyo is 17 hours ahead of San Francisco in winter and 16 hours ahead during US daylight saving time. You land the day after you depart and arrive home on the same calendar day."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: SFO-HND nonstop operators (JL, NH, UA) against current schedules.",
+    "TODO-VERIFY: United SFO-NRT and ZIPAIR (ZG) SFO-NRT still operating; consider listing NRT carriers separately.",
+    "TODO-VERIFY: typical block times 660/585 minutes against current published schedules.",
+    "TODO-VERIFY: SFO International Terminal boarding areas (JAL and ANA in A, United in G).",
+    "TODO-VERIFY: Japan visa-free 90-day stay for US citizens and the status of any new online pre-travel screening (JESTA).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

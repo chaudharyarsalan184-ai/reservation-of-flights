@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-frankfurt",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to Frankfurt (FRA) take about 8 hours 30 minutes eastbound and roughly 9 hours 40 minutes returning. Lufthansa and United fly the route nonstop, usually with two or more departures a day between them. Flights leave Chicago in the afternoon or evening and land in Frankfurt the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["LH", "UA"],
+    "typicalMinutes": { "outbound": 510, "return": 580 }
+  },
+  "connectingVia": ["EWR", "IAD", "MUC", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "For economy, fares are usually lowest two to four months before departure. Book four to six months ahead for June to August, the Christmas market season in late November and December, and weeks when Frankfurt hosts major trade fairs, which fill both flights and hotels.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to Frankfurt?",
+      "body": "A nonstop flight from Chicago to Frankfurt takes about **8 hours 15 minutes to 8 hours 45 minutes**. The return is longer, usually **9 hours 30 minutes to 10 hours**, because westbound flights fly against the jet stream over the Atlantic.\n\nFrankfurt is **7 hours ahead** of Chicago for most of the year. Eastbound flights are overnights: departures from O'Hare between about 3 and 9 pm land in Frankfurt between roughly 7 am and noon the next day, timed to connect onto Lufthansa's morning wave of European flights. Flights home leave Frankfurt from late morning to mid-afternoon and land in Chicago in the afternoon or early evening. Both airlines usually fly large widebody aircraft on this route, so premium economy and lie-flat business seats are widely available. Our guide on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has tips for the overnight. For a shorter crossing from O'Hare, see our [Chicago to London](/flights/chicago-to-london/) guide."
+    },
+    {
+      "heading": "Which airports do Chicago to Frankfurt flights use, and how do you reach the city?",
+      "body": "All flights leave from [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/). United and Lufthansa, both Star Alliance members, typically depart from **Terminal 1**, with arriving international flights processed at Terminal 5. The CTA Blue Line runs from O'Hare to downtown around the clock. **Midway (MDW)** has no transatlantic flights. Our [Chicago city guide](/destinations/north-america/united-states/chicago/) covers getting around.\n\n**Frankfurt Airport (FRA)** is about 7 miles southwest of the center and is one of the best-connected airports in Europe. Lufthansa and United use **Terminal 1**. The airport has two train stations: the regional station, where **S-Bahn lines S8 and S9** reach Frankfurt Hauptbahnhof in about 15 minutes, and the long-distance station, where ICE high-speed trains leave directly for Cologne, Stuttgart, Munich, Berlin and beyond, so many travelers never enter Frankfurt itself. Lufthansa sells some train connections as flight segments on one ticket. See our [Frankfurt city guide](/destinations/europe/germany/frankfurt/) for where to stay."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Chicago to Frankfurt?",
+      "body": "Fares are usually lowest in **January, February and November**, with early March also good value. **June to August** is the most expensive period, followed by the **Christmas** season, when Frankfurt's Römerberg Christmas market draws visitors from late November through just before Christmas. Fares and hotel rates also spike during major **trade fairs** such as the Frankfurt Book Fair in October and the IAA mobility show, and Oktoberfest in Munich in late September pushes up demand on connecting flights.\n\nFor weather, **May to June** and **September** are the most pleasant months, with highs in the 60s and 70s °F. Frankfurt winters are gray and chilly, with highs in the 30s and 40s °F, but that is when fares drop and the museums along the river are quiet. Chicago snow can disrupt departures from December to February, so build in slack. Compare dates in the live search and see our [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) guide."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Chicago to Frankfurt, and what about connections?",
+      "body": "Two airlines fly nonstop, and they are close partners. [Lufthansa](/airlines/lufthansa/) typically operates two daily flights from its Frankfurt hub, often on its largest widebodies, and [United Airlines](/airlines/united-airlines/) flies daily from its O'Hare hub, adding frequencies in summer. Both are in **Star Alliance** and sell seats on each other's flights, so compare prices under both airlines' flight numbers and check which airline actually operates the aircraft, since that determines the terminal, baggage rules and seat map.\n\nOne-stop options include **Newark** and **Washington Dulles** on United, **Munich** on Lufthansa, and **London Heathrow** on British Airways or American. If Frankfurt is only your transfer point, a one-stop via Munich or another European hub may put you closer to your final destination for a similar fare. Travelers heading to Paris instead can compare our [Chicago to Paris](/flights/chicago-to-paris/) guide, and East Coast travelers can look at [New York to Frankfurt](/flights/new-york-to-frankfurt/)."
+    },
+    {
+      "heading": "What should first-time visitors to Frankfurt and Germany know?",
+      "body": "Germany is in the **Schengen Area**, so US citizens can visit visa-free for up to **90 days in any 180-day period**. The EU's **Entry/Exit System** records your fingerprints and photo at passport control on first entry, so allow extra time at Frankfurt, which handles a large share of US arrivals.\n\nGermany still runs on **cash** more than most of Europe: many bakeries, kiosks and smaller restaurants do not take cards, so withdraw some euros on arrival. Nearly all shops close on **Sundays**. Public transport works on an honor system with ticket inspections and fines, so validate your ticket before boarding where required. Germany uses **Type F** plugs at 230 volts. Frankfurt is compact: the old town, the river museums and the main station are all walkable, and the S-Bahn and U-Bahn cover the rest. See the [Germany](/destinations/europe/germany/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you fly."
+    }
+  ],
+  "tips": [
+    "Lufthansa and United codeshare on this route, so compare fares under both flight numbers for the same departure and check who operates the aircraft.",
+    "If your final destination is another German city, look at Lufthansa's rail-and-fly connections from Frankfurt Airport's long-distance train station instead of a second flight.",
+    "Both airlines usually depart from O'Hare's Terminal 1; confirm the terminal and allow extra time, as international security lines there peak in the early evening.",
+    "In winter, choose an earlier departure from Chicago so that a snow delay still leaves later flights to rebook onto the same night.",
+    "Withdraw some euros on arrival; many small German businesses are cash-only, and card acceptance is less universal than in the US.",
+    "Frankfurt hotel prices jump during trade fairs; if your dates are flexible, check the fair calendar before booking.",
+    "Validate transit tickets where required and keep them handy; inspections are frequent and fines are immediate."
+  ],
+  "entry": {
+    "summary": "Germany is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid for at least three months beyond the planned departure. The EU's **Entry/Exit System (EES)**, which records non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is being introduced for visa-free visitors. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Germany travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Germany.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Chicago to Frankfurt?",
+      "a": "About 8 hours 30 minutes from Chicago O'Hare to Frankfurt and about 9 hours 40 minutes from Frankfurt back to Chicago, since westbound flights fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to Frankfurt?",
+      "a": "Lufthansa and United Airlines fly nonstop from O'Hare to Frankfurt, usually with two or more departures a day between them. Both are Star Alliance members and sell seats on each other's flights."
+    },
+    {
+      "q": "What is the cheapest month to fly from Chicago to Frankfurt?",
+      "a": "January and February are usually the cheapest months, followed by November and early March. June to August and the Christmas market season are the most expensive. Compare dates in the live search, as fares change daily."
+    },
+    {
+      "q": "Which terminal do Chicago to Frankfurt flights use?",
+      "a": "At O'Hare, Lufthansa and United typically depart from Terminal 1, with international arrivals processed at Terminal 5. At Frankfurt, both airlines use Terminal 1, which connects directly to the airport's regional and long-distance train stations."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Chicago to Frankfurt?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS pre-travel authorization is being introduced, so check the official sources before you travel."
+    },
+    {
+      "q": "What is the time difference between Chicago and Frankfurt?",
+      "a": "Frankfurt is 7 hours ahead of Chicago for most of the year, and 6 hours ahead for a few weeks in spring and fall when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-FRA nonstop operators (LH, UA) and current daily frequencies by season.",
+    "TODO-VERIFY: typical block times 510/580 minutes against current published schedules.",
+    "TODO-VERIFY: O'Hare terminal for Lufthansa departures (Terminal 1 assumed, shared with United) and arrivals processing at Terminal 5.",
+    "TODO-VERIFY: S-Bahn S8/S9 journey time from Frankfurt Airport to Hauptbahnhof (about 15 minutes).",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

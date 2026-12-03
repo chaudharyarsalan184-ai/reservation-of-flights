@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "punta-cana",
+  "updated": "2026-12-03",
+  "summary": "Punta Cana is best visited from December to April, the driest months, with highs in the mid 80s °F and steady trade winds. Flights land at Punta Cana International Airport (PUJ), 15–40 minutes from the Bávaro and Cap Cana resorts by resort shuttle or pre-booked transfer, and most visitors get around by transfer, taxi and excursion bus.",
+  "overview": "Punta Cana, on the easternmost tip of the Dominican Republic, is the Caribbean's biggest all-inclusive destination, with roughly 30 miles of palm-lined white-sand beach facing both the Atlantic and the Caribbean. The resort zone spreads from **Uvero Alto** and **Macao** in the north through **Arena Gorda** and **Bávaro**, the busiest stretch, to the upscale gated community of **Cap Cana** south of the airport.\n\nAlmost everyone stays at a resort, but there is more to do than the pool: catamaran trips to Saona Island, cenote swimming at Hoyo Azul, zip lines in the hills, and the colonial streets of Santo Domingo a little over two hours away. Read more on our [Dominican Republic page](/destinations/north-america/dominican-republic/).",
+  "bestTimeToVisit": "**December to April** is high season: the driest, least humid weather, highs in the mid 80s °F, and the highest resort prices, peaking over Christmas, New Year, Presidents' Day week and spring break.\n\n**May to July** is a good-value window with hot, mostly sunny weather and brief showers. **August to October** is the wettest, most humid stretch and the heart of the Atlantic **hurricane season** (June 1 to November 30); rates drop sharply and many resorts offer hurricane guarantees. **November** sees the rain tail off before prices climb again in December.\n\nSargassum seaweed can wash onto east-facing beaches, often most between spring and late summer; resorts clean their beaches daily but amounts vary week to week.",
+  "climate": {
+    "source": "Approximate averages based on ONAMET (Oficina Nacional de Meteorología) climate normals for Punta Cana",
+    "months": [
+      { "month": "Jan", "highF": 84, "lowF": 70, "rainyDays": 9 },
+      { "month": "Feb", "highF": 84, "lowF": 70, "rainyDays": 7 },
+      { "month": "Mar", "highF": 85, "lowF": 70, "rainyDays": 6 },
+      { "month": "Apr", "highF": 86, "lowF": 72, "rainyDays": 7 },
+      { "month": "May", "highF": 87, "lowF": 74, "rainyDays": 10 },
+      { "month": "Jun", "highF": 88, "lowF": 75, "rainyDays": 8 },
+      { "month": "Jul", "highF": 89, "lowF": 76, "rainyDays": 9 },
+      { "month": "Aug", "highF": 89, "lowF": 76, "rainyDays": 10 },
+      { "month": "Sep", "highF": 89, "lowF": 75, "rainyDays": 9 },
+      { "month": "Oct", "highF": 88, "lowF": 74, "rainyDays": 11 },
+      { "month": "Nov", "highF": 86, "lowF": 73, "rainyDays": 12 },
+      { "month": "Dec", "highF": 85, "lowF": 71, "rainyDays": 11 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Bávaro Beach",
+      "description": "The main resort beach: miles of soft white sand, coconut palms and a reef that keeps the water calm. Most of the big all-inclusives sit along this stretch."
+    },
+    {
+      "name": "Playa Macao",
+      "description": "A largely undeveloped public beach north of the resort zone, popular with surfers and buggy tours, with fish shacks selling fried fish and tostones."
+    },
+    {
+      "name": "Saona Island",
+      "description": "The classic full-day excursion: catamaran or speedboat from Bayahibe to a protected island of empty beaches and shallow natural pools dotted with starfish. Lunch is usually included."
+    },
+    {
+      "name": "Hoyo Azul and Scape Park, Cap Cana",
+      "description": "A startling blue freshwater cenote at the foot of a cliff, inside an adventure park with zip lines, caves and a beach club. Packages combine several activities."
+    },
+    {
+      "name": "Indigenous Eyes Ecological Park",
+      "description": "A private nature reserve in Punta Cana village with trails through forest to a dozen freshwater lagoons, several open for swimming. A quiet contrast to the resorts."
+    },
+    {
+      "name": "Altos de Chavón",
+      "description": "A replica 16th-century Mediterranean village above the Chavón River near La Romana, with an amphitheater, artists' workshops and river views, about 90 minutes southwest."
+    },
+    {
+      "name": "Santo Domingo day trip",
+      "description": "The oldest European city in the Americas, a little over two hours west. The Zona Colonial has the first cathedral and street in the New World and the Alcázar de Colón."
+    },
+    {
+      "name": "Dune buggy and zip-line tours",
+      "description": "Half-day buggy rides through sugar-cane country to Macao Beach and a cave swim, or zip lines through the Anamuya hills, are the most popular adrenaline excursions."
+    }
+  ],
+  "gettingAround": "Punta Cana has no public transit system aimed at visitors and distances between resorts, the airport and attractions are too long to walk, so nearly everyone uses **resort shuttles, pre-booked transfers, taxis and tour buses**.\n\n- **From PUJ:** the airport sits between the resort zones. Cap Cana is 10–15 minutes south, Bávaro and Arena Gorda 20–30 minutes north, and Uvero Alto 40–50 minutes. Many resorts and all-inclusive packages include a shuttle; otherwise pre-book a transfer or use the official taxi stand outside arrivals. Uber operates in the area but pick-up at the airport can be restricted.\n- **Taxis** are unmetered and relatively expensive; fares are posted at resort taxi stands, so confirm the price before leaving.\n- **Excursions** nearly always include hotel pick-up and drop-off by minibus.\n- **Rental cars** are useful only if you plan to explore Santo Domingo or the south coast; roads are decent but driving is assertive and rental insurance rules are strict.\n- **Guaguas** (local minibuses) run along the main highway for a few pesos and are an option for shopping trips, not for luggage.",
+  "costs": [
+    {
+      "item": "Private transfer from PUJ to a Bávaro resort",
+      "cost": "About US$30–45 per car each way (estimate)"
+    },
+    {
+      "item": "Taxi between Bávaro resorts or to a shopping plaza",
+      "cost": "About US$15–30 (estimate)"
+    },
+    {
+      "item": "Saona Island full-day catamaran excursion",
+      "cost": "About US$70–120 per person, lunch included (estimate)"
+    },
+    {
+      "item": "Dinner for one at an independent restaurant in Bávaro",
+      "cost": "About RD$1,500–3,000 ($25–50) (estimate)"
+    },
+    {
+      "item": "Mid-range all-inclusive resort, per night for two",
+      "cost": "Roughly US$200–450, highest December to March (estimate)"
+    },
+    {
+      "item": "Local Presidente beer at a beach bar outside the resort",
+      "cost": "About RD$150–250 ($2.50–4) (estimate)"
+    }
+  ],
+  "tips": [
+    "Hurricane season runs June 1 to November 30 with the wettest, riskiest stretch from August to October; buy travel insurance that covers weather disruption and check your resort's hurricane policy if you go then.",
+    "Drink bottled or resort-filtered water, which the all-inclusives provide, and go easy on ice from street vendors outside the resorts.",
+    "US dollars are accepted almost everywhere, but small purchases are cheaper in Dominican pesos; carry small US bills for tips, which staff appreciate even at all-inclusives.",
+    "The Dominican Republic uses Type A and B plugs at 110 volts, the same as the US, so no adapter is needed.",
+    "Book Saona Island and other excursions through your resort or a licensed operator with hotel pick-up, and bring reef-safe sunscreen, cash and a waterproof phone pouch.",
+    "Sun is intense year-round this close to the equator; use high-SPF sunscreen, a hat and shade at midday, especially on boat trips."
+  ],
+  "faqs": [
+    {
+      "q": "Which US cities have nonstop flights to Punta Cana?",
+      "a": "Punta Cana is one of the Caribbean's best-connected airports, with nonstop flights from New York (JFK and Newark), Boston, Miami, Fort Lauderdale, Orlando, Atlanta, Charlotte, Philadelphia, Chicago, Washington, DC, Dallas/Fort Worth, Houston and more, on airlines including JetBlue, American, Delta, United, Spirit and Frontier. See [New York to Punta Cana flights](/flights/new-york-to-punta-cana/) or [all flights](/flights/)."
+    },
+    {
+      "q": "How far is Punta Cana Airport from the resorts?",
+      "a": "Cap Cana is about 10–15 minutes, Bávaro and Arena Gorda 20–30 minutes, and Uvero Alto 40–50 minutes by road. Check whether your package includes a shuttle; otherwise pre-book a transfer or take an official taxi from the stand outside arrivals."
+    },
+    {
+      "q": "When is hurricane season in Punta Cana?",
+      "a": "The Atlantic hurricane season runs June 1 to November 30, with the greatest risk to the Dominican Republic from August through October. Direct hits on Punta Cana are rare, but storms can bring days of rain and flight disruption, so travel insurance is worthwhile."
+    },
+    {
+      "q": "Do US citizens need a visa for the Dominican Republic?",
+      "a": "US passport holders do not need a visa for short tourist stays, but every visitor must complete the free online E-Ticket form (entry and customs declaration) before arriving and before departing. Check current requirements with the Dominican government and the US State Department before you travel."
+    },
+    {
+      "q": "What is the best month to visit Punta Cana?",
+      "a": "February, March and April offer the most reliable sunshine with lower humidity. For better prices with good weather, aim for early December or late April to early June, outside the Christmas and spring-break peaks."
+    },
+    {
+      "q": "Is it worth leaving the resort in Punta Cana?",
+      "a": "Yes, for at least one excursion. Saona Island, Hoyo Azul, a buggy trip to Macao Beach or a day in Santo Domingo's Zona Colonial show far more of the country than the resort strip, and all include hotel pick-up."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against ONAMET normals for Punta Cana (airport station); rainy-day threshold.",
+    "TODO-VERIFY: current list of US cities with nonstop service to PUJ and operating airlines.",
+    "TODO-VERIFY: Dominican E-Ticket requirement and whether a tourist card fee is included in airfare.",
+    "TODO-VERIFY: transfer, taxi and excursion prices in USD; DOP exchange rate used.",
+    "TODO-VERIFY: drive times from PUJ to Cap Cana, Bávaro and Uvero Alto; Santo Domingo drive time via the Autopista del Coral.",
+    "TODO-VERIFY: Uber airport pick-up rules at PUJ."
+  ]
+}

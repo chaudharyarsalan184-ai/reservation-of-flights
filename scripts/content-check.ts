@@ -135,8 +135,6 @@ const known = new Set<string>([
   urls.refund(),
   urls.cookies(),
   ...ROUTES.map((r) => urls.route(r.slug)),
-  ...[...new Set(ROUTES.map((r) => r.from))].map((c) => urls.fromCity(c)),
-  ...[...new Set(ROUTES.map((r) => r.to))].map((c) => urls.toCity(c)),
   ...AIRLINES.map((a) => urls.airline(a.slug)),
   ...AIRPORTS.map((a) => urls.airport(a.slug)),
   ...CONTINENTS.map((c) => urls.continent(c.slug)),

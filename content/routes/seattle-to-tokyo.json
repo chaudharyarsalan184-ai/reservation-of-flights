@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "seattle-to-tokyo",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Seattle (SEA) to Tokyo Haneda (HND) take about 10 hours 30 minutes westbound and roughly 9 hours on the return, the shortest crossing to Japan from the US mainland. Delta and ANA fly to Haneda nonstop, while Japan Airlines serves Tokyo Narita from Seattle. You land in Tokyo the next calendar day.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["DL", "NH"],
+    "typicalMinutes": { "outbound": 630, "return": 540 }
+  },
+  "connectingVia": ["SFO", "LAX", "ICN", "YVR"],
+  "cheapestMonths": ["Jan", "Feb", "Jun", "Nov"],
+  "bestTimeToBook": "Book two to four months ahead for economy. For cherry blossom season (late March to early April), Golden Week (late April to early May), mid-August and the Christmas to New Year period, book five to seven months ahead, because Seattle has fewer Tokyo seats than Los Angeles or San Francisco.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Seattle to Tokyo?",
+      "body": "A nonstop flight from **Seattle-Tacoma International Airport (SEA)** to Tokyo Haneda is scheduled at roughly **10 hours 15 minutes to 10 hours 45 minutes** westbound. The return is quicker, usually **8 hours 45 minutes to 9 hours 15 minutes**, because eastbound flights ride the jet stream. Seattle's northern latitude puts it closer to Japan along the great-circle route than any other major US mainland gateway, so this is the shortest Tokyo flight you can take from the lower 48 states.\n\nTokyo is **17 hours ahead** of Seattle in winter and **16 hours ahead** in summer (Japan does not change its clocks). You cross the **International Date Line**, so an early-afternoon departure from Seattle lands in Tokyo in the mid-to-late afternoon of the **next calendar day**. Flying home, a late-afternoon or evening departure from Haneda arrives in Seattle in the morning or around midday of the **same date**.\n\nEven on a shorter Pacific crossing, the time shift is large; our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) explains how to manage it."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Seattle to Tokyo?",
+      "body": "[Delta](/airlines/delta-air-lines/), which has built Seattle into its trans-Pacific hub, flies daily nonstop to Tokyo Haneda. **ANA** also flies Seattle to Haneda, giving Star Alliance travelers (including United frequent flyers) a nonstop option. **Japan Airlines** serves Seattle from **Tokyo Narita** rather than Haneda; it is a good alternative if the fare is better or you are continuing to Southeast Asia on JAL or its oneworld partners.\n\nWith one stop, you can connect through [San Francisco](/flights/san-francisco-to-tokyo/) or [Los Angeles](/flights/los-angeles-to-tokyo/) on United, JAL, ANA or American, through Vancouver on Air Canada, or through Seoul Incheon on Korean Air (Delta's partner), which also offers onward connections across Asia. Low-cost carrier ZIPAIR does not serve Seattle, but its San Francisco and Los Angeles flights to Narita can make a positioning flight worthwhile for very price-sensitive travelers.\n\nCompare all of these options, including Haneda and Narita arrivals, in the live search above."
+    },
+    {
+      "heading": "Should you fly into Tokyo Haneda or Narita from Seattle?",
+      "body": "[Tokyo Haneda (HND)](/airports/tokyo-haneda-airport-hnd/) is the close-in airport, **30 to 45 minutes** from central Tokyo by Keikyu train or Tokyo Monorail, and both Delta and ANA land there from Seattle. International flights use **Terminal 3**, with rail stations beneath the terminal and round-the-clock immigration.\n\n**Narita (NRT)**, where Japan Airlines' Seattle flight lands, is about 40 miles east of Tokyo. The Narita Express and Keisei Skyliner reach the city in roughly **an hour** and cost more than the Haneda trains, though JAL fares to Narita are sometimes lower on the same dates. Narita also works well if you are connecting onward to Japanese regional airports or to Southeast Asia.\n\nFor late-afternoon arrivals, both airports are fine; for anyone staying in central Tokyo or arriving late in the evening, Haneda is more convenient. Our [Tokyo city guide](/destinations/asia/japan/tokyo/) has transport directions from both airports and advice on where to stay."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Seattle to Tokyo?",
+      "body": "Fares from Seattle are usually lowest in **January and February** after the New Year holidays, in **June** during Japan's rainy season, and in **November** once fall-foliage demand eases. The most expensive periods are **cherry blossom season (late March to early April)**, **Golden Week (late April to early May)**, **Obon in mid-August** and the **Christmas to New Year** holidays.\n\nWeather in Tokyo is best in **October and November**, with highs in the 60s °F and clear skies, and pleasant in **April and May**. Summers are hot and humid, with highs near 90 °F, and September brings typhoon risk. Seattle's weather rarely disrupts the midday Tokyo departures, though winter fog and occasional snow can delay connecting flights into SEA.\n\nBecause Seattle has fewer Tokyo seats than California gateways, fares react quickly to demand; read our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) and the [Japan country guide](/destinations/asia/japan/), then compare dates above."
+    },
+    {
+      "heading": "What should first-time visitors to Tokyo know?",
+      "body": "**Complete Visit Japan Web before departure.** It is Japan's official pre-arrival system for immigration and customs; its QR codes shorten your time at Haneda or Narita.\n\n**Set up transit before you land.** Add a Suica or PASMO card to your phone wallet, or buy one at the airport. The cards work on all Tokyo trains, subways and buses and at convenience stores.\n\n**Bring some yen.** Cards are widely accepted, but small restaurants, shrines and some ticket machines still take cash only. ATMs at 7-Eleven and post offices accept US cards.\n\n**Use your afternoon arrival well.** Landing mid-afternoon gives you a few hours of daylight; a walk and an early dinner reset your body clock faster than a nap. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you go, and read the [Japan country guide](/destinations/asia/japan/) for rail passes and etiquette. Visitors heading the other way can start with our [Seattle guide](/destinations/north-america/united-states/seattle/)."
+    }
+  ],
+  "tips": [
+    "Fill in Visit Japan Web before you fly; its QR codes let you use the faster immigration and customs lanes on arrival.",
+    "Check whether your flight lands at Haneda (Delta, ANA) or Narita (Japan Airlines) before you book your Tokyo hotel and airport transfer.",
+    "Delta's and ANA's early-afternoon departures from Seattle land in the late afternoon in Tokyo; stay awake for the first few hours, then sleep so you arrive ready for an early night.",
+    "Add a Suica or PASMO card to your phone before leaving Seattle so you can tap onto the Keikyu train or monorail at Haneda.",
+    "If the Seattle nonstops are expensive, price a connection via San Francisco, Los Angeles or Vancouver; the detour adds a few hours but can cut the fare substantially.",
+    "Sea-Tac's international departures leave from the S Gates, reached by train from the main terminal; allow at least two hours for check-in and security.",
+    "Japan's outlets are Type A at 100 volts, so most US phone and laptop chargers work without an adapter."
+  ],
+  "entry": {
+    "summary": "US citizens can usually visit Japan **without a visa for tourist or business stays of up to 90 days**, with a passport valid for the length of the stay. Japan asks visitors to complete **Visit Japan Web** for immigration and customs before arrival, and an online pre-screening system has been proposed. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Japan travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html"
+      },
+      {
+        "label": "Ministry of Foreign Affairs of Japan: visa exemption arrangements",
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+      },
+      {
+        "label": "Digital Agency of Japan: Visit Japan Web",
+        "url": "https://services.digital.go.jp/en/visit-japan-web/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Seattle to Tokyo?",
+      "a": "About 10 hours 30 minutes nonstop from Seattle to Tokyo Haneda and roughly 9 hours on the return, the shortest Japan flight from the US mainland. One-stop itineraries via San Francisco, Los Angeles or Vancouver take 14 to 16 hours."
+    },
+    {
+      "q": "Which airlines fly nonstop from Seattle to Tokyo?",
+      "a": "Delta and ANA fly nonstop from Seattle to Tokyo Haneda. Japan Airlines flies nonstop from Seattle to Tokyo Narita."
+    },
+    {
+      "q": "What is the cheapest month to fly from Seattle to Tokyo?",
+      "a": "January and February are usually cheapest, followed by June and November. Cherry blossom season, Golden Week, mid-August and the New Year holidays are the most expensive."
+    },
+    {
+      "q": "Which Tokyo airport should I fly into from Seattle?",
+      "a": "Haneda, served by Delta and ANA, is 30 to 45 minutes from central Tokyo. Narita, served by Japan Airlines, is about an hour away but can have lower fares on some dates."
+    },
+    {
+      "q": "Do US citizens need a visa for Japan?",
+      "a": "Not for tourist or business stays of up to 90 days. Bring a valid passport and complete Visit Japan Web before arrival. Check [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html) for current rules."
+    },
+    {
+      "q": "What is the time difference between Seattle and Tokyo?",
+      "a": "Tokyo is 17 hours ahead of Seattle in winter and 16 hours ahead during US daylight saving time. You arrive the day after you depart and land back in Seattle on the same calendar day."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: SEA-HND nonstop operators (DL, NH) against current schedules; confirm ANA serves Haneda rather than Narita from Seattle.",
+    "TODO-VERIFY: Japan Airlines SEA-NRT still operating and whether JAL has moved Seattle to Haneda; add JL to nonstop.airlines if it serves HND.",
+    "TODO-VERIFY: typical block times 630/540 minutes against current published schedules.",
+    "TODO-VERIFY: Sea-Tac international departure gates (S Gates) for Delta, ANA and JAL.",
+    "TODO-VERIFY: Japan visa-free 90-day stay for US citizens and the status of any new online pre-travel screening (JESTA).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

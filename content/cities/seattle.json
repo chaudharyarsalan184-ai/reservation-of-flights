@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "seattle",
+  "updated": "2026-12-03",
+  "summary": "Seattle is best visited from July to September, when days are dry and sunny with highs in the 70s °F and Mount Rainier is usually visible. Flights land at Seattle-Tacoma International (SEA), connected to downtown by Link light rail in about 40 minutes; downtown, Pike Place Market and the waterfront are easily walkable.",
+  "overview": "Seattle sits between Puget Sound and Lake Washington with the Olympic and Cascade mountains on the horizon, and on a clear day Mount Rainier dominates the southern skyline. It is the home of Starbucks, Amazon, Boeing and grunge, with a food culture built on salmon, oysters, coffee and Asian influences from the International District.\n\n**Seattle-Tacoma International Airport (SEA)** is the Pacific Northwest's main gateway and a hub for Alaska Airlines and Delta, with nonstop flights to London, Tokyo and many other cities in Asia and Europe. Two to three days covers the city itself; many visitors add a ferry ride across the Sound, a day at Mount Rainier or a trip to the Olympic Peninsula.",
+  "bestTimeToVisit": "**July to September** is Seattle's famous dry season, with long, sunny days, highs in the 70s °F, outdoor festivals such as Seafair in late July and early August, and the best odds of mountain views. It is also peak season, so hotels and Alaska cruise departures push prices up. **Late May and June** are a good compromise, with lengthening days and fewer crowds, though June can still be gray.\n\n**October to April** is the wet season, when light rain or drizzle falls on more than half of the days, highs sit in the 40s and 50s °F and skies are often overcast. Snow is rare in the city but heavy in the mountains, making winter good for skiing at Crystal Mountain or Stevens Pass. Hotel rates drop noticeably and the museums and coffee shops come into their own.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Seattle-Tacoma International Airport",
+    "months": [
+      { "month": "Jan", "highF": 48, "lowF": 37, "rainyDays": 18 },
+      { "month": "Feb", "highF": 50, "lowF": 37, "rainyDays": 15 },
+      { "month": "Mar", "highF": 54, "lowF": 40, "rainyDays": 16 },
+      { "month": "Apr", "highF": 59, "lowF": 43, "rainyDays": 14 },
+      { "month": "May", "highF": 66, "lowF": 49, "rainyDays": 10 },
+      { "month": "Jun", "highF": 71, "lowF": 53, "rainyDays": 8 },
+      { "month": "Jul", "highF": 77, "lowF": 57, "rainyDays": 4 },
+      { "month": "Aug", "highF": 77, "lowF": 58, "rainyDays": 4 },
+      { "month": "Sep", "highF": 71, "lowF": 54, "rainyDays": 7 },
+      { "month": "Oct", "highF": 60, "lowF": 47, "rainyDays": 13 },
+      { "month": "Nov", "highF": 51, "lowF": 41, "rainyDays": 18 },
+      { "month": "Dec", "highF": 46, "lowF": 36, "rainyDays": 18 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Pike Place Market",
+      "description": "The historic public market above the waterfront, famous for fish-throwing vendors, flower stalls, the original Starbucks and the gum wall in Post Alley. Go before 10 am to beat the crowds."
+    },
+    {
+      "name": "Space Needle",
+      "description": "The 1962 World's Fair tower at Seattle Center, with a rotating glass floor and open-air observation deck. Combination tickets with Chihuly Garden and Glass next door save money."
+    },
+    {
+      "name": "Chihuly Garden and Glass",
+      "description": "A dazzling museum of Dale Chihuly's glass sculptures at the foot of the Space Needle, with a glasshouse and outdoor garden that glow at dusk."
+    },
+    {
+      "name": "Museum of Pop Culture (MoPOP)",
+      "description": "A Frank Gehry-designed museum at Seattle Center devoted to music, science fiction and gaming, with Nirvana and Jimi Hendrix exhibits and a guitar sculpture tower."
+    },
+    {
+      "name": "Seattle waterfront and the Seattle Aquarium",
+      "description": "The rebuilt waterfront promenade links the Seattle Aquarium and its new Ocean Pavilion, the Seattle Great Wheel and the ferry terminal, with views across Elliott Bay."
+    },
+    {
+      "name": "Washington State Ferries to Bainbridge Island",
+      "description": "A 35-minute ride from Colman Dock with postcard views of the skyline and mountains; walk-on passengers pay a modest fare and Winslow's shops and cafes are a short stroll from the dock."
+    },
+    {
+      "name": "Kerry Park and Queen Anne",
+      "description": "The classic Seattle postcard view: the Space Needle, the downtown skyline and, on a clear day, Mount Rainier, from a small park on Queen Anne Hill."
+    },
+    {
+      "name": "Museum of Flight",
+      "description": "South of the city at Boeing Field, one of the largest air and space museums in the world, with a Concorde, a retired Air Force One and the first Boeing 747."
+    }
+  ],
+  "gettingAround": "Downtown Seattle, Pike Place Market, the waterfront, Pioneer Square and Belltown are all walkable, with Seattle Center a 15-minute walk or a short monorail ride away. **Link light rail** (Sound Transit's 1 Line) runs from the airport through downtown to the University of Washington, Northgate and Lynnwood. Pay with an ORCA card or by tapping a contactless card or phone; King County Metro buses and the Seattle Streetcar use the same card.\n\n- **From SEA:** **Link light rail** leaves from SeaTac/Airport station, a short covered walk from the terminal, and reaches Westlake station downtown in roughly 40 minutes. Taxis and ride-shares take 25–45 minutes depending on traffic on I-5.\n- The **Seattle Center Monorail** links Westlake Center and Seattle Center in two minutes.\n- **Washington State Ferries** from Colman Dock reach Bainbridge Island and Bremerton; the **King County Water Taxi** crosses to West Seattle.\n- **Lime** bikes and scooters are everywhere, but Seattle is hilly.\n- A **rental car** is only needed for Mount Rainier, the Olympic Peninsula or wine country in Woodinville; downtown parking is expensive.",
+  "costs": [
+    {
+      "item": "Link light rail single ride (flat fare)",
+      "cost": "About $3 (estimate), including from the airport"
+    },
+    {
+      "item": "Taxi or ride-share from SEA to downtown",
+      "cost": "Roughly $45–70 (estimate); Link light rail is a flat fare"
+    },
+    {
+      "item": "Space Needle adult ticket",
+      "cost": "About $35–45 depending on time of day (estimate); Chihuly Garden and Glass about $35"
+    },
+    {
+      "item": "Museum of Pop Culture adult ticket",
+      "cost": "About $30–35 (estimate)"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $35–65 (estimate)"
+    },
+    {
+      "item": "Mid-range downtown hotel, per night",
+      "cost": "About $200–350 (estimate) in summer, considerably less in winter"
+    }
+  ],
+  "tips": [
+    "Take Link light rail from the airport: it is a flat fare, avoids I-5 traffic and drops you at Westlake in the heart of downtown in about 40 minutes.",
+    "Pack a light waterproof jacket and layers rather than an umbrella; locals rarely use umbrellas, and even summer mornings can be cool and gray.",
+    "Buy a Space Needle and Chihuly combination ticket, and time your Space Needle visit for golden hour on a clear day.",
+    "Ride the Bainbridge ferry as a walk-on passenger for one of the best and cheapest views of the skyline.",
+    "Book summer hotels early: Alaska cruise season from May to September fills downtown rooms, and the weekend of Seafair is especially busy.",
+    "If Mount Rainier is on your list, rent a car for the day and leave early; the park is about two and a half hours away and parking lots at Paradise fill by late morning in summer."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Seattle?",
+      "a": "July and August are the sunniest and driest months, with highs in the 70s °F. September is a close second, with warm days, fewer crowds and lower hotel rates after Labor Day."
+    },
+    {
+      "q": "How do I get from Sea-Tac Airport to downtown Seattle?",
+      "a": "Link light rail runs from SeaTac/Airport station to Westlake downtown in roughly 40 minutes for a flat fare. Taxis and ride-shares take 25–45 minutes depending on traffic."
+    },
+    {
+      "q": "How many days do you need in Seattle?",
+      "a": "Two to three days covers Pike Place Market, Seattle Center, the waterfront, a ferry ride and a neighborhood such as Capitol Hill, Fremont or Ballard. Add a day each for Mount Rainier or the Olympic Peninsula."
+    },
+    {
+      "q": "Which nonstop international flights leave from Seattle?",
+      "a": "SEA is the Pacific Northwest's international gateway. Popular nonstop routes include [Seattle to London](/flights/seattle-to-london/) and [Seattle to Tokyo](/flights/seattle-to-tokyo/), plus other cities in Asia, Europe and Canada. Browse [all flights](/flights/) for more."
+    },
+    {
+      "q": "Does it really rain all the time in Seattle?",
+      "a": "Not quite. Seattle has many gray, drizzly days from October to April, but total rainfall is lower than in Miami or New York. Summers are among the driest of any major US city."
+    },
+    {
+      "q": "Is Seattle a good starting point for an Alaska cruise or a West Coast trip?",
+      "a": "Yes. Most Alaska cruises from the Lower 48 leave from Seattle between May and September, and SEA has frequent flights to San Francisco, Los Angeles and the rest of the [United States](/destinations/north-america/united-states/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for Sea-Tac.",
+    "TODO-VERIFY: Link light rail flat fare and SeaTac/Airport–Westlake journey time; current northern terminus of the 1 Line.",
+    "TODO-VERIFY: Space Needle, Chihuly and MoPOP ticket prices and combination ticket availability.",
+    "TODO-VERIFY: Bainbridge ferry crossing time and walk-on fare.",
+    "TODO-VERIFY: hotel, dining and taxi cost estimates.",
+    "TODO-VERIFY: Seafair dates and Alaska cruise season wording."
+  ]
+}

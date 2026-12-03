@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "houston",
+  "updated": "2026-12-03",
+  "summary": "Houston is best visited from October to April, when highs range from the 60s to the low 80s °F and humidity is lower. Most international flights land at George Bush Intercontinental (IAH), roughly 45 minutes north of downtown by taxi or bus; Hobby (HOU) is closer. METRORail links downtown and the Museum District, but a car helps elsewhere.",
+  "overview": "Houston is the fourth-largest city in the United States and one of its most diverse, which shows in a food scene that ranges from Viet-Cajun crawfish and Tex-Mex to some of the best barbecue in Texas. It is home to NASA's Johnson Space Center, a world-class Museum District, the Texas Medical Center and the oil and gas industry that built its skyline.\n\n**George Bush Intercontinental Airport (IAH)** is United's largest hub and the city's international gateway, with nonstops to London, Mexico City and cities across Latin America, Europe and Asia. **William P. Hobby Airport (HOU)**, south of downtown, is Southwest's base and handles domestic and some Mexico and Caribbean flights. Two to three days covers the highlights, with Space Center Houston a half-day trip.",
+  "bestTimeToVisit": "**October to April** is Houston's comfortable season. Fall brings highs in the 70s and 80s °F with lower humidity, winter is mild with highs in the 60s and only the odd cold snap, and **February to early April** is prime time for the Houston Livestock Show and Rodeo (late February to mid-March) and azaleas in River Oaks.\n\n**May to September** is hot and humid, with highs in the low to mid-90s °F, heavy afternoon downpours and the Atlantic hurricane season, which peaks in August and September; travel insurance is worth considering for late-summer trips. Museums, the Galleria and the downtown tunnel system are all air-conditioned refuges.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for George Bush Intercontinental Airport, Houston",
+    "months": [
+      { "month": "Jan", "highF": 63, "lowF": 44, "rainyDays": 9 },
+      { "month": "Feb", "highF": 67, "lowF": 48, "rainyDays": 8 },
+      { "month": "Mar", "highF": 73, "lowF": 53, "rainyDays": 8 },
+      { "month": "Apr", "highF": 80, "lowF": 60, "rainyDays": 7 },
+      { "month": "May", "highF": 87, "lowF": 68, "rainyDays": 7 },
+      { "month": "Jun", "highF": 92, "lowF": 74, "rainyDays": 9 },
+      { "month": "Jul", "highF": 94, "lowF": 76, "rainyDays": 9 },
+      { "month": "Aug", "highF": 95, "lowF": 76, "rainyDays": 9 },
+      { "month": "Sep", "highF": 90, "lowF": 71, "rainyDays": 8 },
+      { "month": "Oct", "highF": 83, "lowF": 61, "rainyDays": 7 },
+      { "month": "Nov", "highF": 73, "lowF": 52, "rainyDays": 8 },
+      { "month": "Dec", "highF": 65, "lowF": 46, "rainyDays": 9 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Space Center Houston",
+      "description": "The visitor center for NASA's Johnson Space Center, about 25 miles southeast of downtown, with a Saturn V rocket, the shuttle carrier aircraft, Apollo-era artifacts and tram tours of Mission Control."
+    },
+    {
+      "name": "Museum of Fine Arts, Houston",
+      "description": "One of the largest art museums in the country, with a three-building campus spanning everything from antiquities to Latin American modern art, plus the Cullen Sculpture Garden."
+    },
+    {
+      "name": "Houston Museum of Natural Science",
+      "description": "Dinosaur skeletons, a gem and mineral vault, a planetarium and a butterfly center in a glass cone, all in Hermann Park next to the Houston Zoo."
+    },
+    {
+      "name": "Menil Collection and Rothko Chapel",
+      "description": "A free, tranquil museum campus in Montrose with surrealist and modern art, a Cy Twombly gallery and the meditative Rothko Chapel a block away."
+    },
+    {
+      "name": "Hermann Park and the Houston Zoo",
+      "description": "The city's central green space, with a reflection pool, Japanese garden, pedal boats and miniature train, plus a 55-acre zoo on the Museum District METRORail line."
+    },
+    {
+      "name": "Buffalo Bayou Park",
+      "description": "A 160-acre linear park on the edge of downtown with skyline views, trails, kayak rentals and the Waugh Bridge bat colony that flies out at dusk."
+    },
+    {
+      "name": "The Galleria",
+      "description": "Texas's largest shopping mall, with more than 400 stores and an indoor ice rink, in the Uptown district west of downtown."
+    },
+    {
+      "name": "Downtown tunnels and Discovery Green",
+      "description": "Six miles of air-conditioned pedestrian tunnels link downtown office towers on weekdays, while Discovery Green park hosts concerts, markets and a winter ice rink across from the convention center."
+    }
+  ],
+  "gettingAround": "Houston is spread out and most visitors rent a car or rely on ride-shares. **METRORail** has three light-rail lines; the Red Line is the useful one, linking downtown, Midtown, the Museum District, Hermann Park, the Texas Medical Center and NRG Park. Buses fill in; pay with a METRO Q Card, the METRO app or by tapping a contactless card.\n\n- **From IAH:** taxis and ride-shares to downtown take roughly 30–45 minutes outside rush hour. The **METRO 102 bus** runs from the terminals to downtown in about an hour for the standard fare. There is no rail link to IAH.\n- **From Hobby (HOU):** taxis and ride-shares to downtown take 20–30 minutes; the METRO 40 bus is the budget option.\n- **Walking** is pleasant within the Museum District, downtown and Montrose, but distances between neighborhoods are long and summer heat is intense.\n- **BCycle** bike share has stations downtown, in the Museum District and along Buffalo Bayou.\n- A **rental car** is the practical choice for Space Center Houston, the Galleria and Galveston; freeways are wide and parking is plentiful.",
+  "costs": [
+    {
+      "item": "METRORail or local bus single ride",
+      "cost": "About $1.25 (estimate), with free transfers for three hours"
+    },
+    {
+      "item": "Taxi or ride-share from IAH to downtown",
+      "cost": "Roughly $45–70 (estimate); the METRO 102 bus is the regular fare"
+    },
+    {
+      "item": "Space Center Houston adult ticket",
+      "cost": "About $30–35 (estimate)"
+    },
+    {
+      "item": "Museum of Fine Arts, Houston adult ticket",
+      "cost": "About $24 (estimate); free on Thursdays, and the Menil Collection is always free"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $30–55 (estimate)"
+    },
+    {
+      "item": "Mid-range hotel downtown or in the Museum District, per night",
+      "cost": "About $140–260 (estimate), higher during the Rodeo and major conventions"
+    }
+  ],
+  "tips": [
+    "Rent a car or budget for ride-shares: Houston is one of the most spread-out big cities in the country and Space Center Houston is well beyond the rail network.",
+    "Visit the Museum District on a Thursday, when several museums including the Museum of Fine Arts offer free admission.",
+    "Book ahead for the Houston Livestock Show and Rodeo (late February to mid-March), when hotels and restaurants near NRG Park fill up.",
+    "Carry an umbrella and expect sudden downpours in any season; streets can flood quickly after heavy rain, so avoid driving through standing water.",
+    "Check which airport your flight uses: IAH is north of the city and handles international routes, while Hobby is closer to downtown for many domestic flights.",
+    "Eat widely: Houston's Vietnamese, Mexican, Nigerian, Indian and barbecue restaurants are among the best in the country and often cheaper than coastal cities."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Houston?",
+      "a": "October, November, March and April are usually the most comfortable months, with warm days and lower humidity. Summer is very hot and humid and overlaps with hurricane season."
+    },
+    {
+      "q": "How do I get from IAH to downtown Houston?",
+      "a": "Taxis and ride-shares take roughly 30–45 minutes outside rush hour. The METRO 102 bus runs from the terminals to downtown in about an hour for a regular fare. There is no train from the airport."
+    },
+    {
+      "q": "Should I fly into IAH or Hobby?",
+      "a": "IAH is United's hub and handles nearly all international flights plus the most domestic routes. Hobby is closer to downtown and is Southwest's base, so compare both if you are flying within the US."
+    },
+    {
+      "q": "Which nonstop international flights leave from Houston?",
+      "a": "IAH is a major gateway to Latin America and Europe. Popular nonstop routes include [Houston to London](/flights/houston-to-london/) and [Houston to Mexico City](/flights/houston-to-mexico-city/), along with many other Mexican, Central American and European cities. Browse [all flights](/flights/) for more."
+    },
+    {
+      "q": "How many days do you need in Houston?",
+      "a": "Two to three days covers the Museum District, downtown, Buffalo Bayou and a half day at Space Center Houston. Add a day for Galveston's beaches, about an hour south."
+    },
+    {
+      "q": "Is Houston a good base for exploring Texas?",
+      "a": "Yes. Austin and San Antonio are about three hours by car, and IAH and Hobby have frequent flights across the state and the wider [United States](/destinations/north-america/united-states/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for Houston IAH.",
+    "TODO-VERIFY: METRO fare, transfer window and the 102 and 40 airport bus routes and times.",
+    "TODO-VERIFY: Space Center Houston and MFAH ticket prices; MFAH free-Thursday policy.",
+    "TODO-VERIFY: Buffalo Bayou Park acreage, Houston Zoo acreage and Galleria store count.",
+    "TODO-VERIFY: hotel, dining and taxi cost estimates.",
+    "TODO-VERIFY: Houston Livestock Show and Rodeo dates for the current year."
+  ]
+}

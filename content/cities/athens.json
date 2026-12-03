@@ -1,0 +1,127 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "athens",
+  "updated": "2026-12-03",
+  "summary": "Athens is best visited from April to early June and mid-September to October, when highs range from the upper 60s to mid-80s °F. Flights land at Athens International Airport (ATH), linked to Syntagma Square in about 40 minutes by Metro Line 3 or roughly an hour by the X95 bus, and the compact center is best explored on foot.",
+  "overview": "Athens, the capital of Greece, is one of the world's oldest cities, with the Acropolis rising above a sprawling, sun-baked modern metropolis of about 3.5 million people. Beneath the ancient monuments is a lively contemporary city of rooftop bars, neighborhood tavernas, street art and some of Europe's best-value food.\n\nThe historic core is compact: the **Acropolis**, the Ancient Agora, **Plaka**, Monastiraki and Syntagma Square are all within a 20-minute walk of each other, and the pedestrianized Dionysiou Areopagitou promenade links the main ancient sites. Two to three days is enough for the city before heading to the islands from the port of Piraeus or to Delphi and the Peloponnese. See our [Greece guide](/destinations/europe/greece/) for the wider country.",
+  "bestTimeToVisit": "**April to early June** and **mid-September to October** are ideal, with highs from the upper 60s to mid-80s °F, clear skies and comfortable conditions for climbing the Acropolis. **Greek Orthodox Easter** (usually April or May) is a wonderful time to be in Greece, though many Athenians leave the city for the holiday.\n\n**July and August** are very hot, with highs regularly in the mid-90s °F and heatwaves above 100 °F. Archaeological sites sometimes close at midday during extreme heat, and many locals head to the islands in August. Visit sites at opening time or in the late afternoon.\n\n**November to March** is mild by northern standards, with highs in the upper 50s to low 60s °F, but it is the rainy season. Crowds are thin, hotel rates fall and the Acropolis is pleasantly quiet, and winter opening hours are shorter.",
+  "climate": {
+    "source": "Approximate averages based on Hellenic National Meteorological Service (HNMS) 1991–2020 climate normals for Athens (Nea Filadelfia)",
+    "months": [
+      { "month": "Jan", "highF": 56, "lowF": 45, "rainyDays": 10 },
+      { "month": "Feb", "highF": 58, "lowF": 45, "rainyDays": 8 },
+      { "month": "Mar", "highF": 62, "lowF": 48, "rainyDays": 8 },
+      { "month": "Apr", "highF": 70, "lowF": 54, "rainyDays": 6 },
+      { "month": "May", "highF": 79, "lowF": 62, "rainyDays": 4 },
+      { "month": "Jun", "highF": 88, "lowF": 70, "rainyDays": 2 },
+      { "month": "Jul", "highF": 93, "lowF": 75, "rainyDays": 1 },
+      { "month": "Aug", "highF": 93, "lowF": 75, "rainyDays": 1 },
+      { "month": "Sep", "highF": 85, "lowF": 68, "rainyDays": 3 },
+      { "month": "Oct", "highF": 76, "lowF": 61, "rainyDays": 6 },
+      { "month": "Nov", "highF": 66, "lowF": 54, "rainyDays": 8 },
+      { "month": "Dec", "highF": 58, "lowF": 47, "rainyDays": 11 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Acropolis and the Parthenon",
+      "description": "The rock-top citadel crowned by the 5th-century BC Parthenon, the Erechtheion and the Temple of Athena Nike. Entry is by timed slot; book online and go at opening (8 am) to beat heat and crowds."
+    },
+    {
+      "name": "Acropolis Museum",
+      "description": "A striking modern museum at the foot of the hill displaying the original Parthenon sculptures and finds from the slopes, with a glass floor over excavations and views up to the Acropolis itself."
+    },
+    {
+      "name": "Plaka and Anafiotika",
+      "description": "The old neighborhood below the Acropolis, with neoclassical houses, tavernas and souvenir shops, and the tiny whitewashed lanes of Anafiotika, built by island masons in the 19th century."
+    },
+    {
+      "name": "Ancient Agora and the Temple of Hephaestus",
+      "description": "The marketplace and civic heart of classical Athens, where Socrates taught, with the beautifully preserved Temple of Hephaestus and a museum in the reconstructed Stoa of Attalos."
+    },
+    {
+      "name": "National Archaeological Museum",
+      "description": "Greece's largest museum, with the gold Mask of Agamemnon from Mycenae, the Antikythera mechanism, Cycladic figurines and a superb collection of classical sculpture."
+    },
+    {
+      "name": "Monastiraki and the Central Market",
+      "description": "A bustling square and flea market beneath the Acropolis, with Sunday antiques stalls and, a few blocks north, the Varvakios Central Market's fish, meat and spice halls."
+    },
+    {
+      "name": "Mount Lycabettus",
+      "description": "The highest point in central Athens, reached by funicular or a 20-minute hike from Kolonaki, with a whitewashed chapel on top and sweeping sunset views to the Acropolis and the sea."
+    },
+    {
+      "name": "Panathenaic Stadium and the Temple of Olympian Zeus",
+      "description": "The all-marble stadium rebuilt for the first modern Olympics in 1896, where visitors can run the track, and nearby the towering surviving columns of the largest temple in ancient Greece."
+    }
+  ],
+  "gettingAround": "The historic center is **best explored on foot**, with the pedestrian promenade linking the Acropolis, Ancient Agora, Thiseio and Plaka. The **Athens Metro** has three lines and is clean and fast; buses, trolleybuses and a tram to the coast fill the gaps. A single 90-minute ticket covers all modes except airport services.\n\n- **From ATH:** **Metro Line 3** (blue) runs from the airport to Syntagma in about 40 minutes and Monastiraki in about 45 minutes, every 30–36 minutes, with a higher airport fare. The **X95 bus** runs 24 hours to Syntagma Square in roughly 60–70 minutes; the X96 goes to the port of Piraeus. Taxis charge a flat fare to the center, about €40 by day and €55 at night, and take 35–50 minutes. Suburban rail also links the airport to Piraeus and Larissa station.\n- **Metro Line 1** (green) is the older line from Piraeus through Monastiraki and Omonia to the northern suburbs.\n- **Metro Line 2** (red) serves Syntagma, the Acropolis station and Larissa, the main rail station.\n- **Taxis** are yellow and inexpensive; use the FreeNow or Uber app (which books licensed taxis) to avoid overcharging.\n- **Ferries** to the islands leave from Piraeus, Rafina and Lavrio; Piraeus is 20 minutes from Monastiraki on Line 1.",
+  "costs": [
+    {
+      "item": "Metro, bus or tram 90-minute ticket",
+      "cost": "About €1.20 ($1.30) (estimate)"
+    },
+    {
+      "item": "Metro from the airport to the center, one way",
+      "cost": "About €9 ($10) (estimate); X95 bus about €5.50 ($6)"
+    },
+    {
+      "item": "Acropolis entry (single site)",
+      "cost": "About €20–30 ($22–33) depending on season; a combined ticket covering seven sites costs about €30–35 (estimate)"
+    },
+    {
+      "item": "Souvlaki or gyro pita from a street stand",
+      "cost": "About €3.50–5 ($4–5.50) (estimate)"
+    },
+    {
+      "item": "Taverna dinner for one with house wine",
+      "cost": "About €18–30 ($20–33) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel in the center, per night",
+      "cost": "About €100–200 ($110–220) plus a climate resilience fee of roughly €1.50–10 per night depending on hotel category and season (estimate)"
+    }
+  ],
+  "tips": [
+    "Buy a timed Acropolis ticket online in advance and arrive for the 8 am slot; midday in summer is brutally hot, shadeless and crowded, and the site may close during extreme heat.",
+    "Greece charges a per-night accommodation fee (the climate resilience fee), higher in April to October, paid at the hotel. Budget for it on top of the room rate.",
+    "Pickpockets work Metro Line 3 from the airport, Monastiraki and Omonia stations and crowded buses. Keep daypacks in front of you and valuables out of reach.",
+    "Strikes affecting the Metro, buses and sometimes ferries and air traffic control are common and usually announced a day or more ahead. Check the news before travel days.",
+    "Wear sturdy shoes: the marble paths on the Acropolis and around ancient sites are worn smooth and very slippery. Carry water and a hat in summer.",
+    "Tipping is appreciated but modest: round up or leave 5–10% in tavernas. Tap water in Athens is safe to drink."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Athens?",
+      "a": "May and October are often best, with highs in the upper 70s °F, clear skies and fewer crowds than summer. April and late September are also excellent; avoid July and August if you dislike extreme heat."
+    },
+    {
+      "q": "How do I get from Athens Airport to the city center?",
+      "a": "Metro Line 3 runs to Syntagma in about 40 minutes with a special airport fare. The 24-hour X95 bus takes roughly an hour and is cheaper. Taxis charge a flat fare to the center, about €40 by day and €55 at night."
+    },
+    {
+      "q": "Which US cities have nonstop flights to Athens?",
+      "a": "Nonstop flights operate from [New York](/flights/new-york-to-athens/) area airports and from Boston, Chicago, Atlanta, Philadelphia and Washington, DC, many of them seasonal from spring to October. Airlines include Delta, United, American and Emirates. Flights take about 9.5–10 hours eastbound. See [all flights](/flights/)."
+    },
+    {
+      "q": "How many days do you need in Athens?",
+      "a": "Two days covers the Acropolis and its museum, the Ancient Agora, Plaka and Monastiraki. Add a third for the National Archaeological Museum, Lycabettus and the coast, or a day trip to Delphi or Cape Sounion."
+    },
+    {
+      "q": "Do US citizens need a visa for Greece?",
+      "a": "No visa is required for tourist visits of up to 90 days in any 180-day period in the Schengen Area; your passport should be valid for at least three months beyond your departure. Confirm with the official source before you fly and see our [entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    },
+    {
+      "q": "Is Athens safe for tourists?",
+      "a": "Yes, violent crime is rare and the tourist areas are busy late into the night. The main risks are pickpocketing on the Metro and in Monastiraki, and petty scams near Omonia. Use common sense as in any big city."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against HNMS 1991–2020 normals for Athens (Nea Filadelfia or Hellinikon).",
+    "TODO-VERIFY: Metro Line 3 airport fare and frequency; X95 fare and journey time; taxi flat fares day/night.",
+    "TODO-VERIFY: Acropolis ticket price by season and combined-ticket price; timed-slot booking system; heat closure policy.",
+    "TODO-VERIFY: climate resilience fee amounts by hotel category and season for the current year.",
+    "TODO-VERIFY: current list of US cities with nonstop ATH service and airlines (including seasonal Delta, United, American, Emirates EWR–ATH)."
+  ]
+}

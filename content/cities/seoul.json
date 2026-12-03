@@ -1,0 +1,127 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "seoul",
+  "updated": "2026-12-03",
+  "summary": "Seoul is best visited in spring (April to May) and autumn (late September to early November), when highs are in the 60s and 70s °F and skies are clear. Flights land at Incheon International Airport (ICN), about an hour from downtown on the AREX train, and the subway reaches nearly every neighborhood.",
+  "overview": "Seoul is South Korea's capital and a city of nearly ten million people where 600-year-old palaces sit beside glass towers, K-pop billboards and some of the world's fastest internet. The **Han River** splits the city: the historic north bank holds Gyeongbokgung Palace, the Bukchon hanok village, Insadong and the Myeongdong shopping streets, while **Gangnam** on the south bank is the modern business and entertainment district.\n\nFood is a highlight at every budget, from street stalls at Gwangjang Market to Korean barbecue, fried chicken and late-night noodle shops. Allow four or five days for the main sights, plus a day trip to the DMZ or Suwon. Read more about the country on our [South Korea page](/destinations/asia/south-korea/).",
+  "bestTimeToVisit": "**Spring (April to May)** brings cherry blossoms, usually peaking in Seoul in early to mid April, followed by mild, sunny weather. **Autumn (late September to early November)** is the other prime season, with crisp air, clear skies and fall foliage that peaks in the city around late October or early November.\n\n**Late June to July** is the monsoon season (jangma), with heavy, humid rain. **August** is hot and sticky, with highs in the mid 80s °F. **Winter (December to February)** is cold and dry, with highs in the 30s and 40s °F and lows well below freezing, but palaces under snow are beautiful and hotel prices are lower.\n\nAvoid traveling on the **Chuseok** harvest holiday (September or October) and **Lunar New Year** (January or February), when transport is packed and many businesses close.",
+  "climate": {
+    "source": "Approximate averages based on Korea Meteorological Administration (KMA) 1991–2020 climate normals for Seoul",
+    "months": [
+      { "month": "Jan", "highF": 35, "lowF": 21, "rainyDays": 7 },
+      { "month": "Feb", "highF": 40, "lowF": 25, "rainyDays": 6 },
+      { "month": "Mar", "highF": 51, "lowF": 34, "rainyDays": 7 },
+      { "month": "Apr", "highF": 64, "lowF": 46, "rainyDays": 8 },
+      { "month": "May", "highF": 74, "lowF": 56, "rainyDays": 9 },
+      { "month": "Jun", "highF": 81, "lowF": 65, "rainyDays": 10 },
+      { "month": "Jul", "highF": 84, "lowF": 72, "rainyDays": 16 },
+      { "month": "Aug", "highF": 86, "lowF": 73, "rainyDays": 14 },
+      { "month": "Sep", "highF": 79, "lowF": 64, "rainyDays": 9 },
+      { "month": "Oct", "highF": 68, "lowF": 52, "rainyDays": 6 },
+      { "month": "Nov", "highF": 53, "lowF": 39, "rainyDays": 9 },
+      { "month": "Dec", "highF": 39, "lowF": 26, "rainyDays": 8 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Gyeongbokgung Palace",
+      "description": "The largest of Seoul's Joseon-dynasty palaces, with the changing of the royal guard ceremony at Gwanghwamun Gate. Visitors wearing rented hanbok get free admission."
+    },
+    {
+      "name": "Bukchon Hanok Village",
+      "description": "A hillside neighborhood of traditional wooden hanok houses between Gyeongbokgung and Changdeokgung palaces. Residents still live here, so keep voices down and visit in the morning."
+    },
+    {
+      "name": "Changdeokgung Palace and Huwon Secret Garden",
+      "description": "A UNESCO World Heritage palace that follows the natural hillside. The rear Secret Garden can only be visited on a guided tour; book ahead online."
+    },
+    {
+      "name": "Myeongdong and Namdaemun Market",
+      "description": "Myeongdong is the center of cosmetics shopping and evening street food; nearby Namdaemun is a sprawling traditional market open since the 1400s."
+    },
+    {
+      "name": "N Seoul Tower on Namsan",
+      "description": "The observation tower on Namsan mountain, reached by cable car or a walk through Namsan Park, with views over the whole city, especially at dusk."
+    },
+    {
+      "name": "Gwangjang Market",
+      "description": "Seoul's best-known food market, famous for bindaetteok (mung bean pancakes), mayak gimbap and yukhoe (raw beef). Sit at a stall and point at what you want."
+    },
+    {
+      "name": "Hongdae and Itaewon nightlife",
+      "description": "Hongdae, near Hongik University, is the hub of indie music, street performers and late-night cafés; Itaewon mixes international restaurants and bars."
+    },
+    {
+      "name": "DMZ day tour",
+      "description": "Guided tours visit the Demilitarized Zone about an hour north of Seoul, including Imjingak, the Third Infiltration Tunnel and the Dora Observatory. Passport required; book several days ahead."
+    }
+  ],
+  "gettingAround": "Seoul's **subway** is clean, fast, inexpensive and signed in English, with 20-plus lines covering the whole metropolitan area. Buy a rechargeable **T-money** card at any convenience store or airport kiosk and tap in and out on subways, buses and most taxis.\n\n- **From Incheon (ICN):** the AREX Express train runs nonstop to Seoul Station in about 43–51 minutes; the cheaper AREX All-Stop train takes roughly an hour and connects to more subway lines. Airport limousine buses serve major hotel districts in 60–90 minutes, and taxis take about an hour depending on traffic.\n- **From Gimpo (GMP):** the domestic airport is much closer to the city and is also on the AREX line and subway Lines 5 and 9.\n- **Taxis** are plentiful and reasonably priced; use the Kakao T app to hail one. Regular (orange or silver) taxis are cheaper than black deluxe taxis.\n- **Apps:** Google Maps has limited walking and transit directions in Korea, so download Naver Map or Kakao Map, both available in English.",
+  "costs": [
+    {
+      "item": "Subway single ride within central Seoul",
+      "cost": "About ₩1,400–1,600 ($1–1.20) with a T-money card (estimate)"
+    },
+    {
+      "item": "AREX Express train from Incheon Airport to Seoul Station",
+      "cost": "About ₩11,000 ($8) (estimate)"
+    },
+    {
+      "item": "Bowl of bibimbap or kimchi stew at a casual restaurant",
+      "cost": "About ₩9,000–13,000 ($6.50–9.50) (estimate)"
+    },
+    {
+      "item": "Korean barbecue dinner for one with drinks",
+      "cost": "About ₩25,000–45,000 ($18–32) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel, per night",
+      "cost": "Roughly ₩120,000–220,000 ($85–160), higher in spring and autumn (estimate)"
+    },
+    {
+      "item": "Gyeongbokgung Palace admission",
+      "cost": "About ₩3,000 ($2) (estimate)"
+    }
+  ],
+  "tips": [
+    "Download Naver Map or Kakao Map before you land; Google Maps does not give reliable walking or transit directions in South Korea.",
+    "Tipping is not expected in restaurants, taxis or hotels, and trying to tip can cause awkwardness.",
+    "Many palaces close one day a week (Gyeongbokgung on Tuesdays, Changdeokgung on Mondays), so check opening days when planning.",
+    "South Korea uses Type C and F plugs at 220 volts; bring an adapter and check that your devices accept 220 V.",
+    "Cash is rarely needed, but a T-money card and a credit card with no foreign transaction fee cover almost everything. Some small market stalls are cash-only.",
+    "Pack a mask or check air-quality apps in spring, when fine dust (yellow dust) from the mainland can affect the city for a few days at a time."
+  ],
+  "faqs": [
+    {
+      "q": "Which US cities have nonstop flights to Seoul?",
+      "a": "Nonstop flights to Incheon operate from New York (JFK), Los Angeles, San Francisco, Seattle, Atlanta, Dallas/Fort Worth, Chicago, Washington, DC, Boston, Honolulu and other cities, on airlines including Korean Air, Asiana, Delta and United. See [New York to Seoul flights](/flights/new-york-to-seoul/), [Los Angeles to Seoul flights](/flights/los-angeles-to-seoul/) or [all flights](/flights/)."
+    },
+    {
+      "q": "How do you get from Incheon Airport to downtown Seoul?",
+      "a": "Take the AREX Express train to Seoul Station in about 43–51 minutes, or the All-Stop AREX train in about an hour. Airport limousine buses drop at major hotel areas in 60–90 minutes, and a taxi takes roughly an hour."
+    },
+    {
+      "q": "When is cherry blossom season in Seoul?",
+      "a": "Cherry blossoms usually peak in Seoul in early to mid April, a week or two after Tokyo. Popular spots include Yeouido Park, Seokchon Lake and the Namsan slopes. Exact timing varies each year, so check the KMA forecast in March."
+    },
+    {
+      "q": "Do US citizens need a visa for South Korea?",
+      "a": "US passport holders can visit South Korea for short tourist stays without a visa. South Korea has a K-ETA electronic travel authorization system, and US citizens have at times been exempt; confirm the current rule with the Korean embassy or K-ETA site before you fly."
+    },
+    {
+      "q": "How many days do you need in Seoul?",
+      "a": "Four to five days covers the palaces, markets, Namsan, Gangnam and a neighborhood or two at a relaxed pace. Add a day for a DMZ tour and another for Suwon's Hwaseong Fortress or the Korean Folk Village."
+    },
+    {
+      "q": "Is Seoul expensive for US travelers?",
+      "a": "Seoul is moderately priced. Transport and casual food are cheap, mid-range hotels usually cost less than in Tokyo or major US cities, and the main palaces charge only a few dollars. Dinner in Gangnam and imported goods cost about the same as in the US."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against KMA 1991–2020 normals for Seoul (rainy days ≥0.1 mm).",
+    "TODO-VERIFY: current list of US cities with nonstop service to ICN and airlines.",
+    "TODO-VERIFY: K-ETA exemption status for US citizens and visa-free stay length.",
+    "TODO-VERIFY: AREX Express fare and journey time; subway base fare after recent increases.",
+    "TODO-VERIFY: cost estimates in KRW and USD exchange rate; palace admission fees and closing days."
+  ]
+}

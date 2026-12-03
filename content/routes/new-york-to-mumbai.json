@@ -1,0 +1,92 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-mumbai",
+  "updated": "2026-12-03",
+  "summary": "Air India is the only airline flying nonstop from New York (JFK) to Mumbai (BOM), with scheduled times of roughly 15 hours 30 minutes eastbound and about 16 hours 30 minutes back. Many travelers instead connect once through Delhi, Dubai or Doha. Demand peaks in December and around Diwali, when seats sell out months ahead.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AI"],
+    "typicalMinutes": { "outbound": 930, "return": 990 }
+  },
+  "connectingVia": ["DEL", "DXB", "DOH", "AUH"],
+  "cheapestMonths": ["Feb", "Mar", "Sep", "Oct"],
+  "bestTimeToBook": "Book two to four months ahead for most of the year. For December and early January, the US summer break and the weeks around Diwali (October or November), family travel between New York and Mumbai is extremely heavy, so book five to six months ahead if your dates are fixed.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Mumbai?",
+      "body": "Air India's nonstop from [New York JFK](/airports/john-f-kennedy-international-airport-jfk/) to [Mumbai (BOM)](/airports/chhatrapati-shivaji-maharaj-international-airport-bom/) is scheduled at roughly **15 hours 30 minutes** eastbound and about **16 hours 30 minutes** on the return, making it one of the longest nonstops from New York. Since 2025, airspace restrictions in the region have lengthened some India to North America routings and have occasionally required a technical refueling stop, so check your exact schedule when you book.\n\nMumbai is **10 hours 30 minutes ahead** of New York in winter and **9 hours 30 minutes ahead** in summer; India does not use daylight saving time. Most eastbound flights leave New York in the evening and land in Mumbai late at night or in the early hours of the next day. Westbound flights usually depart Mumbai after midnight and arrive in New York early the same morning.\n\nWith one stop, total travel time is typically **18 to 23 hours**. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has practical advice for a trip this long."
+    },
+    {
+      "heading": "Is it better to fly nonstop or with one stop to Mumbai?",
+      "body": "The nonstop saves several hours but ties you to **one airline, Air India**, and to its schedule. One-stop itineraries open up far more choice:\n\n- **Via Delhi**: Air India also flies nonstop from JFK to [Delhi (DEL)](/flights/new-york-to-delhi/), with frequent onward flights to Mumbai on Air India and IndiGo. The domestic leg takes about two hours.\n- **Via the Gulf**: Emirates through [Dubai (DXB)](/flights/new-york-to-dubai/), Qatar Airways through Doha and Etihad through Abu Dhabi each have multiple daily flights to Mumbai. The Dubai to Mumbai leg is only about three hours, so the first leg carries most of the journey.\n- **Via Europe**: British Airways and Virgin Atlantic through London, Lufthansa through Frankfurt and Air France through Paris are alternatives, though the layover usually makes these the longest option.\n\nGulf carriers often price competitively and allow a short stopover in [Dubai](/destinations/asia/united-arab-emirates/dubai/) on the way. If a schedule works for you, compare the nonstop against all of these in the live search above."
+    },
+    {
+      "heading": "Which airport do you use in Mumbai and how do you get into the city?",
+      "body": "All international flights use **Terminal 2** at [Chhatrapati Shivaji Maharaj International Airport (BOM)](/airports/chhatrapati-shivaji-maharaj-international-airport-bom/), in the Sahar area about **18 miles north of the historic Fort and Colaba districts**. Immigration lines can be long when several long-haul flights land together in the small hours, so expect 30 to 60 minutes.\n\nTo reach your hotel, use the **prepaid taxi counters** inside the arrivals hall or book an Uber or Ola from the designated pickup zone. Journey times depend heavily on traffic: 45 minutes to the Bandra Kurla Complex or Juhu, but **60 to 90 minutes** to South Mumbai during the day. Mumbai's **Metro Line 3 (Aqua Line)** has stations serving the airport terminals and runs south toward Cuffe Parade, offering a faster rail option when it is operating.\n\nA second airport, **Navi Mumbai International (NMI)**, is opening in phases east of the city; check which airport your ticket uses. Our [Mumbai city guide](/destinations/asia/india/mumbai/) covers neighborhoods and local transport."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Mumbai?",
+      "body": "Fares are generally lowest in **February and March** and again in **September and October** (outside the Diwali weeks). The most expensive periods are **mid-December to early January**, the **US summer vacation (June to August)** and the days surrounding **Diwali**, when visiting-family traffic fills every cabin.\n\nMumbai's weather also shapes demand. The **monsoon runs from June to September** and brings very heavy rain and occasional flight disruption, so September fares are low for a reason. **November to February** is the most comfortable season, with highs in the mid-80s °F and low humidity, and it is also the peak for weddings and festivals. **March to May** is hot and sticky but less crowded.\n\nIf you can shift your dates by a week or two around a holiday, you can save substantially; read our [tips for finding cheap flights](/travel-guides/how-to-find-cheap-flights/) and compare dates above. For regional context, see the [India country guide](/destinations/asia/india/)."
+    },
+    {
+      "heading": "What should first-time visitors to Mumbai know?",
+      "body": "**Sort out your Indian e-Visa first.** US citizens need a visa, and the e-Visa is applied for online on the official government portal before departure; allow at least a week, longer in peak season, and avoid unofficial look-alike sites that add fees.\n\n**Plan around traffic, not distance.** Mumbai is a long, narrow city and road journeys take far longer than the map suggests. Suburban trains are fast but very crowded in rush hour; ride-hailing apps are the easiest way for visitors to get around.\n\n**Carry small cash.** UPI mobile payments dominate locally but usually require an Indian bank account, so keep rupees for street food, taxis and tips. ATMs are everywhere.\n\n**Pack for humidity.** Even in the cool season, light cotton clothing and a hat make sightseeing in Colaba or Bandra far more pleasant. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you go, and read the [Mumbai city guide](/destinations/asia/india/mumbai/) for sights and neighborhoods."
+    }
+  ],
+  "tips": [
+    "Apply for the Indian e-Visa only on the official government portal, several weeks ahead; approval times stretch before Diwali and the December holidays.",
+    "If you choose a one-stop itinerary via Dubai or Doha, keep both legs on one ticket so a missed connection is protected by the airline.",
+    "Air India's eastbound flight lands in Mumbai in the middle of the night; book a hotel that allows late check-in and arrange a prepaid taxi or ride-hail in advance.",
+    "Compare flying to Delhi and connecting on a domestic flight when Mumbai nonstop fares are high; Air India and IndiGo fly the DEL-BOM shuttle many times a day.",
+    "Mumbai's monsoon (June to September) can delay flights and flood roads; allow extra time to reach the airport during heavy rain.",
+    "Confirm which Mumbai airport your ticket uses once Navi Mumbai International is handling flights, as the two are far apart.",
+    "On a 15- to 16-hour flight, drink water regularly, walk the aisle every few hours and set your watch to Mumbai time as soon as you board."
+  ],
+  "entry": {
+    "summary": "US citizens **need a visa to enter India**, including for tourism. Most visitors apply online for an **e-Visa** through the official Government of India portal before travel; it is not issued on arrival. Your passport generally needs at least six months' validity and two blank pages. Requirements and fees change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "Government of India: e-Visa application portal",
+        "url": "https://indianvisaonline.gov.in/evisa/"
+      },
+      {
+        "label": "US Department of State: India travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/India.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from New York to Mumbai?",
+      "a": "About 15 hours 30 minutes nonstop from JFK to Mumbai and roughly 16 hours 30 minutes on the return. One-stop itineraries through Delhi, Dubai or Doha typically take 18 to 23 hours in total."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Mumbai?",
+      "a": "Air India is the only airline with a nonstop between JFK and Mumbai. Emirates, Qatar Airways, Etihad, British Airways and others offer one-stop options through their hubs."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Mumbai?",
+      "a": "February, March, September and October usually have the lowest fares. December, the US summer break and the weeks around Diwali are the most expensive."
+    },
+    {
+      "q": "Which airport in Mumbai do international flights use?",
+      "a": "Terminal 2 of Chhatrapati Shivaji Maharaj International Airport (BOM), about 18 miles north of South Mumbai. A new airport, Navi Mumbai International (NMI), is opening in phases, so check your ticket."
+    },
+    {
+      "q": "Do US citizens need a visa for India?",
+      "a": "Yes. Apply for an e-Visa online before travel through the official [Indian government portal](https://indianvisaonline.gov.in/evisa/). It is not available on arrival, and your passport needs at least six months' validity."
+    },
+    {
+      "q": "What is the time difference between New York and Mumbai?",
+      "a": "Mumbai is 10 hours 30 minutes ahead of New York in winter and 9 hours 30 minutes ahead when New York is on daylight saving time. India does not change its clocks."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Air India is the only JFK-BOM nonstop operator; check whether any other carrier has started service.",
+    "TODO-VERIFY: typical block times 930/990 minutes; Air India routings affected by regional airspace closures since 2025 (fuel stops reported) - update when normal.",
+    "TODO-VERIFY: Mumbai Metro Line 3 (Aqua Line) airport stations are open and operating hours.",
+    "TODO-VERIFY: Navi Mumbai International Airport (NMI) opening status and which airlines use it.",
+    "TODO-VERIFY: e-Visa eligibility, processing times and fees for US citizens on indianvisaonline.gov.in; passport validity rule (six months, two blank pages).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-tokyo",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to Tokyo Haneda (HND) take about 13 hours westbound and around 12 hours on the return. Japan Airlines, ANA and United fly the route nonstop, and United also serves Tokyo Narita. Because you cross the International Date Line, a morning departure from Chicago lands in Tokyo the next afternoon.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["JL", "NH", "UA"],
+    "typicalMinutes": { "outbound": 780, "return": 720 }
+  },
+  "connectingVia": ["SFO", "LAX", "SEA", "ICN"],
+  "cheapestMonths": ["Jan", "Feb", "Jun", "Nov"],
+  "bestTimeToBook": "Book three to five months ahead for economy. For cherry blossom season (late March to early April), Golden Week (late April to early May), mid-August and the Christmas to New Year period, book five to eight months ahead, as Chicago's nonstop seats to Tokyo fill quickly.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to Tokyo?",
+      "body": "A nonstop flight from [Chicago O'Hare](/airports/chicago-ohare-international-airport-ord/) to Tokyo Haneda is scheduled at roughly **13 hours** westbound. The return runs about **11 hours 45 minutes to 12 hours 15 minutes**, as eastbound flights ride the jet stream across the North Pacific.\n\nTokyo is **15 hours ahead** of Chicago in winter and **14 hours ahead** in summer (Japan does not change its clocks). You also cross the **International Date Line**, so a late-morning departure from O'Hare lands in Tokyo in the mid-afternoon of the **next calendar day**. Coming home, an afternoon or evening departure from Haneda lands in Chicago in the afternoon of the **same date** you left, which feels like gaining a day.\n\nThirteen hours is long enough to plan sleep and meals deliberately; our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) explains how to time it for a Tokyo arrival."
+    },
+    {
+      "heading": "Should you fly into Tokyo Haneda or Narita from Chicago?",
+      "body": "Most Chicago nonstops now land at [Tokyo Haneda (HND)](/airports/tokyo-haneda-airport-hnd/), the close-in airport about **30 to 45 minutes** from central Tokyo by Keikyu train or Tokyo Monorail. International flights use **Terminal 3**, where immigration operates around the clock and the train stations are directly below the terminal.\n\n**Narita (NRT)** is about 40 miles east of the city and takes roughly **an hour** to reach by Narita Express or Keisei Skyliner. United has traditionally served Narita from Chicago in addition to Haneda, and Narita fares can be lower on the same dates. Narita also works well if you are connecting onward to Southeast Asia or to Japanese regional airports served from there.\n\nIf you arrive late in the evening, choose Haneda: trains run later and taxis into the city cost far less. Our [Tokyo city guide](/destinations/asia/japan/tokyo/) has step-by-step transport advice from both airports."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Chicago to Tokyo?",
+      "body": "**Japan Airlines** and **ANA** each fly daily nonstops from O'Hare to Haneda. **United**, which has one of its largest hubs at O'Hare, also flies Chicago to Haneda and has historically operated a second daily flight to Narita. American Airlines has offered Chicago to Tokyo service at times but is not currently a reliable nonstop option; check live schedules.\n\nJAL and ANA are oneworld and Star Alliance members respectively, so American and United frequent flyers can earn and redeem miles on their partners' flights. If you prefer a one-stop routing, connecting through [San Francisco](/flights/san-francisco-to-tokyo/) or [Los Angeles](/flights/los-angeles-to-tokyo/) on the West Coast, or through Seoul Incheon on Korean Air, typically adds **3 to 5 hours** and can be cheaper in peak season.\n\nFrom the East Coast, see [New York to Tokyo](/flights/new-york-to-tokyo/). Compare all nonstop and one-stop options in the live search above."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Chicago to Tokyo?",
+      "body": "Fares from Chicago are usually lowest in **January and February** after the New Year holidays, in **June** during Japan's rainy season, and in **November** once fall-foliage demand eases. The most expensive periods are **cherry blossom season (late March to early April)**, **Golden Week (late April to early May)**, **Obon in mid-August** and the **year-end holidays**.\n\nFor comfort, **October to November** offers mild days in the 60s °F and brilliant fall color, while **April and May** are pleasant but crowded. Tokyo summers are hot and humid, with highs near 90 °F, and September brings typhoon risk. Chicago's own weather matters too: winter storms at O'Hare can disrupt departures in January and February, so build in slack for connections.\n\nRead our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) for timing advice, and the [Japan country guide](/destinations/asia/japan/) for regional seasons."
+    },
+    {
+      "heading": "What should first-time visitors to Tokyo know?",
+      "body": "**Complete Visit Japan Web before departure.** It is Japan's official pre-arrival system for immigration and customs declarations; its QR codes shorten your time at Haneda.\n\n**Set up transit before you land.** Add a Suica or PASMO card to your phone wallet, or buy one at the airport. The cards work on trains, subways and buses throughout Tokyo and at convenience stores.\n\n**Bring some cash.** Cards are widely accepted, but small restaurants, temple entrances and some ticket machines still take only yen. ATMs at 7-Eleven and post offices accept US cards.\n\n**Plan your first afternoon lightly.** You arrive mid-afternoon after a 13-hour flight; a walk in daylight and an early dinner help reset your body clock faster than a nap. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you leave, and read the [Japan country guide](/destinations/asia/japan/) for rail passes and etiquette."
+    }
+  ],
+  "tips": [
+    "Fill in Visit Japan Web before you fly; its QR codes let you use the faster immigration and customs lanes at Haneda Terminal 3.",
+    "Nonstops leave O'Hare late morning and arrive mid-afternoon in Tokyo; stay awake for the first few hours, then sleep in the middle of the flight to land refreshed.",
+    "O'Hare's international departures use Terminal 5 for JAL and ANA, while United departs from Terminal 1; allow extra time if you are connecting between them.",
+    "Compare Haneda and Narita fares, and check one-stop routings via San Francisco or Seoul if the nonstop is expensive on your dates.",
+    "Add a Suica or PASMO card to your phone before you leave Chicago so you can tap onto the Keikyu train or monorail as soon as you land.",
+    "In January and February, book a morning departure and avoid tight connections at O'Hare, where winter weather causes delays.",
+    "Japan's outlets are Type A at 100 volts, so most US phone and laptop chargers work without an adapter."
+  ],
+  "entry": {
+    "summary": "US citizens can usually visit Japan **without a visa for tourist or business stays of up to 90 days**, with a passport valid for the length of the stay. Japan asks visitors to complete **Visit Japan Web** for immigration and customs before arrival, and an online pre-screening system has been proposed. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Japan travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html"
+      },
+      {
+        "label": "Ministry of Foreign Affairs of Japan: visa exemption arrangements",
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+      },
+      {
+        "label": "Digital Agency of Japan: Visit Japan Web",
+        "url": "https://services.digital.go.jp/en/visit-japan-web/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Chicago to Tokyo?",
+      "a": "About 13 hours nonstop from O'Hare to Tokyo Haneda and roughly 12 hours on the return. One-stop itineraries through San Francisco, Los Angeles, Seattle or Seoul usually take 16 to 19 hours."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to Tokyo?",
+      "a": "Japan Airlines, ANA and United fly nonstop from O'Hare to Haneda, and United has also served Narita. American Airlines has operated the route at times, so check current schedules."
+    },
+    {
+      "q": "What is the cheapest month to fly from Chicago to Tokyo?",
+      "a": "January and February are usually cheapest, followed by June and November. Cherry blossom season, Golden Week, mid-August and the New Year holidays are the most expensive."
+    },
+    {
+      "q": "Which Tokyo airport should I fly into from Chicago?",
+      "a": "Haneda, which is about 30 to 45 minutes from central Tokyo and has the most Chicago nonstops. Narita is about an hour from the city but sometimes has lower fares."
+    },
+    {
+      "q": "Do US citizens need a visa for Japan?",
+      "a": "Not for tourist or business stays of up to 90 days. Bring a valid passport and complete Visit Japan Web before arrival. Check [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html) for current rules."
+    },
+    {
+      "q": "What is the time difference between Chicago and Tokyo?",
+      "a": "Tokyo is 15 hours ahead of Chicago in winter and 14 hours ahead during US daylight saving time. Combined with the International Date Line, that means you arrive the day after you depart."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-HND nonstop operators (JL, NH, UA) and whether American Airlines currently flies ORD-HND; add AA code if confirmed.",
+    "TODO-VERIFY: United ORD-NRT still operating alongside ORD-HND.",
+    "TODO-VERIFY: typical block times 780/720 minutes against current published schedules.",
+    "TODO-VERIFY: O'Hare terminal assignments (JAL and ANA in Terminal 5, United in Terminal 1).",
+    "TODO-VERIFY: Japan visa-free 90-day stay for US citizens and the status of any new online pre-travel screening (JESTA).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

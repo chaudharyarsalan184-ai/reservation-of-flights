@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-paris",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to Paris Charles de Gaulle (CDG) take about 8 hours 15 minutes eastbound and roughly 9 hours 15 minutes returning. Air France, United and American Airlines fly the route nonstop. Most flights leave Chicago in the late afternoon or evening and land in Paris the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AF", "UA", "AA"],
+    "typicalMinutes": { "outbound": 495, "return": 555 }
+  },
+  "connectingVia": ["JFK", "ATL", "AMS", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest two to four months before departure. For June to August, the Christmas season and Paris events such as fashion weeks and the French Open in late May and early June, book four to six months ahead.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to Paris?",
+      "body": "A nonstop flight from Chicago to Paris takes about **8 hours to 8 hours 30 minutes**. The return takes longer, usually **9 hours to 9 hours 30 minutes**, because westbound flights push against the jet stream over the Atlantic.\n\nParis is **7 hours ahead** of Chicago for most of the year. Eastbound flights are overnights: a departure from O'Hare between about 4 and 9 pm lands at Charles de Gaulle between roughly 7 am and noon the next day. Flights home leave Paris between late morning and mid-afternoon and arrive in Chicago in the afternoon or early evening, so you land with time for dinner at home. The 7-hour change is noticeable for a few days; our guide on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) explains how to adjust faster. For a shorter crossing from the same airport, compare our [Chicago to London](/flights/chicago-to-london/) guide."
+    },
+    {
+      "heading": "Which airports do Chicago to Paris flights use, and how do you get into Paris?",
+      "body": "All nonstop flights depart from [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/). Air France uses **Terminal 5**, the international terminal; United typically departs from Terminal 1 and American from Terminal 3, while arriving international flights are processed at Terminal 5. The CTA Blue Line runs from O'Hare to downtown around the clock. **Midway (MDW)** has no transatlantic service. See our [Chicago city guide](/destinations/north-america/united-states/chicago/) for more.\n\nIn Paris, flights land at [Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/), about 16 miles northeast of the center. Air France uses **Terminal 2E**, United typically uses Terminal 1 and American uses Terminal 2A, so check your booking before you connect or arrange a pickup. The **RER B** train reaches Gare du Nord in about 35 minutes, the Roissybus runs to Opéra and taxis charge a fixed fare into the city. **Orly (ORY)** has no Chicago flights. Plan your stay with our [Paris city guide](/destinations/europe/france/paris/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Chicago to Paris?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, avoiding Thanksgiving week. **Late June to August** is the most expensive period, followed by the **Christmas and New Year** holidays. In August many Parisians leave the city, so some neighborhood shops and restaurants close even though flights are full.\n\nThe best balance of weather and value is **April to early June** and **late September to October**, when Paris highs are mostly in the 60s and low 70s °F and museum lines are shorter. Winter in Paris is gray and cool, with highs in the 40s °F, but fares and hotel rates are at their lowest and the city is still busy with exhibitions. Chicago's snow season can disrupt departures from December to February, so build in slack. Compare dates in the live search above and read our [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) guide."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Chicago to Paris, and is a one-stop worth it?",
+      "body": "Three airlines fly nonstop. [Air France](/airlines/air-france/) operates up to two daily flights with its own cabins and French-language service, [United Airlines](/airlines/united-airlines/) flies daily from its O'Hare hub with extra summer frequencies, and [American Airlines](/airlines/american-airlines/) flies daily from its own O'Hare hub, although its winter schedule can be thinner. Air France and Delta are joint-venture partners, so Delta also sells seats on the Air France flights.\n\nOne-stop itineraries connect through **New York JFK** or **Atlanta** with Delta and Air France, **Amsterdam** with KLM, or **London Heathrow** with British Airways. Connections add three to five hours but can be noticeably cheaper in peak summer, and a European stop lets you build an open-jaw trip, for example into Paris and home from Frankfurt; see our [Chicago to Frankfurt](/flights/chicago-to-frankfurt/) guide. Travelers starting in smaller Midwest cities should book a single ticket through O'Hare so a late first flight is the airline's problem, not theirs."
+    },
+    {
+      "heading": "What should first-time visitors to Paris know?",
+      "body": "France is in the **Schengen Area**, so US citizens can visit visa-free for up to **90 days in any 180-day period**. The EU's **Entry/Exit System** records your fingerprints and photo at passport control, so allow extra time on arrival at Charles de Gaulle.\n\nIn Paris, buy a Navigo Easy card or tap a contactless card on the Metro, RER and buses. The Louvre, Musée d'Orsay, Eiffel Tower and Versailles all use **timed online tickets**, and the popular slots sell out weeks ahead in summer. Restaurant prices include service, so tipping is optional and small. France uses **Type C and E** plugs at 230 volts, so bring an adapter. Watch for pickpockets on crowded Metro lines and around major sights. See the [France](/destinations/europe/france/) page and run through our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you leave."
+    }
+  ],
+  "tips": [
+    "Confirm your O'Hare terminal the day before: Air France uses Terminal 5, while United and American usually depart from Terminals 1 and 3.",
+    "At Charles de Gaulle, Air France, United and American use different terminals (2E, 1 and 2A), so check your booking before arranging a pickup.",
+    "The RER B train is the fastest value option into central Paris; taxis charge a fixed fare, so there is no meter surprise in traffic.",
+    "Air France and Delta codeshare on this route, so compare both airlines' prices for the same physical flight before you book.",
+    "In winter, pick an earlier evening departure from Chicago so a snow delay still leaves later flights to rebook onto.",
+    "Reserve timed entry for the Louvre, Musée d'Orsay and the Eiffel Tower before you fly, especially between May and September.",
+    "Your passport should be valid for at least three months beyond your planned departure from the Schengen Area; six months is safer."
+  ],
+  "entry": {
+    "summary": "France is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid for at least three months beyond the planned departure. The EU's **Entry/Exit System (EES)**, which records non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is being introduced for visa-free visitors. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Chicago to Paris?",
+      "a": "About 8 hours 15 minutes from Chicago O'Hare to Paris Charles de Gaulle and about 9 hours 15 minutes from Paris back to Chicago, because westbound flights fly into the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to Paris?",
+      "a": "Air France, United Airlines and American Airlines fly nonstop from O'Hare to Paris Charles de Gaulle. Delta sells seats on the Air France flights through their joint venture. Frequencies are highest in summer."
+    },
+    {
+      "q": "What is the cheapest month to fly from Chicago to Paris?",
+      "a": "January and February are usually the cheapest months, with March and November close behind. Late June to August and the Christmas holidays are the most expensive. Fares change daily, so compare dates in the live search."
+    },
+    {
+      "q": "Which Paris airport do flights from Chicago use?",
+      "a": "All nonstop flights from Chicago land at Paris Charles de Gaulle (CDG), northeast of the city. Air France uses Terminal 2E, United Terminal 1 and American Terminal 2A. Orly (ORY) has no Chicago service."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Chicago to Paris?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS pre-travel authorization is being introduced, so check the official sources before you travel."
+    },
+    {
+      "q": "What is the time difference between Chicago and Paris?",
+      "a": "Paris is 7 hours ahead of Chicago for most of the year, and 6 hours ahead for a few weeks in spring and fall when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-CDG nonstop operators (AF, UA, AA) and whether American's service is year-round or seasonal.",
+    "TODO-VERIFY: typical block times 495/555 minutes against current published schedules.",
+    "TODO-VERIFY: O'Hare terminal assignments for Paris departures (Air France Terminal 5; United Terminal 1; American Terminal 3) and arrivals processing at Terminal 5.",
+    "TODO-VERIFY: CDG terminals (Air France 2E; United Terminal 1; American 2A).",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-tokyo",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Tokyo Haneda (HND) take about 14 hours westbound and around 13 hours on the return. Japan Airlines, ANA, American and Delta fly the route nonstop, and United offers nonstops from Newark. You cross the International Date Line, so you land in Tokyo the next calendar day.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["JL", "NH", "AA", "DL"],
+    "typicalMinutes": { "outbound": 840, "return": 780 }
+  },
+  "connectingVia": ["ORD", "SFO", "LAX", "ICN"],
+  "cheapestMonths": ["Jan", "Feb", "Jun", "Nov"],
+  "bestTimeToBook": "For economy, book about three to five months ahead. For cherry blossom season (late March to early April), Golden Week (late April to early May) and the year-end holidays, book five to eight months ahead because nonstop seats from New York sell out early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Tokyo?",
+      "body": "A nonstop flight from [New York JFK](/airports/john-f-kennedy-international-airport-jfk/) to Tokyo Haneda is scheduled at roughly **14 hours** westbound. The return is shorter, typically **12 hours 45 minutes to 13 hours 15 minutes**, because eastbound flights across the North Pacific pick up the jet stream.\n\nTokyo is **14 hours ahead** of New York in winter and **13 hours ahead** in summer (Japan does not observe daylight saving time). Because you also cross the **International Date Line**, you lose a calendar day on the way out: a late-morning or early-afternoon departure from JFK lands in Tokyo in the afternoon or evening of the **next day**. Coming home you gain it back, so an afternoon departure from Haneda usually lands at JFK in the afternoon or evening of the **same calendar date**.\n\nThat is a long time in a seat, so read our tips on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) before you go."
+    },
+    {
+      "heading": "Should you fly into Tokyo Haneda or Narita?",
+      "body": "[Tokyo Haneda (HND)](/airports/tokyo-haneda-airport-hnd/) is the airport closest to the city, about **30 to 45 minutes** from central Tokyo by Keikyu train or Tokyo Monorail, and it now handles most nonstop flights from New York. International flights use **Terminal 3**, which has direct rail links and 24-hour immigration.\n\n**Narita (NRT)** sits about 40 miles east of Tokyo in Chiba Prefecture. The Narita Express and Keisei Skyliner take roughly **an hour** to reach the city and cost more than the Haneda trains. Narita is still worth checking: some carriers, including low-cost long-haul airline ZIPAIR, fly there, and fares on the same dates can differ from Haneda.\n\nIf you arrive late at night, Haneda is easier because more trains and buses are still running. If your onward plans involve Chiba or a connection to Southeast Asia, Narita may suit you. Our [Tokyo city guide](/destinations/asia/japan/tokyo/) explains how to get from both airports to each neighborhood."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Tokyo?",
+      "body": "From JFK, **Japan Airlines** and **ANA** each fly nonstop to Haneda, usually with several departures a day between them. **American Airlines** and **Delta** also fly JFK to Haneda nonstop. **United** does not operate from JFK, but it flies nonstop from Newark (EWR) to Tokyo, which is worth comparing if you live in New Jersey or on Manhattan's west side.\n\nIf you prefer a one-stop itinerary, the common options are a domestic connection in [Chicago](/flights/chicago-to-tokyo/), [San Francisco](/flights/san-francisco-to-tokyo/) or [Los Angeles](/flights/los-angeles-to-tokyo/) before the Pacific crossing, or a connection in Seoul Incheon on Korean Air or Asiana. One-stop trips typically add **3 to 6 hours** but can be noticeably cheaper, especially in peak season.\n\nIn business class, JAL and ANA are known for their service and newer suites; the US carriers are useful if you collect their miles. Compare all of them in the live search above."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Tokyo?",
+      "body": "Fares are usually lowest in **January and February** (after the New Year holidays), in **June** during Japan's rainy season, and in **November** once fall-foliage demand eases. The most expensive periods are **late March to early April** for cherry blossoms, **Golden Week** (late April to early May), **Obon** in mid-August, and the **Christmas to New Year** holidays.\n\nWeather-wise, **October and November** bring comfortable highs in the 60s °F and fall colors, while **late March to May** is mild but busy. Summer is hot and humid, with highs near 90 °F in July and August, and typhoon season peaks in September.\n\nFor general advice on timing your purchase, see our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/), then check live fares for your dates above. More on seasons and regions is in our [Japan country guide](/destinations/asia/japan/)."
+    },
+    {
+      "heading": "What should first-time visitors to Tokyo know?",
+      "body": "**Complete Visit Japan Web before you fly.** It is Japan's official pre-arrival system for immigration and customs; it produces QR codes that speed you through Haneda on arrival.\n\n**Get a transit card on day one.** A Suica or PASMO card (also available in Apple Wallet) works on trains, subways, buses and in convenience stores across Tokyo. Google Maps handles Tokyo transit well, including platform numbers.\n\n**Carry some yen.** Cards are widely accepted, but small restaurants, shrines and some ticket machines are still cash-only. ATMs at 7-Eleven and post offices accept US cards.\n\n**Mind your hotel check-in times.** Most hotels do not allow check-in before 3 p.m., so plan a slow first afternoon after a next-day arrival. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before departure, and read the [Japan country guide](/destinations/asia/japan/) for etiquette basics and rail passes."
+    }
+  ],
+  "tips": [
+    "Fill in Visit Japan Web before departure; the QR codes it generates can cut your time at Haneda immigration and customs significantly.",
+    "Set your watch to Tokyo time at takeoff and try to sleep during the second half of the westbound flight so you arrive in the evening ready for bed.",
+    "If you land at Haneda after 11 p.m., check the last Keikyu train and monorail times; late-night buses and taxis to central Tokyo are the fallback.",
+    "Compare Haneda and Narita fares and United's Newark nonstop as well as JFK: on peak dates the difference can be large.",
+    "Load a Suica or PASMO card into your phone before you leave the US so you can tap straight onto the train at the airport.",
+    "On the return, a daytime departure from Tokyo lands at JFK the same calendar day; stay awake on the flight and sleep at New York bedtime to reset faster.",
+    "Pack a universal adapter: Japan uses two-flat-pin Type A outlets at 100 volts, so most US chargers work without an adapter but some appliances will not."
+  ],
+  "entry": {
+    "summary": "US citizens can usually visit Japan **without a visa for tourist or business stays of up to 90 days**, with a passport valid for the length of the stay. Japan asks visitors to complete **Visit Japan Web** for immigration and customs before arrival, and a new online pre-screening system has been discussed. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Japan travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html"
+      },
+      {
+        "label": "Ministry of Foreign Affairs of Japan: visa exemption arrangements",
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html"
+      },
+      {
+        "label": "Digital Agency of Japan: Visit Japan Web",
+        "url": "https://services.digital.go.jp/en/visit-japan-web/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from New York to Tokyo?",
+      "a": "About 14 hours nonstop from JFK to Tokyo Haneda and roughly 13 hours on the return. One-stop itineraries through Chicago, San Francisco, Los Angeles or Seoul usually take 17 to 20 hours in total."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Tokyo?",
+      "a": "Japan Airlines, ANA, American Airlines and Delta fly nonstop from JFK to Haneda. United flies nonstop to Tokyo from Newark rather than JFK."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Tokyo?",
+      "a": "January and February are usually the cheapest, followed by June and November. Avoid cherry blossom season, Golden Week, mid-August and the New Year holidays if you want the lowest fares."
+    },
+    {
+      "q": "Which Tokyo airport should I fly into, Haneda or Narita?",
+      "a": "Haneda is closer, about 30 to 45 minutes from central Tokyo, and has the most nonstops from New York. Narita is about an hour away but can offer cheaper fares, so compare both."
+    },
+    {
+      "q": "Do US citizens need a visa for Japan?",
+      "a": "Not for tourist or business stays of up to 90 days. You need a valid passport and should complete Visit Japan Web before arrival. Confirm current rules on [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Japan.html)."
+    },
+    {
+      "q": "Will I arrive in Tokyo the next day?",
+      "a": "Yes. Tokyo is 13 or 14 hours ahead of New York and you cross the International Date Line, so a flight leaving JFK on Monday lands in Tokyo on Tuesday. Flying home, you land the same calendar day you depart."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-HND nonstop operators (JL, NH, AA, DL) and whether any carrier also flies JFK-NRT nonstop.",
+    "TODO-VERIFY: United's Tokyo service from Newark (EWR-HND and/or EWR-NRT) is still operating.",
+    "TODO-VERIFY: typical block times 840/780 minutes against current published schedules.",
+    "TODO-VERIFY: Japan visa-free 90-day stay for US citizens and the status of any new online pre-travel screening (JESTA).",
+    "TODO-VERIFY: Haneda Terminal 3 immigration hours and last train times (Keikyu, Tokyo Monorail).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

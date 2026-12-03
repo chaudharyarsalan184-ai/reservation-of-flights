@@ -1,0 +1,91 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "san-francisco-to-delhi",
+  "updated": "2026-12-03",
+  "summary": "Air India flies nonstop from San Francisco (SFO) to Delhi (DEL), one of the longest routes from the US at roughly 16 hours eastbound and about 16 hours 30 minutes back; United has also operated the route. Many travelers connect once via Dubai, Doha, Tokyo or Frankfurt. Delhi is 13 hours 30 minutes ahead in winter.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AI", "UA"],
+    "typicalMinutes": { "outbound": 960, "return": 990 }
+  },
+  "connectingVia": ["DXB", "DOH", "HND", "FRA"],
+  "cheapestMonths": ["Feb", "Mar", "Sep", "Oct"],
+  "bestTimeToBook": "Book two to four months ahead for most of the year. Bay Area to India traffic surges in December and early January, over the US summer break and around Diwali (October or November); for those dates book five to six months ahead, because nonstop seats sell out first.",
+  "sections": [
+    {
+      "heading": "How long is the flight from San Francisco to Delhi?",
+      "body": "The nonstop from [San Francisco International Airport (SFO)](/airports/san-francisco-international-airport-sfo/) to [Delhi Indira Gandhi International (DEL)](/airports/indira-gandhi-international-airport-del/) is one of the longest flights from the United States, scheduled at roughly **16 hours** eastbound and about **16 hours 30 minutes** on the return. Flights normally take a polar or trans-Pacific routing; since 2025, airspace restrictions in South Asia have lengthened some India to North America flights and have at times required a refueling stop, so check your schedule when you book.\n\nDelhi is **13 hours 30 minutes ahead** of San Francisco in winter and **12 hours 30 minutes ahead** in summer, as India does not use daylight saving time. Most eastbound flights leave San Francisco in the afternoon or evening and land in Delhi late at night or in the early hours, two calendar days later by the clock. Westbound flights usually depart Delhi overnight and arrive in San Francisco the **same morning**.\n\nOur guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) is written for exactly this kind of ultra-long trip."
+    },
+    {
+      "heading": "Is it better to fly nonstop or with one stop from San Francisco to Delhi?",
+      "body": "**Air India** is the mainstay on this route and typically flies it daily. **United** has also operated San Francisco to Delhi nonstop, though its service has been paused at times, so confirm current schedules before relying on it. Nonstop is the fastest option by several hours, but seats are limited and fares climb quickly in peak season.\n\nOne-stop itineraries offer more choice:\n\n- **Via the Gulf**: Emirates through [Dubai (DXB)](/airports/dubai-international-airport-dxb/), Qatar Airways through Doha and Etihad through Abu Dhabi, each with several daily Delhi flights. Total time is usually **21 to 25 hours**.\n- **Via East Asia**: Japan Airlines or ANA through [Tokyo](/flights/san-francisco-to-tokyo/), Singapore Airlines through Singapore, or Cathay Pacific through Hong Kong; the Asia leg is shorter and the connection avoids backtracking.\n- **Via Europe**: Lufthansa through Frankfurt or British Airways through London, usually the longest option from the West Coast.\n\nFrom other US cities, compare [New York to Delhi](/flights/new-york-to-delhi/) and [Chicago to Delhi](/flights/chicago-to-delhi/). Check every option in the live search above."
+    },
+    {
+      "heading": "How do you get from Delhi Airport into the city?",
+      "body": "All international flights use **Terminal 3** at [Indira Gandhi International Airport (DEL)](/airports/indira-gandhi-international-airport-del/), about **10 miles southwest of Connaught Place** in central New Delhi. Immigration can take 30 to 60 minutes when several long-haul flights arrive together in the small hours, and e-Visa holders use a dedicated counter.\n\nThe **Airport Express Metro (Orange Line)** runs from Terminal 3 to New Delhi railway station in about **20 minutes** and is the fastest option during the day, though it has limited overnight hours. **Prepaid taxi counters** inside arrivals and app-based rides from the designated pickup zone take **30 to 60 minutes** to central hotels depending on traffic, longer to Gurugram or Noida at rush hour.\n\nIn **December and January**, dense fog regularly delays early-morning arrivals and departures at DEL, so avoid tight onward connections in India during those months. Our [Delhi city guide](/destinations/asia/india/delhi/) covers neighborhoods, the metro network and day trips to Agra and Jaipur."
+    },
+    {
+      "heading": "When is the cheapest time to fly from San Francisco to Delhi?",
+      "body": "Fares are generally lowest in **February and March** and in **September and October** (avoiding the Diwali weeks). The highest fares fall in **mid-December to early January**, over the **US summer break (June to August)** and around **Diwali**, when Bay Area families visiting India fill every cabin months in advance.\n\nDelhi's weather is a factor too. **October to March** is the comfortable season, with sunny days in the 70s °F, though December and January bring fog and poor air quality. **April to June** is extremely hot, with highs often above 100 °F, and the **monsoon** brings heavy rain from about **July to September**. Low September fares reflect the tail end of the rains.\n\nShifting travel by a week or two around a holiday can save a lot; see our [tips for finding cheap flights](/travel-guides/how-to-find-cheap-flights/) and the [India country guide](/destinations/asia/india/), then compare dates in the live search above."
+    },
+    {
+      "heading": "What should first-time visitors to Delhi know?",
+      "body": "**Apply for your Indian e-Visa early.** US citizens need a visa, and the e-Visa is issued online before travel through the official Government of India portal, not on arrival. Allow at least a week, longer before Diwali and the December holidays, and avoid look-alike sites that add fees.\n\n**Use the metro and app-based rides.** Delhi's metro is clean, air-conditioned and the fastest way across the city; Uber and Ola are inexpensive for everything else. Agree on fares with auto-rickshaws before you set off.\n\n**Carry small rupee notes.** UPI mobile payments dominate but generally need an Indian bank account; cash covers street food, tips and small shops.\n\n**Mind the air and the heat.** Winter air quality can be poor and late spring is dangerously hot; plan outdoor sightseeing for mornings. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) and read the [Delhi city guide](/destinations/asia/india/delhi/) before you go."
+    }
+  ],
+  "tips": [
+    "Apply for the Indian e-Visa only on the official government portal, several weeks ahead; processing slows before Diwali and the December holidays.",
+    "Air India's eastbound flight lands in Delhi in the middle of the night; choose a hotel with 24-hour check-in and pre-arrange a prepaid taxi or ride-hail.",
+    "If the nonstop is sold out or expensive, compare a Tokyo connection on JAL or ANA with a Gulf connection; the Asia routing often has a shorter total journey from the West Coast.",
+    "Keep one-stop itineraries on a single ticket so a delayed first leg is protected and your bags are checked through to Delhi.",
+    "Avoid early-morning onward connections in India between December and January, when fog regularly delays flights at Delhi.",
+    "On a 16-hour flight, set your watch to Delhi time at boarding, drink water regularly, walk the aisle every few hours and skip alcohol.",
+    "Pack a universal adapter: India uses Type C, D and M outlets at 230 volts, so US plugs need an adapter."
+  ],
+  "entry": {
+    "summary": "US citizens **need a visa to enter India**, including for tourism. Most visitors apply online for an **e-Visa** through the official Government of India portal before travel; it is not issued on arrival. Your passport generally needs at least six months' validity and two blank pages. Requirements and fees change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "Government of India: e-Visa application portal",
+        "url": "https://indianvisaonline.gov.in/evisa/"
+      },
+      {
+        "label": "US Department of State: India travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/India.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from San Francisco to Delhi?",
+      "a": "About 16 hours nonstop from SFO to Delhi and roughly 16 hours 30 minutes on the return. One-stop itineraries through Dubai, Doha, Tokyo or Frankfurt typically take 20 to 25 hours in total."
+    },
+    {
+      "q": "Which airlines fly nonstop from San Francisco to Delhi?",
+      "a": "Air India flies the route nonstop, and United has also operated San Francisco to Delhi, though its service has been paused at times. Emirates, Qatar Airways, JAL, ANA and Lufthansa offer one-stop options."
+    },
+    {
+      "q": "What is the cheapest month to fly from San Francisco to Delhi?",
+      "a": "February, March, September and October usually have the lowest fares. December, the US summer break and the weeks around Diwali are the most expensive."
+    },
+    {
+      "q": "Which airport in Delhi do international flights use?",
+      "a": "Terminal 3 of Indira Gandhi International Airport (DEL), about 10 miles from central New Delhi. The Airport Express Metro reaches New Delhi station in about 20 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa for India?",
+      "a": "Yes. Apply for an e-Visa online before travel through the official [Indian government portal](https://indianvisaonline.gov.in/evisa/). It is not available on arrival, and your passport needs at least six months' validity."
+    },
+    {
+      "q": "What is the time difference between San Francisco and Delhi?",
+      "a": "Delhi is 13 hours 30 minutes ahead of San Francisco in winter and 12 hours 30 minutes ahead when California is on daylight saving time. India does not change its clocks."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: SFO-DEL nonstop operators - Air India daily; confirm whether United SFO-DEL is currently operating or suspended and remove UA from nonstop.airlines if suspended.",
+    "TODO-VERIFY: typical block times 960/990 minutes; Air India routings affected by regional airspace closures since 2025 (fuel stops reported) - update when normal.",
+    "TODO-VERIFY: Delhi Airport Express Metro operating hours and journey time from Terminal 3.",
+    "TODO-VERIFY: e-Visa eligibility, processing times and fees for US citizens on indianvisaonline.gov.in; passport validity rule (six months, two blank pages).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "dallas-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Dallas/Fort Worth (DFW) to London Heathrow (LHR) take about 9 hours 15 minutes eastbound and roughly 10 hours 15 minutes returning. American Airlines and British Airways fly the route nonstop, mostly as late-afternoon and evening departures that land in London the next morning, with the most daily flights in summer.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "BA"],
+    "typicalMinutes": { "outbound": 555, "return": 615 }
+  },
+  "connectingVia": ["ORD", "JFK", "CLT", "DUB"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually lowest when booked two to five months ahead. For mid-June to August and the Christmas period, book five to six months out; American Airlines and British Airways sell seats on each other's flights, so compare both for the same departure.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Dallas to London?",
+      "body": "A nonstop flight from Dallas/Fort Worth to London Heathrow usually takes **9 to 9 hours 30 minutes**. The return is longer, typically **10 to 10 hours 45 minutes**, because westbound flights fight the jet stream over the Atlantic.\n\nLondon is **6 hours ahead** of Dallas for most of the year. Most flights leave DFW between mid-afternoon and late evening and land in London between about 7 am and midday the next day. The later evening departures are better for sleep, since they take off closer to your normal bedtime. Flights home generally depart London between late morning and early afternoon and land at DFW in the afternoon or evening of the same day, which is the easier direction for jet lag. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) covers seat selection, hydration and how to reset your body clock."
+    },
+    {
+      "heading": "Which terminals do you use at DFW and Heathrow, and how do you reach each city?",
+      "body": "International flights at **Dallas/Fort Worth International (DFW)** depart from **Terminal D**, which both American Airlines and British Airways use for London. If you connect from an American domestic flight, the Skylink train links all terminals airside in a few minutes. From downtown Dallas, the **DART Orange Line** light rail reaches the airport station at Terminal A in about 50 minutes, and TEXRail connects Terminal B with downtown Fort Worth. Taxis and ride-shares take 30 to 45 minutes from downtown Dallas outside rush hour.\n\nIn London you arrive at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), about 15 miles west of the center. British Airways uses **Terminal 5** and American Airlines **Terminal 3**. The Elizabeth line is the best value into central London, reaching Paddington in about 30 minutes, and the Piccadilly line is cheaper still but slower. See our [London city guide](/destinations/europe/united-kingdom/london/) for neighborhoods and sights, and the [Dallas guide](/destinations/north-america/united-states/dallas/) for more on DFW."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Dallas to London?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** is the most expensive period, when Texas families escape the heat and British travelers head the other way for summer vacations. **Mid-December to early January** is also high, and the Easter break can be pricey.\n\nLondon in the cheaper months is cool and damp, with highs in the 40s and 50s °F, a welcome change from a Texas summer but a shock in January. **April to May** and **September to October** offer mild weather, highs mostly in the 60s °F and fares between the extremes. Compare dates in the live search above, and see our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) before committing to dates."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Dallas to London, and when should you connect?",
+      "body": "[American Airlines](/airlines/american-airlines/) and [British Airways](/airlines/british-airways/) fly nonstop between DFW and Heathrow. DFW is American's largest hub, and the two airlines are joint-venture partners, so you can often buy the same flight under either airline's name. Frequencies rise in summer and drop in winter, so check the live search for your dates.\n\nA one-stop itinerary can make sense when nonstop fares are high or you want a different London airport:\n\n- **Via Chicago (ORD) or New York (JFK)**: a domestic leg plus a shorter Atlantic crossing with many onward departures; see [Chicago to London](/flights/chicago-to-london/) and [New York to London](/flights/new-york-to-london/).\n- **Via Charlotte (CLT)**: an American hub with its own London flights.\n- **Via Dublin (DUB)**: Aer Lingus, with US preclearance on the way home.\n\nFlying from Houston instead? See [Houston to London](/flights/houston-to-london/)."
+    },
+    {
+      "heading": "What should Texas travelers know before a first trip to London?",
+      "body": "US citizens need a passport valid for the whole stay and an approved **UK Electronic Travel Authorisation (ETA)**, which you apply for online before travel. No visa is required for short visits. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) lists everything to check before you leave.\n\nLondon is a walking and transit city, so leave the car-first mindset at DFW: tap a contactless card or phone on the Tube, buses and the Elizabeth line, and daily fares are capped automatically. The currency is the pound, and tipping is modest, usually 10 to 12.5 percent in restaurants if a service charge is not already added. Pack layers and a light rain jacket in any season; even July rarely gets above the 70s °F. With a 6-hour time difference, most people adjust within a day or two. For Scotland, Bath or the Cotswolds, see the [United Kingdom page](/destinations/europe/united-kingdom/)."
+    }
+  ],
+  "tips": [
+    "Check whether your flight is operated by American or British Airways; the same DFW–Heathrow departure is often sold under both names, sometimes at different fares.",
+    "Give yourself three hours at DFW for an evening departure; Terminal D security and the international check-in counters are busiest between 3 pm and 7 pm.",
+    "Pick the later evening departure if you want to sleep; it takes off close to your normal bedtime and lands in London late morning.",
+    "From Heathrow, the Elizabeth line is much cheaper than Heathrow Express and runs directly to Paddington, Bond Street and Liverpool Street.",
+    "Apply for your UK ETA well before departure; it is linked to your passport and airlines check it at check-in.",
+    "Dress in layers for London: summer highs are usually in the 60s and 70s °F, and winter days hover in the 40s with frequent drizzle.",
+    "If you are flexible, compare a one-stop via Chicago, Charlotte or Dublin; in peak summer the savings can be significant."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the United Kingdom, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding, applied for online or through the official UK ETA app. Your passport should be valid for the whole stay. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Dallas to London?",
+      "a": "About 9 hours 15 minutes from Dallas/Fort Worth to London Heathrow and about 10 hours 15 minutes on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Dallas to London?",
+      "a": "American Airlines and British Airways fly nonstop between DFW and London Heathrow. They are joint-venture partners, so the same departure is often sold by both airlines. Frequencies are highest in summer."
+    },
+    {
+      "q": "What is the cheapest month to fly from Dallas to London?",
+      "a": "January and February are usually the cheapest months, with November and early March close behind. Mid-June to August and the Christmas holidays are the most expensive times to fly this route."
+    },
+    {
+      "q": "Which airport in Dallas has flights to London?",
+      "a": "Dallas/Fort Worth International (DFW) has all the nonstop London flights, from Terminal D. Dallas Love Field (DAL) has no transatlantic service. DART's Orange Line light rail links downtown Dallas with DFW in about 50 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from Dallas to London?",
+      "a": "US citizens do not need a visa for short visits, but they must obtain a UK Electronic Travel Authorisation (ETA) online before travel. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) well ahead of your flight."
+    },
+    {
+      "q": "What is the time difference between Dallas and London?",
+      "a": "London is 6 hours ahead of Dallas for most of the year, and 5 hours ahead for a few weeks in March and late October or early November, when the US and UK change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: DFW-LHR nonstop operators (AA, BA) and current daily frequencies by season.",
+    "TODO-VERIFY: typical block times 555/615 minutes against current published schedules.",
+    "TODO-VERIFY: DFW Terminal D for both AA and BA London departures; Heathrow terminals (BA T5, AA T3).",
+    "TODO-VERIFY: DART Orange Line journey time from downtown Dallas to DFW Terminal A (about 50 minutes) and TEXRail service to Terminal B.",
+    "TODO-VERIFY: American Airlines CLT-LHR service still operating for the connection suggestion.",
+    "TODO-VERIFY: UK ETA requirement, cost and application channels for US citizens.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

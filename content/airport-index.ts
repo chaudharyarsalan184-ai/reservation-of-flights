@@ -1,5 +1,5 @@
 /**
- * Lightweight index of 182 airports (migrated from the Vite app src/data/airports.js).
+ * Lightweight index of 187 airports (migrated from the Vite app src/data/airports.js).
  * Used for search autocomplete (the API /citySearch endpoint currently returns 500)
  * and as the seed list for airport pages. Rich airport content lives in content/airports/.
  * Names are as supplied by the old site: TODO-VERIFY official names before publishing airport pages.
@@ -1233,5 +1233,40 @@ export const AIRPORT_INDEX: readonly AirportIndexEntry[] = [
     city: 'London',
     country: 'United Kingdom',
     group: 'International - Europe',
+  },
+  {
+    iata: 'BOS',
+    name: 'Boston Logan International',
+    city: 'Boston',
+    country: 'United States',
+    group: 'United States',
+  },
+  {
+    iata: 'LIN',
+    name: 'Milan Linate',
+    city: 'Milan',
+    country: 'Italy',
+    group: 'International - Europe',
+  },
+  {
+    iata: 'TLV',
+    name: 'Ben Gurion International',
+    city: 'Tel Aviv',
+    country: 'Israel',
+    group: 'Middle East & Africa',
+  },
+  {
+    iata: 'MBJ',
+    name: 'Sangster International',
+    city: 'Montego Bay',
+    country: 'Jamaica',
+    group: 'Caribbean',
+  },
+  {
+    iata: 'PUJ',
+    name: 'Punta Cana International',
+    city: 'Punta Cana',
+    country: 'Dominican Republic',
+    group: 'Caribbean',
   },
 ];

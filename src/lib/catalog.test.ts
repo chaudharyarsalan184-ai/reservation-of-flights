@@ -38,12 +38,12 @@ test('slugs are lowercase-hyphenated and unique', () => {
   }
 });
 
-test('the brief seed counts are met', () => {
-  assert.equal(ROUTES.length, 20);
+test('catalog counts match the published site', () => {
+  assert.equal(ROUTES.length, 77);
   assert.equal(AIRPORTS.length, 15);
   assert.equal(CONTINENTS.length, 5);
-  assert.equal(COUNTRIES.length, 12);
-  assert.equal(CITIES.length, 20);
+  assert.equal(COUNTRIES.length, 22);
+  assert.equal(CITIES.length, 39);
   assert.equal(DEAL_CATEGORIES.length, 6);
   assert.equal(AIRLINES.length, 10);
 });

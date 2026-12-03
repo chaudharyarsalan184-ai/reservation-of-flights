@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-cancun",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Los Angeles (LAX) to Cancún (CUN) take about 4 hours 45 minutes eastbound and roughly 5 hours 15 minutes back. Alaska Airlines, Delta, Volaris and Viva Aerobus have flown the route nonstop, with more flights in winter and spring. Cancún is 2 to 3 hours ahead of Los Angeles, so morning departures land in the late afternoon.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AS", "DL", "Y4", "VB"],
+    "typicalMinutes": { "outbound": 285, "return": 315 }
+  },
+  "connectingVia": ["DFW", "IAH", "PHX", "MEX"],
+  "cheapestMonths": ["May", "Sep", "Oct", "Nov"],
+  "bestTimeToBook": "Book one to three months ahead for most of the year. For Christmas and New Year, Presidents' Day week and spring break (March and April), book three to five months ahead; nonstop seats from Los Angeles are limited and fill quickly for those weeks.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to Cancún?",
+      "body": "A nonstop flight from [Los Angeles International Airport (LAX)](/airports/los-angeles-international-airport-lax/) to [Cancún International Airport (CUN)](/airports/cancun-international-airport-cun/) takes about **4 hours 30 minutes to 5 hours** eastbound. The return against the prevailing winds is longer, typically **5 hours to 5 hours 30 minutes**.\n\nCancún stays on **Eastern Standard Time all year**, so it is **3 hours ahead of Los Angeles from November to March** and **2 hours ahead from March to November**. A 7 a.m. departure from LAX lands in Cancún in the mid-afternoon local time; some low-cost carriers run **overnight red-eyes** that arrive at dawn, which is handy for a hotel with early check-in but tiring with kids.\n\nThe time change works in your favor on the way home: an afternoon departure from Cancún gets you back to Los Angeles in the evening of the same day. Compare [Los Angeles to Mexico City](/flights/los-angeles-to-mexico-city/) if you are combining the capital with the beach."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Los Angeles to Cancún?",
+      "body": "Nonstop service from LAX has included **Alaska Airlines**, [Delta Air Lines](/airlines/delta-air-lines/) and the Mexican low-cost carriers **Volaris** and **Viva Aerobus**; [American Airlines](/airlines/american-airlines/), [United](/airlines/united-airlines/) and Southwest have also flown the route on a seasonal basis in some years. Frequencies change by season, with the most nonstops from December to April, so check the live search for who flies on your dates.\n\nIf no nonstop suits, one-stop options are plentiful:\n\n- **American via Dallas/Fort Worth (DFW)** or Phoenix (PHX), with many daily connections.\n- **United via Houston (IAH)**.\n- **Aeromexico, Volaris or Viva Aerobus via Mexico City (MEX)**, sometimes the cheapest option.\n\nThe low-cost carriers' headline fares exclude a full-size carry-on, checked bags and seat selection, so compare the all-in price. Travelers in Texas and the Southeast can look at [Dallas to Cancún](/flights/dallas-to-cancun/) and [Atlanta to Cancún](/flights/atlanta-to-cancun/)."
+    },
+    {
+      "heading": "What should you know about arriving at Cancún Airport?",
+      "body": "Cancún Airport (CUN) has four terminals; flights from the US use **Terminal 3 or Terminal 4** for most legacy carriers, while Volaris and Viva Aerobus have used **Terminal 2**. Check your confirmation, because the terminals are a shuttle ride apart. After immigration and customs you walk through a hall of timeshare and tour desks; if you have pre-booked a transfer, head straight outside to find your driver.\n\n- **Hotel Zone**: 20 to 30 minutes by road.\n- **Playa del Carmen**: about 1 hour by ADO bus or shuttle.\n- **Tulum**: 1 hour 45 minutes to 2 hours; Tulum airport (TQO) is an alternative for some US flights.\n\nQuintana Roo charges a visitor tax (**Visitax**), payable online through the official state site. US Customs processing happens when you land back at LAX, not in Cancún. Our [Cancún city guide](/destinations/north-america/mexico/cancun/) covers beaches, cenotes and Mayan ruins, and the [Mexico country page](/destinations/north-america/mexico/) covers entry rules."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to Cancún?",
+      "body": "Fares from Los Angeles are typically lowest in **May** and from **September to early November**, after the summer break and before Thanksgiving. Those months are in the Atlantic **hurricane season (June 1 to November 30)**, most active from August to October, so flexible tickets and travel insurance are worth considering. Expect heat and humidity, with highs in the upper 80s to low 90s °F.\n\nThe most expensive dates are **mid-December to early January**, **Presidents' Day week** and **March to mid-April**, when Southern California schools are on spring break and Cancún enjoys dry, sunny weather around 82 °F. Seaweed (sargassum) can affect some beaches from spring into summer; conditions vary by year and beach.\n\nBecause nonstop capacity from LAX is smaller than from Texas or the East Coast, prices swing more with demand; being flexible by a day or two helps. See our [Los Angeles city guide](/destinations/north-america/united-states/los-angeles/) for getting to LAX and our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/)."
+    }
+  ],
+  "tips": [
+    "Take the earliest flight you can: with Cancún 2 to 3 hours ahead of Los Angeles, a morning departure still gets you to your resort in time for a sunset swim.",
+    "Check your terminal at CUN before the flight home; legacy carriers use Terminals 3 and 4 while Volaris and Viva Aerobus have used Terminal 2, and they are a shuttle ride apart.",
+    "Pre-book your airport transfer or use the official taxi and shuttle counters, and walk past the timeshare and tour sellers in the arrivals hall.",
+    "Pay Quintana Roo's Visitax online through the official state website before you fly home to avoid lines and third-party markups.",
+    "Low-cost fares usually exclude a full-size carry-on and seat assignment, so compare the total cost with Alaska or Delta before booking.",
+    "Pack reef-safe sunscreen, which many cenotes and marine parks require, and a rain jacket if you travel between June and November.",
+    "Keep your digital entry stamp or FMM details handy; you may be asked for them when leaving Mexico."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Mexico (a passport card is accepted only at land and sea crossings). No visa is required for tourist stays; on arrival you receive a tourist entry record (**FMM**), usually issued digitally at Cancún, and the officer sets how many days you may stay. Quintana Roo also charges a visitor tax (Visitax). Check the official sources below before traveling.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Mexico National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Los Angeles to Cancún?",
+      "a": "About 4 hours 45 minutes nonstop from LAX to Cancún, and roughly 5 hours 15 minutes on the return, which flies into the prevailing winds."
+    },
+    {
+      "q": "Which airlines fly nonstop from Los Angeles to Cancún?",
+      "a": "Alaska Airlines, Delta, Volaris and Viva Aerobus have flown nonstop from LAX, with American, United and Southwest operating seasonally in some years. Check the live search for carriers on your dates."
+    },
+    {
+      "q": "Do I need a passport to fly from Los Angeles to Cancún?",
+      "a": "Yes. US citizens need a valid US passport book to fly to Mexico. A passport card is only valid for land and sea crossings. No visa is needed for a tourist stay."
+    },
+    {
+      "q": "What is the cheapest month to fly from Los Angeles to Cancún?",
+      "a": "May, September, October and early November usually have the lowest fares, outside the winter and spring-break high season. They overlap with hurricane season, so consider flexible tickets. Compare dates in the live search."
+    },
+    {
+      "q": "Which terminal do flights from Los Angeles use at Cancún Airport?",
+      "a": "Alaska, Delta and other US carriers generally use Terminal 3 or 4, while Volaris and Viva Aerobus have used Terminal 2. Check your booking confirmation, as the terminals are a shuttle ride apart."
+    },
+    {
+      "q": "What is the time difference between Los Angeles and Cancún?",
+      "a": "Cancún is 3 hours ahead of Los Angeles from November to March and 2 hours ahead from March to November, because Cancún stays on Eastern Standard Time all year."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-CUN nonstop operators: confirm Alaska (AS), Delta (DL), Volaris (Y4) and Viva Aerobus (VB) current service and seasonality; check whether American (AA), United (UA) or Southwest (WN) currently fly LAX-CUN and add codes if so.",
+    "TODO-VERIFY: typical block times 285/315 minutes against current published schedules.",
+    "TODO-VERIFY: CUN terminal assignments (legacy US carriers T3/T4, Volaris and Viva Aerobus T2).",
+    "TODO-VERIFY: Mexico digital FMM issuance at CUN, Visitax requirement and official payment URL, Tulum airport (TQO) US service.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

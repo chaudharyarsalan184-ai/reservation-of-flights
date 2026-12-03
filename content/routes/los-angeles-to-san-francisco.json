@@ -1,0 +1,75 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "los-angeles-to-san-francisco",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Los Angeles (LAX) to San Francisco (SFO) take about 1 hour 25 minutes northbound and 1 hour 20 minutes back. United, Alaska, Delta and American fly the route many times a day, with Southwest adding service and Oakland and San Jose as Bay Area alternatives. Summer-morning fog at SFO is the main cause of delays.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["UA", "AS", "DL", "AA", "WN"],
+    "typicalMinutes": { "outbound": 85, "return": 80 }
+  },
+  "connectingVia": [],
+  "cheapestMonths": ["Jan", "Feb", "Sep", "Oct"],
+  "bestTimeToBook": "On a route with this many flights, booking two to six weeks ahead usually gets a good fare; the walk-up fares inside a week are the ones to avoid, especially on Friday and Sunday. Book earlier for Thanksgiving, Christmas and the week of any large San Francisco conference.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Los Angeles to San Francisco?",
+      "body": "The nonstop from [Los Angeles International (LAX)](/airports/los-angeles-international-airport-lax/) to [San Francisco International (SFO)](/airports/san-francisco-international-airport-sfo/) is scheduled at about **1 hour 20 minutes to 1 hour 30 minutes**, and the return is usually five minutes shorter. Actual time in the air is often under an hour; the rest is taxiing at two busy airports.\n\nBoth cities are on Pacific Time, so there is no clock change. With departures roughly every 30 to 60 minutes between about 6 am and 10 pm, you can treat the route like a shuttle: a 7 am flight gets you to a downtown San Francisco meeting by 10 am.\n\nThe main variable is **SFO weather**. On summer mornings a low marine layer often sits over the airport, and because SFO's parallel runways are close together, arrivals slow sharply in low cloud. Delays of 30 to 90 minutes on morning arrivals are common from June to August; afternoon flights are more reliable."
+    },
+    {
+      "heading": "Which airports should you use in Los Angeles and the Bay Area?",
+      "body": "At the LA end, **LAX** has the most flights, but check the terminal before you go: United uses Terminals 7 and 8, Delta Terminals 2 and 3, American Terminals 4 and 5, Alaska Terminal 6 and Southwest Terminal 1. Taxi and rideshare pickups are at the LAX-it lot. **Burbank (BUR)**, **Long Beach (LGB)**, **Orange County (SNA)** and **Ontario (ONT)** all have Bay Area flights too and are far quicker to get through, so start from whichever is closest to you.\n\nIn the Bay Area, **SFO** is the best choice for San Francisco itself and the Peninsula: the free AirTrain links every terminal to the BART station, and BART reaches downtown in about 30 minutes. **Oakland (OAK)** suits the East Bay and Berkeley and also has a BART connection, while **San Jose (SJC)** is right for Silicon Valley. Southwest's largest Bay Area operations are at Oakland and San Jose rather than SFO. Plan the rest of your stay with our [San Francisco city guide](/destinations/north-america/united-states/san-francisco/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Los Angeles to San Francisco?",
+      "body": "Fares on this route are relatively steady because so many airlines compete, but they still dip in **January and February** and again in **September and October**, once summer travel fades. Midweek flights, particularly Tuesday and Wednesday, and midday departures are typically cheapest; Friday afternoon and Sunday evening flights carry the most business and weekend traffic and cost the most.\n\nExpect higher prices around Thanksgiving, Christmas, Memorial Day and Labor Day weekends, and during big San Francisco conferences. Weather is a reason to prefer fall: September and October are San Francisco's warmest, clearest months, with highs in the upper 60s to low 70s °F, whereas July mornings are often foggy and about 65°F. For more ways to save, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/), and use our [Los Angeles city guide](/destinations/north-america/united-states/los-angeles/) to plan the LA end of the trip."
+    },
+    {
+      "heading": "Should you fly or drive between Los Angeles and San Francisco?",
+      "body": "Flying wins on time. Door to door, a flight takes about **4 hours** once you add getting to the airport, security and the ride into the city, while driving Interstate 5 takes about **6 hours** without stops, and Highway 101 or the coastal Highway 1 take longer. Driving makes sense for families with lots of luggage, for anyone who needs a car in both cities, or for a scenic trip along the coast with stops in Santa Barbara or Big Sur.\n\nIf you fly, remember that since May 7, 2025 the TSA requires a **REAL ID-compliant license** (marked with a star), a passport or another acceptable ID even for domestic flights. **TSA PreCheck** is worth it on a shuttle route like this: both LAX and SFO have dedicated lanes that are usually far shorter than the standard line. For onward trips from the Bay Area, see [San Francisco to London](/flights/san-francisco-to-london/) or [San Francisco to Tokyo](/flights/san-francisco-to-tokyo/); from LA, compare [Los Angeles to New York](/flights/los-angeles-to-new-york/)."
+    }
+  ],
+  "tips": [
+    "Fly in the afternoon in summer if you need to land on time: SFO's morning fog delays arrivals most between June and August.",
+    "Check which LAX terminal your airline uses before you leave; United (T7/T8), Delta (T2/T3), American (T4/T5), Alaska (T6) and Southwest (T1) are spread around the horseshoe.",
+    "Consider Burbank, Long Beach or Orange County instead of LAX, and Oakland or San Jose instead of SFO, if they are closer to where you start or end.",
+    "Bring a REAL ID-compliant license or a passport: TSA has enforced REAL ID at every US airport since May 7, 2025.",
+    "Basic economy on this route usually excludes seat selection and changes, and United's basic economy allows only a personal item, not a full-size carry-on; price the fare you will actually fly.",
+    "Take BART from SFO: the free AirTrain delivers you to the station and the ride downtown takes about 30 minutes, usually faster than a taxi at rush hour.",
+    "Enroll in TSA PreCheck if you fly this route more than a couple of times a year; the dedicated lanes at both airports save real time on Monday mornings."
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from Los Angeles to San Francisco?",
+      "a": "About 1 hour 25 minutes gate to gate northbound and about 1 hour 20 minutes southbound. Time in the air is often under an hour; the rest is taxiing at two busy airports."
+    },
+    {
+      "q": "Which airlines fly nonstop from LAX to SFO?",
+      "a": "United, Alaska, Delta and American fly LAX–SFO nonstop many times a day, and Southwest also serves the pair. Southwest's biggest Bay Area schedules are from Oakland and San Jose."
+    },
+    {
+      "q": "What is the cheapest month to fly from Los Angeles to San Francisco?",
+      "a": "January and February, then September and October, usually have the lowest fares. Within any month, midweek departures outside holiday weekends are cheapest."
+    },
+    {
+      "q": "Which San Francisco airport should I fly into?",
+      "a": "SFO for the city and the Peninsula, with a direct BART link downtown. Oakland (OAK) is handier for the East Bay, and San Jose (SJC) for Silicon Valley."
+    },
+    {
+      "q": "Do I need a REAL ID to fly from Los Angeles to San Francisco?",
+      "a": "Yes. Since May 7, 2025, TSA accepts only a REAL ID-compliant driver's license or state ID, a passport, or another approved document at security. A standard non-compliant license is no longer enough."
+    },
+    {
+      "q": "Why are morning flights into SFO delayed in summer?",
+      "a": "A low marine layer often covers SFO on summer mornings. Its parallel runways are too close for side-by-side landings in low cloud, so the arrival rate drops sharply until it clears, typically by late morning."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LAX-SFO nonstop carriers (UA, AS, DL, AA, WN) against current schedules; confirm Southwest still flies LAX-SFO rather than only OAK/SJC.",
+    "TODO-VERIFY: typical block times 85/80 minutes against current published schedules.",
+    "TODO-VERIFY: LAX terminal assignments by airline (UA T7/T8, DL T2/T3, AA T4/T5, AS T6, WN T1) and whether LAX-it is still used for taxi/rideshare pickups.",
+    "TODO-VERIFY: SFO AirTrain-to-BART connection and ~30-minute ride to downtown.",
+    "TODO-VERIFY: United basic economy personal-item-only rule still current on domestic flights.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

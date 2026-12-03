@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "atlanta-to-cancun",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Atlanta (ATL) to Cancún (CUN) take about 3 hours in each direction. Delta flies the route nonstop many times a day from its Atlanta hub, and Southwest, Spirit and Frontier offer lower-cost nonstops, some seasonally. Cancún stays on Eastern Standard Time all year, so the clocks match Atlanta in winter and run an hour behind in summer.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["DL", "WN", "NK", "F9"],
+    "typicalMinutes": { "outbound": 180, "return": 185 }
+  },
+  "connectingVia": ["MIA", "CLT", "FLL"],
+  "cheapestMonths": ["May", "Sep", "Oct", "Nov"],
+  "bestTimeToBook": "Booking one to two months ahead usually works on this well-served route. For spring break (March and early April), Christmas and New Year, and Thanksgiving weekend, book three to five months ahead; Atlanta's many nonstops still sell out for those weeks.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Atlanta to Cancún?",
+      "body": "A nonstop flight from [Hartsfield-Jackson Atlanta International Airport (ATL)](/airports/hartsfield-jackson-atlanta-international-airport-atl/) to [Cancún International Airport (CUN)](/airports/cancun-international-airport-cun/) is scheduled at about **2 hours 50 minutes to 3 hours 10 minutes**, and the return is nearly the same. Departures run from early morning to late afternoon, so a breakfast-time flight gets you to the Hotel Zone by early afternoon.\n\nCancún and the state of Quintana Roo use **Eastern Standard Time all year** with no daylight saving time. Atlanta is also on Eastern time, so the two are on **the same time from November to March**, and Cancún is **1 hour behind Atlanta from March to November**.\n\nAtlanta is the world's busiest airport and its international concourses are a long walk or Plane Train ride from the domestic ones; allow time, especially if you are connecting from elsewhere in the Southeast. Our [Cancún city guide](/destinations/north-america/mexico/cancun/) covers beaches, cenotes and ruins, and the [Mexico country page](/destinations/north-america/mexico/) explains entry rules."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Atlanta to Cancún?",
+      "body": "[Delta Air Lines](/airlines/delta-air-lines/) flies **many nonstops a day** from its Atlanta hub, with peak-season frequencies among the highest of any US city to Cancún. **Southwest Airlines** also flies nonstop and includes two checked bags in its fares. **Spirit Airlines** and **Frontier Airlines** offer low-cost nonstops, Frontier often seasonally, with base fares that exclude bags and seat selection. Check the live search to see which carriers operate on your dates.\n\nOne-stop options are rarely necessary, but on peak dates [American Airlines](/airlines/american-airlines/) via **Charlotte (CLT)** or **Miami (MIA)**, or a connection through **Fort Lauderdale (FLL)** on Spirit or JetBlue, can be cheaper than the nonstop.\n\nTravelers in neighboring states can compare [Miami to Cancún](/flights/miami-to-cancun/) and [Dallas to Cancún](/flights/dallas-to-cancun/). If Europe is on the list too, see [Atlanta to London](/flights/atlanta-to-london/) and [Atlanta to Paris](/flights/atlanta-to-paris/), which also leave from ATL's international terminal."
+    },
+    {
+      "heading": "What should you know about arriving at Cancún Airport?",
+      "body": "Cancún Airport has four terminals. Delta uses **Terminal 3 or Terminal 4**, and low-cost carriers may use **Terminal 2 or 4**; check your confirmation because the terminals are a shuttle ride apart. After immigration and customs you walk through a hall of timeshare and tour sellers; if you have pre-booked a transfer, keep walking to the exit, where drivers wait with signs.\n\n- **Hotel Zone**: 20 to 30 minutes by road.\n- **Playa del Carmen**: about 1 hour by ADO bus or private shuttle.\n- **Tulum**: 1 hour 45 minutes to 2 hours; Tulum airport (TQO), opened in late 2023, is an alternative for some US flights.\n- **Isla Mujeres and Cozumel**: ferries from Puerto Juárez and Playa del Carmen.\n\nQuintana Roo charges a visitor tax (**Visitax**), payable online through the official state website. Returning, you clear US Customs at Atlanta, not in Cancún; Delta's international arrivals at ATL use the Maynard H. Jackson Jr. International Terminal (Concourse F). For the home end of your trip, see our [Atlanta guide](/destinations/north-america/united-states/atlanta/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Atlanta to Cancún?",
+      "body": "Fares are usually lowest in **May**, after spring break, and from **September to early November**, after the summer vacation. These months are within the Atlantic **hurricane season (June 1 to November 30)**, most active from August to October, so consider flexible tickets and travel insurance. Expect heat and humidity, with highs in the upper 80s to low 90s °F.\n\nThe most expensive periods are **mid-December to early January** and **March to mid-April**, when Georgia and Southeast school breaks coincide with Cancún's dry, sunny high season and highs around 82 °F. Thanksgiving week is also busy. Seaweed (sargassum) can affect some beaches from roughly April to August, varying by year and location.\n\nWith several airlines competing from Atlanta, fare sales are common outside the peaks; low-cost carriers often publish their cheapest fares for midweek departures. Read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) for more, and compare [New York to Cancún](/flights/new-york-to-cancun/) if part of your group is flying from the Northeast."
+    }
+  ],
+  "tips": [
+    "Allow extra time at ATL: international flights use Concourses E and F, a Plane Train ride from the main security checkpoint, and lines are long on Saturday mornings in spring.",
+    "Pre-book your airport transfer or use the official taxi and shuttle counters at CUN, and walk past the timeshare and tour sellers in the arrivals hall.",
+    "Pay Quintana Roo's Visitax online through the official state website before the trip home to avoid queues and third-party fees.",
+    "Compare the all-in price: Spirit and Frontier charge for carry-on bags and seats, while Southwest includes two checked bags and Delta includes a carry-on.",
+    "Pack reef-safe sunscreen, which many cenotes and snorkeling parks require, and a light rain jacket between June and November.",
+    "Keep your digital entry stamp or FMM details handy; you may be asked for them when you leave Mexico.",
+    "If you want to be sure of weather, aim for late November to April, but book early, because that is also when Atlanta fares are highest."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Mexico (a passport card is accepted only at land and sea crossings). No visa is needed for tourist stays; on arrival you receive a tourist entry record (**FMM**), issued digitally at Cancún for most travelers, and the officer sets your permitted stay. Quintana Roo also charges a visitor tax (Visitax). Confirm current rules at the official sources below.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Mexico National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Atlanta to Cancún?",
+      "a": "About 3 hours nonstop in each direction between Atlanta (ATL) and Cancún (CUN), with departures from early morning to late afternoon."
+    },
+    {
+      "q": "Which airlines fly nonstop from Atlanta to Cancún?",
+      "a": "Delta flies many daily nonstops from its Atlanta hub, and Southwest, Spirit and Frontier also fly nonstop, Frontier often seasonally. Check the live search for the carriers operating on your dates."
+    },
+    {
+      "q": "Do I need a passport to fly from Atlanta to Cancún?",
+      "a": "Yes. US citizens need a valid US passport book to fly to Mexico; a passport card is not accepted for air travel. No visa is needed for a tourist stay."
+    },
+    {
+      "q": "What is the cheapest month to fly from Atlanta to Cancún?",
+      "a": "May, September, October and early November usually have the lowest fares, outside spring break and the winter holidays. These months fall in hurricane season, so consider flexible tickets. Compare dates in the live search."
+    },
+    {
+      "q": "Which Cancún terminal do flights from Atlanta use?",
+      "a": "Delta typically uses Terminal 3 or 4, while Southwest, Spirit and Frontier may use Terminal 2 or 4. Check your booking confirmation, since the terminals are a shuttle ride apart."
+    },
+    {
+      "q": "Is Cancún in the same time zone as Atlanta?",
+      "a": "In winter, yes. Cancún stays on Eastern Standard Time all year, so from March to November, when Atlanta is on daylight saving time, Cancún is 1 hour behind."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ATL-CUN nonstop operators: confirm Delta (DL), Southwest (WN), Spirit (NK) and Frontier (F9) current service and seasonality; remove any carrier not operating.",
+    "TODO-VERIFY: typical block times 180/185 minutes against current published schedules.",
+    "TODO-VERIFY: CUN terminal assignments for Delta (T3/T4) and low-cost carriers (T2/T4); ATL international arrivals via Concourse F for Delta.",
+    "TODO-VERIFY: Mexico digital FMM issuance at CUN, Visitax requirement and official payment URL, Tulum airport (TQO) US service.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

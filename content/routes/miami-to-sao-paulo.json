@@ -1,0 +1,91 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-sao-paulo",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Miami (MIA) to São Paulo Guarulhos (GRU) take about 8 hours 30 minutes southbound and roughly 8 hours 45 minutes back. American Airlines and LATAM fly the route nonstop, with several departures a day between them. Most flights are overnight in both directions, and demand peaks around Carnival and the December holidays.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "LA"],
+    "typicalMinutes": { "outbound": 510, "return": 525 }
+  },
+  "connectingVia": ["PTY", "BOG", "GIG", "LIM"],
+  "cheapestMonths": ["May", "Jun", "Aug", "Sep"],
+  "bestTimeToBook": "Book economy about two to four months ahead for most of the year. For Carnival (February or March), Christmas and New Year and Brazil's July school holidays, book five to six months ahead; Miami is the busiest US gateway to Brazil and the cheapest seats go first.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to São Paulo?",
+      "body": "A nonstop flight from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/) to São Paulo's **Guarulhos International Airport (GRU)** takes about **8 hours 15 minutes to 8 hours 45 minutes**, and the return is usually a little longer at around **8 hours 45 minutes**. The route runs almost straight south, so winds make less difference than on a transatlantic trip.\n\nMost flights are **overnight**: they leave Miami between the late afternoon and late evening and land in São Paulo early the next morning. The return also tends to leave São Paulo at night and arrive in Miami around dawn, although a few daytime departures exist on busy days.\n\nBrazil does not use daylight saving time, so São Paulo is **2 hours ahead of Miami from November to March** and **1 hour ahead the rest of the year**. Jet lag is minor; the bigger adjustment is sleeping on the plane, so see our tips on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Miami to São Paulo?",
+      "body": "[American Airlines](/airlines/american-airlines/) treats Miami as its gateway to South America and typically flies **two or more daily nonstops** to Guarulhos. **LATAM** also flies the route nonstop, usually once or twice a day, and the two airlines sell seats on each other's flights through their partnership. Together they give Miami more nonstop seats to São Paulo than any other US city.\n\nIf you need a connection, common one-stop options are **Copa Airlines via Panama City (PTY)**, **Avianca via Bogotá (BOG)** and LATAM via Lima (LIM). Brazilian carriers GOL and Azul have flown between South Florida and Brazil at various times, mostly from Fort Lauderdale or Orlando, so check the live search for current options.\n\nFrom the Northeast, compare [New York to São Paulo](/flights/new-york-to-sao-paulo/). For Rio, see [Miami to Rio de Janeiro](/flights/miami-to-rio-de-janeiro/), or fly to São Paulo and take the one-hour domestic shuttle."
+    },
+    {
+      "heading": "How far is Guarulhos Airport from central São Paulo?",
+      "body": "Guarulhos (GRU) is in the separate city of Guarulhos, about **15 miles northeast of downtown São Paulo**. Without traffic the drive takes 40 minutes; on a weekday morning, when most flights from Miami land, allow **1 hour to 1 hour 30 minutes** to reach Paulista Avenue or the Jardins and Itaim neighborhoods.\n\n- **Taxi or ride app**: fixed-fare taxi counters sit in the arrivals hall at Terminal 3, where most US flights arrive; Uber and 99 pick up from marked areas.\n- **Airport Bus Service**: comfortable coaches to Paulista Avenue, Congonhas Airport and major hotel zones.\n- **CPTM Line 13 (Jade)**: a train to Engenheiro Goulart with a change to Line 12 and the metro, the cheapest option but not ideal with heavy luggage.\n\nFor neighborhoods, food and day trips, read our [São Paulo city guide](/destinations/south-america/brazil/sao-paulo/), and see the [Brazil country page](/destinations/south-america/brazil/) for entry rules and getting around the country."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Miami to São Paulo?",
+      "body": "The lowest fares usually appear from **May to June** and in **August and September**, Brazil's autumn and winter, when São Paulo is dry and mild with highs in the low 70s °F. July is pricier because of Brazilian school holidays.\n\nExpect the highest fares from **mid-December through Carnival** (February or early March), when Brazilians living in Florida fly home and tourists head to the beaches. Brazil's summer (December to March) is hot and humid in São Paulo with frequent afternoon storms.\n\nBecause Miami has several nonstops a day, fares can vary a lot between the morning and evening departures on the same date, so compare the full day in the live search. For broader timing advice, read our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/), and see our [Miami city guide](/destinations/north-america/united-states/miami/) if you are starting your trip with a stopover."
+    }
+  ],
+  "tips": [
+    "Apply for Brazil's e-visa well before you fly through the official channel linked from the Brazilian government's website, and carry a printed copy of the approval.",
+    "Miami's international departures are busy in the evening; arrive at MIA at least three hours before a flight to Brazil, especially in December and around Carnival.",
+    "Overnight flights land in São Paulo in the morning rush hour, so budget 90 minutes for the ride into the city or book a hotel with early check-in.",
+    "If you are connecting to Rio or another Brazilian city, check whether the domestic flight departs from Guarulhos (GRU) or Congonhas (CGH), 45 minutes or more apart by road.",
+    "Pay in Brazilian reais with a card that has no foreign transaction fee; contactless and Pix payments are standard, but keep small bills for taxis and street vendors.",
+    "Pack layers for the Brazilian winter (June to August); São Paulo evenings can dip into the 50s °F even when Miami is sweltering."
+  ],
+  "entry": {
+    "summary": "Brazil **reinstated its visa requirement for US citizens on April 10, 2025**. Tourists and short-term business visitors generally apply online for an **electronic visa (e-visa)** before departure; allow several weeks for processing. Your passport should be valid for at least six months. Requirements and fees can change, so check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Brazil travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Brazil.html"
+      },
+      {
+        "label": "Government of Brazil: Ministry of Foreign Affairs (visa information)",
+        "url": "https://www.gov.br/mre/en"
+      },
+      {
+        "label": "Brazil e-Visa application portal (official partner)",
+        "url": "https://brazil.vfsevisa.com/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Miami to São Paulo?",
+      "a": "About 8 hours 30 minutes nonstop from Miami to Guarulhos (GRU) and roughly 8 hours 45 minutes on the way back. Most flights are overnight in both directions."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to São Paulo?",
+      "a": "American Airlines and LATAM fly nonstop between Miami and Guarulhos, with several daily departures between them. One-stop alternatives include Copa via Panama City and Avianca via Bogotá."
+    },
+    {
+      "q": "Do US citizens need a visa to visit Brazil?",
+      "a": "Yes. Since April 2025, US citizens need a visa, and most tourists apply online for an e-visa before travel. Check [travel.state.gov](https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Brazil.html) for the current rules."
+    },
+    {
+      "q": "What is the cheapest month to fly from Miami to São Paulo?",
+      "a": "May, June, August and September usually have the lowest fares, outside Brazil's summer, Carnival and the July school holidays. Compare dates in the live search, since prices change daily."
+    },
+    {
+      "q": "Which São Paulo airport do flights from Miami use?",
+      "a": "Guarulhos International (GRU), about 15 miles northeast of the center. Congonhas (CGH), near downtown, is domestic only and useful for onward flights to Rio de Janeiro."
+    },
+    {
+      "q": "What is the time difference between Miami and São Paulo?",
+      "a": "São Paulo is 2 hours ahead of Miami from November to March and 1 hour ahead from March to November, because Brazil does not use daylight saving time."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MIA-GRU nonstop operators and frequencies (American AA, LATAM LA); confirm whether GOL (G3) or Azul (AD) currently fly MIA-GRU nonstop and add codes if so.",
+    "TODO-VERIFY: typical block times 510/525 minutes against current published schedules.",
+    "TODO-VERIFY: Brazil e-visa requirement for US citizens (reinstated 10 April 2025), fee, processing time, passport validity rule and official portal URL (brazil.vfsevisa.com).",
+    "TODO-VERIFY: GRU Terminal 3 use by American and LATAM, Airport Bus Service routes and CPTM Line 13 details.",
+    "TODO-VERIFY: GRU distance to central São Paulo (about 15 miles / 25 km) and transfer times.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

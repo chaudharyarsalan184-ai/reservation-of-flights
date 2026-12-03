@@ -1,0 +1,77 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "netherlands",
+  "updated": "2026-12-03",
+  "summary": "Amsterdam Airport Schiphol (AMS) is the Netherlands' gateway from the US, with nonstop flights from New York, Atlanta, Boston, Chicago, Los Angeles and many more cities on KLM and Delta. US citizens can visit visa-free for up to 90 days in any 180-day period under Schengen rules. The Netherlands uses the euro.",
+  "overview": "[Amsterdam](/destinations/europe/netherlands/amsterdam/) is the reason most Americans fly to the Netherlands: a canal-ringed city of gabled houses, the Rijksmuseum, the Van Gogh Museum, the Anne Frank House and a bike culture that visitors can join within an hour of landing. It is also one of Europe's most convenient hubs, which is why Schiphol has so many US nonstops.\n\nThe country is small and flat, and its excellent trains put much of it within an hour of Amsterdam: the Keukenhof tulip gardens near Lisse in spring, the windmills at Zaanse Schans and Kinderdijk, Haarlem, Utrecht, Delft, The Hague and the modern architecture of Rotterdam. The Netherlands is in the **Schengen Area**, and Paris, Brussels and London are each a direct train ride away.",
+  "essentials": {
+    "currency": "Euro (EUR, €). Cards are accepted almost everywhere, although some shops take only debit cards and not credit cards",
+    "languages": "Dutch; English is spoken fluently by most people, especially in Amsterdam and other cities",
+    "plugTypes": "Types C and F, 230 V",
+    "timeZones": "Central European Time (UTC+1, UTC+2 in summer), 6 hours ahead of US Eastern Time for most of the year"
+  },
+  "entry": {
+    "summary": "US citizens can enter the Netherlands **without a visa for up to 90 days in any 180-day period** across the Schengen Area. Your passport should be valid for at least **three months beyond your planned departure** from Schengen and have been issued within the past ten years. Border officers may ask for proof of onward travel, accommodation and funds. The EU's **Entry/Exit System (EES)**, which records fingerprints and a photo at the border, has been live since October 2025, and the **ETIAS** online travel authorization is expected to follow later. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Netherlands travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Netherlands.html"
+      },
+      {
+        "label": "Government of the Netherlands: visas and travel to the Netherlands",
+        "url": "https://www.netherlandsworldwide.nl/"
+      },
+      {
+        "label": "European Union: Travel to Europe (EES and ETIAS)",
+        "url": "https://travel-europe.europa.eu/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Dutch airports have flights from the US?",
+      "body": "**Amsterdam Airport Schiphol (AMS)** is effectively the only choice; Rotterdam and Eindhoven serve European routes only. Schiphol is KLM's hub and a major transatlantic base for its partner [Delta](/airlines/delta-air-lines/), so it has nonstops from an unusually long list of US cities: New York JFK and Newark, Boston, Washington, DC, Atlanta, Chicago, Detroit, Minneapolis, Salt Lake City, Houston, Dallas, Miami, Los Angeles, San Francisco and Seattle, among others, with [United](/airlines/united-airlines/) and [American](/airlines/american-airlines/) also flying there. Eastbound flights from the East Coast take about 7 to 7.5 hours and usually land in the morning.\n\nSchiphol is a single-terminal airport with a train station directly beneath it; trains to Amsterdam Centraal take about 15 to 20 minutes. See [New York to Amsterdam](/flights/new-york-to-amsterdam/) or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit the Netherlands?",
+      "body": "**Mid-April to mid-May** is the famous tulip season, when Keukenhof is open and the bulb fields around Lisse are in color; King's Day (April 27) turns Amsterdam into a street party. **June to August** brings the longest days and the warmest weather, with highs typically around 70°F, but also the biggest crowds and the highest hotel prices. **September and early October** are a good compromise, with mild weather and thinner crowds.\n\nWinter is gray and chilly with highs in the 40s°F, but museums are quiet, the canals occasionally freeze, and fares from the US are at their lowest from January to March. Rain is possible in every month, so pack a jacket and expect to cycle or walk in a drizzle."
+    },
+    {
+      "heading": "How do you get around the Netherlands?",
+      "body": "Trains run by **NS** are frequent and reliable: Amsterdam to Utrecht takes about 30 minutes, Rotterdam about 40 minutes on the Intercity Direct, and Haarlem, Leiden and Delft are all under an hour. You can tap in and out with a contactless credit card or phone on trains, trams, buses and metros nationwide, so there is no need to buy a separate pass for short visits. High-speed Eurostar trains reach Brussels, Paris and London from Amsterdam Centraal and Rotterdam.\n\nIn Amsterdam, walk, take the tram, or rent a bike and stick to the bike lanes; a car is more hindrance than help in the city. Rentals make sense only for rural areas or a drive into Germany or Belgium. Before you book, read our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for the Netherlands?",
+      "a": "Not for tourist or business stays of up to 90 days in any 180-day period across the Schengen Area. You will need a passport valid at least three months beyond your departure from Schengen."
+    },
+    {
+      "q": "Do I need ETIAS to visit the Netherlands?",
+      "a": "Not yet. ETIAS, the EU's online travel authorization for visa-free visitors, is expected to launch after the Entry/Exit System, which has been live since October 2025. Check travel-europe.europa.eu for the current status before you fly."
+    },
+    {
+      "q": "How long is the flight from New York to Amsterdam?",
+      "a": "Nonstop flights take about 7 to 7.5 hours eastbound, usually overnight, and roughly 8 to 8.5 hours back to New York."
+    },
+    {
+      "q": "How do I get from Schiphol to central Amsterdam?",
+      "a": "Take the train from the station under the terminal. Trains to Amsterdam Centraal run every few minutes and take about 15 to 20 minutes; tap in and out with a contactless card. Taxis take 20 to 40 minutes depending on traffic."
+    },
+    {
+      "q": "Is English widely spoken in the Netherlands?",
+      "a": "Yes. The Netherlands has one of the highest levels of English proficiency in the world, and you can get by in English everywhere tourists go."
+    },
+    {
+      "q": "What plug adapter do I need for the Netherlands?",
+      "a": "The Netherlands uses Type C and F plugs at 230 volts, so bring a standard European two-pin adapter."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ETIAS launch timing and EES rollout status on travel-europe.europa.eu.",
+    "TODO-VERIFY: netherlandsworldwide.nl entry/visa page URL.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to Schiphol.",
+    "TODO-VERIFY: JFK-AMS block times and Schiphol-Centraal train journey time.",
+    "TODO-VERIFY: Nationwide contactless tap-in/out (OVpay) availability on all operators."
+  ]
+}

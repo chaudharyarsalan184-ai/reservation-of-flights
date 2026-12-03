@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "san-francisco",
+  "updated": "2026-12-03",
+  "summary": "San Francisco is best visited from September to early November, when skies are clearest and highs reach the upper 60s to low 70s °F. Flights land at San Francisco International (SFO), linked to downtown by BART in about 30 minutes, and Muni buses, streetcars and the famous cable cars cover the compact, hilly city.",
+  "overview": "San Francisco packs an enormous amount into a 7-by-7-mile peninsula: the Golden Gate Bridge, Alcatraz, cable cars climbing steep hills, Victorian houses, a historic Chinatown and neighborhoods with their own personalities, from the Mission to the Haight to North Beach. The food scene is one of the best in the country, from dim sum and burritos to Michelin-starred tasting menus.\n\nFor travelers, **San Francisco International Airport (SFO)** is the Bay Area's main gateway and a major hub for flights across the Pacific and to Europe, including nonstops to Tokyo, Delhi, London and Paris. Oakland (OAK) and San Jose (SJC) are alternatives for domestic flights. Three to four days covers the city; many visitors add Napa, Muir Woods or the coast.",
+  "bestTimeToVisit": "**September and October** are the warmest, sunniest months, with the summer fog gone and highs around 70 °F. Fleet Week and the Hardly Strictly Bluegrass festival bring crowds in October, so book early. **April to June** is also good, with green hills and mild days, though mornings can be gray.\n\nSummer surprises many visitors: **June to August** is cool and foggy, especially in the western neighborhoods and near the bridge, with highs often in the low to mid-60s °F. Bring a jacket. **Winter (December to February)** is the rainy season, with mild temperatures in the 50s and 60s °F, lower hotel rates and clear days between storms.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for downtown San Francisco",
+    "months": [
+      { "month": "Jan", "highF": 58, "lowF": 47, "rainyDays": 11 },
+      { "month": "Feb", "highF": 60, "lowF": 48, "rainyDays": 10 },
+      { "month": "Mar", "highF": 62, "lowF": 49, "rainyDays": 10 },
+      { "month": "Apr", "highF": 64, "lowF": 50, "rainyDays": 5 },
+      { "month": "May", "highF": 66, "lowF": 52, "rainyDays": 3 },
+      { "month": "Jun", "highF": 69, "lowF": 54, "rainyDays": 1 },
+      { "month": "Jul", "highF": 69, "lowF": 55, "rainyDays": 0 },
+      { "month": "Aug", "highF": 70, "lowF": 56, "rainyDays": 0 },
+      { "month": "Sep", "highF": 72, "lowF": 56, "rainyDays": 1 },
+      { "month": "Oct", "highF": 70, "lowF": 54, "rainyDays": 3 },
+      { "month": "Nov", "highF": 64, "lowF": 51, "rainyDays": 7 },
+      { "month": "Dec", "highF": 58, "lowF": 47, "rainyDays": 10 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Golden Gate Bridge",
+      "description": "The 1937 suspension bridge is free to walk or cycle. The best viewpoints are the Welcome Center on the city side, Crissy Field below and Battery Spencer across the bridge in the Marin Headlands."
+    },
+    {
+      "name": "Alcatraz Island",
+      "description": "The former federal prison in the bay, reached by ferry from Pier 33 with an excellent audio tour. Tickets sell out weeks ahead in summer, so book as soon as your dates are set."
+    },
+    {
+      "name": "Cable cars and Lombard Street",
+      "description": "The Powell-Hyde line climbs Russian Hill past the famous crooked block of Lombard Street and ends near Fisherman's Wharf. Ride early or late to avoid long lines at the turnarounds."
+    },
+    {
+      "name": "Golden Gate Park",
+      "description": "A park larger than Central Park, home to the de Young Museum, the California Academy of Sciences, the Japanese Tea Garden and the Conservatory of Flowers, with bison paddocks and windmills at the ocean end."
+    },
+    {
+      "name": "Fisherman's Wharf and Pier 39",
+      "description": "Touristy but fun, with the Pier 39 sea lions, clam chowder in sourdough bowls, the Musee Mecanique arcade and ferry departures for Alcatraz and Sausalito nearby."
+    },
+    {
+      "name": "Chinatown and North Beach",
+      "description": "The oldest Chinatown in North America, entered through the Dragon Gate on Grant Avenue, sits right next to the Italian cafes of North Beach and the City Lights bookstore."
+    },
+    {
+      "name": "Ferry Building Marketplace",
+      "description": "A restored 1898 ferry terminal on the Embarcadero filled with local food vendors, with a large farmers market on Saturday mornings and ferries across the bay."
+    },
+    {
+      "name": "Mission District",
+      "description": "Known for Mission-style burritos, colorful murals along Clarion Alley and Balmy Alley, and Dolores Park, which has one of the best skyline views in the city on a sunny day."
+    }
+  ],
+  "gettingAround": "San Francisco is compact but steep. **Muni** runs buses, light-rail Metro lines, historic F-line streetcars along Market Street and the Embarcadero, and the three cable car lines. **BART** is the regional rail system linking SFO, downtown, the Mission and the East Bay. Pay with a Clipper card (physical or in your phone wallet) or the MuniMobile app; cable cars cost more than a regular Muni fare and are not included in standard transfers.\n\n- **From SFO:** **BART** runs from the airport's own station (reached by the free AirTrain from Terminals 1 and 2) to downtown stations such as Powell Street and Embarcadero in roughly 30 minutes. Taxis and ride-shares take 25–45 minutes depending on traffic on US-101. See our [San Francisco International Airport guide](/airports/san-francisco-international-airport-sfo/).\n- **Walking** works well within neighborhoods, but check the hills on a map before committing to a long route.\n- **Bay Wheels** bike share, including e-bikes, is helpful along the flat Embarcadero and through Golden Gate Park.\n- **Ferries** from the Ferry Building and Pier 41 reach Sausalito, Tiburon and Oakland.\n- A **car** is only useful for day trips to Muir Woods, wine country or the coast; parking downtown is expensive and break-ins are common, so never leave anything visible in a vehicle.",
+  "costs": [
+    {
+      "item": "Muni bus or Metro single ride",
+      "cost": "About $2.75–3.00 (estimate); cable car ride about $8"
+    },
+    {
+      "item": "BART from SFO to downtown",
+      "cost": "Roughly $10–11 one way (estimate)"
+    },
+    {
+      "item": "Taxi or ride-share from SFO to downtown",
+      "cost": "Roughly $45–75 (estimate), more at peak times"
+    },
+    {
+      "item": "SFMOMA adult ticket",
+      "cost": "About $30 (estimate); de Young about $20"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $40–75 (estimate)"
+    },
+    {
+      "item": "Mid-range hotel near Union Square, per night",
+      "cost": "About $200–350 (estimate), much higher during big tech conferences"
+    }
+  ],
+  "tips": [
+    "Book Alcatraz tickets through the official concessioner as soon as you know your dates; summer and weekend ferries sell out weeks ahead.",
+    "Bring a warm layer in every season. Summer afternoons near the Golden Gate can feel like 55 °F with the fog and wind, while the Mission a few miles away is sunny.",
+    "Check the convention calendar before booking: large conferences at Moscone Center can double hotel rates downtown.",
+    "Use a Clipper card or MuniMobile rather than cash, and board cable cars at a mid-route stop rather than the Powell Street turnaround to skip the longest lines.",
+    "Never leave bags or anything visible in a parked car, and keep phones out of sight on busy sidewalks.",
+    "If you are flying on from SFO, allow extra time: BART to the airport takes about 30 minutes from downtown and the international terminal is a long walk from some gates."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit San Francisco?",
+      "a": "September and October are usually the best months, with the clearest skies and highs around 70 °F. Expect fog and cool temperatures in June, July and August."
+    },
+    {
+      "q": "How do I get from SFO to downtown San Francisco?",
+      "a": "BART runs from the airport station to downtown in roughly 30 minutes; taxis and ride-shares take 25–45 minutes depending on traffic. Details are in our [SFO airport guide](/airports/san-francisco-international-airport-sfo/)."
+    },
+    {
+      "q": "How many days do you need in San Francisco?",
+      "a": "Three days covers the Golden Gate Bridge, Alcatraz, cable cars, Golden Gate Park and a couple of neighborhoods. A fourth or fifth day allows a trip to Muir Woods, Sausalito or Napa and Sonoma."
+    },
+    {
+      "q": "Which nonstop international flights leave from San Francisco?",
+      "a": "SFO is a major gateway to Asia and Europe. Popular nonstop routes include [San Francisco to Tokyo](/flights/san-francisco-to-tokyo/), [San Francisco to Delhi](/flights/san-francisco-to-delhi/), [San Francisco to London](/flights/san-francisco-to-london/) and [San Francisco to Paris](/flights/san-francisco-to-paris/). See [all flights](/flights/) for more."
+    },
+    {
+      "q": "Is it easy to fly between Los Angeles and San Francisco?",
+      "a": "Yes. It is one of the busiest air corridors in the country, with flights roughly every half hour from several airlines. See [Los Angeles to San Francisco flights](/flights/los-angeles-to-san-francisco/) and our [Los Angeles](/destinations/north-america/united-states/los-angeles/) guide."
+    },
+    {
+      "q": "Is San Francisco walkable?",
+      "a": "Within neighborhoods, yes, but the hills are steep and distances between areas add up. Combine walking with Muni, BART and the cable cars. For wider US travel planning see our [United States](/destinations/north-america/united-states/) guide."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for downtown San Francisco.",
+    "TODO-VERIFY: Muni single fare, cable car fare, Clipper/MuniMobile transfer rules and BART SFO–downtown fare.",
+    "TODO-VERIFY: BART SFO–Powell Street journey time and AirTrain access from each terminal.",
+    "TODO-VERIFY: SFMOMA and de Young ticket prices; Alcatraz booking lead times.",
+    "TODO-VERIFY: hotel, dining and taxi cost estimates.",
+    "TODO-VERIFY: LAX–SFO flight frequency wording."
+  ]
+}

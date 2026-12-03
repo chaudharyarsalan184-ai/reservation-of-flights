@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "boston",
+  "updated": "2026-12-03",
+  "summary": "Boston is best visited from May to October, when highs range from the 60s to low 80s °F and fall foliage peaks in October. Flights land at Logan International (BOS), across the harbor from downtown and linked by the MBTA Blue Line, Silver Line bus and water taxi. Most sights are walkable or a short T ride apart.",
+  "overview": "Boston is one of the oldest cities in the United States and the easiest to explore on foot. Red-brick Beacon Hill, the Revolutionary War sites of the Freedom Trail, the Italian North End and the leafy Public Garden all sit within a couple of miles of each other, with Harvard and MIT just across the Charles River in Cambridge.\n\nIt is also a major gateway for Europe. **Logan International Airport (BOS)** is one of the closest big-city airports to a downtown anywhere in the country, with nonstop flights to London, Dublin, Paris, Rome and many other European cities. Two to three days covers the main sights; add a day for Cambridge or a trip up the coast to Salem or Cape Cod.",
+  "bestTimeToVisit": "**May to October** is the best stretch. Late spring brings blooming magnolias on Commonwealth Avenue and the Boston Marathon weekend in April, summer means Red Sox games, harbor cruises and outdoor concerts on the Esplanade, and **late September to mid-October** delivers crisp days and fall color across New England.\n\n**July and August** are warm and humid, with highs in the low 80s °F, and hotel rates peak around college move-in and graduation weekends (late May and early September). **Winter (December to March)** is cold, with highs in the 30s and 40s °F and regular snowstorms, though museums, the Symphony and hotel bargains make it workable for a short city break.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Boston Logan International Airport",
+    "months": [
+      { "month": "Jan", "highF": 36, "lowF": 23, "rainyDays": 12 },
+      { "month": "Feb", "highF": 39, "lowF": 25, "rainyDays": 11 },
+      { "month": "Mar", "highF": 45, "lowF": 31, "rainyDays": 12 },
+      { "month": "Apr", "highF": 56, "lowF": 41, "rainyDays": 12 },
+      { "month": "May", "highF": 66, "lowF": 50, "rainyDays": 12 },
+      { "month": "Jun", "highF": 76, "lowF": 60, "rainyDays": 11 },
+      { "month": "Jul", "highF": 82, "lowF": 66, "rainyDays": 9 },
+      { "month": "Aug", "highF": 80, "lowF": 65, "rainyDays": 9 },
+      { "month": "Sep", "highF": 73, "lowF": 58, "rainyDays": 9 },
+      { "month": "Oct", "highF": 62, "lowF": 47, "rainyDays": 10 },
+      { "month": "Nov", "highF": 51, "lowF": 38, "rainyDays": 11 },
+      { "month": "Dec", "highF": 42, "lowF": 30, "rainyDays": 12 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Freedom Trail",
+      "description": "A 2.5-mile red-brick line through downtown linking 16 Revolutionary sites, including the Old State House, Paul Revere House, Old North Church and the USS Constitution in Charlestown. Free to walk; guided tours are optional."
+    },
+    {
+      "name": "Fenway Park",
+      "description": "The oldest ballpark in Major League Baseball, home of the Red Sox since 1912. Catch a game from April to September or take a tour of the Green Monster seats on most days."
+    },
+    {
+      "name": "Museum of Fine Arts",
+      "description": "One of the largest art museums in the country, strong on American painting, Impressionists and Egyptian and Asian art. The Isabella Stewart Gardner Museum is a short walk away."
+    },
+    {
+      "name": "Boston Common and Public Garden",
+      "description": "The oldest public park in the US and its Victorian neighbor, home to the Swan Boats, the Make Way for Ducklings statues and the start of the Freedom Trail."
+    },
+    {
+      "name": "North End",
+      "description": "Boston's Italian neighborhood, packed with trattorias, pastry shops on Hanover Street and two Freedom Trail stops: the Paul Revere House and Old North Church."
+    },
+    {
+      "name": "Faneuil Hall Marketplace and Quincy Market",
+      "description": "A historic meeting hall and 19th-century market building now filled with food stalls, street performers and shops, next to the waterfront and the New England Aquarium."
+    },
+    {
+      "name": "Harvard Square and Harvard Yard",
+      "description": "Across the river in Cambridge, the oldest university in the country offers free student-led campus tours, the Harvard Art Museums and a lively square of bookstores and cafes."
+    },
+    {
+      "name": "Boston Harbor and the Seaport",
+      "description": "Whale-watching trips and harbor island ferries leave from Long Wharf, while the Seaport District holds the Institute of Contemporary Art and the Boston Tea Party Ships and Museum."
+    }
+  ],
+  "gettingAround": "Boston is compact and the **MBTA**, known locally as **the T**, covers the rest. Subway lines are color-coded (Red, Orange, Blue, Green) and the Silver Line is a bus rapid transit route. Pay with a CharlieCard, a CharlieTicket or tap a contactless card or phone at the gate; a 7-day pass is good value for a longer stay.\n\n- **From Logan (BOS):** the **Silver Line SL1** bus is free to board at the airport terminals and runs to South Station (Red Line) in roughly 20–30 minutes, with a free transfer onto the subway. The **Blue Line** is reached from the terminals by the free Massport shuttle to Airport station and takes about 10 minutes to downtown. **Water taxis** cross the harbor to Long Wharf and the Seaport in around 10 minutes. Taxis and ride-shares to downtown typically take 15–30 minutes depending on tunnel traffic.\n- **Walking** is the best way to see downtown, Beacon Hill, Back Bay and the North End.\n- **Bluebikes** bike share has stations across Boston and Cambridge.\n- **Commuter rail** from North and South Stations reaches Salem, Concord and Providence; a car is not needed unless you are heading to Cape Cod.",
+  "costs": [
+    {
+      "item": "MBTA subway single ride",
+      "cost": "About $2.40 (estimate); local bus about $1.70"
+    },
+    {
+      "item": "Taxi or ride-share from Logan to downtown",
+      "cost": "Roughly $25–45 (estimate), more at peak times; Silver Line SL1 is free from the airport"
+    },
+    {
+      "item": "Museum of Fine Arts adult ticket",
+      "cost": "About $27–30 (estimate)"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $35–65 (estimate)"
+    },
+    {
+      "item": "Mid-range downtown hotel, per night",
+      "cost": "About $220–400 (estimate), higher in fall and around graduations"
+    },
+    {
+      "item": "Fenway Park tour",
+      "cost": "Roughly $25–35 (estimate)"
+    }
+  ],
+  "tips": [
+    "Take the free Silver Line SL1 from Logan to South Station; it includes a free transfer to the Red Line and beats paying for a taxi through the tunnels.",
+    "Book Fenway tickets, whale watches and Harvard tours ahead for summer weekends and during college graduation season in May.",
+    "Wear comfortable shoes: Boston is best seen on foot and much of the Freedom Trail runs over cobblestones and brick sidewalks.",
+    "Pack layers even in summer; harbor breezes keep evenings cooler than inland, and spring weather swings quickly.",
+    "Stay in Back Bay, Downtown, Beacon Hill or near Cambridge's Kendall Square for easy T access; the Seaport is convenient for the Silver Line from Logan.",
+    "If you are flying to Europe, note that many transatlantic departures leave in the early evening, so plan a daytime last stroll rather than an early checkout."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Boston?",
+      "a": "September and early October are often the best months, with warm days, cool nights, fall color starting and fewer crowds than midsummer. May and June are also pleasant."
+    },
+    {
+      "q": "How do I get from Logan Airport to downtown Boston?",
+      "a": "The Silver Line SL1 bus is free from the airport terminals to South Station and takes roughly 20–30 minutes. The Blue Line via the free airport shuttle takes about 10 minutes to downtown. Taxis, ride-shares and water taxis are also quick, usually 10–30 minutes."
+    },
+    {
+      "q": "How many days do you need in Boston?",
+      "a": "Two to three days covers the Freedom Trail, Back Bay, a museum or two and a Fenway game. Add a day for Harvard and Cambridge, or for a day trip to Salem or the coast."
+    },
+    {
+      "q": "Which nonstop international flights leave from Boston?",
+      "a": "Logan is a major transatlantic gateway. Popular nonstop routes include [Boston to London](/flights/boston-to-london/), [Boston to Dublin](/flights/boston-to-dublin/), [Boston to Paris](/flights/boston-to-paris/) and [Boston to Rome](/flights/boston-to-rome/). Browse [all flights](/flights/) for more routes from BOS."
+    },
+    {
+      "q": "Is Boston very cold in winter?",
+      "a": "Yes. Average highs in January are in the mid-30s °F, with lows in the 20s, and snowstorms (nor'easters) can bring a foot or more of snow. Hotels are cheapest then, and the museums and theaters are busy."
+    },
+    {
+      "q": "Is Boston a good first stop for a longer US trip?",
+      "a": "Yes. Boston pairs easily with New York by train in under four hours, and Logan has nonstop flights across the US. See our [United States](/destinations/north-america/united-states/) guide and the [New York](/destinations/north-america/united-states/new-york/) city guide."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for Boston Logan.",
+    "TODO-VERIFY: MBTA subway and bus fares, free Silver Line SL1 boarding at Logan and free transfer policy.",
+    "TODO-VERIFY: Blue Line, Silver Line and water taxi journey times from Logan.",
+    "TODO-VERIFY: Museum of Fine Arts ticket price and Fenway Park tour price and schedule.",
+    "TODO-VERIFY: hotel, dining and taxi cost estimates.",
+    "TODO-VERIFY: Boston–New York train time (Acela vs Northeast Regional)."
+  ]
+}

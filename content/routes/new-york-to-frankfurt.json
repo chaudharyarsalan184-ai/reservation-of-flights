@@ -1,0 +1,95 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-frankfurt",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Frankfurt (FRA) take about 7 hours 40 minutes eastbound and roughly 8 hours 50 minutes returning. Lufthansa flies the route several times a day, and Singapore Airlines operates a nonstop that continues to Singapore. United flies nonstop from Newark (EWR). Most departures are overnight, landing in Frankfurt the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["LH", "SQ"],
+    "typicalMinutes": { "outbound": 460, "return": 530 }
+  },
+  "connectingVia": ["LHR", "DUB", "AMS"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book four to six months ahead for June to August, the Christmas market season in December and major trade fairs such as the Frankfurt Book Fair in October, when hotels and flights fill fast.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Frankfurt?",
+      "body": "A nonstop flight from New York to Frankfurt takes about **7 hours 30 minutes to 8 hours**. The return is longer, typically **8 hours 30 minutes to 9 hours 15 minutes**, because westbound flights fly against the jet stream over the North Atlantic.\n\nFrankfurt is **6 hours ahead** of New York for most of the year. Most departures leave JFK between about 4 pm and 11 pm and land in Frankfurt between roughly 6 am and noon the next day, timed for onward connections across Lufthansa's network. Lufthansa usually also offers a **daytime flight** that leaves New York in the morning and lands in the evening. Flights home generally leave Frankfurt between late morning and mid-afternoon and arrive at JFK in the afternoon or early evening.\n\nIf you are connecting onward in Frankfurt to Asia or elsewhere in Europe, read our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) for ways to arrive in better shape."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Frankfurt?",
+      "body": "**[Lufthansa](/airlines/lufthansa/)**, Germany's flag carrier, operates most flights on this route, with several daily departures from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/), often including an Airbus A380 or Boeing 747-8 in summer. **Singapore Airlines** also flies JFK to Frankfurt nonstop as the first leg of its flight to Singapore, and you can book just the transatlantic segment.\n\nFrom the New York area, **[United](/airlines/united-airlines/)**, Lufthansa's Star Alliance partner, flies nonstop from **Newark (EWR)**, and Lufthansa serves Newark too. Leisure carrier Condor has also operated New York to Frankfurt flights in recent seasons. Compare JFK and Newark on the same dates, because fares can differ a lot.\n\nIf you connect, common one-stop options go through **London Heathrow**, **Dublin** or **Amsterdam**. Flying from the Midwest instead? See our [Chicago to Frankfurt](/flights/chicago-to-frankfurt/) guide."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Frankfurt?",
+      "body": "New York nonstops use **JFK** and **Frankfurt Airport (FRA)**, Germany's biggest airport and Lufthansa's main hub. Lufthansa, Singapore Airlines and most Star Alliance partners use **Terminal 1**, which is split into lettered concourses; allow time for walking and a second security check if you are connecting. Terminal 2 handles many other airlines.\n\nThe airport is about 8 miles southwest of the city center and has excellent rail links. The **Regionalbahnhof** beneath Terminal 1 has **S-Bahn lines S8 and S9** to Frankfurt Hauptbahnhof in about 15 minutes, and the separate **long-distance station (Fernbahnhof)** has ICE high-speed trains to Cologne, Stuttgart, Munich and beyond, so you can skip the city entirely if you are headed elsewhere in [Germany](/destinations/europe/germany/). Taxis and ride-hailing are also available outside both terminals.\n\nPlan your stay with our [Frankfurt city guide](/destinations/europe/germany/frankfurt/): the compact old town, the museum embankment and the apple-wine taverns of Sachsenhausen are all within easy reach of the center."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Frankfurt?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Frankfurt is cold and gray, with highs in the 40s °F, and leisure demand is quiet. **June to August** is the most expensive period, and prices also rise in **December** for the Christmas markets and during major **trade fairs**, when business travel pushes up both airfares and hotel rates.\n\nFor a good balance, consider **May**, when highs reach the 60s °F and beer gardens open, or **September to early October**, which is harvest season in the nearby Rheingau wine region. Check Frankfurt's trade fair calendar before fixing your dates, since a big fair can make the same week far more expensive.\n\nMidweek departures tend to be cheaper than Friday or Sunday flights, and fares change daily, so compare dates in the live search above. For more strategies, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What should first-time visitors to Frankfurt know?",
+      "body": "Germany is in the **Schengen Area**, so US citizens enter visa-free for up to 90 days in any 180-day period. At passport control the EU's **Entry/Exit System (EES)** records your fingerprints and photo at your first entry, which can add time on busy mornings, and the **ETIAS** pre-travel authorization is expected to become mandatory later. See the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nFrankfurt is Germany's financial capital and a major transport hub, so many travelers use it as a gateway rather than a destination: the Rhine Valley, Heidelberg and Cologne are all easy day trips or onward stops by train. Buy Deutsche Bahn tickets ahead for the cheapest fares.\n\nGermany uses the euro and Type C/F plugs. Cash is still used more than in the US, and some smaller restaurants and bakeries do not take cards, so carry some euros. Almost all shops close on Sundays, though the airport and train station stores stay open."
+    }
+  ],
+  "tips": [
+    "Choose an evening departure and stay awake until local bedtime on arrival to adjust faster to the 6-hour time difference.",
+    "If you are connecting onward in Frankfurt, allow at least 90 minutes: Terminal 1 is large and non-Schengen to Schengen transfers include passport control.",
+    "Use the long-distance train station (Fernbahnhof) at the airport to reach Cologne, Stuttgart or Munich directly without going into the city.",
+    "Compare JFK and Newark on the same dates; United and Lufthansa both fly from Newark, and one airport is often noticeably cheaper.",
+    "Check the Frankfurt trade fair calendar before you book: hotel and airfare prices jump during big fairs.",
+    "Carry some euros in cash, since smaller restaurants and bakeries in Germany do not always accept cards.",
+    "Expect fingerprint and photo registration under the EU Entry/Exit System at your first Schengen entry; allow extra time at passport control."
+  ],
+  "entry": {
+    "summary": "Germany is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to become mandatory later. Your passport should be valid for at least three months beyond your planned departure from the Schengen Area. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Germany travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Germany.html"
+      },
+      {
+        "label": "German Federal Foreign Office: visa information",
+        "url": "https://www.auswaertiges-amt.de/en/visa-service"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Frankfurt?",
+      "a": "About 7 hours 40 minutes from New York to Frankfurt and roughly 8 hours 50 minutes from Frankfurt back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Frankfurt?",
+      "a": "Lufthansa operates most nonstops from JFK, and Singapore Airlines flies JFK to Frankfurt as the first leg of its Singapore service. United and Lufthansa also fly nonstop from Newark (EWR)."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Frankfurt?",
+      "a": "January and February are usually the cheapest months, followed by March and November. Summer, the December Christmas market season and major trade fair weeks are the most expensive times to fly."
+    },
+    {
+      "q": "Which airport terminal do New York flights use in Frankfurt?",
+      "a": "Lufthansa, Singapore Airlines and other Star Alliance airlines use Terminal 1 at Frankfurt Airport (FRA). The regional and long-distance train stations are beneath and beside Terminal 1, with S-Bahn trains to the city center in about 15 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa for Germany?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between New York and Frankfurt?",
+      "a": "Frankfurt is 6 hours ahead of New York for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-FRA nonstop operators: Lufthansa (LH) and Singapore Airlines (SQ) listed; check whether Delta currently flies JFK-FRA and whether Condor (code DE, not in airline-index.ts) operates JFK-FRA this season.",
+    "TODO-VERIFY: typical block times 460/530 minutes against current published schedules, and whether Lufthansa's daytime JFK departure is still scheduled.",
+    "TODO-VERIFY: Frankfurt Terminal 1 assignment for Lufthansa and Singapore Airlines, and S8/S9 journey time to the Hauptbahnhof.",
+    "TODO-VERIFY: German Federal Foreign Office visa page URL and EES/ETIAS timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

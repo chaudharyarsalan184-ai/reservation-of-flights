@@ -6,8 +6,6 @@ import {
   CONTINENTS,
   COUNTRIES,
   DEAL_CATEGORIES,
-  DESTINATION_CITIES,
-  ORIGIN_CITIES,
   ROUTES,
   urls,
 } from '@/lib/catalog';
@@ -55,18 +53,6 @@ export function siteUrls(type: SitemapType): SiteUrl[] {
         ...ROUTES.filter((r) => content.route(r.slug)).map((r) => ({
           path: urls.route(r.slug),
           lastmod: content.route(r.slug)!.updated,
-        })),
-        ...ORIGIN_CITIES.map((c) => ({
-          path: urls.fromCity(c.slug),
-          lastmod: newest(
-            ROUTES.filter((r) => r.from === c.slug).map((r) => content.route(r.slug)?.updated),
-          ),
-        })),
-        ...DESTINATION_CITIES.map((c) => ({
-          path: urls.toCity(c.slug),
-          lastmod: newest(
-            ROUTES.filter((r) => r.to === c.slug).map((r) => content.route(r.slug)?.updated),
-          ),
         })),
       ];
     }
