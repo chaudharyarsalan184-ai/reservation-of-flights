@@ -7,11 +7,15 @@ import {
   ContentSections,
   FaqList,
   PageHero,
-  RelatedLinks,
   SectionTitle,
 } from '@/components/content/blocks';
 import { Markdown } from '@/components/content/markdown';
-import { DealGrid, DealGridSkeleton, NoDealsMessage } from '@/components/fares/deal-cards';
+import {
+  DealGrid,
+  DealGridSkeleton,
+  DealSidebar,
+  NoDealsMessage,
+} from '@/components/fares/deal-cards';
 import { buttonClasses } from '@/components/ui/button';
 import { Card } from '@/components/ui/primitives';
 import { DEAL_CATEGORIES, urls } from '@/lib/catalog';
@@ -52,13 +56,17 @@ export default async function DealCategoryPage({ params }: Props) {
         summary={c.summary}
         updated={c.updated}
       />
-      <ContentLayout>
+      <ContentLayout sidebar={<DealSidebar current={cat.slug} />}>
         <section aria-labelledby="deals">
           <SectionTitle id="deals">
             {hasDeals
-              ? `Current ${cat.name.toLowerCase()} fares`
-              : `How to get ${cat.name.toLowerCase()} fares`}
+              ? `Current ${cat.name.toLowerCase().replace(/(flight|vacation)s$/, '$1')} fares`
+              : `How to get ${cat.name.toLowerCase().replace(/(flight|vacation)s$/, '$1')} fares`}
           </SectionTitle>
+          <p className="mt-2 max-w-[72ch] text-fg-muted">
+            Round-trip economy fares for one adult. Open a deal to see live prices for the same
+            dates.
+          </p>
           <div className="mt-6">
             {hasDeals ? (
               <Suspense fallback={<DealGridSkeleton />}>
@@ -86,16 +94,6 @@ export default async function DealCategoryPage({ params }: Props) {
         </section>
         <ContentSections sections={c.sections} idPrefix="deal-cat" />
         <FaqList faqs={c.faqs} />
-        <RelatedLinks
-          id="other"
-          title="Other deal types"
-          links={DEAL_CATEGORIES.filter((x) => x.slug !== cat.slug).map((x) => ({
-            label: x.name,
-            href: urls.dealCategory(x.slug),
-            meta: x.short,
-            icon: 'tag' as const,
-          }))}
-        />
       </ContentLayout>
     </>
   );
