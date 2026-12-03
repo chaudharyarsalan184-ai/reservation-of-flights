@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "dallas",
+  "updated": "2026-12-03",
+  "summary": "Dallas is best visited from March to May and October to November, when highs range from the 60s to the 80s °F and the summer heat has passed. Most flights land at Dallas Fort Worth International (DFW), linked to downtown by the DART Orange Line in roughly 50 minutes; Love Field (DAL) handles Southwest. A car helps beyond downtown.",
+  "overview": "Dallas is the anchor of the Dallas–Fort Worth metroplex, the fourth-largest metro area in the United States. It is a city of big skylines, barbecue and Tex-Mex, a nationally important Arts District, the history of Dealey Plaza and sports fans who turn out for the Cowboys, Mavericks, Stars and Rangers.\n\n**Dallas Fort Worth International Airport (DFW)** is one of the busiest airports in the world and American Airlines' largest hub, with nonstops to London, Cancún and dozens of other international cities, while **Dallas Love Field (DAL)**, closer to downtown, is Southwest's home base. Two to three days covers Dallas itself; add a day for Fort Worth's Stockyards and museums, 30 miles west.",
+  "bestTimeToVisit": "**March to May** is the most pleasant season, with highs in the 70s and 80s °F, wildflowers along the highways and the Dallas Blooms festival at the Arboretum. Spring also brings the region's thunderstorm season, so pack for the occasional downpour. **October and November** are the other sweet spot, with warm, dry days, the State Fair of Texas at Fair Park through mid-October and football season in full swing.\n\n**June to September** is hot: highs average in the mid-90s °F in July and August and 100 °F days are common, so plan around air-conditioned museums and evening outings. **Winter (December to February)** is mild, with highs in the 50s and 60s °F, but occasional ice storms can snarl the city for a day or two.",
+  "climate": {
+    "source": "Approximate averages based on NOAA 1991–2020 climate normals for Dallas Fort Worth International Airport",
+    "months": [
+      { "month": "Jan", "highF": 57, "lowF": 37, "rainyDays": 7 },
+      { "month": "Feb", "highF": 61, "lowF": 41, "rainyDays": 7 },
+      { "month": "Mar", "highF": 69, "lowF": 49, "rainyDays": 8 },
+      { "month": "Apr", "highF": 77, "lowF": 56, "rainyDays": 7 },
+      { "month": "May", "highF": 84, "lowF": 65, "rainyDays": 9 },
+      { "month": "Jun", "highF": 92, "lowF": 73, "rainyDays": 7 },
+      { "month": "Jul", "highF": 96, "lowF": 77, "rainyDays": 4 },
+      { "month": "Aug", "highF": 97, "lowF": 77, "rainyDays": 4 },
+      { "month": "Sep", "highF": 89, "lowF": 69, "rainyDays": 6 },
+      { "month": "Oct", "highF": 79, "lowF": 58, "rainyDays": 7 },
+      { "month": "Nov", "highF": 67, "lowF": 47, "rainyDays": 6 },
+      { "month": "Dec", "highF": 58, "lowF": 39, "rainyDays": 7 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Dealey Plaza and the Sixth Floor Museum",
+      "description": "The site of President Kennedy's assassination in 1963, with the museum in the former Texas School Book Depository telling the story through film, photographs and the preserved corner window."
+    },
+    {
+      "name": "Dallas Arts District",
+      "description": "The largest contiguous urban arts district in the country, with the free Dallas Museum of Art, the Nasher Sculpture Center, the Crow Museum of Asian Art and the Winspear Opera House all within a few blocks."
+    },
+    {
+      "name": "Perot Museum of Nature and Science",
+      "description": "A striking modern museum near downtown with dinosaur halls, an earthquake simulator and hands-on engineering exhibits that are a hit with families."
+    },
+    {
+      "name": "Reunion Tower GeO-Deck",
+      "description": "The illuminated ball on the skyline offers 360-degree views from its observation deck, best at sunset when the downtown towers light up."
+    },
+    {
+      "name": "Dallas Arboretum and Botanical Garden",
+      "description": "Sixty-six acres of gardens on White Rock Lake, famous for the Dallas Blooms festival in spring and a pumpkin village in fall."
+    },
+    {
+      "name": "Klyde Warren Park",
+      "description": "A lively park built over a freeway between downtown and Uptown, with food trucks, free fitness classes and a children's play area, steps from the Arts District."
+    },
+    {
+      "name": "Bishop Arts District and Deep Ellum",
+      "description": "Two of the city's most interesting neighborhoods: Bishop Arts for independent shops, bakeries and brunch in Oak Cliff, and Deep Ellum for live music, murals and bars east of downtown."
+    },
+    {
+      "name": "Fort Worth Stockyards",
+      "description": "About 30 miles west, the Stockyards hold a twice-daily cattle drive, rodeos and the Billy Bob's honky-tonk, and pair well with Fort Worth's Kimbell Art Museum for a day trip."
+    }
+  ],
+  "gettingAround": "Dallas is a driving city, but **DART** (Dallas Area Rapid Transit) light rail and buses cover downtown, Uptown, the Arts District, Fair Park, Love Field and both airports. Pay with the GoPass app or a GoPass tap card; a day pass covers unlimited rides on DART buses and trains.\n\n- **From DFW:** the **DART Orange Line** runs from DFW Airport station at Terminal A to downtown stops such as West End and Akard in roughly 50 minutes. Taxis and ride-shares take 30–45 minutes depending on traffic. TEXRail from Terminal B serves downtown Fort Worth.\n- **From Love Field (DAL):** a free shuttle bus links the terminal to Inwood/Love Field station on the Green and Orange lines, about 15–20 minutes from downtown.\n- The free **M-Line Trolley** runs between downtown and Uptown along McKinney Avenue.\n- A **rental car** is the practical choice for Fort Worth, the Arboretum, the Cowboys' stadium in Arlington or the suburbs; downtown parking is reasonable compared with coastal cities.",
+  "costs": [
+    {
+      "item": "DART bus or light rail single ride",
+      "cost": "About $3 (estimate); a day pass about $6"
+    },
+    {
+      "item": "Taxi or ride-share from DFW to downtown Dallas",
+      "cost": "Roughly $40–65 (estimate); DART Orange Line is a fraction of that"
+    },
+    {
+      "item": "Sixth Floor Museum adult ticket",
+      "cost": "About $20–25 (estimate); the Dallas Museum of Art's permanent collection is free"
+    },
+    {
+      "item": "Perot Museum adult ticket",
+      "cost": "About $25 (estimate)"
+    },
+    {
+      "item": "Mid-range dinner for one (before tip)",
+      "cost": "About $30–55 (estimate)"
+    },
+    {
+      "item": "Mid-range hotel downtown or in Uptown, per night",
+      "cost": "About $150–280 (estimate), higher during the State Fair and big games"
+    }
+  ],
+  "tips": [
+    "DFW is huge: five terminals linked by the Skylink train inside security. Check which terminal your airline uses and allow extra time if you are connecting between American and a partner carrier.",
+    "Plan summer sightseeing for early morning and evening; afternoons regularly top 100 °F from July into September.",
+    "Book Sixth Floor Museum tickets for a timed entry online, especially on weekends and around the November anniversary.",
+    "Stay in Downtown, Uptown or the Arts District if you want to rely on DART and the free M-Line Trolley; otherwise rent a car.",
+    "Watch the calendar for the State Fair of Texas (late September to mid-October) and major Cowboys games, which push up hotel prices and traffic.",
+    "Dallas is a tipping-and-valet city: many restaurants and hotels use valet parking, so keep small bills handy."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Dallas?",
+      "a": "April and October are usually the best months, with warm days, lower humidity and festivals such as Dallas Blooms and the State Fair of Texas. Avoid the peak heat of July and August if you can."
+    },
+    {
+      "q": "How do I get from DFW Airport to downtown Dallas?",
+      "a": "The DART Orange Line runs from the station at Terminal A to downtown in roughly 50 minutes. Taxis and ride-shares take 30–45 minutes depending on traffic."
+    },
+    {
+      "q": "Should I fly into DFW or Love Field?",
+      "a": "DFW has far more flights, including all international routes, and is American Airlines' main hub. Love Field is closer to downtown and is dominated by Southwest, so it is worth comparing fares if you are flying domestically."
+    },
+    {
+      "q": "Which nonstop international flights leave from Dallas?",
+      "a": "DFW is a major international hub. Popular nonstop routes include [Dallas to London](/flights/dallas-to-london/) and [Dallas to Cancún](/flights/dallas-to-cancun/), plus many destinations in Mexico, Europe, Asia and South America. Browse [all flights](/flights/) for more."
+    },
+    {
+      "q": "How many days do you need in Dallas?",
+      "a": "Two to three days covers Dealey Plaza, the Arts District, Reunion Tower and a neighborhood or two such as Bishop Arts or Deep Ellum. Add a day for Fort Worth or a Cowboys game in Arlington."
+    },
+    {
+      "q": "Is Dallas a good stopover on a wider US trip?",
+      "a": "Yes. DFW's central location means short nonstop flights to both coasts and to Mexico, so it works well as a hub for a multi-city itinerary. See our [United States](/destinations/north-america/united-states/) guide for other cities."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against NOAA 1991–2020 normals for DFW Airport.",
+    "TODO-VERIFY: DART single fare and day pass price; Orange Line DFW–downtown journey time; Love Field shuttle details.",
+    "TODO-VERIFY: Sixth Floor Museum and Perot Museum ticket prices; Dallas Museum of Art free general admission.",
+    "TODO-VERIFY: Dallas Arboretum acreage; Fort Worth Stockyards cattle drive schedule.",
+    "TODO-VERIFY: hotel, dining and taxi cost estimates.",
+    "TODO-VERIFY: State Fair of Texas dates for the current year."
+  ]
+}

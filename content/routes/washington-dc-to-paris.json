@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "washington-dc-to-paris",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Washington Dulles (IAD) to Paris Charles de Gaulle (CDG) take about 7 hours 30 minutes eastbound and roughly 8 hours 30 minutes returning. Air France and United fly the route nonstop, with evening departures that land in Paris the next morning. Flights leave from Dulles, not Reagan National, which has no transatlantic service.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AF", "UA"],
+    "typicalMinutes": { "outbound": 450, "return": 510 }
+  },
+  "connectingVia": ["JFK", "BOS", "AMS", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually best when booked two to four months ahead. For June to August, Easter week and the Christmas holidays, book four to six months out, because only two airlines fly nonstop and the cheapest seats on peak dates go first.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Washington, DC to Paris?",
+      "body": "A nonstop flight from Washington Dulles to Paris Charles de Gaulle usually takes **7 hours 15 minutes to 7 hours 45 minutes**. The return is longer, typically **8 hours 15 minutes to 8 hours 45 minutes**, because westbound flights push into the jet stream.\n\nParis is **6 hours ahead** of Washington for most of the year. Flights leave Dulles in the early evening and land at Charles de Gaulle between about 6 am and 9 am the next morning. That gives you a full day in Paris, but it also means only four or five hours of possible sleep, so eat before you board and try to rest soon after takeoff. Flights home depart Paris from late morning to early afternoon and land at Dulles in the afternoon of the same day, which is an easy direction for jet lag. See our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) for seat and sleep tips."
+    },
+    {
+      "heading": "Which airports do you use, and how do you get into each city?",
+      "body": "Nonstops leave from **Washington Dulles International (IAD)**, about **26 miles** west of downtown in Virginia. Reagan National (DCA) has no transatlantic flights, so all Paris service is at Dulles. The **Silver Line Metro** stops at the airport, with a short walk to the main terminal; count on about 50 to 55 minutes from downtown. Taxis and ride-shares take 40 to 60 minutes. Check in at the main terminal, then take the AeroTrain or a mobile lounge to your concourse.\n\nYou land at [Paris Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/), about 16 miles northeast of the city. Air France uses **Terminal 2** (mostly 2E for arrivals from the US), while United typically uses **Terminal 1**. The **RER B** train reaches Gare du Nord and Châtelet in about 35 to 45 minutes; the Roissybus serves Opéra, and taxis charge a flat fare into the city. Our [Paris city guide](/destinations/europe/france/paris/) covers where to stay, and the [Washington, DC guide](/destinations/north-america/united-states/washington-dc/) has more on the capital's airports."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Washington, DC to Paris?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** is the most expensive stretch, and the **Christmas and New Year** period is also high. Easter week and late May, when school groups travel, can be pricey too.\n\nWinter in Paris means highs in the 40s °F and short days, but shorter museum lines, Christmas markets and the January sales make up for it, and hotels are cheaper. **April to early June** and **September to October** bring highs in the 60s and low 70s °F with fares between the extremes. Many Parisians leave in August, when some small shops and restaurants close. Compare dates in the live search above and read our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "Should you fly nonstop or connect to Paris?",
+      "body": "Two airlines fly nonstop from Dulles to Paris: [Air France](/airlines/air-france/) and [United Airlines](/airlines/united-airlines/). Air France works in a joint venture with Delta and KLM, and United with Lufthansa and its Star Alliance partners, so connecting itineraries are often sold on the same ticket and can be noticeably cheaper on peak dates.\n\nCommon one-stop options:\n\n- **Via New York (JFK) or Boston (BOS)**: many daily flights onward to Paris; see [New York to Paris](/flights/new-york-to-paris/) and [Boston to Paris](/flights/boston-to-paris/).\n- **Via Amsterdam (AMS)**: KLM, with a one-hour hop onward to Paris.\n- **Via London Heathrow (LHR)**: more nonstops from Dulles, then a short flight; see [Washington, DC to London](/flights/washington-dc-to-london/).\n\nA connection adds three to five hours to a seven-and-a-half-hour trip, so the nonstop is usually worth a modest premium."
+    },
+    {
+      "heading": "What should first-time visitors from Washington know about Paris?",
+      "body": "US citizens need a passport valid for at least **three months beyond** their planned departure from the Schengen Area; many airlines prefer six months. No visa is required for stays of up to 90 days, but the EU's **Entry/Exit System** records your fingerprints and photo at the border, and the **ETIAS** pre-travel authorization is expected to become mandatory. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) has the details.\n\nParis uses the euro, and cards work almost everywhere. Buy a Navigo Easy card or use contactless tickets on the Métro and RER. Pickpockets are active on the RER B from the airport and around major sights, so keep bags zipped and in front of you. A simple \"bonjour\" when entering shops goes a long way. The 6-hour time difference is manageable: stay awake until at least 9 pm local time on arrival day and most people feel normal by day two. For Normandy, the Loire or the Riviera, see the [France page](/destinations/europe/france/)."
+    }
+  ],
+  "tips": [
+    "Fly from Dulles (IAD), not Reagan National (DCA): no airline operates nonstop transatlantic flights from DCA.",
+    "The Silver Line Metro reaches Dulles from downtown in under an hour and avoids the Dulles Access Road rush-hour traffic.",
+    "Air France and United use different terminals at Charles de Gaulle (Terminal 2 and Terminal 1), so check your arrival terminal before arranging a pickup.",
+    "With only about seven and a half hours in the air, eat dinner before boarding and try to sleep right after takeoff to land in Paris rested.",
+    "Tap a contactless card at RER B gates or buy from the machines; ignore anyone offering to help with tickets at CDG.",
+    "Keep your passport valid at least six months past your return date to avoid airline check-in problems.",
+    "If your dates are flexible, compare one-stop fares via Amsterdam or London; in summer the savings can be substantial."
+  ],
+  "entry": {
+    "summary": "France is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid at least three months beyond the planned departure date. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began rolling out in October 2025, and the **ETIAS** pre-travel authorization is expected to follow. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Washington, DC to Paris?",
+      "a": "About 7 hours 30 minutes from Washington Dulles to Paris Charles de Gaulle and about 8 hours 30 minutes on the return, which is longer because of the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Washington, DC to Paris?",
+      "a": "Air France and United Airlines fly nonstop from Washington Dulles (IAD) to Paris Charles de Gaulle. Their partners Delta, KLM and Lufthansa sell connecting itineraries. Schedules change by season, so check the live search for your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from Washington, DC to Paris?",
+      "a": "January and February are usually the cheapest months, followed by November and early March. Mid-June to August and the Christmas holidays are the most expensive times on this route."
+    },
+    {
+      "q": "Which Washington airport has flights to Paris?",
+      "a": "Washington Dulles International (IAD), about 26 miles west of downtown, has all the nonstop Paris flights. Reagan National (DCA) has no transatlantic service. The Silver Line Metro connects Dulles with the city in about 50 to 55 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa for France?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and the ETIAS authorization is expected to become mandatory in the future."
+    },
+    {
+      "q": "What is the time difference between Washington, DC and Paris?",
+      "a": "Paris is 6 hours ahead of Washington for most of the year, and 5 hours ahead for a few weeks in March and late October or early November, when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: IAD-CDG nonstop operators (AF, UA) and whether either flight is seasonal or reduced in winter.",
+    "TODO-VERIFY: typical block times 450/510 minutes against current published schedules.",
+    "TODO-VERIFY: Silver Line Metro journey time from downtown DC to Dulles (about 50-55 minutes).",
+    "TODO-VERIFY: CDG terminals for Air France (2E) and United (Terminal 1); RER B journey time (35-45 minutes).",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

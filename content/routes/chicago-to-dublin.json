@@ -1,0 +1,97 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-dublin",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to Dublin (DUB) take about 7 hours 30 minutes eastbound and roughly 8 hours 45 minutes returning. Aer Lingus flies year-round, with United and American Airlines typically adding seasonal summer service. On the way home you clear US immigration and customs in Dublin, so you land in Chicago as a domestic arrival.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["EI", "UA", "AA"],
+    "typicalMinutes": { "outbound": 450, "return": 525 }
+  },
+  "connectingVia": ["BOS", "JFK", "EWR", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "For economy, book two to four months ahead for the best fares. For June to August, the week of St. Patrick's Day and the Christmas season, book four to six months ahead; in winter only Aer Lingus flies nonstop, so the cheapest seats on its single daily flight go early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to Dublin?",
+      "body": "A nonstop flight from Chicago to Dublin takes about **7 hours 15 minutes to 7 hours 45 minutes**. The return takes longer, usually **8 hours 30 minutes to 9 hours**, because westbound flights fly into the jet stream.\n\nDublin is **6 hours ahead** of Chicago for most of the year. Eastbound flights are overnights: a departure from O'Hare between about 5 and 9 pm lands in Dublin between roughly 7 and 11 am. Flights home leave Dublin in the late morning or early afternoon and arrive in Chicago in the afternoon, so the return is gentle on your body clock. The eastbound flight is just long enough for a meal and five hours of sleep; our guide on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has tips. For a shorter crossing to Ireland, compare our [Boston to Dublin](/flights/boston-to-dublin/) and [New York to Dublin](/flights/new-york-to-dublin/) guides."
+    },
+    {
+      "heading": "Which airports do Chicago to Dublin flights use, and how do you reach the city?",
+      "body": "All flights leave from [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/). Aer Lingus departs from **Terminal 5**, the international terminal; United typically departs from Terminal 1 and American from Terminal 3. Because flights from Dublin are precleared, they can arrive at the airline's domestic terminal rather than Terminal 5, which makes onward connections quicker. The CTA Blue Line runs from O'Hare to downtown around the clock. **Midway (MDW)** has no transatlantic flights. See our [Chicago city guide](/destinations/north-america/united-states/chicago/) for more.\n\n**Dublin Airport (DUB)** is about 6 miles north of the city center. Aer Lingus and the US Preclearance facility are in **Terminal 2**; United and American typically use Terminal 2 as well, though this can change, so check your booking. There is no rail link: the Dublin Express and Aircoach buses reach the center in about 30 to 45 minutes, and taxis wait at the official rank outside each terminal. Our [Dublin city guide](/destinations/europe/ireland/dublin/) covers where to stay."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Chicago to Dublin?",
+      "body": "Fares are usually lowest in **January, February and November**, and early March can also be good value until the surge around **St. Patrick's Day on March 17**. **June to August** is the most expensive period, when all three airlines are flying and still filling their seats, and the **Christmas** holidays are busy with family travel.\n\nIreland's weather is mild and changeable in every season. Dublin highs reach the mid-60s °F in July and August and hover around the high 40s °F in January, with rain possible any day, so pack layers and a waterproof jacket whenever you go. **May and September** offer long daylight, lighter crowds and fares below the summer peak. Winter fares can be very low on Aer Lingus, and Chicago's own snow season is the main risk to a smooth departure. See our [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) guide."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Chicago to Dublin, and what about connections?",
+      "body": "**Aer Lingus** flies year-round, usually once a day in winter and twice daily in peak summer. [United Airlines](/airlines/united-airlines/) and [American Airlines](/airlines/american-airlines/) typically add seasonal nonstops from roughly **late spring to early fall**, giving you three carriers to compare between June and August. Aer Lingus is not in a global alliance but belongs to the same group as British Airways and codeshares with several US airlines, so check which loyalty program your ticket earns in before booking.\n\nOne-stop options include **Boston** and **New York JFK** on Aer Lingus or its partners, **Newark** with United, **Philadelphia** with American and **London Heathrow** with British Airways. In winter, when the nonstop choice narrows to one flight a day, a connection via the East Coast is often the cheaper option and adds only a few hours. If London is also on your itinerary, our [Chicago to London](/flights/chicago-to-london/) guide covers the many nonstops on that route."
+    },
+    {
+      "heading": "What should first-time visitors to Dublin know?",
+      "body": "**US Preclearance** makes the trip home unusual: at Dublin's Terminal 2 you pass Irish security and then US Customs and Border Protection before boarding, so you land in Chicago as a domestic passenger and can connect or leave straight away. Arrive at Dublin Airport at least **three hours** before your flight to allow time for both checks.\n\nIreland is **not in the Schengen Area**, so time there does not count toward the 90-day Schengen limit, and no electronic travel authorization is currently required for US visitors. Ireland uses the **euro**, drives on the **left** and uses **Type G** plugs. A Leap Visitor Card covers Dublin buses, the Luas tram and DART trains. If you plan a side trip to Belfast or the Giant's Causeway, remember Northern Ireland is part of the UK and needs a UK ETA. See the [Ireland](/destinations/europe/ireland/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "tips": [
+    "Allow at least three hours at Dublin Airport for the return: you clear Irish security and then US immigration and customs before boarding.",
+    "Precleared flights from Dublin land in Chicago as domestic arrivals, so a tight connection at O'Hare is far less risky than on other European routes.",
+    "Aer Lingus departs from O'Hare's Terminal 5; United and American typically use Terminals 1 and 3, so confirm before you leave home.",
+    "In winter, choose an earlier evening departure from Chicago so a snow delay still leaves later transatlantic flights to rebook onto.",
+    "United and American usually fly this route only in summer; outside those months, compare Aer Lingus against one-stop fares via the East Coast.",
+    "Dublin Airport has no train link; the Dublin Express and Aircoach buses run frequently and the official taxi rank is outside each terminal.",
+    "Apply for a UK Electronic Travel Authorisation before you leave if you plan to cross into Northern Ireland during your trip."
+  ],
+  "entry": {
+    "summary": "Ireland is **not part of the Schengen Area** and does not currently require a visa or electronic travel authorization for US citizens on tourist or business trips. Permission to stay, normally **up to 90 days**, is granted by the immigration officer on arrival, and your passport should be valid for the whole visit. Flights home from Dublin go through **US Preclearance**, where US Customs and Border Protection inspect you before departure. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Ireland travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Ireland.html"
+      },
+      {
+        "label": "Irish Immigration Service: coming to visit Ireland",
+        "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/"
+      },
+      {
+        "label": "US Customs and Border Protection: Preclearance",
+        "url": "https://www.cbp.gov/travel/preclearance"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Chicago to Dublin?",
+      "a": "About 7 hours 30 minutes from Chicago O'Hare to Dublin and about 8 hours 45 minutes from Dublin back to Chicago, since westbound flights face jet-stream headwinds."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to Dublin?",
+      "a": "Aer Lingus flies nonstop year-round from O'Hare to Dublin. United and American Airlines typically add seasonal nonstop flights from late spring to early fall. Check current schedules, as seasonal dates change each year."
+    },
+    {
+      "q": "What is the cheapest month to fly from Chicago to Dublin?",
+      "a": "January and February are usually the cheapest months, followed by November and early March. June to August, St. Patrick's Day week and the Christmas holidays are the most expensive. Compare dates in the live search for your trip."
+    },
+    {
+      "q": "Which Chicago airport has flights to Dublin?",
+      "a": "Only Chicago O'Hare (ORD) has nonstop flights to Dublin. Aer Lingus departs from Terminal 5, the international terminal. Midway (MDW) has no transatlantic service."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Chicago to Dublin?",
+      "a": "No. US citizens can visit Ireland for tourism or business without a visa, normally for up to 90 days, and Ireland does not currently require an electronic travel authorization. Ireland is not in the Schengen Area, so Irish days do not count toward the Schengen 90-day limit."
+    },
+    {
+      "q": "What is US Preclearance at Dublin Airport?",
+      "a": "On flights to the US, you complete US Customs and Border Protection inspection at Dublin Airport before boarding. You then land in Chicago as a domestic passenger with no further immigration or customs line. Allow at least three hours at Dublin for the process."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-DUB nonstop operators (EI year-round; UA and AA seasonal) and current seasonal date ranges.",
+    "TODO-VERIFY: typical block times 450/525 minutes against current published schedules.",
+    "TODO-VERIFY: O'Hare terminal assignments for Dublin departures (Aer Lingus Terminal 5; United Terminal 1; American Terminal 3) and arrival terminals for precleared flights.",
+    "TODO-VERIFY: Dublin Airport terminal used by United and American (Terminal 2 assumed).",
+    "TODO-VERIFY: Irish Immigration Service URL (https://www.irishimmigration.ie/coming-to-visit-ireland/) still resolves.",
+    "TODO-VERIFY: Dublin Airport recommended arrival time for US Preclearance flights (three hours).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

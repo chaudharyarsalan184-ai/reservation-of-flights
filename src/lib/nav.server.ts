@@ -8,8 +8,6 @@ import {
   CITIES,
   CONTINENTS,
   DEAL_CATEGORIES,
-  DESTINATION_CITIES,
-  ORIGIN_CITIES,
   ROUTES,
   airportCityName,
   getCountry,
@@ -71,6 +69,12 @@ const DEAL_ICONS: Record<(typeof DEAL_CATEGORIES)[number]['icon'], IconName> = {
   sun: 'sun',
 };
 
+const routeLinks = (slugs: string[]): NavLink[] =>
+  slugs
+    .map((s) => ROUTES.find((r) => r.slug === s))
+    .filter((r) => r !== undefined)
+    .map((r) => ({ label: routeLabel(r), href: urls.route(r.slug), meta: `${r.fromIata}–${r.toIata}` }));
+
 export function getMegaMenus(): MegaMenu[] {
   const flights: MegaMenu = {
     id: 'flights',
@@ -86,17 +90,12 @@ export function getMegaMenus(): MegaMenu[] {
         })),
       },
       {
-        title: 'Flights from',
-        links: ORIGIN_CITIES.map((c) => ({
-          label: `Flights from ${c.name}`,
-          href: urls.fromCity(c.slug),
-        })),
+        title: 'To Europe',
+        links: routeLinks(['boston-to-london', 'miami-to-london', 'new-york-to-dublin', 'chicago-to-paris', 'san-francisco-to-london', 'washington-dc-to-london', 'new-york-to-madrid']),
       },
       {
-        title: 'Flights to',
-        links: DESTINATION_CITIES.filter((c) =>
-          ['london', 'paris', 'cancun', 'tokyo', 'dubai', 'delhi', 'rome'].includes(c.slug),
-        ).map((c) => ({ label: `Flights to ${c.name}`, href: urls.toCity(c.slug) })),
+        title: 'Asia, Latin America & US',
+        links: routeLinks(['new-york-to-tokyo', 'san-francisco-to-delhi', 'los-angeles-to-seoul', 'miami-to-cancun', 'miami-to-sao-paulo', 'los-angeles-to-san-francisco', 'chicago-to-new-york']),
       },
       {
         title: 'By airline',

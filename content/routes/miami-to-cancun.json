@@ -1,0 +1,88 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-cancun",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Miami (MIA) to Cancún (CUN) take about 1 hour 45 minutes in each direction, one of the shortest international hops from the US. American Airlines flies the route nonstop several times a day, and low-cost carriers including Frontier have also served it. Cancún stays on Eastern Standard Time all year, so the clocks match Miami in winter.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "F9"],
+    "typicalMinutes": { "outbound": 105, "return": 110 }
+  },
+  "connectingVia": ["MEX", "IAH", "DFW"],
+  "cheapestMonths": ["May", "Sep", "Oct", "Nov"],
+  "bestTimeToBook": "For most dates, booking three to eight weeks ahead is enough on this frequent route. Book two to four months ahead for Christmas and New Year, spring break (March and April) and the Thanksgiving weekend, when South Florida families and students all head to the Riviera Maya.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to Cancún?",
+      "body": "A nonstop flight from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/) to [Cancún International Airport (CUN)](/airports/cancun-international-airport-cun/) is scheduled at about **1 hour 40 minutes to 1 hour 55 minutes**, and the return is nearly identical. You spend longer in the airport than in the air, so leave plenty of time for check-in and immigration on the Miami side, where international departures can be crowded in the morning.\n\nCancún and the state of Quintana Roo use **Eastern Standard Time all year** and do not change their clocks. That means Cancún is on **the same time as Miami from November to March** and **1 hour behind Miami from March to November**.\n\nFlights leave Miami from early morning through the evening. A mid-morning departure gets you to the Hotel Zone by early afternoon, including the roughly 25-minute transfer from the airport. Compare [New York to Cancún](/flights/new-york-to-cancun/) and [Chicago to Cancún](/flights/chicago-to-cancun/) if friends are flying in from elsewhere."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Miami to Cancún?",
+      "body": "[American Airlines](/airlines/american-airlines/) dominates the route from its Miami hub, with **several nonstops a day** year-round and more in winter and spring. Low-cost **Frontier Airlines** has also flown Miami to Cancún, and Mexican carriers have operated the route at times, so check the live search for the full list on your dates.\n\nIf you are flexible on airports, **Fort Lauderdale (FLL)**, about 30 miles north of Miami, has nonstops to Cancún on Spirit, JetBlue and Southwest, and it is often cheaper. Factor in the drive or Brightline train before deciding.\n\nOne-stop itineraries rarely make sense for a flight under two hours, but on peak dates a connection through **Mexico City (MEX)** on Aeromexico, **Houston (IAH)** on United or **Dallas/Fort Worth (DFW)** on American can be cheaper than the nonstop. Travelers from the Southeast can also compare [Atlanta to Cancún](/flights/atlanta-to-cancun/)."
+    },
+    {
+      "heading": "What should you know about arriving at Cancún Airport?",
+      "body": "Cancún Airport has four terminals, and flights from Miami use **Terminal 3** (American) or **Terminal 4** depending on the airline; check your confirmation. After immigration and customs you pass through a hall of tour and timeshare sales desks; if you have booked a transfer, keep walking to the exit where your driver waits.\n\n- **Hotel Zone**: 20 to 30 minutes by road.\n- **Playa del Carmen**: about 1 hour south on the ADO bus or by shuttle.\n- **Tulum**: 1 hour 45 minutes to 2 hours; Tulum's own airport (TQO) opened in late 2023 and has some US service.\n- **Isla Mujeres and Cozumel**: ferries from Puerto Juárez and Playa del Carmen respectively.\n\nQuintana Roo charges visitors a tourism tax (**Visitax**), payable online through the official state site. On the way home, US Customs is cleared at MIA, not in Cancún. Our [Cancún city guide](/destinations/north-america/mexico/cancun/) covers beaches, cenotes and ruins; see the [Mexico country page](/destinations/north-america/mexico/) for entry rules."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Miami to Cancún?",
+      "body": "Fares are often lowest in **May**, after spring break, and from **September to early November**, after the summer vacation. These months fall within the Atlantic **hurricane season (June 1 to November 30)**, which is most active from August to October, so consider travel insurance and flexible tickets. Summer and fall are also hot and humid, with highs in the upper 80s to low 90s °F.\n\nThe priciest periods are **Christmas to New Year**, **Presidents' Day week** and **March to mid-April** for spring break and Holy Week, when Cancún is in its dry, sunny high season with highs around 82 °F. Seaweed (sargassum) can affect some beaches from roughly April to August, varying by year and location.\n\nBecause Miami and Cancún are so close, last-minute fares can still be reasonable outside the holidays. For broader tips, read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/), and see our [Miami city guide](/destinations/north-america/united-states/miami/) if you are visiting both."
+    }
+  ],
+  "tips": [
+    "Allow at least two hours at MIA before an international departure, even for a short flight; the morning bank of flights to Mexico and the Caribbean makes security and check-in lines long.",
+    "Pre-book your airport transfer or use the official taxi and shuttle counters, and walk past the timeshare and tour sellers in the arrivals hall.",
+    "Pay Quintana Roo's Visitax online through the official state website before departure to avoid queues and third-party fees.",
+    "Compare Fort Lauderdale (FLL) as well as Miami; Spirit, JetBlue and Southwest fly to Cancún from there, often at lower fares.",
+    "Pack reef-safe sunscreen, which is required at many cenotes and marine parks along the Riviera Maya.",
+    "Keep a record of your digital entry stamp or FMM details; airlines may ask for them when you check in for the flight home.",
+    "If you travel between June and November, buy travel insurance that covers hurricane disruption and keep an eye on forecasts the week before you fly."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Mexico (a passport card is valid only for land and sea crossings). No visa is needed for tourist stays; on arrival you receive a tourist entry record (**FMM**), issued digitally at Cancún for most travelers, and the officer decides how many days you may stay. Quintana Roo also charges a visitor tax (Visitax). Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Mexico National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Miami to Cancún?",
+      "a": "About 1 hour 45 minutes nonstop in each direction between Miami (MIA) and Cancún (CUN), one of the shortest international flights from the United States."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to Cancún?",
+      "a": "American Airlines flies nonstop several times a day from its Miami hub, and Frontier has also served the route. Spirit, JetBlue and Southwest fly to Cancún from nearby Fort Lauderdale (FLL)."
+    },
+    {
+      "q": "Do I need a passport to fly from Miami to Cancún?",
+      "a": "Yes. US citizens need a valid US passport book to fly to Mexico; a passport card is not accepted for air travel. No visa is needed for a tourist stay."
+    },
+    {
+      "q": "What is the cheapest month to fly from Miami to Cancún?",
+      "a": "May, September, October and early November are usually cheapest, outside spring break and the winter high season. These months overlap with hurricane season, so consider flexible tickets. Compare dates in the live search."
+    },
+    {
+      "q": "Which Cancún terminal do flights from Miami use?",
+      "a": "Flights from the US arrive at Terminal 3 or Terminal 4 depending on the airline; American typically uses Terminal 3. Check your booking confirmation before you travel."
+    },
+    {
+      "q": "When is hurricane season in Cancún?",
+      "a": "June 1 to November 30, with the highest activity from August to October. Fares are often lower then, but watch forecasts and consider travel insurance that covers weather disruption."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MIA-CUN nonstop operators: confirm American (AA) frequencies and whether Frontier (F9) currently flies MIA-CUN (remove F9 if not); check Spirit (NK), Aeromexico (AM), Volaris (Y4) and Viva Aerobus (VB) service from MIA versus FLL.",
+    "TODO-VERIFY: typical block times 105/110 minutes against current published schedules.",
+    "TODO-VERIFY: CUN terminal assignments for American (T3) and other US carriers (T3 vs T4).",
+    "TODO-VERIFY: Mexico digital FMM issuance at CUN, Visitax requirement and official payment URL, and Tulum airport (TQO) US service.",
+    "TODO-VERIFY: Hotel Zone, Playa del Carmen and Tulum transfer times from CUN.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

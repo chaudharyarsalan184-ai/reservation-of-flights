@@ -1,0 +1,93 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "houston-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Houston Bush Intercontinental (IAH) to London Heathrow (LHR) take about 9 hours 20 minutes eastbound and roughly 10 hours 20 minutes returning. British Airways and United fly the route nonstop, mostly as late-afternoon and evening departures that land in London the next morning. Energy-industry travel keeps the route busy all year.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "UA"],
+    "typicalMinutes": { "outbound": 560, "return": 620 }
+  },
+  "connectingVia": ["EWR", "ORD", "JFK", "DUB"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually lowest when booked two to five months ahead. For mid-June to August and the Christmas period, book five to six months out; steady oil-and-gas business travel means the cheapest seats on this route are limited even in off-peak months.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Houston to London?",
+      "body": "A nonstop flight from Houston to London Heathrow usually takes **9 to 9 hours 40 minutes**. The return is longer, typically **10 to 10 hours 45 minutes**, because westbound flights push against the jet stream over the Atlantic.\n\nLondon is **6 hours ahead** of Houston for most of the year. Most flights leave Bush Intercontinental between mid-afternoon and late evening and land in London between about 7 am and midday the next day. The later departures are better for sleep because they leave close to your normal bedtime. Flights home typically depart London between late morning and mid-afternoon and arrive in Houston in the afternoon or evening of the same day, the easier direction for jet lag. For advice on seats, sleep and hydration on a flight this long, see our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    },
+    {
+      "heading": "Which Houston airport do you fly from, and how do you get there?",
+      "body": "All London nonstops use **George Bush Intercontinental Airport (IAH)**, about **23 miles** north of downtown Houston. Hobby Airport (HOU), closer to the center, has no transatlantic flights. International departures at IAH typically leave from **Terminal D** for British Airways and **Terminal E** for United's long-haul flights, with the Skyway train connecting the terminals airside. Give yourself three hours for an evening departure, as international check-in and security lines peak in late afternoon.\n\nThere is no rail link to IAH. METRO's 102 bus runs from downtown to the airport in about an hour, and taxis and ride-shares take 30 to 50 minutes depending on traffic on I-45 and I-69. In London you land at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/): British Airways in **Terminal 5**, United in **Terminal 2**. The Elizabeth line is the best value into central London, reaching Paddington in about 30 minutes. See our [Houston guide](/destinations/north-america/united-states/houston/) and [London city guide](/destinations/europe/united-kingdom/london/) for more."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Houston to London?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** is the most expensive stretch, when Houston families escape the heat and humidity and British travelers head to Texas in the opposite direction. **Mid-December to early January** is also high, and Easter week can be pricey.\n\nLondon in winter is cool and gray, with highs in the 40s and 50s °F, but the theaters, museums and pubs make it a fine off-season city and hotel rates fall too. **April to May** and **September to October** combine mild weather, highs mostly in the 60s °F, with fares between the extremes. Compare dates in the live search above, and read our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) before you lock in a trip."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Houston to London, and when should you connect?",
+      "body": "[British Airways](/airlines/british-airways/) and [United Airlines](/airlines/united-airlines/) fly nonstop between Houston and Heathrow. IAH is one of United's largest hubs, and British Airways has served Houston for decades, with the energy industry providing a steady base of business travelers in both directions. Frequencies are highest in summer.\n\nA one-stop itinerary can make sense when nonstop fares are high or you want a different London airport:\n\n- **Via Newark (EWR) or Chicago (ORD)**: United hubs with many onward flights to London; see [Chicago to London](/flights/chicago-to-london/).\n- **Via New York (JFK)**: the most daily departures to London of any US airport; see [New York to London](/flights/new-york-to-london/).\n- **Via Dublin (DUB)**: Aer Lingus connections, with US preclearance on the way home.\n\nFlying from North Texas instead? See [Dallas to London](/flights/dallas-to-london/)."
+    },
+    {
+      "heading": "What should Houston travelers know before a first trip to London?",
+      "body": "US citizens need a passport valid for the whole stay and an approved **UK Electronic Travel Authorisation (ETA)**, applied for online before travel; airlines check it at check-in. No visa is needed for short visits. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) walks through what to check before you leave.\n\nLondon is built for walking and public transit, so leave the car-first habits at IAH: tap a contactless card or phone on the Tube, buses and the Elizabeth line, and daily fares are capped automatically. The currency is the pound, and tipping is modest, usually 10 to 12.5 percent in restaurants unless a service charge is already included. Pack layers and a light rain jacket in every season; London summers rarely climb above the 70s °F, and winter days sit in the 40s. With a 6-hour time difference, most people adjust within a day or two. For Scotland, Wales or the English countryside, see the [United Kingdom page](/destinations/europe/united-kingdom/)."
+    }
+  ],
+  "tips": [
+    "Fly from Bush Intercontinental (IAH), not Hobby (HOU): Hobby has no transatlantic flights, and a connection adds hours to the trip.",
+    "Allow three hours at IAH for an evening departure and confirm your terminal: British Airways and United typically use different terminals for international flights.",
+    "Pick the later evening departure if you want to sleep on board; it takes off close to bedtime and lands in London late morning.",
+    "From Heathrow, the Elizabeth line is far cheaper than Heathrow Express and runs directly to Paddington, Bond Street and Liverpool Street.",
+    "Apply for your UK ETA well before departure; it is linked to your passport and airlines will not board you without it.",
+    "Dress in layers for London: summer highs are usually in the 60s and 70s °F, and winter days hover in the 40s with frequent drizzle.",
+    "If your dates are flexible, compare one-stop fares via Newark, Chicago or Dublin; in peak summer they can be much cheaper."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the United Kingdom, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding, applied for online or through the official UK ETA app. Your passport should be valid for the whole stay. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Houston to London?",
+      "a": "About 9 hours 20 minutes from Houston Bush Intercontinental to London Heathrow and about 10 hours 20 minutes on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Houston to London?",
+      "a": "British Airways and United Airlines fly nonstop between Houston (IAH) and London Heathrow. Frequencies are highest in summer, so check the live search for exact times on your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from Houston to London?",
+      "a": "January and February are usually the cheapest months, with November and early March close behind. Mid-June to August and the Christmas holidays are the most expensive times on this route."
+    },
+    {
+      "q": "Which Houston airport has flights to London?",
+      "a": "George Bush Intercontinental (IAH), about 23 miles north of downtown, has all the nonstop London flights. Hobby Airport (HOU) has no transatlantic service. There is no rail link; METRO bus 102, taxis and ride-shares connect downtown with IAH."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from Houston to London?",
+      "a": "US citizens do not need a visa for short visits, but they must obtain a UK Electronic Travel Authorisation (ETA) online before travel. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) well ahead of your flight."
+    },
+    {
+      "q": "What is the time difference between Houston and London?",
+      "a": "London is 6 hours ahead of Houston for most of the year, and 5 hours ahead for a few weeks in March and late October or early November, when the US and UK change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: IAH-LHR nonstop operators (BA, UA) and current daily frequencies by season.",
+    "TODO-VERIFY: typical block times 560/620 minutes against current published schedules.",
+    "TODO-VERIFY: IAH terminals for British Airways (D) and United long-haul departures (E); Heathrow terminals (BA T5, UA T2).",
+    "TODO-VERIFY: METRO 102 bus route and journey time from downtown Houston to IAH.",
+    "TODO-VERIFY: UK ETA requirement, cost and application channels for US citizens.",
+    "TODO-VERIFY: Dublin US preclearance still operating for Houston-bound connections.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

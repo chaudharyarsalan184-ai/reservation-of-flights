@@ -1,0 +1,127 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "amsterdam",
+  "updated": "2026-12-03",
+  "summary": "Amsterdam is best visited from April to September, when highs range from the upper 50s to low 70s °F and tulip season peaks in April. Flights land at Amsterdam Airport Schiphol (AMS), linked to Centraal Station by direct NS trains in about 15–20 minutes, and the compact center is best covered on foot, by bike and tram.",
+  "overview": "Amsterdam, the capital of the Netherlands, is built on a web of 17th-century canals lined with narrow gabled houses, a UNESCO World Heritage Site that is remarkably intact. It is a city of bicycles, world-class museums and brown cafés, with an easygoing, English-speaking culture that makes it one of the easiest European cities for first-time visitors.\n\nThe historic center is small enough to cross on foot in half an hour. The **Museumplein** holds the Rijksmuseum, Van Gogh Museum and Stedelijk; the **Jordaan** and the **Nine Streets** are the prettiest canal neighborhoods; and De Pijp and Oost are lively residential districts with good food. Two to three days is a good first visit, with easy day trips to Haarlem, Zaanse Schans or the Keukenhof gardens in spring. See our [Netherlands guide](/destinations/europe/netherlands/) for more.",
+  "bestTimeToVisit": "**Late April to September** is the most enjoyable time, with highs from the upper 50s to low 70s °F, long evenings and café terraces spilling onto the canals. **King's Day** on April 27 turns the whole city into a street party, and **Keukenhof** tulip gardens are open roughly late March to mid-May.\n\n**July and August** are peak season: pleasant weather but the most crowds and highest hotel rates. **May, June and September** often give the best balance.\n\n**October to March** is cool, gray and often drizzly, with highs in the 40s and low 50s °F, but museums are quieter and hotels cheaper. The **Amsterdam Light Festival** brightens the canals from late November to mid-January.",
+  "climate": {
+    "source": "Approximate averages based on Royal Netherlands Meteorological Institute (KNMI) 1991–2020 climate normals for Schiphol",
+    "months": [
+      { "month": "Jan", "highF": 43, "lowF": 34, "rainyDays": 12 },
+      { "month": "Feb", "highF": 44, "lowF": 34, "rainyDays": 10 },
+      { "month": "Mar", "highF": 50, "lowF": 37, "rainyDays": 10 },
+      { "month": "Apr", "highF": 57, "lowF": 41, "rainyDays": 8 },
+      { "month": "May", "highF": 64, "lowF": 47, "rainyDays": 9 },
+      { "month": "Jun", "highF": 68, "lowF": 52, "rainyDays": 9 },
+      { "month": "Jul", "highF": 73, "lowF": 56, "rainyDays": 10 },
+      { "month": "Aug", "highF": 72, "lowF": 56, "rainyDays": 10 },
+      { "month": "Sep", "highF": 66, "lowF": 51, "rainyDays": 11 },
+      { "month": "Oct", "highF": 58, "lowF": 46, "rainyDays": 12 },
+      { "month": "Nov", "highF": 50, "lowF": 40, "rainyDays": 13 },
+      { "month": "Dec", "highF": 44, "lowF": 35, "rainyDays": 13 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Rijksmuseum",
+      "description": "The national museum of the Netherlands, with Rembrandt's The Night Watch, Vermeer's The Milkmaid and 800 years of Dutch art and history in a grand 19th-century building on Museumplein."
+    },
+    {
+      "name": "Van Gogh Museum",
+      "description": "The world's largest collection of Van Gogh's paintings, including Sunflowers and The Bedroom. Entry is by timed online ticket only, and popular slots sell out days ahead."
+    },
+    {
+      "name": "Anne Frank House",
+      "description": "The canal house on Prinsengracht where Anne Frank and her family hid from 1942 to 1944, preserved with the original secret annex. Tickets are sold only online, released six weeks in advance, and go fast."
+    },
+    {
+      "name": "Canal Ring (Grachtengordel)",
+      "description": "The UNESCO-listed ring of 17th-century canals, Herengracht, Keizersgracht and Prinsengracht, best seen on an hour-long boat cruise or on foot through the Nine Streets."
+    },
+    {
+      "name": "Jordaan",
+      "description": "Former working-class quarter west of the center, now a village-like neighborhood of narrow streets, hidden courtyards (hofjes), brown cafés and the Saturday Noordermarkt farmers' market."
+    },
+    {
+      "name": "Vondelpark",
+      "description": "Amsterdam's most popular park, a 120-acre green stretch near the museums with ponds, an open-air theater in summer and plenty of cyclists and picnickers."
+    },
+    {
+      "name": "Royal Palace and Dam Square",
+      "description": "The 17th-century former city hall on the main square, now used by the Dutch royal family for receptions and open to visitors most days. The Nieuwe Kerk next door hosts exhibitions."
+    },
+    {
+      "name": "Albert Cuyp Market and De Pijp",
+      "description": "The city's biggest daily street market, open Monday to Saturday, with stroopwafels, cheese, fish and flowers, in the lively De Pijp neighborhood south of the center."
+    }
+  ],
+  "gettingAround": "**Walking and cycling** are the best ways to see Amsterdam; the center is flat and small. **GVB** trams, buses, ferries and a short Metro network cover everything else, and you can tap in and out with a contactless bank card or buy a GVB day pass.\n\n- **From AMS:** NS trains run from the station directly beneath Schiphol Plaza to **Amsterdam Centraal** every 10–15 minutes, taking about 15–20 minutes; tap a contactless card or buy a ticket at the yellow machines. Trains also serve Amsterdam Zuid and RAI, handy for hotels in the south. Taxis take 25–45 minutes and cost roughly €50–70. Bus 397 (Amsterdam Airport Express) runs to Museumplein and Leidseplein.\n- **Trams** 2 and 12 link Centraal with the museum quarter; tram 2 passes most of the canal ring.\n- **Free ferries** cross the IJ behind Centraal Station to Amsterdam-Noord and the NDSM wharf.\n- **Bike rental** is widely available; stick to bike lanes, signal turns and lock your bike every time.\n- **Taxis** are expensive; Uber and the official TCA taxis both operate. Cars are discouraged in the center and parking is costly.",
+  "costs": [
+    {
+      "item": "GVB tram, bus or Metro one-hour ticket",
+      "cost": "About €3.40 ($3.75) (estimate)"
+    },
+    {
+      "item": "Train from Schiphol to Amsterdam Centraal, one way",
+      "cost": "About €5–6 ($5.50–6.50) (estimate)"
+    },
+    {
+      "item": "Rijksmuseum adult ticket",
+      "cost": "About €22–25 ($24–27) (estimate)"
+    },
+    {
+      "item": "Café lunch (soup or sandwich with a drink)",
+      "cost": "About €12–18 ($13–20) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel in the center, per night",
+      "cost": "About €180–320 ($200–350) plus 12.5% city tourist tax (estimate)"
+    },
+    {
+      "item": "One-hour canal cruise",
+      "cost": "About €18–25 ($20–27) (estimate)"
+    }
+  ],
+  "tips": [
+    "Book the Anne Frank House, Van Gogh Museum and Rijksmuseum online before you travel; the Anne Frank House releases tickets six weeks ahead and sells out within hours.",
+    "Amsterdam charges one of Europe's highest tourist taxes, a percentage of the room rate (12.5% as of 2024) added at checkout, so compare total prices when booking.",
+    "Watch for bikes: never walk in the red-paved bike lanes, look both ways before crossing, and listen for bells. Cyclists have priority and move fast.",
+    "Pickpockets work Centraal Station, busy trams and the Red Light District. Keep phones out of back pockets and bags zipped.",
+    "Many shops, cafés and even some museums are card-only or do not accept cash, while a few smaller stores take only Dutch debit cards. Carry a Visa or Mastercard and a little cash.",
+    "Smoking cannabis on the street is banned in the old center and public drinking is fined. Tipping is modest; rounding up or 5–10% in restaurants is normal."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Amsterdam?",
+      "a": "May, June and September offer mild weather in the 60s °F with fewer crowds than July and August. Visit in mid-April for tulips at Keukenhof and the King's Day celebrations on April 27."
+    },
+    {
+      "q": "How do I get from Schiphol Airport to central Amsterdam?",
+      "a": "Take an NS train from the station under the terminal to Amsterdam Centraal; trains leave every 10–15 minutes and take about 15–20 minutes. Tap in with a contactless card. Taxis take 25–45 minutes and cost roughly €50–70."
+    },
+    {
+      "q": "Which US cities have nonstop flights to Amsterdam?",
+      "a": "Amsterdam is KLM's hub and a major Delta gateway, with nonstops from [New York](/flights/new-york-to-amsterdam/) and many other US cities including Atlanta, Boston, Chicago, Detroit, Los Angeles, Minneapolis, San Francisco and Washington, DC. United and JetBlue also serve AMS. See [all flights](/flights/) and our [Delta Air Lines guide](/airlines/delta-air-lines/)."
+    },
+    {
+      "q": "How many days do you need in Amsterdam?",
+      "a": "Two days covers the main museums, a canal cruise and the Jordaan. Three days lets you add a day trip to Haarlem, Zaanse Schans or Keukenhof, or a slower afternoon in De Pijp and Oost."
+    },
+    {
+      "q": "Do US citizens need a visa for the Netherlands?",
+      "a": "No visa is needed for tourist stays of up to 90 days in any 180-day period in the Schengen Area, but your passport should be valid for at least three months beyond your departure. Check the official source before you fly and see our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    },
+    {
+      "q": "Is Amsterdam walkable or do I need a bike?",
+      "a": "You can see nearly everything on foot; the center is about two miles across. Renting a bike is fun for Vondelpark, Amsterdam-Noord or the countryside, but confident cycling is needed in busy traffic."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against KNMI 1991–2020 normals for Schiphol.",
+    "TODO-VERIFY: NS Schiphol–Centraal fare and frequency; GVB one-hour fare; taxi fare range; bus 397 route.",
+    "TODO-VERIFY: Amsterdam tourist tax rate (12.5% of room rate) for the current year.",
+    "TODO-VERIFY: Rijksmuseum ticket price; Anne Frank House ticket release schedule (six weeks ahead).",
+    "TODO-VERIFY: Keukenhof opening dates; cannabis street-smoking ban zone; list of US cities with nonstop AMS service and airlines."
+  ]
+}

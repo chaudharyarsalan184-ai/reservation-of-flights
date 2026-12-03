@@ -1,0 +1,91 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-dublin",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Dublin (DUB) take about 6 hours 40 minutes eastbound and roughly 7 hours 45 minutes on the way back. Aer Lingus, Delta and JetBlue fly the route nonstop, mostly overnight, landing in Dublin early morning. Flying home, you clear US immigration at Dublin's US Preclearance facility before boarding.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["EI", "DL", "B6"],
+    "typicalMinutes": { "outbound": 400, "return": 465 }
+  },
+  "connectingVia": ["LHR", "KEF", "BOS"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book four to six months ahead for June to August, the week around St. Patrick's Day (March 17) and the Christmas holidays, when Irish-American family travel fills flights quickly.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Dublin?",
+      "body": "A nonstop flight from New York to Dublin takes about **6 hours 30 minutes to 6 hours 50 minutes**. Coming home takes longer, typically **7 hours 30 minutes to 8 hours**, because westbound flights push against the jet stream over the North Atlantic. Dublin is one of the shortest transatlantic hops from the US East Coast, which is one reason it is so popular as a first stop in Europe.\n\nDublin is **5 hours ahead** of New York for most of the year. Most departures leave JFK between about 5 pm and 11 pm and land in Dublin between roughly 5 am and 11 am the next day. Aer Lingus also usually offers a daytime flight that leaves New York in the morning and arrives in the evening, which some travelers find easier for jet lag. Return flights generally leave Dublin between late morning and mid-afternoon and land at JFK in the afternoon or early evening. For more on coping with the overnight pattern, read our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Dublin?",
+      "body": "**Aer Lingus**, Ireland's flag carrier, has the most flights, with several daily departures from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/) in peak season. **[Delta](/airlines/delta-air-lines/)** flies the route year-round, and **[JetBlue](/airlines/jetblue/)** added a seasonal nonstop from JFK with its Mint business class on board.\n\nFrom the New York area you also have **United** nonstops from Newark (EWR), and Aer Lingus serves Newark as well. Compare JFK and Newark on the same dates: the two airports often price very differently, and Newark can be the quicker trip if you live in New Jersey.\n\nIf you connect, the most common one-stop options go through **London Heathrow** with British Airways, **Reykjavik (KEF)** with Icelandair, or **Boston** on a domestic leg followed by the shorter [Boston to Dublin](/flights/boston-to-dublin/) flight. See also [Chicago to Dublin](/flights/chicago-to-dublin/) if you are starting in the Midwest."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Dublin?",
+      "body": "All New York nonstops use **JFK** and **Dublin Airport (DUB)**, Ireland's main international gateway. Dublin has two terminals: Aer Lingus and the US airlines use **Terminal 2**, which also houses the US Preclearance facility, while Terminal 1 handles Ryanair and most other European carriers. Check your terminal before you head to the airport for the flight home.\n\nDublin Airport is about 6 miles north of the city center and has **no rail link**, so most visitors take a bus or taxi. The Dublin Express and Aircoach services run frequently to the city center and take roughly 30 to 45 minutes depending on traffic; Dublin Bus routes are slower but cheaper. Taxis are plentiful outside both terminals.\n\nPlan your stay with our [Dublin city guide](/destinations/europe/ireland/dublin/), and if you are continuing on, Dublin is a convenient base for the rest of [Ireland](/destinations/europe/ireland/) by train, bus or rental car."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Dublin?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, when the weather is cool and damp and demand is quietest. **June, July and August** are the most expensive months, with long days and highs in the mid-60s °F, and prices also jump around **St. Patrick's Day** in mid-March and during the **Christmas and New Year** period.\n\nFor a good balance of weather and price, aim for **late April to May** or **September to early October**: temperatures are mild, days are long and the summer crowds have thinned. Dublin can be rainy in any month, so pack a light waterproof jacket whatever your dates.\n\nMidweek departures tend to be cheaper than Friday and Sunday flights, and fares on this route move daily, so compare dates in the live search above. For more booking strategies, see [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What is US Preclearance at Dublin Airport, and how does it work?",
+      "body": "Dublin is one of a handful of airports outside the US where travelers **clear US Customs and Border Protection before boarding**. On your flight home, after Irish security you go through US immigration and customs checks in Terminal 2, then board a flight that lands at JFK as if it were a domestic arrival. You walk straight to baggage claim and out of the terminal, skipping the long immigration lines after an international arrival.\n\nThe trade-off is time at the Dublin end. Airlines generally recommend arriving **at least 3 hours before** a US-bound departure, because you pass through two sets of checks. Bring your passport, and if you are not a US citizen make sure your ESTA or visa is in order, since the US officer in Dublin applies the same rules as one at JFK.\n\nIreland is also **not in the Schengen Area**, so the 90-day Schengen clock does not run while you are there, and it shares a Common Travel Area with the UK. Review our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you go."
+    }
+  ],
+  "tips": [
+    "Pick an evening departure, sleep as much as you can on board and stay awake until local bedtime on arrival to beat the 5-hour time difference.",
+    "Arrive at Dublin Airport at least 3 hours before your flight home: US Preclearance adds a second set of checks before boarding.",
+    "Dublin Airport has no train; the Dublin Express and Aircoach buses are the easiest way into the city and run from both terminals.",
+    "Compare JFK with Newark (EWR): United and Aer Lingus both fly from Newark, and fares between the two airports can differ a lot on the same day.",
+    "Ireland uses the euro and Type G plugs (the same as the UK), so bring an adapter for US devices.",
+    "Rent a car only if you plan to tour the countryside; Dublin itself is compact, parking is expensive and driving is on the left.",
+    "Check whether your fare includes a checked bag, since basic economy fares on transatlantic routes often charge extra."
+  ],
+  "entry": {
+    "summary": "US citizens can visit **Ireland without a visa for up to 90 days** for tourism or business; an immigration officer stamps your passport on arrival and sets the permitted stay. Ireland is **not part of the Schengen Area**, so EU systems such as EES and ETIAS do not apply to Ireland itself. Your passport should be valid for the whole stay, and airlines may insist on six months' validity. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Ireland travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Ireland.html"
+      },
+      {
+        "label": "Irish Immigration Service: visiting Ireland",
+        "url": "https://www.irishimmigration.ie/coming-to-visit-ireland/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Dublin?",
+      "a": "About 6 hours 40 minutes from New York to Dublin and roughly 7 hours 45 minutes from Dublin back to New York. Westbound flights are longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Dublin?",
+      "a": "Aer Lingus, Delta and JetBlue fly nonstop from JFK; JetBlue's service is seasonal. United and Aer Lingus also fly nonstop from Newark (EWR). Frequencies change by season, so check the live search for your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Dublin?",
+      "a": "January and February are usually the cheapest months, followed by early March and November. Summer, St. Patrick's Day week and Christmas are the most expensive times to fly."
+    },
+    {
+      "q": "Which airport do flights from New York to Dublin use?",
+      "a": "Nonstops from New York use JFK and Dublin Airport (DUB), Ireland's main international airport. Aer Lingus and the US airlines operate from Terminal 2 at Dublin, which also houses US Preclearance for the flight home."
+    },
+    {
+      "q": "Do US citizens need a visa or ETIAS for Ireland?",
+      "a": "No. US citizens can visit Ireland for up to 90 days without a visa, and because Ireland is not in the Schengen Area, the EU's ETIAS and Entry/Exit System do not apply there. Always confirm current rules on the official government sites before you travel."
+    },
+    {
+      "q": "What is the time difference between New York and Dublin?",
+      "a": "Dublin is 5 hours ahead of New York for most of the year, and 4 hours ahead for a few weeks in spring and fall when the US and Europe change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-DUB nonstop operators (EI, DL, B6) and whether JetBlue's service is seasonal or year-round; check whether American Airlines currently flies JFK-DUB.",
+    "TODO-VERIFY: typical block times 400/465 minutes against current published schedules.",
+    "TODO-VERIFY: Dublin Airport terminal assignments (Aer Lingus, Delta and JetBlue in Terminal 2; Preclearance location) and the 3-hour arrival recommendation.",
+    "TODO-VERIFY: exact Irish Immigration Service URL for visitor rules and the current passport validity guidance.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

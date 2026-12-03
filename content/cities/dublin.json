@@ -1,0 +1,127 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "dublin",
+  "updated": "2026-12-03",
+  "summary": "Dublin is best visited from May to September, when highs reach the 60s °F and days are long, though rain is possible year-round. Flights land at Dublin Airport (DUB), linked to the city center in 25–40 minutes by the Dublin Express and Aircoach buses, and the compact center is easily explored on foot, by tram and bus.",
+  "overview": "Dublin, the capital of Ireland, sits on the east coast where the River Liffey meets Dublin Bay. It is a friendly, literary city of Georgian squares, historic pubs and a university campus in the heart of town, and it is the shortest transatlantic hop from the US East Coast, which makes it a popular first stop in Europe.\n\nMost sights lie within a mile or so of O'Connell Bridge: **Trinity College** and Grafton Street on the south bank, the cathedrals and Guinness Storehouse a little west, and the museums around Merrion Square. Two to three days covers the city comfortably, with a day trip to the Wicklow Mountains, Howth or Glendalough. Many US travelers also use Dublin as a base before driving to the west coast. See our [Ireland guide](/destinations/europe/ireland/) for the wider country.",
+  "bestTimeToVisit": "**May to September** is the most pleasant period, with highs in the 60s °F, very long evenings in June and July, and festival season in full swing. It is also the busiest and most expensive time, so book hotels early.\n\n**March** is dominated by **St. Patrick's Festival** around March 17, when the city is lively but accommodation sells out months ahead. **April and October** are quieter shoulder months with cool, changeable weather.\n\n**November to February** is gray and damp, with highs in the upper 40s °F and short days, but hotel rates drop and pubs, museums and theaters are at their coziest. Rain is possible in any month, so pack a waterproof layer whenever you go.",
+  "climate": {
+    "source": "Approximate averages based on Met Éireann 1991–2020 climate normals for Dublin Airport",
+    "months": [
+      { "month": "Jan", "highF": 47, "lowF": 37, "rainyDays": 13 },
+      { "month": "Feb", "highF": 47, "lowF": 37, "rainyDays": 10 },
+      { "month": "Mar", "highF": 51, "lowF": 38, "rainyDays": 11 },
+      { "month": "Apr", "highF": 55, "lowF": 41, "rainyDays": 10 },
+      { "month": "May", "highF": 60, "lowF": 45, "rainyDays": 11 },
+      { "month": "Jun", "highF": 65, "lowF": 50, "rainyDays": 10 },
+      { "month": "Jul", "highF": 68, "lowF": 54, "rainyDays": 10 },
+      { "month": "Aug", "highF": 67, "lowF": 53, "rainyDays": 11 },
+      { "month": "Sep", "highF": 64, "lowF": 50, "rainyDays": 10 },
+      { "month": "Oct", "highF": 57, "lowF": 46, "rainyDays": 12 },
+      { "month": "Nov", "highF": 51, "lowF": 41, "rainyDays": 12 },
+      { "month": "Dec", "highF": 47, "lowF": 37, "rainyDays": 13 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Trinity College and the Book of Kells",
+      "description": "Ireland's oldest university, founded in 1592, with the 9th-century illuminated Book of Kells and the barrel-vaulted Long Room library. Timed tickets sell out in summer, so book online ahead."
+    },
+    {
+      "name": "Guinness Storehouse",
+      "description": "A seven-story visitor experience at the St. James's Gate brewery ending with a pint in the Gravity Bar, which has 360-degree views over the city. It is Ireland's most visited paid attraction."
+    },
+    {
+      "name": "Kilmainham Gaol",
+      "description": "The former prison where leaders of the 1916 Easter Rising were held and executed. Guided tours are excellent but capacity is limited, so reserve several weeks ahead."
+    },
+    {
+      "name": "National Museum of Ireland – Archaeology",
+      "description": "Free museum on Kildare Street with Bronze Age gold, Viking finds and remarkably preserved Iron Age bog bodies."
+    },
+    {
+      "name": "Dublin Castle and the Chester Beatty",
+      "description": "The seat of British rule in Ireland until 1922, with state apartments open for tours, and in its gardens the free Chester Beatty museum of manuscripts and art from Asia, the Middle East and Europe."
+    },
+    {
+      "name": "St. Patrick's Cathedral and Christ Church Cathedral",
+      "description": "Two medieval cathedrals a short walk apart. St. Patrick's is Ireland's largest church and the burial place of Jonathan Swift; Christ Church has a crypt dating from the 12th century."
+    },
+    {
+      "name": "Temple Bar",
+      "description": "Cobbled quarter of pubs, galleries and weekend markets on the south bank of the Liffey. Lively at night but touristy and pricey; locals often head to pubs a few streets away."
+    },
+    {
+      "name": "Phoenix Park",
+      "description": "One of Europe's largest enclosed city parks, home to a herd of wild fallow deer, Dublin Zoo and the residence of the Irish president. Rent a bike to cover its 1,750 acres."
+    }
+  ],
+  "gettingAround": "Central Dublin is **compact and walkable**: most sights sit within 20–30 minutes on foot of O'Connell Bridge. Public transport is run by Dublin Bus, the two-line **Luas** tram and the **DART** coastal train, all usable with a **Leap Card** or, on buses and Luas, a contactless bank card.\n\n- **From DUB:** there is no rail link. The **Dublin Express** and **Aircoach** buses run from both terminals to the city center in about 25–40 minutes, 24 hours a day on the main routes. Dublin Bus route 16 and the regional 41 are cheaper but slower. Taxis take 25–45 minutes depending on traffic and cost roughly €25–35.\n- **Leap Visitor Card:** unlimited travel on bus, Luas and DART for 1, 3 or 7 days, sold at the airport.\n- **Luas** Green Line runs through the center from St. Stephen's Green; Red Line links Heuston station, Smithfield and the docklands.\n- **DART** trains along the bay reach Howth and Dún Laoghaire in 25–30 minutes.\n- **Taxis** are metered and plentiful; the Free Now app is widely used.",
+  "costs": [
+    {
+      "item": "Bus or Luas single fare with Leap Card",
+      "cost": "About €2 ($2.20) (estimate)"
+    },
+    {
+      "item": "Dublin Express or Aircoach, airport to center, one way",
+      "cost": "About €7–9 ($8–10) (estimate)"
+    },
+    {
+      "item": "Pint of Guinness in a city-center pub",
+      "cost": "About €6–7.50 ($6.50–8) (estimate)"
+    },
+    {
+      "item": "Pub lunch or casual dinner for one",
+      "cost": "About €15–28 ($16–31) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel in the center, per night",
+      "cost": "About €160–300 ($175–330) (estimate); Dublin hotels are among Europe's priciest"
+    },
+    {
+      "item": "Guinness Storehouse adult ticket",
+      "cost": "About €26–30 ($28–33) depending on time slot (estimate)"
+    }
+  ],
+  "tips": [
+    "Dublin Airport has US Customs and Border Protection preclearance, so you clear US immigration before boarding your flight home. Allow at least three hours at the airport on the way back.",
+    "Ireland uses the euro, not the pound. Only Northern Ireland (including Belfast) uses sterling, which matters if you take a day trip north.",
+    "Book Trinity College's Book of Kells, Kilmainham Gaol and the Guinness Storehouse online in advance; summer slots sell out days or weeks ahead.",
+    "Dublin hotels are expensive and sell out around rugby weekends, big concerts and St. Patrick's Festival. Book early or consider staying in Drumcondra, Rathmines or near the DART.",
+    "Keep phones and bags close on O'Connell Street, in Temple Bar at night and on crowded Luas trams, where pickpocketing and phone-snatching occur.",
+    "Tipping is low-key: around 10% in sit-down restaurants if service is not included, and nothing is expected at the pub bar."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Dublin?",
+      "a": "June, July and early September are usually the best balance of long days, highs in the mid-60s °F and festivals. May and late September are a little quieter and cheaper with similar weather."
+    },
+    {
+      "q": "How do I get from Dublin Airport to the city center?",
+      "a": "Take the Dublin Express or Aircoach bus from outside either terminal; both reach the center in about 25–40 minutes. Taxis take a similar time and cost roughly €25–35. There is no train or tram from the airport."
+    },
+    {
+      "q": "Which US cities have nonstop flights to Dublin?",
+      "a": "Dublin has nonstop service from many US gateways, including [New York](/flights/new-york-to-dublin/), [Boston](/flights/boston-to-dublin/) and [Chicago](/flights/chicago-to-dublin/), with Aer Lingus, Delta, United and American among the airlines. Flights from the East Coast take around 6.5–7 hours eastbound. See [all flights](/flights/)."
+    },
+    {
+      "q": "How many days do you need in Dublin?",
+      "a": "Two full days covers Trinity College, the Guinness Storehouse, Kilmainham Gaol and the main museums. Add a third day for Howth or the Wicklow Mountains, or more if Dublin is your base for exploring Ireland."
+    },
+    {
+      "q": "Do US citizens need a visa for Ireland?",
+      "a": "US citizens do not need a visa for tourist visits of up to 90 days; Ireland is not part of the Schengen Area and keeps its own border rules. Check the official source before traveling and see our [Ireland guide](/destinations/europe/ireland/) and [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    },
+    {
+      "q": "Is Dublin expensive?",
+      "a": "Yes, Dublin is one of the pricier capitals in Western Europe, especially for hotels and drinks. Free museums, the Leap Visitor Card and lunch specials help keep costs down."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against Met Éireann 1991–2020 normals for Dublin Airport.",
+    "TODO-VERIFY: Dublin Express and Aircoach fares and journey times; DUB taxi fare range; Leap Card bus/Luas fare.",
+    "TODO-VERIFY: Guinness Storehouse ticket price; Book of Kells and Kilmainham Gaol booking lead times.",
+    "TODO-VERIFY: hotel and dining cost estimates; current list of US airlines/cities with nonstop DUB service.",
+    "TODO-VERIFY: US preclearance still operating at DUB and recommended arrival time."
+  ]
+}

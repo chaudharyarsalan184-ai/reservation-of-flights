@@ -1,0 +1,92 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-tel-aviv",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Tel Aviv (TLV) take about 10 hours 30 minutes eastbound and roughly 12 hours returning. El Al and Delta fly the route nonstop from JFK, and United flies nonstop from Newark (EWR). Most departures are overnight, landing at Ben Gurion the next afternoon. US visitors now need an ETA-IL authorization before flying.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["LY", "DL"],
+    "typicalMinutes": { "outbound": 630, "return": 720 }
+  },
+  "connectingVia": ["ATH", "IST", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book four to six months ahead for the Jewish holidays, especially Passover, Rosh Hashanah and Sukkot, and for June to August, when family and student travel fills every seat.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Tel Aviv?",
+      "body": "A nonstop flight from New York to Tel Aviv takes about **10 hours 15 minutes to 10 hours 45 minutes**, the longest of the popular New York routes to the Mediterranean. The return is longer, typically **11 hours 45 minutes to 12 hours 30 minutes**, because westbound flights fly against the jet stream and routings can be longer.\n\nTel Aviv is **7 hours ahead** of New York for most of the year. Most departures leave JFK in the late evening and land at Ben Gurion between about 3 pm and 6 pm the next day; El Al also usually offers a daytime departure that lands early the following morning. Flights home mostly leave Tel Aviv around midday or late at night and arrive at JFK in the late afternoon or early morning, the same calendar day thanks to the time difference.\n\nWith more than ten hours in the air, this is a true long-haul: read our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) for seat, sleep and hydration tips."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Tel Aviv?",
+      "body": "**El Al**, Israel's national airline, operates the most flights from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/), with several daily departures and the route's largest aircraft, and it is the only carrier that has flown throughout recent periods of regional tension. **[Delta](/airlines/delta-air-lines/)** flies nonstop from JFK, and **[United](/airlines/united-airlines/)** flies nonstop from **Newark (EWR)**; El Al serves Newark as well. US airlines have **suspended and resumed service several times since 2023**, so check current schedules close to your dates and consider flexible fares.\n\nEl Al does not fly on **Shabbat** (Friday evening to Saturday evening) or on major Jewish holidays, so Friday and Saturday departures are mostly limited to Delta and United.\n\nIf you connect, common one-stop options go through **Athens** with Aegean, **Istanbul** with Turkish Airlines, or **London Heathrow** with British Airways or Virgin Atlantic. For another destination in the region, see our [New York to Dubai](/flights/new-york-to-dubai/) guide."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Tel Aviv?",
+      "body": "New York nonstops use **JFK** and **Ben Gurion Airport (TLV)**, Israel's main international airport, about 12 miles southeast of Tel Aviv near the city of Lod. International flights use **Terminal 3**; Terminal 1 handles domestic and some low-cost European flights. Security is thorough in both directions: expect questions from security staff before check-in on the way home and arrive **at least 3 hours before** departure.\n\nThe **Israel Railways** station beneath Terminal 3 has frequent trains to Tel Aviv's HaHagana, HaShalom and Savidor Center stations in about 15 to 20 minutes, and onward to Haifa and Jerusalem. Trains and most public transport **do not run on Shabbat**, from Friday afternoon until Saturday evening, when taxis and the Gett app are the main options. Official taxis wait outside Terminal 3 with set fares to the city.\n\nPlan your stay with our [Tel Aviv city guide](/destinations/asia/israel/tel-aviv/), and for Jerusalem, the Dead Sea and the Galilee, see our [Israel](/destinations/asia/israel/) page."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Tel Aviv?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Tel Aviv is cool and sometimes rainy, with highs in the 60s °F, and the holiday rush has passed. The most expensive periods follow the **Jewish calendar**: Passover in spring, Rosh Hashanah and Sukkot in September or October, and Hanukkah in December, when diaspora families travel home. **June to August** is also expensive and hot, with highs in the upper 80s °F and high humidity.\n\nThe best value is often **late October to November** and **late February to March**, outside the holidays, when the weather is pleasant for the beach and sightseeing. Because the holiday dates shift each year, check them before you fix your travel dates.\n\nFares on this route are also sensitive to the security situation and to airlines suspending or resuming service, so prices can move sharply. Compare dates in the live search above, and read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) for more."
+    },
+    {
+      "heading": "What do US travelers need to enter Israel?",
+      "body": "US citizens do not need a visa for visits of up to 90 days, but since 2025 Israel requires most visa-exempt visitors, including Americans, to obtain an **ETA-IL (Electronic Travel Authorization)** online **before departure**. Apply on the official Population and Immigration Authority website, allow a few days for approval, and keep the confirmation with your passport; airlines may deny boarding without it. The authorization is valid for multiple entries over two years, as long as your passport remains valid. See the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nOn arrival, Israel no longer stamps passports; you receive a small **blue entry card** that you must keep until departure, as hotels and car rental agencies may ask for it. Your passport should be valid for at least six months beyond your arrival date.\n\nIsrael uses the shekel and Type C/H plugs. Cards are accepted almost everywhere, and English is widely spoken. Because conditions in the region can change quickly, review the US State Department's travel advisory before you book and again before you fly."
+    }
+  ],
+  "tips": [
+    "Apply for your ETA-IL online as soon as you book; airlines may refuse boarding without an approved authorization.",
+    "Arrive at Ben Gurion at least 3 hours before your flight home; security questioning before check-in is routine and can take time.",
+    "El Al does not fly on Shabbat or major Jewish holidays, so Friday and Saturday departures are mostly limited to Delta and United.",
+    "Trains and most buses stop running from Friday afternoon until Saturday evening; plan Shabbat arrivals around taxis or the Gett app.",
+    "Keep the blue entry card you receive on arrival; hotels and rental companies may ask to see it, and you need it when you leave.",
+    "Check the US State Department travel advisory for Israel before booking and consider flexible fares, since airlines have suspended and resumed flights at short notice.",
+    "Compare JFK and Newark on the same dates, since United and El Al both fly nonstop from Newark."
+  ],
+  "entry": {
+    "summary": "US citizens can visit **Israel without a visa for up to 90 days**, but most now need an approved **ETA-IL (Electronic Travel Authorization)** before boarding, applied for online through Israel's Population and Immigration Authority. Your passport should be valid for at least six months beyond arrival, and travelers receive an electronic entry card instead of a passport stamp. Security conditions can change quickly, so check the State Department advisory and the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Israel, the West Bank and Gaza travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/IsraeltheWestBankandGaza.html"
+      },
+      {
+        "label": "Israel Population and Immigration Authority: ETA-IL application",
+        "url": "https://israel-entry.piba.gov.il/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Tel Aviv?",
+      "a": "About 10 hours 30 minutes from New York to Tel Aviv and roughly 12 hours from Tel Aviv back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Tel Aviv?",
+      "a": "El Al and Delta fly nonstop from JFK, and United and El Al fly nonstop from Newark (EWR). US airlines have paused and resumed the route several times since 2023, so confirm schedules close to your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Tel Aviv?",
+      "a": "January and February are usually the cheapest months, followed by March and November, provided you avoid the Jewish holidays. Passover, Rosh Hashanah, Sukkot and summer are the most expensive times to fly."
+    },
+    {
+      "q": "Which airport do flights from New York to Tel Aviv use?",
+      "a": "All nonstops land at Ben Gurion Airport (TLV), Terminal 3, about 12 miles from Tel Aviv. Trains from beneath the terminal reach central Tel Aviv in about 15 to 20 minutes, except on Shabbat, when taxis are the main option."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA for Israel?",
+      "a": "No visa is needed for stays of up to 90 days, but US citizens must obtain an ETA-IL electronic travel authorization online before departure. Apply a few days ahead on the official Population and Immigration Authority site and carry the confirmation."
+    },
+    {
+      "q": "What is the time difference between New York and Tel Aviv?",
+      "a": "Tel Aviv is 7 hours ahead of New York for most of the year. The gap shifts by an hour for a few weeks in spring and fall because Israel and the US change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-TLV nonstop operators (LY, DL): confirm Delta is currently operating, whether American Airlines has resumed JFK-TLV, and that United flies only from Newark.",
+    "TODO-VERIFY: typical block times 630/720 minutes against current published schedules.",
+    "TODO-VERIFY: ETA-IL rules for US citizens (mandatory since 2025, two-year validity, fee) and the official application URL israel-entry.piba.gov.il.",
+    "TODO-VERIFY: Ben Gurion Terminal 3 train journey times to Tel Aviv stations and current fixed taxi fares.",
+    "TODO-VERIFY: current US State Department travel advisory level for Israel.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

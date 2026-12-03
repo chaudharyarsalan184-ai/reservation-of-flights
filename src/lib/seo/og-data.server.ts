@@ -65,17 +65,10 @@ export function ogDataFor(segments: string[]): OgData | null {
   if (first === 'flights' && second) {
     const page = resolveFlightsSlug(second);
     if (!page) return null;
-    if (page.kind === 'route') {
-      return {
-        eyebrow: `${page.route.fromIata} → ${page.route.toIata}`,
-        title: `Flights from ${page.from.name} to ${page.to.name}`,
-        subtitle: 'Flight time, airlines, fares and tips',
-      };
-    }
     return {
-      eyebrow: 'Flights',
-      title: `Cheap flights ${page.kind === 'from' ? 'from' : 'to'} ${page.city.name}`,
-      subtitle: `${page.routes.length} popular route${page.routes.length > 1 ? 's' : ''}`,
+      eyebrow: `${page.route.fromIata} → ${page.route.toIata}`,
+      title: `Flights from ${page.from.name} to ${page.to.name}`,
+      subtitle: 'Deals, flight time, airlines and tips',
     };
   }
   if (first === 'airports' && second) {

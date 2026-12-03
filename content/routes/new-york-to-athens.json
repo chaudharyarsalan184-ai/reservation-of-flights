@@ -1,0 +1,95 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-athens",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Athens (ATH) take about 9 hours 30 minutes eastbound and roughly 10 hours 45 minutes returning. Delta and American Airlines fly the route nonstop, with far more flights from spring to fall; United and Emirates fly nonstop from Newark (EWR). Departures are overnight, landing in Athens around midday.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["DL", "AA"],
+    "typicalMinutes": { "outbound": 570, "return": 645 }
+  },
+  "connectingVia": ["LHR", "FCO", "CDG", "AMS"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book five to seven months ahead for June to early September, when nonstop seats sell out quickly, and for Greek Orthodox Easter, when many Greek-Americans fly home.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Athens?",
+      "body": "A nonstop flight from New York to Athens takes about **9 hours 15 minutes to 9 hours 45 minutes**, making it one of the longest European nonstops from JFK. The return is longer still, typically **10 hours 30 minutes to 11 hours**, because westbound flights fly against the jet stream.\n\nAthens is **7 hours ahead** of New York for most of the year, an hour more than Western Europe. Most departures leave JFK between about 4 pm and 7 pm and land in Athens between roughly 9 am and 1 pm the next day. Flights home generally leave Athens in the late morning or around midday and, thanks to the time difference, land at JFK in the mid-afternoon or evening of the same day.\n\nBecause the flight is long and arrives at midday, resist the urge to nap on arrival; a walk in the sun and an early night work far better. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has more tips."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Athens?",
+      "body": "**[Delta](/airlines/delta-air-lines/)** is the main operator from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/), with daily flights in summer and a reduced schedule, or a seasonal pause, in winter. **[American Airlines](/airlines/american-airlines/)** flies a **seasonal** nonstop from JFK, typically from spring through October. Low-fare carrier Norse Atlantic has also operated summer flights between JFK and Athens in recent years.\n\nFrom the New York area, **[United](/airlines/united-airlines/)** flies nonstop from **Newark (EWR)**, and **[Emirates](/airlines/emirates/)** flies Newark to Athens as the first leg of its Dubai service, which you can book as a stand-alone transatlantic flight.\n\nIn winter, when nonstops are scarce, one-stop itineraries through **London Heathrow**, **Rome**, **Paris** or **Amsterdam** are often the best choice and can be cheaper even in summer. If Rome appeals as a stop, see our [New York to Rome](/flights/new-york-to-rome/) guide."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Athens?",
+      "body": "New York nonstops use **JFK** and **Athens International Airport Eleftherios Venizelos (ATH)**, Greece's main gateway. Athens has a **single main terminal**, so finding your gate and connecting to island flights with Aegean, Olympic or Sky Express is straightforward. Allow time for passport control, which can be slow when several transatlantic flights land together on summer mornings.\n\nThe airport is about 20 miles east of the center. **Metro Line 3** runs directly to Syntagma and Monastiraki in about 40 minutes, with trains every 30 minutes or so. The **X95 express bus** to Syntagma runs around the clock and takes 45 to 60 minutes, and the **suburban railway** connects to Piraeus and the northern suburbs. Taxis charge a fixed fare to the center by day, with a higher night rate.\n\nPlan your stay with our [Athens city guide](/destinations/europe/greece/athens/). If you are island-hopping, ferries leave from Piraeus and Rafina, both reachable from the airport; see our [Greece](/destinations/europe/greece/) page for more."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Athens?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Athens is mild for Europe, with highs in the 50s °F, but nonstop flights are fewer. **June to early September** is by far the most expensive period: it is peak island season, nonstop seats sell out, and Athens itself is very hot, with highs regularly above 90 °F in July and August. **Greek Orthodox Easter**, which often falls on a different date from Western Easter, is also a busy time.\n\nThe best value is in the shoulder months: **late April to May** and **late September to October** bring highs in the 70s °F, warm seas, open island hotels and far fewer crowds, with nonstop flights still running.\n\nMidweek departures tend to be cheaper, and fares change daily, so compare dates in the live search above. For more strategies, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What should first-time visitors to Athens know?",
+      "body": "Greece is in the **Schengen Area**, so US citizens enter visa-free for up to 90 days in any 180-day period. At passport control the EU's **Entry/Exit System (EES)** records your fingerprints and photo at your first entry, and the **ETIAS** pre-travel authorization is expected to become mandatory later. See the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nThe **Acropolis** now uses timed-entry tickets and daily visitor caps, so book online in advance and go early or late in the day to avoid the heat. Summer heat waves sometimes close archaeological sites in the afternoon, so plan outdoor sightseeing for the morning.\n\nGreece uses the euro and Type C/F plugs. Cards are accepted widely in Athens, but smaller tavernas and island businesses may prefer cash. Ferry schedules to the islands are seasonal and can change with the weather, so leave a buffer day before your flight home."
+    }
+  ],
+  "tips": [
+    "Book nonstop seats early for June to early September; Delta and American have limited capacity and summer flights fill months ahead.",
+    "In winter, compare one-stop fares via London, Rome or Paris, since nonstops thin out and connections are often cheaper.",
+    "Buy timed Acropolis tickets online before you fly and visit early in the morning to avoid heat and crowds.",
+    "Metro Line 3 from the airport reaches Syntagma in about 40 minutes; validate your ticket and keep it until you exit.",
+    "Compare JFK and Newark on the same dates, since United and Emirates both fly nonstop from Newark.",
+    "Leave a buffer day between your last island ferry and your flight home, because ferries are sometimes canceled in high winds.",
+    "Expect fingerprint and photo registration under the EU Entry/Exit System at your first Schengen entry; allow extra time at passport control."
+  ],
+  "entry": {
+    "summary": "Greece is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to become mandatory later. Your passport should be valid for at least three months beyond your planned departure from the Schengen Area. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Greece travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Greece.html"
+      },
+      {
+        "label": "Hellenic Ministry of Foreign Affairs: visas",
+        "url": "https://www.mfa.gr/en/visas/"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Athens?",
+      "a": "About 9 hours 30 minutes from New York to Athens and roughly 10 hours 45 minutes from Athens back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Athens?",
+      "a": "Delta and American Airlines fly nonstop from JFK, with American's flight seasonal and Delta's schedule reduced in winter. United and Emirates fly nonstop from Newark (EWR). Check the live search for your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Athens?",
+      "a": "January and February are usually the cheapest months, followed by March and November, though fewer nonstops operate then. June to early September is the most expensive period."
+    },
+    {
+      "q": "Which airport do flights from New York to Athens use?",
+      "a": "All nonstops land at Athens International Airport (ATH), which has a single main terminal. Metro Line 3 reaches central Athens in about 40 minutes, and the X95 bus to Syntagma runs 24 hours a day."
+    },
+    {
+      "q": "Do US citizens need a visa for Greece?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between New York and Athens?",
+      "a": "Athens is 7 hours ahead of New York for most of the year, and 6 hours ahead for a few weeks in spring and fall when the US and Europe change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-ATH nonstop operators (DL, AA): confirm whether Delta now flies year-round or pauses in winter, American's seasonal dates, and whether Norse Atlantic (N0) is operating JFK-ATH this summer; confirm Emirates and United fly from Newark, not JFK.",
+    "TODO-VERIFY: typical block times 570/645 minutes against current published schedules.",
+    "TODO-VERIFY: Athens Metro Line 3 frequency and journey time, X95 bus hours, and current fixed taxi fares.",
+    "TODO-VERIFY: Hellenic MFA visa page URL and EES/ETIAS timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

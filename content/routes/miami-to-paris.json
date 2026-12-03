@@ -1,0 +1,97 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-paris",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Miami International (MIA) to Paris Charles de Gaulle (CDG) take about 8 hours 45 minutes eastbound and roughly 10 hours returning. Air France and American Airlines fly nonstop to Charles de Gaulle, and French bee flies to Paris Orly (ORY). Most departures leave Miami in the evening and land in Paris the next morning.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AF", "AA"],
+    "typicalMinutes": { "outbound": 525, "return": 600 }
+  },
+  "connectingVia": ["JFK", "ATL", "MAD", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Sep", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually lowest two to four months before departure. Book four to six months ahead for June to August and the Christmas season, and watch the French winter school holidays in February, when westbound flights fill with French visitors heading for Florida sun.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to Paris?",
+      "body": "A nonstop flight from Miami to Paris takes about **8 hours 30 minutes to 9 hours**. The return is longer, usually **9 hours 45 minutes to 10 hours 15 minutes**, because westbound flights push against the jet stream over the Atlantic.\n\nParis is **6 hours ahead** of Miami for most of the year. Eastbound flights are overnights: a departure from Miami between about 5 and 9 pm lands in Paris between roughly 8 am and noon the next day. Flights home leave Paris from late morning to mid-afternoon and arrive in Miami in the afternoon or evening the same day, so the return is gentle on your body clock. The eastbound flight is long enough for a meal and six hours of sleep if you settle in quickly; see our guide on [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/). For the other main Miami gateways to Europe, compare our [Miami to London](/flights/miami-to-london/) and [Miami to Madrid](/flights/miami-to-madrid/) guides."
+    },
+    {
+      "heading": "Which airports do Miami to Paris flights use, and how do you get into Paris?",
+      "body": "All flights leave from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/), about 8 miles northwest of downtown. American Airlines departs from the **North Terminal (Concourse D)**, while Air France and French bee use the **South Terminal**, so check your concourse. The free MIA Mover links the terminals to Metrorail and Tri-Rail. Our [Miami city guide](/destinations/north-america/united-states/miami/) covers getting around.\n\nIn Paris, Air France and American land at [Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/), about 16 miles northeast of the center; Air France uses **Terminal 2E** and American uses **Terminal 2A**. The **RER B** train reaches Gare du Nord in about 35 minutes, and taxis charge a fixed fare into the city. **French bee** flies instead to **Orly (ORY)**, south of Paris, which is now linked to the center by the **Metro line 14** extension in about 25 minutes, making Orly the quicker arrival for the Left Bank. Plan your stay with our [Paris city guide](/destinations/europe/france/paris/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Miami to Paris?",
+      "body": "Fares are usually lowest in **January, February, September and November**, avoiding Thanksgiving week and the French school holidays in February, when westbound demand from France rises. **Late June to August** is the most expensive period, followed by the **Christmas and New Year** holidays.\n\nFor weather, **April to early June** and **late September to October** are the best time to visit Paris, with highs in the 60s and low 70s °F and lighter crowds at the big museums. August is hot and many Parisians leave the city, so some neighborhood restaurants close. Fall fares overlap with Miami's hurricane season, which peaks from August to October, so consider travel insurance. Winter in Paris is cool and gray, with highs in the 40s °F, but hotel rates are at their lowest. Compare live fares in the search above and read our [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) guide."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Miami to Paris, and is a connection cheaper?",
+      "body": "[Air France](/airlines/air-france/) flies daily, with a second flight in peak season, and [American Airlines](/airlines/american-airlines/) flies daily from its Miami hub; American's frequency can drop in winter. Air France and Delta are joint-venture partners, so Delta also sells the Air France flights. **French bee**, a French low-cost long-haul airline, flies several times a week between Miami and Paris Orly with fares that exclude checked bags and meals unless you add them, which can be a good deal for light packers.\n\nOne-stop options include **New York JFK** or **Atlanta** on Delta and Air France, **Madrid** on Iberia, and **London Heathrow** on British Airways or American. A European connection makes it easy to build an open-jaw trip, such as into Paris and home from Madrid. If you have flexibility on departure city, our [New York to Paris](/flights/new-york-to-paris/) guide lists far more nonstop choices."
+    },
+    {
+      "heading": "What should first-time visitors to Paris know?",
+      "body": "France is in the **Schengen Area**, so US citizens can visit visa-free for up to **90 days in any 180-day period**. The EU's **Entry/Exit System** records your fingerprints and photo at passport control on first entry, so allow extra time at Charles de Gaulle or Orly.\n\nIn Paris, buy a Navigo Easy card or tap a contactless card on the Metro, RER and buses. The Louvre, Musée d'Orsay, Eiffel Tower and Versailles use **timed online tickets**, and popular slots sell out weeks ahead in summer. Restaurant prices include service, so tipping is optional and small. France uses **Type C and E** plugs at 230 volts, so bring an adapter. Coming from Miami, remember that Paris is cooler than you expect even in June, and pickpockets work the crowded Metro lines and tourist sights. See the [France](/destinations/europe/france/) page and our [passport and entry checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) before you go."
+    }
+  ],
+  "tips": [
+    "Check which Paris airport your fare uses: Air France and American land at Charles de Gaulle, while French bee lands at Orly, which is closer to the Left Bank.",
+    "French bee's base fares exclude checked bags and meals; add what you need at booking, since prices at the airport are higher.",
+    "Confirm your MIA concourse: American uses the North Terminal (Concourse D), while Air France and French bee use the South Terminal.",
+    "Air France and Delta codeshare on this route, so compare both airlines' prices for the same physical flight before you book.",
+    "If you travel in September or October, consider travel insurance that covers hurricane disruption at the Miami end.",
+    "Reserve timed entry for the Louvre, Musée d'Orsay and the Eiffel Tower before you fly, especially between May and September.",
+    "Your passport should be valid for at least three months beyond your planned departure from the Schengen Area; six months is safer."
+  ],
+  "entry": {
+    "summary": "France is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid for at least three months beyond the planned departure. The EU's **Entry/Exit System (EES)**, which records non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is being introduced for visa-free visitors. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Miami to Paris?",
+      "a": "About 8 hours 45 minutes from Miami to Paris Charles de Gaulle and about 10 hours from Paris back to Miami, because westbound flights fly against the jet stream over the Atlantic."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to Paris?",
+      "a": "Air France and American Airlines fly nonstop from Miami to Paris Charles de Gaulle, and French bee flies nonstop to Paris Orly several times a week. Delta sells seats on the Air France flights through their joint venture."
+    },
+    {
+      "q": "What is the cheapest month to fly from Miami to Paris?",
+      "a": "January, February, September and November are usually the cheapest months. Late June to August and the Christmas holidays are the most expensive. Fares change daily, so compare dates in the live search."
+    },
+    {
+      "q": "Which Paris airport do flights from Miami use?",
+      "a": "Air France and American Airlines land at Charles de Gaulle (CDG), northeast of Paris, where Air France uses Terminal 2E and American uses Terminal 2A. French bee lands at Orly (ORY), south of the city and linked to the center by Metro line 14."
+    },
+    {
+      "q": "Do US citizens need a visa to fly from Miami to Paris?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS pre-travel authorization is being introduced, so check the official sources before you travel."
+    },
+    {
+      "q": "What is the time difference between Miami and Paris?",
+      "a": "Paris is 6 hours ahead of Miami for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MIA-CDG nonstop operators (AF, AA) and whether American's service is year-round; Air France second daily flight in peak season.",
+    "TODO-VERIFY: French bee (IATA BF) MIA-ORY schedule; BF is not in content/airline-index.ts so it is omitted from nonstop.airlines and mentioned in text only.",
+    "TODO-VERIFY: typical block times 525/600 minutes against current published schedules.",
+    "TODO-VERIFY: MIA concourse assignments (American Concourse D; Air France and French bee South Terminal) and CDG terminals (Air France 2E; American 2A).",
+    "TODO-VERIFY: Metro line 14 Orly journey time to central Paris (about 25 minutes).",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months (Jan, Feb, Sep, Nov) and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

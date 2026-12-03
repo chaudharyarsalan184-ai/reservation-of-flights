@@ -1,0 +1,93 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "seattle-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Seattle (SEA) to London Heathrow (LHR) take about 9 hours 30 minutes eastbound and roughly 10 hours 15 minutes returning. British Airways, Virgin Atlantic and Delta fly the route nonstop, mostly as afternoon and evening departures that land in London the next morning or around midday after an overnight crossing over Canada and Greenland.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "VS", "DL"],
+    "typicalMinutes": { "outbound": 570, "return": 615 }
+  },
+  "connectingVia": ["JFK", "ORD", "KEF", "DUB"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually lowest when booked two to five months ahead. For mid-June to August and the Christmas period, book five to six months out; some Seattle–London frequencies are reduced in winter, so off-season travelers should also book early for the best choice of days.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Seattle to London?",
+      "body": "A nonstop flight from Seattle to London Heathrow usually takes **9 hours 15 minutes to 9 hours 45 minutes**. The return is longer, typically **10 to 10 hours 30 minutes**, because westbound flights push against the jet stream.\n\nSeattle is one of the shortest West Coast hops to Europe because the route follows a great circle over the Canadian Arctic and Greenland, which is far shorter than the flat-map distance suggests. London is **8 hours ahead** of Seattle for most of the year. Most flights leave Sea-Tac in the afternoon or early evening and land in London between about 8 am and 1 pm the next day. Flights home usually depart London around midday and arrive in Seattle in the mid-afternoon of the same day, so you gain the day back. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) explains how to handle the overnight crossing and the 8-hour shift."
+    },
+    {
+      "heading": "How do you get to Sea-Tac, and from Heathrow into London?",
+      "body": "All London nonstops leave from **Seattle-Tacoma International Airport (SEA)**, about 14 miles south of downtown. The **Link 1 Line** light rail runs from downtown Seattle to the SeaTac/Airport station in about 40 minutes; from the station it is a covered walk of several minutes to the terminal. Taxis and ride-shares take 25 to 45 minutes depending on I-5 traffic. International flights typically board from the South Satellite or Concourse A, reached by the underground train from the main terminal, and arrivals from London clear customs in the International Arrivals Facility.\n\nIn London you arrive at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), about 15 miles west of the center. British Airways uses **Terminal 5**, while Virgin Atlantic and Delta use **Terminal 3**. The Elizabeth line is the best value into central London, reaching Paddington in about 30 minutes and continuing to the West End and the City; the Piccadilly line is cheaper but slower. See our [Seattle guide](/destinations/north-america/united-states/seattle/) and [London city guide](/destinations/europe/united-kingdom/london/) for more."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Seattle to London?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** is the most expensive period, when the long Pacific Northwest summer days coincide with peak European vacation demand. **Mid-December to early January** is also high.\n\nLondon's winter weather will feel familiar to Seattleites: highs in the 40s and 50s °F, gray skies and drizzle, though it rarely snows. The theaters, museums and pubs are at their best then and hotel rates drop. **April to May** and **September to October** bring mild weather, highs mostly in the 60s °F, and fares between the extremes. Some airlines trim Seattle–London frequencies in winter, so check the live search for the days that operate. Read our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) before you commit."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Seattle to London, and when should you connect?",
+      "body": "[British Airways](/airlines/british-airways/), Virgin Atlantic and [Delta Air Lines](/airlines/delta-air-lines/) fly nonstop between Seattle and Heathrow. Seattle is a Delta hub, and Delta and Virgin Atlantic are joint-venture partners, so the same departure is often sold under either name. British Airways' partner American Airlines may also sell seats on the BA flight. Some frequencies are seasonal, with the most daily departures in summer.\n\nA one-stop itinerary can pay off when nonstop fares are high or you want a different London airport:\n\n- **Via New York (JFK) or Chicago (ORD)**: a domestic leg plus a shorter Atlantic crossing with many onward departures; see [New York to London](/flights/new-york-to-london/) and [Chicago to London](/flights/chicago-to-london/).\n- **Via Reykjavík (KEF)**: Icelandair, a short detour from the Seattle great-circle path, with an optional Iceland stopover.\n- **Via Dublin (DUB)**: Aer Lingus, with US preclearance on the way home.\n\nFlying from the Bay Area instead? See [San Francisco to London](/flights/san-francisco-to-london/)."
+    },
+    {
+      "heading": "What should Seattle travelers know before a first trip to London?",
+      "body": "US citizens need a passport valid for the whole stay and an approved **UK Electronic Travel Authorisation (ETA)**, applied for online before travel; airlines check it at check-in. No visa is needed for short visits. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) lists what to confirm before you leave.\n\nLondon's transit works like an expanded ORCA system: tap a contactless card or phone on the Tube, buses and the Elizabeth line, and daily fares are capped automatically. The currency is the pound, not the euro, and tipping is modest, usually 10 to 12.5 percent in restaurants if service is not already included. Traffic drives on the left, so look right first at crossings. The 8-hour time shift is the hardest part: sleep a few hours on the plane, then stay outdoors in daylight and awake until about 10 pm London time on day one. For Scotland, Bath or the Lake District, see the [United Kingdom page](/destinations/europe/united-kingdom/)."
+    }
+  ],
+  "tips": [
+    "Take the Link light rail to Sea-Tac if you are traveling light; it avoids I-5 traffic and drops you a short covered walk from the terminal.",
+    "Allow three hours at Sea-Tac for an afternoon international departure; security lines peak between noon and 5 pm and the South Satellite is a train ride from the main terminal.",
+    "Check whether your flight is operated by Delta or Virgin Atlantic; the same Seattle–Heathrow departure is often sold under both names at different fares.",
+    "Pick the latest departure if you want to sleep; the earlier afternoon flights land in London when your body thinks it is 1 am.",
+    "From Heathrow, the Elizabeth line is far cheaper than Heathrow Express and runs directly to Paddington, Bond Street and Liverpool Street.",
+    "Apply for your UK ETA well before departure; it is linked to your passport and airlines check it before boarding.",
+    "In winter, check which days your airline flies; some Seattle–London frequencies drop to a few days a week outside summer."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the United Kingdom, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding, applied for online or through the official UK ETA app. Your passport should be valid for the whole stay. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Seattle to London?",
+      "a": "About 9 hours 30 minutes from Seattle to London Heathrow and about 10 hours 15 minutes on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Seattle to London?",
+      "a": "British Airways, Virgin Atlantic and Delta Air Lines fly nonstop between Seattle (SEA) and London Heathrow. Some frequencies are seasonal, with the most daily departures in summer, so check the live search for your dates."
+    },
+    {
+      "q": "What is the cheapest month to fly from Seattle to London?",
+      "a": "January and February are usually the cheapest months, with November and early March close behind. Mid-June to August and the Christmas holidays are the most expensive times on this route."
+    },
+    {
+      "q": "Which London airport do flights from Seattle use?",
+      "a": "All nonstop flights from Seattle land at London Heathrow (LHR). Gatwick and the other London airports are reached only with a connection, usually through a European or East Coast hub."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from Seattle to London?",
+      "a": "US citizens do not need a visa for short visits, but they must obtain a UK Electronic Travel Authorisation (ETA) online before travel. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) well ahead of your flight."
+    },
+    {
+      "q": "What is the time difference between Seattle and London?",
+      "a": "London is 8 hours ahead of Seattle for most of the year, and 7 hours ahead for a few weeks in March and late October or early November, when the US and UK change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: SEA-LHR nonstop operators (BA, VS, DL), which flights are seasonal and current winter frequencies.",
+    "TODO-VERIFY: typical block times 570/615 minutes against current published schedules.",
+    "TODO-VERIFY: Sea-Tac boarding areas for international departures (South Satellite / Concourse A) and Link 1 Line journey time (about 40 minutes).",
+    "TODO-VERIFY: Heathrow terminal assignments (BA T5, VS and DL T3).",
+    "TODO-VERIFY: UK ETA requirement, cost and application channels for US citizens.",
+    "TODO-VERIFY: Dublin US preclearance still operating for Seattle-bound connections.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

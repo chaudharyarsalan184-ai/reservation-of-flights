@@ -1,0 +1,128 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "montego-bay",
+  "updated": "2026-12-03",
+  "summary": "Montego Bay is best visited from mid-December to April, the dry season, with highs in the mid 80s °F and lower humidity. Flights land at Sangster International Airport (MBJ), minutes from the Hip Strip and 20–90 minutes from most resorts by pre-booked transfer, and visitors get around by transfer, taxi and tour.",
+  "overview": "Montego Bay, or MoBay to locals, is Jamaica's tourism capital and the arrival point for most US visitors to the island. The city curves around a bay on the northwest coast, with the beach-and-bar strip of **Gloucester Avenue (the Hip Strip)** in the center, cruise ships docking at Freeport, and a long chain of all-inclusive resorts stretching east toward Rose Hall and Falmouth and west toward Negril.\n\nBeyond the resorts, Montego Bay is a base for Jamaica's best-known excursions: rafting on the Martha Brae, the glowing Luminous Lagoon, Dunn's River Falls near Ocho Rios and the seven-mile beach and cliffs of Negril. Read more on our [Jamaica page](/destinations/north-america/jamaica/).",
+  "bestTimeToVisit": "**Mid-December to April** is the dry season and high season: sunny days, highs in the mid 80s °F, cooler nights and the busiest, most expensive weeks around Christmas, New Year and spring break.\n\n**May to June** and **November to early December** are good-value shoulder periods with warm weather and only brief showers. **July to October** is the wettest, most humid stretch and falls within the Atlantic **hurricane season** (June 1 to November 30), with the highest risk from August to October. Resorts offer their lowest rates then, and many have hurricane guarantees; travel insurance is a sensible add-on.\n\nMontego Bay's north-coast location is relatively sheltered, and rain usually arrives in short afternoon or overnight bursts rather than all-day washouts.",
+  "climate": {
+    "source": "Approximate averages based on Meteorological Service of Jamaica climate normals for Montego Bay (Sangster International Airport)",
+    "months": [
+      { "month": "Jan", "highF": 86, "lowF": 71, "rainyDays": 5 },
+      { "month": "Feb", "highF": 86, "lowF": 70, "rainyDays": 4 },
+      { "month": "Mar", "highF": 87, "lowF": 71, "rainyDays": 3 },
+      { "month": "Apr", "highF": 88, "lowF": 73, "rainyDays": 5 },
+      { "month": "May", "highF": 89, "lowF": 75, "rainyDays": 8 },
+      { "month": "Jun", "highF": 90, "lowF": 77, "rainyDays": 7 },
+      { "month": "Jul", "highF": 91, "lowF": 77, "rainyDays": 6 },
+      { "month": "Aug", "highF": 91, "lowF": 77, "rainyDays": 8 },
+      { "month": "Sep", "highF": 90, "lowF": 76, "rainyDays": 10 },
+      { "month": "Oct", "highF": 89, "lowF": 75, "rainyDays": 12 },
+      { "month": "Nov", "highF": 88, "lowF": 74, "rainyDays": 9 },
+      { "month": "Dec", "highF": 87, "lowF": 72, "rainyDays": 6 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Doctor's Cave Beach",
+      "description": "Montego Bay's most famous beach, on the Hip Strip, with clear, calm turquoise water said to have healing properties. Entry fee includes changing rooms; chairs and umbrellas rent extra."
+    },
+    {
+      "name": "Rose Hall Great House",
+      "description": "An 18th-century plantation house east of the city, restored and famous for the legend of the 'White Witch' Annie Palmer. Day tours cover history; evening candlelight tours lean into the ghost story."
+    },
+    {
+      "name": "Martha Brae River rafting",
+      "description": "A slow 3-mile glide on a bamboo raft poled by a licensed captain, about 30 minutes east near Falmouth. Relaxed, shaded and good for families."
+    },
+    {
+      "name": "Luminous Lagoon, Falmouth",
+      "description": "One of the world's brightest bioluminescent bays: boat trips after dark let you swim in water that glows blue-green when disturbed. Best on moonless nights."
+    },
+    {
+      "name": "Dunn's River Falls and Ocho Rios",
+      "description": "The 600-foot terraced waterfall that visitors climb hand in hand, about 90 minutes east. Usually combined with Mystic Mountain or Dolphin Cove on a full-day tour."
+    },
+    {
+      "name": "Negril's Seven Mile Beach and Rick's Café",
+      "description": "Jamaica's most famous beach and the cliff-jumping sunset bar, about 90 minutes west. Many visitors do it as a day trip or split their stay between the two towns."
+    },
+    {
+      "name": "Montego Bay Marine Park and Hip Strip",
+      "description": "The protected reefs off the Hip Strip offer easy snorkeling and glass-bottom boat trips, with Margaritaville, Pier 1 and jerk stands along Gloucester Avenue for the evening."
+    },
+    {
+      "name": "Scotchies jerk center",
+      "description": "The island's best-known jerk chicken and pork, smoked over pimento wood at a roadside spot near the Ironshore resorts. Order by the quarter or half pound with festival bread."
+    }
+  ],
+  "gettingAround": "Most visitors to Montego Bay book a **pre-arranged transfer** with their resort or a licensed operator and then use resort shuttles, tours and taxis.\n\n- **From MBJ:** Sangster is just 10 minutes from the Hip Strip and 20–30 minutes from the Rose Hall and Ironshore resorts. Negril is about 90 minutes west and Ocho Rios about 90 minutes east on the North Coast Highway. Pre-booked shared shuttles and private transfers are the norm; licensed JUTA taxis wait outside arrivals with set fares. Avoid unlicensed drivers who approach inside the terminal.\n- **Taxis:** licensed tourist taxis carry red PP license plates and JUTA, JCAL or MAXI stickers; agree the fare before you get in because meters are not used.\n- **Route taxis and minibuses** are the cheap local option along fixed routes but are crowded and not for luggage.\n- **Rental cars** are available but driving is on the left, roads are narrow and local driving is assertive; most visitors skip it. Ride-hail availability is limited.",
+  "costs": [
+    {
+      "item": "Shared airport shuttle to a Rose Hall or Ironshore resort",
+      "cost": "About US$15–25 per person (estimate)"
+    },
+    {
+      "item": "Licensed taxi from MBJ to the Hip Strip",
+      "cost": "About US$15–20 per car (estimate)"
+    },
+    {
+      "item": "Doctor's Cave Beach entry",
+      "cost": "About US$8 for adults, chairs and umbrellas extra (estimate)"
+    },
+    {
+      "item": "Jerk chicken plate with festival at a roadside stand",
+      "cost": "About J$1,000–1,800 ($6–12) (estimate)"
+    },
+    {
+      "item": "Mid-range all-inclusive resort, per night for two",
+      "cost": "Roughly US$250–500, higher December to March (estimate)"
+    },
+    {
+      "item": "Dunn's River Falls admission",
+      "cost": "About US$25 for adults, not including transport (estimate)"
+    }
+  ],
+  "tips": [
+    "Hurricane season runs June 1 to November 30 with the highest risk from August to October; if you travel then, buy insurance that covers weather disruption and check your resort's hurricane policy.",
+    "Use only licensed red-plate taxis and pre-booked transfers, agree fares in advance, and politely decline hustlers on the Hip Strip; a firm 'no, thanks' and a smile usually ends it.",
+    "US dollars are accepted almost everywhere, but you often get a better deal paying in Jamaican dollars at local shops and jerk stands. Check which currency a price is quoted in.",
+    "Jamaica uses Type A and B plugs at 110 volts, the same as the US, so no adapter is needed.",
+    "Most resorts include a service charge; tip tour guides and drivers separately in cash. Some all-inclusives have no-tipping policies, so ask.",
+    "Book Dunn's River, Luminous Lagoon and Negril excursions through your resort or a licensed operator and allow a full day, since drive times along the coast add up."
+  ],
+  "faqs": [
+    {
+      "q": "Which US cities have nonstop flights to Montego Bay?",
+      "a": "Montego Bay has nonstop service from New York (JFK and Newark), Miami, Fort Lauderdale, Atlanta, Charlotte, Chicago, Boston, Philadelphia, Dallas/Fort Worth, Houston, Baltimore and more, on airlines including American, Delta, JetBlue, United, Southwest and Spirit. See [New York to Montego Bay flights](/flights/new-york-to-montego-bay/) or [all flights](/flights/)."
+    },
+    {
+      "q": "How far is Sangster Airport from the resorts?",
+      "a": "The Hip Strip is about 10 minutes away and the Rose Hall and Ironshore resorts 20–30 minutes. Negril and Ocho Rios are each roughly 90 minutes. Most resorts arrange shared or private transfers that you book before you fly."
+    },
+    {
+      "q": "When is hurricane season in Jamaica?",
+      "a": "The Atlantic hurricane season runs June 1 to November 30, with the greatest risk to Jamaica from August through October. Direct hits are uncommon, but storms can bring heavy rain and flight disruption, so travel insurance is worthwhile in those months."
+    },
+    {
+      "q": "Do US citizens need a passport for Jamaica?",
+      "a": "Yes. A valid US passport book is required to fly to Jamaica and return home. Visitors also complete the online C5 immigration and customs form before arrival. Check current entry rules with the US State Department before you travel."
+    },
+    {
+      "q": "Is Montego Bay safe for tourists?",
+      "a": "Resort areas, the Hip Strip and organized excursions are well policed and heavily visited. Use licensed taxis, avoid wandering into unfamiliar neighborhoods and leave valuables in the safe. Check the US State Department advisory for Jamaica before booking."
+    },
+    {
+      "q": "Should I stay in Montego Bay or Negril?",
+      "a": "Montego Bay is closest to the airport, has the most resort choice and the best access to Rose Hall, Falmouth and Ocho Rios excursions. Negril, 90 minutes west, is quieter with a long swimmable beach and famous sunsets. Many travelers split their stay."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against Meteorological Service of Jamaica normals for Sangster International Airport; rainy-day threshold.",
+    "TODO-VERIFY: current list of US cities with nonstop service to MBJ and operating airlines.",
+    "TODO-VERIFY: Jamaica C5 online immigration form requirement and process for US visitors.",
+    "TODO-VERIFY: airport transfer, taxi and attraction prices (Doctor's Cave, Dunn's River) in USD; JMD exchange rate used.",
+    "TODO-VERIFY: North Coast Highway drive times to Negril and Ocho Rios.",
+    "TODO-VERIFY: current US State Department advisory level for Jamaica."
+  ]
+}

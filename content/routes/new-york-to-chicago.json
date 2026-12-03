@@ -1,0 +1,75 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-chicago",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York LaGuardia (LGA) to Chicago O'Hare (ORD) take about 2 hours 40 minutes westbound and about 2 hours 10 minutes coming back. American, United and Delta fly the route nonstop roughly hourly through the day, with more nonstops from JFK and Newark and Southwest flying into Midway. Chicago is one hour behind New York.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "UA", "DL"],
+    "typicalMinutes": { "outbound": 160, "return": 130 }
+  },
+  "connectingVia": [],
+  "cheapestMonths": ["Jan", "Feb", "Aug", "Sep"],
+  "bestTimeToBook": "Three to six weeks ahead is usually enough; the route has so many flights that fares stay reasonable until about 10 days out, when business bookings push them up. Book two to three months ahead for Thanksgiving, Christmas week, Lollapalooza weekend in early August and the Chicago Marathon in October.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Chicago?",
+      "body": "Nonstops from **New York LaGuardia (LGA)** to [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/) are scheduled at about **2 hours 30 minutes to 2 hours 45 minutes**, because westbound flights push against the prevailing winds. Coming back east is quicker, about **2 hours to 2 hours 15 minutes**. Flights from JFK and Newark take about the same time, and Midway is a few minutes shorter.\n\nChicago is on Central Time, **one hour behind** New York, so the clock works in your favor going west: a 9 am departure from LaGuardia lands around 10:40 am Chicago time, and an evening flight gets you to a Loop hotel before 10 pm. Coming home you lose that hour, so the last O'Hare departures around 9 pm reach New York after midnight.\n\nSummer thunderstorms and winter snow make both airports delay-prone. Early-morning departures are the most reliable, and it is worth avoiding the last flight of the day if you have a fixed commitment in Chicago."
+    },
+    {
+      "heading": "Which Chicago airport should you fly into, and how do you get downtown?",
+      "body": "**O'Hare (ORD)** has by far the most New York flights. Domestic airlines use Terminals 1, 2 and 3 (United in Terminals 1 and 2, American in Terminal 3), while Delta operates from Terminal 5, the international terminal, so check your terminal before you leave. The **CTA Blue Line** runs 24 hours from a station under the parking garage to downtown in about 45 minutes; a taxi or rideshare takes 30 to 60 minutes, and much longer in rush hour on the Kennedy Expressway.\n\n**Midway (MDW)**, on the Southwest Side, is Southwest's Chicago base and is smaller and quicker to get through. The **CTA Orange Line** reaches the Loop in about 25 minutes, and it is closer to downtown by car as well. If you are staying in the Loop, River North or Hyde Park, Midway is often the easier choice; for the northern suburbs or a connection onward, O'Hare wins. For neighborhoods, museums and food, see our [Chicago city guide](/destinations/north-america/united-states/chicago/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Chicago?",
+      "body": "From **LaGuardia**, **American, United and Delta** fly to O'Hare many times a day, and Spirit has offered low-fare service on some schedules. From [JFK](/airports/john-f-kennedy-international-airport-jfk/), American, Delta and JetBlue fly to O'Hare, which is handy if you are already at JFK after an international arrival. From **Newark**, United runs an hourly-style shuttle to its O'Hare hub. **Southwest** flies LaGuardia–Midway, often the cheapest nonstop if you are flexible on airport.\n\nBecause the route is short and frequent, airlines sell plenty of **basic economy** seats; these usually exclude seat selection and changes, and United's basic fare allows only a personal item on board. If you need a full-size carry-on, price the standard economy fare. For the trip back, see [Chicago to New York](/flights/chicago-to-new-york/), and for onward international travel from Chicago compare [Chicago to London](/flights/chicago-to-london/) and [Chicago to Cancún](/flights/chicago-to-cancun/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Chicago?",
+      "body": "Fares are lowest in **January and February**, when Chicago highs hover around freezing and leisure demand is thin, and again in **late August and September**, after summer festivals end and before fall conferences fill the city. As a business route, it also has cheaper **Saturday and midday midweek** flights, while Monday mornings and Thursday and Friday evenings cost the most.\n\nExpect higher fares around **Lollapalooza** (early August), the **Chicago Marathon** (October), **Thanksgiving**, and the **Christmas to New Year** period. Weather-wise, late May to early October is the pleasant window, with summer highs in the low 80s °F along the lakefront; winter visitors should pack for highs in the 30s °F and strong wind off the lake.\n\nRemember that TSA has required a **REAL ID-compliant license or passport** since May 7, 2025, even for a short domestic hop like this. For more ways to save, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and check our [Deals](/deals/) page. Planning the New York end too? Use our [New York city guide](/destinations/north-america/united-states/new-york/)."
+    }
+  ],
+  "tips": [
+    "Fly early in the day: the first departures from LaGuardia leave on time most often, and summer thunderstorm delays build through the afternoon at O'Hare.",
+    "Check your O'Hare terminal: United uses Terminals 1 and 2, American Terminal 3, and Delta Terminal 5, which is a separate building reached by the airport train.",
+    "Take the CTA Blue Line from O'Hare or the Orange Line from Midway; both reach downtown in 25 to 45 minutes and avoid Kennedy Expressway traffic.",
+    "Bring a REAL ID-compliant license or a passport; TSA has required one at every US airport since May 7, 2025, and TSA PreCheck lanes at LaGuardia save time on Monday mornings.",
+    "Compare Southwest into Midway: Midway is closer to the Loop than O'Hare and often quicker to get through.",
+    "Pack for the lake: Chicago winters bring highs in the 30s °F and strong wind, and even summer evenings on the lakefront can be cool.",
+    "If your fare is basic economy on United, you may board with only a personal item; price the standard economy fare if you need a roller bag."
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from New York to Chicago?",
+      "a": "About 2 hours 40 minutes gate to gate from LaGuardia to O'Hare, and about 2 hours 10 minutes on the way back, since eastbound flights get help from the prevailing winds."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Chicago?",
+      "a": "American, United and Delta fly LaGuardia–O'Hare nonstop roughly hourly. American, Delta and JetBlue fly JFK–O'Hare, United flies Newark–O'Hare, and Southwest flies LaGuardia–Midway."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Chicago?",
+      "a": "January and February are usually cheapest, followed by late August and September. Within any month, Saturday and midday midweek flights are typically the lowest fares."
+    },
+    {
+      "q": "Which Chicago airport should I fly into, O'Hare or Midway?",
+      "a": "O'Hare has the most flights and the 24-hour Blue Line to downtown. Midway is smaller, closer to the Loop and quicker to get through, and is where Southwest flies."
+    },
+    {
+      "q": "What is the time difference between New York and Chicago?",
+      "a": "Chicago is one hour behind New York all year. Chicago is on Central Time, New York on Eastern Time, and both change their clocks for daylight saving on the same dates."
+    },
+    {
+      "q": "Do I need a REAL ID to fly from New York to Chicago?",
+      "a": "Yes. Since May 7, 2025, TSA accepts only a REAL ID-compliant license or state ID, a passport, or another approved document at security. Children under 18 traveling with an adult do not need ID on domestic flights."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: LGA-ORD nonstop carriers (AA, UA, DL; Spirit NK?) against current schedules.",
+    "TODO-VERIFY: JFK-ORD carriers (AA, DL, B6) and LGA-MDW carriers (WN).",
+    "TODO-VERIFY: typical block times 160/130 minutes against current published schedules.",
+    "TODO-VERIFY: O'Hare terminal assignments (UA T1/T2, AA T3, DL T5) and CTA Blue Line ~45-minute ride to the Loop.",
+    "TODO-VERIFY: United basic economy personal-item-only rule still current on domestic flights.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

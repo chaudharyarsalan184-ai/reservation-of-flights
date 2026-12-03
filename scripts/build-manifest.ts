@@ -13,8 +13,6 @@ import {
   CONTINENTS,
   COUNTRIES,
   DEAL_CATEGORIES,
-  DESTINATION_CITIES,
-  ORIGIN_CITIES,
   ROUTES,
   urls,
 } from '../src/lib/catalog.ts';
@@ -44,8 +42,6 @@ const known = new Set<string>([
   urls.guides(),
   ...PAGE_SLUGS.filter((s) => has('pages', s)).map((s) => `/${s}/`),
   ...ROUTES.filter((r) => has('routes', r.slug)).map((r) => urls.route(r.slug)),
-  ...ORIGIN_CITIES.map((c) => urls.fromCity(c.slug)),
-  ...DESTINATION_CITIES.map((c) => urls.toCity(c.slug)),
   ...AIRPORTS.filter((a) => has('airports', a.iata.toLowerCase())).map((a) => urls.airport(a.slug)),
   ...AIRLINES.filter((a) => has('airlines', a.slug)).map((a) => urls.airline(a.slug)),
   ...CONTINENTS.filter((c) => has('continents', c.slug)).map((c) => urls.continent(c.slug)),

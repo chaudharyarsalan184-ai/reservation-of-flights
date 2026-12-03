@@ -1,0 +1,77 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "jamaica",
+  "updated": "2026-12-03",
+  "summary": "Jamaica has two gateways: Sangster International Airport (MBJ) in Montego Bay, closest to the north-coast resorts, and Norman Manley (KIN) in Kingston. Nonstop flights leave from New York, Miami, Atlanta, Fort Lauderdale, Charlotte and other US cities. US citizens need no visa for tourist stays but must complete the online C5 immigration form. The currency is the Jamaican dollar.",
+  "overview": "Jamaica is one of the most popular Caribbean trips for Americans, and for most of them it means the north coast. [Montego Bay](/destinations/north-america/jamaica/montego-bay/) is the arrival city, with Doctor's Cave Beach, the Hip Strip and dozens of all-inclusive resorts strung along the coast toward Rose Hall. **Negril**, about 90 minutes west, has the famous Seven Mile Beach and the cliffs of the West End; **Ocho Rios** to the east has Dunn's River Falls and the Blue Hole, and **Port Antonio** beyond it is the quiet, lush corner of the island.\n\nKingston, the capital on the south coast, is the home of reggae, the Bob Marley Museum and the Blue Mountains, where the coffee grows, and it suits travelers who want culture more than beach. English is the official language, flights from the East Coast take under four hours, and US dollars are accepted almost everywhere tourists go.",
+  "essentials": {
+    "currency": "Jamaican dollar (JMD, J$). US dollars are widely accepted at resorts, tour operators and in tourist areas, with change often given in Jamaican dollars",
+    "languages": "English is the official language; Jamaican Patois (Patwa) is spoken everyday across the island",
+    "plugTypes": "Types A and B, 110 V, the same as the US, so no adapter is needed",
+    "timeZones": "Eastern Standard Time (UTC-5) year-round with no daylight saving time, so Jamaica matches New York in winter and is one hour behind during US daylight saving time"
+  },
+  "entry": {
+    "summary": "US citizens do not need a visa for tourist visits to Jamaica; immigration officers normally grant **up to 90 days**, and up to six months is possible. You need a **valid passport book** and may be asked for a return or onward ticket and proof of where you are staying. All visitors must complete Jamaica's **online immigration and customs form (the C5)** at the official Enter Jamaica site before arrival; you can fill it in any time before you travel and show the confirmation at the airport. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Jamaica travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Jamaica.html"
+      },
+      {
+        "label": "Enter Jamaica: online immigration and customs (C5) form",
+        "url": "https://enterjamaica.com/"
+      },
+      {
+        "label": "Passport, Immigration and Citizenship Agency (PICA) of Jamaica",
+        "url": "https://www.pica.gov.jm/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Jamaican airports have flights from the US?",
+      "body": "**Sangster International Airport (MBJ)** in Montego Bay is the busiest airport in Jamaica and the right choice for Montego Bay, Negril, Ocho Rios and the north-coast resorts. It has nonstops from New York JFK and Newark, Boston, Philadelphia, Baltimore, Washington, DC, Charlotte, Atlanta, Miami, Fort Lauderdale, Orlando, Tampa, Chicago, Dallas, Houston and more, on [American](/airlines/american-airlines/), [Delta](/airlines/delta-air-lines/), [United](/airlines/united-airlines/), [JetBlue](/airlines/jetblue/), Southwest, Spirit and Frontier. Flights take about 3.5 to 4 hours from New York and roughly 1.5 hours from Miami.\n\n**Norman Manley International Airport (KIN)** in Kingston has fewer US nonstops, mainly from New York JFK, Miami, Fort Lauderdale and Atlanta on JetBlue, American, Delta, Spirit and Caribbean Airlines, and it is the better arrival point for Kingston, the Blue Mountains and Port Antonio. Compare [New York to Montego Bay](/flights/new-york-to-montego-bay/), see our guides to [JFK](/airports/john-f-kennedy-international-airport-jfk/) and [Atlanta (ATL)](/airports/hartsfield-jackson-atlanta-international-airport-atl/), or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit Jamaica?",
+      "body": "**December to April** is the dry season and the peak: highs in the low to mid-80s°F, little rain, and the highest resort and airfare prices, especially over Christmas, New Year and spring break. **Late April to June** is a good compromise, with warm, mostly dry weather and lower rates before the summer humidity.\n\n**June to November** is hurricane season, with the highest risk from **August to October**; showers are usually short and afternoon-only, but a storm can disrupt flights, so consider travel insurance. September and October bring the year's lowest fares and resort rates. Reggae Sumfest in Montego Bay (July) is the island's biggest music event. The sea stays around 80°F all year."
+    },
+    {
+      "heading": "How do you get around Jamaica?",
+      "body": "Most visitors use a **pre-booked resort transfer** or a licensed tourist shuttle from Sangster Airport; Montego Bay hotels are 10 to 30 minutes away, Negril about 1.5 hours and Ocho Rios about 1.5 to 2 hours. The **Knutsford Express** coach links Montego Bay, Negril, Ocho Rios, Port Antonio and Kingston with air-conditioned, scheduled service and is the best budget option between towns. Licensed taxis carry red license plates and should display a JUTA, JCAL or Maxi Tours sticker; agree a fare before you set off, as meters are rare.\n\n**Rental cars** are available at both airports. Jamaica drives on the **left**, roads outside the main highways are narrow and potholed, and driving at night is best avoided. The toll highway from Ocho Rios to Kingston (the North-South Highway) cuts the drive across the island to about 1.5 hours. For deal-hunting tips, see [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Jamaica?",
+      "a": "No. US citizens need only a valid passport book for tourist stays, normally up to 90 days. You must complete Jamaica's online immigration and customs (C5) form before arrival and may be asked for a return ticket."
+    },
+    {
+      "q": "What is the Jamaica C5 form?",
+      "a": "The C5 is Jamaica's combined immigration and customs declaration, now completed online at the official Enter Jamaica website instead of on paper. Fill it in before you fly, one per traveler or family, and show the confirmation on arrival."
+    },
+    {
+      "q": "Should I fly into Montego Bay or Kingston?",
+      "a": "Montego Bay (MBJ) for Montego Bay, Negril, Ocho Rios and the all-inclusive resorts; it has far more US nonstops. Kingston (KIN) for the capital, the Blue Mountains and Port Antonio."
+    },
+    {
+      "q": "How long is the flight from New York to Montego Bay?",
+      "a": "Nonstop flights take about 3.5 to 4 hours each way. From Miami or Fort Lauderdale it is roughly 1.5 hours, and from Atlanta about 2.5 to 3 hours."
+    },
+    {
+      "q": "Can I use US dollars in Jamaica?",
+      "a": "Yes, almost everywhere tourists go, although you will often receive change in Jamaican dollars and the rate is not always favorable. Paying by card or with Jamaican dollars from a bank ATM is usually better value for small purchases."
+    },
+    {
+      "q": "Do I need a plug adapter for Jamaica?",
+      "a": "No. Jamaica uses the same Type A and B outlets as the US at 110 volts, so your chargers work as they do at home."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Permitted tourist stay (90 days vs 6 months) and C5 form rules on travel.state.gov and enterjamaica.com.",
+    "TODO-VERIFY: PICA website URL.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to MBJ and KIN.",
+    "TODO-VERIFY: JFK-MBJ block times and transfer times MBJ-Negril and MBJ-Ocho Rios.",
+    "TODO-VERIFY: Knutsford Express route list and Reggae Sumfest month."
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "miami-to-mexico-city",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Miami (MIA) to Mexico City (MEX) take about 3 hours 30 minutes westbound and roughly 3 hours 15 minutes back. Aeromexico and American Airlines fly the route nonstop several times a day, and Mexican low-cost carriers have also served it. Mexico City is 1 to 2 hours behind Miami, so morning departures land before lunch.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AM", "AA"],
+    "typicalMinutes": { "outbound": 210, "return": 195 }
+  },
+  "connectingVia": ["IAH", "DFW", "CUN"],
+  "cheapestMonths": ["Jan", "Feb", "Sep", "Oct"],
+  "bestTimeToBook": "One to two months ahead is usually enough for this well-served route. For Christmas and New Year, Holy Week and Easter, and the Day of the Dead period in late October and early November, book three to four months ahead, as Mexico City hotels and flights both fill up.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Miami to Mexico City?",
+      "body": "A nonstop flight from [Miami International Airport (MIA)](/airports/miami-international-airport-mia/) to **Mexico City International Airport (MEX)** takes about **3 hours 15 minutes to 3 hours 45 minutes**, and the return to Miami is usually a few minutes shorter at around **3 hours 15 minutes**. There are departures from early morning to late evening, so it is an easy day trip in either direction.\n\nMexico City stays on Central Standard Time all year and does not observe daylight saving time. It is therefore **1 hour behind Miami in winter** and **2 hours behind from March to November**. Leave Miami at 9 a.m. and you can be at your hotel in Roma or Polanco by lunchtime local time.\n\nOne thing to prepare for: Mexico City sits at about **7,350 feet above sea level**, a big change from sea-level Miami. Mild headaches, tiredness and breathlessness on day one are common, so take it slowly and drink water. Read our [Mexico City guide](/destinations/north-america/mexico/mexico-city/) for what to see once you have adjusted."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Miami to Mexico City?",
+      "body": "**Aeromexico** and [American Airlines](/airlines/american-airlines/) are the main nonstop carriers, each flying several times a day between Miami and Mexico City. Aeromexico uses **Terminal 2** at MEX and American uses **Terminal 1**. Mexican low-cost airlines such as **Volaris** and **Viva Aerobus** have flown Miami to Mexico City at times; check the live search for current options and remember that their lowest fares exclude checked bags and seat selection.\n\nOne-stop alternatives are rarely worth it on such a short route, but **United via Houston (IAH)**, **American via Dallas/Fort Worth (DFW)** and **Aeromexico via Cancún (CUN)** can be cheaper on peak dates.\n\nFrom elsewhere in the US, compare [New York to Mexico City](/flights/new-york-to-mexico-city/), [Houston to Mexico City](/flights/houston-to-mexico-city/) and [Los Angeles to Mexico City](/flights/los-angeles-to-mexico-city/). If you would rather head for the beach, see [Miami to Cancún](/flights/miami-to-cancun/)."
+    },
+    {
+      "heading": "How do you get from Mexico City Airport to the center?",
+      "body": "**Benito Juárez International (MEX)** is unusually central, about **5 miles east of the Zócalo**, so most hotel areas are **30 to 60 minutes away** by road, longer in the evening rush. A second airport, **Felipe Ángeles (NLU)**, lies about 30 miles north and has had only limited US service; check the airport code when you book.\n\nWays into the city:\n\n- **Authorized taxis**: buy a fixed-fare voucher at the counters inside the terminal and hand it to the driver outside.\n- **Uber or DiDi**: pick-up points are signposted outside Terminals 1 and 2 and usually cost less than taxis.\n- **Metro Line 5** (Terminal Aérea station, next to Terminal 1) is cheap but not practical with luggage.\n- **Metrobús Line 4** runs from both terminals to the historic center.\n\nFor the trip home, allow extra time at MEX; security lines in Terminal 1 can be long in the morning. See the [Mexico country page](/destinations/north-america/mexico/) for entry rules and our [Miami city guide](/destinations/north-america/united-states/miami/) if you are starting with a stopover."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Miami to Mexico City?",
+      "body": "Fares are usually lowest in **January and February**, after the holidays, and in **September and October**, during the second half of the rainy season. Afternoon storms are typical from June to October, but mornings are mostly clear and the surrounding mountains are green.\n\nThe most expensive dates cluster around **Christmas and New Year**, **Holy Week and Easter**, and **Day of the Dead** (late October to early November), which has become a major tourism event. Fares also rise during Miami's own high season from mid-December to April, when planes in both directions are fuller.\n\n**November to April** is the dry season in Mexico City, with sunny days in the low 70s °F and chilly nights, so pack a jacket even if Miami is in the 80s °F. For broader strategies, read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/)."
+    }
+  ],
+  "tips": [
+    "Plan a gentle first day: the jump from sea-level Miami to Mexico City's 7,350 feet can leave you tired and headachy, so hydrate and skip the heavy evening out.",
+    "Check which terminal you depart from at MEX; Aeromexico uses Terminal 2 and American uses Terminal 1, and they are several minutes apart by shuttle.",
+    "Buy an authorized taxi voucher inside the terminal or use a ride app from the signposted zone; avoid unsolicited offers in the arrivals hall.",
+    "Bring a jacket for evenings, which are cool year-round in Mexico City, and a compact umbrella from June to October.",
+    "Low-cost fares on Mexican carriers often exclude a carry-on bag larger than a personal item, so compare the total price with American and Aeromexico before booking.",
+    "Mexico does not change its clocks, so the time difference with Miami is 1 hour in winter and 2 hours during US daylight saving time."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Mexico (a passport card is not accepted for air travel). No visa is needed for tourist visits; on arrival you receive a tourist entry record (**FMM**), now mostly issued digitally or as a passport stamp, and the immigration officer sets your permitted stay (up to 180 days). Check the official sources below before traveling.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Mexico National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Miami to Mexico City?",
+      "a": "About 3 hours 30 minutes nonstop from Miami to Mexico City (MEX), and roughly 3 hours 15 minutes on the way back."
+    },
+    {
+      "q": "Which airlines fly nonstop from Miami to Mexico City?",
+      "a": "Aeromexico and American Airlines fly nonstop several times a day. Volaris and Viva Aerobus have also served the route at times; check the live search for carriers operating on your dates."
+    },
+    {
+      "q": "Do I need a visa to fly from Miami to Mexico City?",
+      "a": "No. US citizens visiting Mexico as tourists need only a valid US passport book. You receive a tourist entry record (FMM) on arrival, usually digitally. Check travel.state.gov for current requirements."
+    },
+    {
+      "q": "What is the cheapest month to fly from Miami to Mexico City?",
+      "a": "January, February, September and October usually offer the lowest fares, avoiding Christmas, Easter and Day of the Dead. Prices change daily, so compare dates in the live search."
+    },
+    {
+      "q": "Which Mexico City airport do flights from Miami use?",
+      "a": "Benito Juárez International (MEX), about 5 miles east of the historic center. Aeromexico uses Terminal 2 and American uses Terminal 1. Felipe Ángeles (NLU), 30 miles north, has had little US service."
+    },
+    {
+      "q": "What is the time difference between Miami and Mexico City?",
+      "a": "Mexico City is 1 hour behind Miami from November to March and 2 hours behind from March to November, because Mexico no longer observes daylight saving time."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MIA-MEX nonstop operators: confirm Aeromexico (AM) and American (AA) frequencies; check whether Volaris (Y4) or Viva Aerobus (VB) currently fly MIA-MEX nonstop and add codes if so.",
+    "TODO-VERIFY: typical block times 210/195 minutes against current published schedules.",
+    "TODO-VERIFY: MEX terminal assignments (Aeromexico T2, American T1), Metrobús Line 4 airport service and current US flights at Felipe Ángeles (NLU).",
+    "TODO-VERIFY: Mexico digital FMM/passport-stamp process and maximum tourist stay.",
+    "TODO-VERIFY: Mexico City altitude (about 7,350 ft) and MEX distance to the Zócalo (about 5 miles).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

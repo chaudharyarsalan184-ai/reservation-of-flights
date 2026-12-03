@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "south-korea",
+  "updated": "2026-12-03",
+  "summary": "Incheon International Airport (ICN) is South Korea's gateway from the US, with nonstop flights from New York, Los Angeles, San Francisco, Atlanta and other cities. US citizens can visit visa-free for up to 90 days; the K-ETA requirement was temporarily waived for Americans through 2025, so check whether that still applies. The currency is the South Korean won.",
+  "overview": "South Korea has moved from business destination to one of Asia's hottest leisure trips, driven by its food, pop culture and the ease of getting around. [Seoul](/destinations/asia/south-korea/seoul/) is the arrival city and the center of gravity: palaces such as Gyeongbokgung, the hanok lanes of Bukchon, the markets of Gwangjang and Namdaemun, the nightlife of Hongdae and Itaewon, and the shopping of Myeongdong and Gangnam, all linked by one of the world's best subway systems.\n\nBeyond the capital, the KTX high-speed train reaches Busan, the second city, with its beaches and seafood markets, in under three hours; Gyeongju holds the tombs and temples of the ancient Silla kingdom; and Jeju Island, a short flight south, is Korea's volcanic holiday island. Day trips from Seoul to the DMZ are popular and run only with licensed tour operators.",
+  "essentials": {
+    "currency": "South Korean won (KRW, ₩). Cards are accepted almost everywhere; a rechargeable T-money card is handy for transit, taxis and convenience stores",
+    "languages": "Korean; English signage is standard on the Seoul subway, at airports and in tourist areas, and younger Koreans often speak some English",
+    "plugTypes": "Types C and F (European two-pin), 220 V",
+    "timeZones": "Korea Standard Time (UTC+9) with no daylight saving time, 14 hours ahead of US Eastern Standard Time and 13 hours ahead during US daylight saving time"
+  },
+  "entry": {
+    "summary": "US citizens can visit South Korea **without a visa for up to 90 days** for tourism or business. Korea normally requires visa-exempt visitors to hold a **K-ETA (Korea Electronic Travel Authorization)** applied for online before departure, but US citizens were **temporarily exempted from the K-ETA from April 2023 through December 31, 2025**. Whether that exemption has been extended should be confirmed on the official K-ETA site before you fly; if it has lapsed, apply at least 72 hours before departure. Your passport should be valid for the length of your stay, and six months of validity is recommended. Travelers may also complete Korea's online **e-Arrival Card** before landing to skip the paper form. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: South Korea travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/SouthKorea.html"
+      },
+      {
+        "label": "Korea Electronic Travel Authorization (K-ETA) official site",
+        "url": "https://www.k-eta.go.kr/"
+      },
+      {
+        "label": "Korea Visa Portal (Ministry of Justice)",
+        "url": "https://www.visa.go.kr/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which South Korean airports have flights from the US?",
+      "body": "**Incheon International Airport (ICN)**, about an hour west of central Seoul, handles almost all US flights and is consistently rated among the world's best airports. Korean Air, [Delta](/airlines/delta-air-lines/) and other SkyTeam carriers use **Terminal 2**; Asiana, [United](/airlines/united-airlines/), [American](/airlines/american-airlines/) and most other airlines use **Terminal 1**. Nonstops serve New York JFK and Newark, Boston, Washington, DC, Atlanta, Chicago, Dallas, Detroit, Minneapolis, Las Vegas, Los Angeles, San Francisco, Seattle and Honolulu, among others. Flights take about 14 to 15 hours from New York and 12.5 to 13.5 hours from Los Angeles westbound, several hours less coming home.\n\nThe **AREX** express train reaches Seoul Station from Incheon in about 45 minutes, and airport limousine buses serve most hotel districts directly. Seoul's second airport, **Gimpo (GMP)**, handles domestic flights and short hops to Tokyo, Osaka, Shanghai and Taipei, and is much closer to the city. Compare [New York to Seoul](/flights/new-york-to-seoul/) and [Los Angeles to Seoul](/flights/los-angeles-to-seoul/), or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit South Korea?",
+      "body": "**April to May** and **September to early November** are the best months. Spring brings cherry blossoms to Seoul in early April and mild highs in the 60s and 70s°F; fall has clear skies, comfortable temperatures and spectacular foliage, peaking in Seoul in late October and early November. These are also the most popular seasons, so book flights early.\n\n**Summer** starts with the monsoon (jangma) from late June into July, followed by hot, humid August days in the upper 80s and 90s°F. **Winter** is cold and dry, with Seoul highs often around freezing, but it is excellent for skiing in the Gangwon mountains and brings the lowest fares from the US. Avoid the **Chuseok** (September or October) and **Lunar New Year** (January or February) holidays unless you are prepared for packed trains and closed shops."
+    },
+    {
+      "heading": "How do you get around South Korea?",
+      "body": "Public transport is fast, cheap and easy. The **Seoul Metro** has English signage and announcements, and a rechargeable **T-money** card (or a phone app) works on subways, buses and taxis in every city. Taxis are inexpensive by US standards; use the Kakao T app to hail one. Note that Google Maps does not give walking or transit directions in Korea, so download **Naver Map** or **Kakao Map** before you arrive.\n\nBetween cities, the **KTX** high-speed train runs from Seoul to Busan in about 2.5 to 3 hours, and to Gyeongju, Daejeon and Gwangju along the way; reserve seats online in advance for weekends and holidays. Jeju Island is a one-hour flight from Gimpo on several budget airlines. Renting a car is rarely worth it in Seoul, and US drivers need an International Driving Permit. For the long flight itself, see [how to survive a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for South Korea?",
+      "a": "No. US citizens can stay up to 90 days visa-free for tourism or business. A K-ETA electronic authorization is normally required for visa-free visitors, but Americans were temporarily exempt through the end of 2025; check the official K-ETA site to see whether the waiver is still in force."
+    },
+    {
+      "q": "What is the K-ETA?",
+      "a": "The Korea Electronic Travel Authorization is an online pre-registration for visa-exempt visitors, applied for at least 72 hours before departure for a small fee and valid for multiple trips. US citizens were exempt from it from April 2023 through December 2025; confirm the current rule before you fly."
+    },
+    {
+      "q": "How long is the flight from the US to Seoul?",
+      "a": "About 14 to 15 hours nonstop from New York and 12.5 to 13.5 hours from Los Angeles on the way out. Return flights are shorter thanks to the jet stream, around 11 hours to Los Angeles and 14 hours to New York."
+    },
+    {
+      "q": "How do I get from Incheon Airport to Seoul?",
+      "a": "The AREX express train takes about 45 minutes to Seoul Station, the all-stop train a little longer, and airport limousine buses run directly to major hotel districts in roughly 60 to 90 minutes. Taxis take about an hour and are the most expensive option."
+    },
+    {
+      "q": "What plug adapter do I need for South Korea?",
+      "a": "South Korea uses Type C and F sockets at 220 volts, the same as most of continental Europe, so bring a European two-pin adapter. Most US chargers handle the voltage automatically."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Whether the K-ETA exemption for US citizens was extended beyond December 31, 2025 (check k-eta.go.kr).",
+    "TODO-VERIFY: K-ETA fee, validity and processing time; e-Arrival Card details.",
+    "TODO-VERIFY: State Department South Korea page URL (SouthKorea.html) and passport-validity wording.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to Incheon; terminal assignments at ICN.",
+    "TODO-VERIFY: JFK-ICN and LAX-ICN block times, AREX express journey time, KTX Seoul-Busan time."
+  ]
+}

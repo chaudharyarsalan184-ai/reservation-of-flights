@@ -36,7 +36,7 @@ All are **server-only**: none is ever sent to the browser (never prefix them wit
 | `SKYFARES_API_URL`       | runtime        | Flight API base URL (default `https://api.skyfareshub.com`)                                                             |
 | `SKYFARES_WEBSITE_ID`    | runtime        | Website ID from the CRM; required for search and booking                                                                |
 | `BOOKING_MODE`           | runtime        | `dry-run` (default: validate and save requests to `.data/booking-dry-run/`, send nothing) or `live` (send to the CRM)   |
-| `FARE_SAMPLING`          | runtime        | `on` (default) samples fares for the 20 tracked routes daily; `off` disables it                                         |
+| `FARE_SAMPLING`          | runtime        | `on` (default) samples fares for every published route daily (3 date pairs each); `off` disables it                    |
 | `FARE_STORE_PATH`        | runtime        | Where fare snapshots are stored (default `.data/fares.json`)                                                            |
 | `CONTACT_WEBHOOK_URL`    | runtime        | Contact form messages are POSTed here as JSON                                                                           |
 | `NEWSLETTER_WEBHOOK_URL` | runtime        | Newsletter sign-ups are POSTed here as JSON                                                                             |
@@ -111,7 +111,7 @@ Only use photos you own or have licensed. `docs/IMAGES.md` lists every photo slo
 
 - **Rendering**: content pages are prerendered static HTML (full text, links and JSON-LD without
   JavaScript). Live parts (sampled prices, deals) stream in the same response.
-- **Fares**: the 20 tracked routes are searched once a day for 3 dates each, one search at a time; pages
+- **Fares**: every published route is searched once a day for 3 dates each, one search at a time; pages
   show a price only if it was checked in the last 36 hours. Snapshots live in `.data/fares.json`.
 - **Search**: `/search/` calls `/api/search/`, which calls the flight API from the server (website ID never
   leaves the server). Results are kept 20 minutes in memory so a booking uses the server's copy of the fare.

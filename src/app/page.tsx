@@ -7,7 +7,6 @@ import { AIRPORT_INDEX } from '@content/airport-index';
 import { DestinationMosaic } from '@/components/home/destination-mosaic';
 import { HeroSky, PlaneGlyph } from '@/components/home/hero-sky';
 import { TripStyles } from '@/components/home/trip-styles';
-import { DealGrid, DealGridSkeleton, NoDealsMessage } from '@/components/fares/deal-cards';
 import { FromPrice } from '@/components/fares/route-fares';
 import { SearchWidget } from '@/components/search/search-widget';
 import { ButtonLink } from '@/components/ui/button';
@@ -201,27 +200,6 @@ export default function HomePage() {
             );
           })}
         </CardGrid>
-      </Section>
-
-      <Section tone="subtle" width="wide">
-        <SectionHeading
-          eyebrow="Flight deals"
-          title="Today's lowest fares"
-          description="Checked against live prices. Each deal opens a live search with the same dates."
-          action={
-            <ButtonLink href={urls.deals()} variant="secondary">
-              All deals <Icon name="arrow-right" size={18} />
-            </ButtonLink>
-          }
-        />
-        <Suspense fallback={<DealGridSkeleton count={4} />}>
-          <DealGrid
-            limit={8}
-            showCategory
-            scrollOnMobile
-            empty={<NoDealsMessage text="We're re-checking today's fares." />}
-          />
-        </Suspense>
       </Section>
 
       <Section width="wide">

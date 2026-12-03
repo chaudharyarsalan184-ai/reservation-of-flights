@@ -1,0 +1,75 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-new-york",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to New York LaGuardia (LGA) take about 2 hours 10 minutes eastbound and about 2 hours 40 minutes on the return. American, United and Delta fly the route nonstop from early morning to late evening, and more nonstops link JFK, Newark and Midway. New York is one hour ahead of Chicago.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AA", "UA", "DL"],
+    "typicalMinutes": { "outbound": 130, "return": 160 }
+  },
+  "connectingVia": [],
+  "cheapestMonths": ["Jan", "Feb", "Aug", "Sep"],
+  "bestTimeToBook": "Three to six weeks ahead is usually enough on this high-frequency route; fares rise sharply inside about 10 days as business travelers book. For Thanksgiving, Christmas week and big New York weekends such as the marathon, book two to three months out.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to New York?",
+      "body": "Nonstops from [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/) to **New York LaGuardia (LGA)** are scheduled at about **2 hours to 2 hours 15 minutes**; flying west, the same trip takes about **2 hours 30 minutes to 2 hours 45 minutes** against the prevailing winds. Flights to JFK and Newark take roughly the same time.\n\nNew York is on Eastern Time, **one hour ahead** of Chicago, so a 7 am departure from O'Hare lands around 10 am in New York, in time for a late-morning meeting. The last flights leave O'Hare around 9 pm and land after midnight New York time.\n\nBoth airports are among the most delay-prone in the country: thunderstorms in summer, snow and de-icing in winter, and air traffic congestion over the New York area all add time. On a tight schedule, take an early departure, which usually leaves on time, and avoid the last flight of the day in case of cancellations."
+    },
+    {
+      "heading": "Which New York airport should you fly into from Chicago?",
+      "body": "**LaGuardia (LGA)** is the closest airport to Manhattan, about 8 miles from Midtown, and after its rebuild it has modern Terminals B and C. The LGA **perimeter rule** limits most nonstops to 1,500 miles, which is one reason Chicago is among its biggest routes. There is no rail link: the free **Q70 LaGuardia Link bus** connects to the subway at Jackson Heights in about 10 minutes, and a metered taxi to Midtown takes 30 to 60 minutes depending on traffic.\n\n[JFK](/airports/john-f-kennedy-international-airport-jfk/) is best if you are staying in Brooklyn or connecting to an international flight, with AirTrain plus subway or LIRR into the city; see our guide to [navigating JFK](/travel-guides/navigating-jfk-airport/). **Newark (EWR)**, United's hub, has frequent O'Hare flights and a direct NJ Transit train to Penn Station in about 30 minutes, which makes it good for Midtown West and New Jersey. For hotels and neighborhoods, use our [New York city guide](/destinations/north-america/united-states/new-york/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Chicago to New York?",
+      "body": "**American, United and Delta** each fly O'Hare–LaGuardia many times a day, with departures roughly hourly from early morning to evening; American and United treat it as a core business route, and Delta has grown at LaGuardia since taking over most of Terminal C. Spirit has also offered low-fare service between O'Hare and LaGuardia on some schedules. From **JFK**, American, Delta and JetBlue fly to O'Hare; from **Newark**, United dominates. **Southwest** serves New York from Chicago's smaller **Midway (MDW)** airport, flying to LaGuardia, and Midway is often quicker to get through than O'Hare.\n\nMost flights use mainline Airbus A320 and Boeing 737 jets, though some off-peak departures are regional jets with smaller overhead bins, so check the aircraft type if you travel with a roller bag. Chicago is also the gateway for onward trips such as [Chicago to London](/flights/chicago-to-london/) and [Chicago to Delhi](/flights/chicago-to-delhi/), while New York opens up [New York to London](/flights/new-york-to-london/) and much of Europe."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Chicago to New York?",
+      "body": "This is a business-heavy route, so the usual pattern flips: **Saturday flights and midweek midday departures** are often cheapest, while Monday morning and Thursday and Friday evening flights, full of commuters, cost the most. Fares are lowest in **January and February**, when New York is cold and quiet, and again from **mid-August through September**, outside Labor Day weekend. December is a mix: cheap early in the month, expensive from the week before Christmas through New Year's Day.\n\nBooking three to six weeks ahead is usually plenty; competition keeps economy fares in check, though walk-up fares are steep. Basic economy fares are widespread here and typically exclude seat selection and changes, and United's basic fare allows only a personal item, not a full-size carry-on. For a longer trip, pair New York with [New York to Miami](/flights/new-york-to-miami/) or a transatlantic flight. See [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) for more tactics."
+    }
+  ],
+  "tips": [
+    "Fly early: the first departures from O'Hare are the most likely to leave on time, and delays build through the afternoon at both airports in summer.",
+    "LaGuardia has no train; use the free Q70 LaGuardia Link bus to the subway, or budget 30 to 60 minutes and a metered taxi fare to Midtown.",
+    "Compare Midway as well as O'Hare: Southwest flies Midway–LaGuardia, and Midway's security lines are usually shorter.",
+    "Bring a REAL ID-compliant license or a passport; TSA has required one at every US airport since May 7, 2025, and both O'Hare and LaGuardia have TSA PreCheck lanes.",
+    "Check whether your flight is a regional jet; overhead bins may not fit a standard roller bag, so you could have to gate-check it.",
+    "In winter, allow extra time for de-icing at O'Hare, and avoid booking the last flight of the night if you must be in New York the next morning."
+  ],
+  "faqs": [
+    {
+      "q": "How long is the flight from Chicago to New York?",
+      "a": "About 2 hours 10 minutes gate to gate from O'Hare to LaGuardia, and about 2 hours 40 minutes on the return, because westbound flights fly against the prevailing winds."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to New York?",
+      "a": "American, United and Delta fly O'Hare–LaGuardia nonstop, roughly hourly through the day. American, Delta and JetBlue fly O'Hare–JFK, United flies O'Hare–Newark, and Southwest flies Midway–LaGuardia."
+    },
+    {
+      "q": "What is the cheapest month to fly from Chicago to New York?",
+      "a": "January and February are usually cheapest, followed by late August and September. On this business route, Saturday and midday midweek flights are often the lowest fares in any month."
+    },
+    {
+      "q": "Which New York airport is best when flying from Chicago?",
+      "a": "LaGuardia for Manhattan and Queens, Newark for Midtown West and New Jersey thanks to its direct train, and JFK for Brooklyn or an international connection."
+    },
+    {
+      "q": "What is the time difference between Chicago and New York?",
+      "a": "New York is one hour ahead of Chicago all year: Chicago is on Central Time and New York on Eastern Time, and both observe daylight saving time on the same dates."
+    },
+    {
+      "q": "Do I need a REAL ID to fly from Chicago to New York?",
+      "a": "Yes. Since May 7, 2025, TSA requires a REAL ID-compliant driver's license or state ID, a passport, or another approved ID at every US airport, including O'Hare and LaGuardia."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-LGA nonstop carriers (AA, UA, DL; does Spirit NK still fly ORD-LGA?) against current schedules.",
+    "TODO-VERIFY: ORD-JFK carriers (AA, DL, B6) and MDW-LGA carriers (WN; Delta too?).",
+    "TODO-VERIFY: typical block times 130/160 minutes against current published schedules.",
+    "TODO-VERIFY: LGA perimeter rule details (1,500-mile limit; Saturday and Denver exceptions).",
+    "TODO-VERIFY: Q70 LaGuardia Link bus still free; Delta's Terminal C footprint at LGA.",
+    "TODO-VERIFY: United basic economy personal-item-only rule still current on domestic flights.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

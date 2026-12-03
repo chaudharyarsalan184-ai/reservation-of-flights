@@ -1,0 +1,127 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "frankfurt",
+  "updated": "2026-12-03",
+  "summary": "Frankfurt is best visited from May to September, when highs reach the 70s °F, or in December for the Christmas market. Flights land at Frankfurt Airport (FRA), linked to the Hauptbahnhof in about 11–15 minutes by S-Bahn lines S8 and S9, with ICE trains to other cities. The compact center is walkable, with U-Bahn and trams for longer trips.",
+  "overview": "Frankfurt am Main is Germany's financial capital and its busiest air hub, a skyline of bank towers rising above a rebuilt medieval core on the River Main. It is smaller and more manageable than Berlin or Munich, and because almost every US flight to Germany lands here, it is the natural first or last stop on a German or central European trip.\n\nThe rebuilt **Römerberg** square and the new Old Town sit beside the cathedral, a short walk from the riverside **Museumsufer**, where a dozen museums line the south bank. Across the river, Sachsenhausen's apple-wine taverns are the city's social heart. A day or two covers Frankfurt itself; many travelers then take an ICE train to Heidelberg, the Rhine Valley or Berlin. See our [Germany guide](/destinations/europe/germany/) for the wider country.",
+  "bestTimeToVisit": "**May to September** brings the best weather, with highs from the upper 60s to upper 70s °F, riverside beer gardens and the **Museumsuferfest** at the end of August. **July** can bring heatwaves in the 90s °F.\n\n**Late November to December 23** is the **Christmas market** on Römerberg, one of Germany's oldest, with mulled wine and the smell of roasted almonds; it is cold, around 40 °F, but atmospheric.\n\n**Trade fair weeks** matter more than the weather for prices: during the Book Fair in October, Ambiente in February and the IAA car show, hotel rates can triple. Check the Messe Frankfurt calendar before choosing dates. **January to March** is otherwise the quietest, cheapest period, gray with highs in the 40s °F.",
+  "climate": {
+    "source": "Approximate averages based on Deutscher Wetterdienst (DWD) 1991–2020 climate normals for Frankfurt Airport",
+    "months": [
+      { "month": "Jan", "highF": 40, "lowF": 30, "rainyDays": 10 },
+      { "month": "Feb", "highF": 44, "lowF": 31, "rainyDays": 9 },
+      { "month": "Mar", "highF": 52, "lowF": 36, "rainyDays": 9 },
+      { "month": "Apr", "highF": 61, "lowF": 41, "rainyDays": 8 },
+      { "month": "May", "highF": 68, "lowF": 48, "rainyDays": 10 },
+      { "month": "Jun", "highF": 74, "lowF": 55, "rainyDays": 10 },
+      { "month": "Jul", "highF": 78, "lowF": 58, "rainyDays": 10 },
+      { "month": "Aug", "highF": 78, "lowF": 57, "rainyDays": 9 },
+      { "month": "Sep", "highF": 69, "lowF": 50, "rainyDays": 8 },
+      { "month": "Oct", "highF": 59, "lowF": 44, "rainyDays": 9 },
+      { "month": "Nov", "highF": 48, "lowF": 37, "rainyDays": 10 },
+      { "month": "Dec", "highF": 42, "lowF": 32, "rainyDays": 11 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Römerberg and the New Old Town",
+      "description": "Frankfurt's central square, with the gabled Römer city hall and half-timbered houses rebuilt after the war, plus the DomRömer quarter of reconstructed lanes completed in 2018."
+    },
+    {
+      "name": "Städel Museum",
+      "description": "One of Germany's finest art museums, spanning 700 years from Botticelli and Vermeer to Picasso and contemporary work, on the south bank of the Main."
+    },
+    {
+      "name": "Main Tower",
+      "description": "The only Frankfurt skyscraper with a public observation deck, about 650 feet up, with views over the skyline, the river and the Taunus hills on clear days."
+    },
+    {
+      "name": "Goethe House and Deutsches Romantik-Museum",
+      "description": "The reconstructed birthplace of Johann Wolfgang von Goethe, furnished as in the 18th century, with a modern museum of German Romanticism next door."
+    },
+    {
+      "name": "Museumsufer (Museum Embankment)",
+      "description": "A string of museums along the river including the German Film Museum, the Museum of Applied Arts and the Architecture Museum. A Museumsufer ticket covers most of them for two days."
+    },
+    {
+      "name": "Palmengarten",
+      "description": "A 54-acre botanical garden in the Westend with 19th-century glasshouses, tropical and desert collections and a boating pond, popular with families."
+    },
+    {
+      "name": "Kleinmarkthalle",
+      "description": "The city's covered market hall, open Monday to Saturday, with more than 150 stalls selling sausages, cheese, Frankfurt's green sauce (Grüne Soße) and lunch counters."
+    },
+    {
+      "name": "Sachsenhausen apple-wine taverns",
+      "description": "Across the Eiserner Steg footbridge, the Alt-Sachsenhausen quarter is lined with traditional Ebbelwoi taverns serving tart apple wine from ribbed glasses with hearty local dishes."
+    }
+  ],
+  "gettingAround": "Frankfurt's center is **compact and walkable**: Römerberg, the cathedral, the shopping street Zeil and the riverside museums are all within 15 minutes of each other on foot. The **RMV** network of S-Bahn, U-Bahn, trams and buses covers everything else on a single ticket system; buy tickets in the RMVgo app or at machines before boarding.\n\n- **From FRA:** **S-Bahn lines S8 and S9** leave the regional station under Terminal 1 every 15 minutes and reach the Hauptbahnhof in about 11–15 minutes, continuing to Hauptwache and Konstablerwache in the center. Buy a city ticket for zone 5000 at the machine. The separate long-distance station (Fernbahnhof) has **ICE trains** direct to Cologne, Stuttgart, Munich and Berlin, so you can skip the city altogether. Taxis take 20–30 minutes and cost roughly €35–45. Terminal 2 is linked to Terminal 1 by the free SkyLine train.\n- **U-Bahn** lines U1–U3 and U8 fan out from Hauptwache to the Westend, Palmengarten and Bockenheim.\n- **Trams** 11 and 12 run along the river past the museums; tram 11 also serves the Hauptbahnhof.\n- **Deutsche Bahn** regional trains reach Heidelberg, Mainz and the Rhine Valley in about an hour; book ICE fares in advance for the best prices.",
+  "costs": [
+    {
+      "item": "RMV single ticket within Frankfurt",
+      "cost": "About €3.65 ($4) (estimate)"
+    },
+    {
+      "item": "S-Bahn from the airport to Hauptbahnhof, one way",
+      "cost": "About €6 ($6.50) (estimate)"
+    },
+    {
+      "item": "Glass of apple wine (Ebbelwoi) in Sachsenhausen",
+      "cost": "About €2.50–3.50 ($2.75–3.85) (estimate)"
+    },
+    {
+      "item": "Main course in a tavern or casual restaurant",
+      "cost": "About €14–24 ($15–26) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel, per night outside trade fairs",
+      "cost": "About €100–190 ($110–210) plus €2 per person per night city tax (estimate); far higher during Messe weeks"
+    },
+    {
+      "item": "Städel Museum adult ticket",
+      "cost": "About €16–18 ($17–20) (estimate)"
+    }
+  ],
+  "tips": [
+    "Check the Messe Frankfurt trade fair calendar before booking: during the Book Fair, Ambiente and other big fairs, hotel prices double or triple and rooms sell out.",
+    "If Frankfurt is just your entry point, take an ICE train straight from the airport's long-distance station; Cologne is about an hour away and Munich about 3.5 hours. Book Deutsche Bahn tickets in advance for Sparpreis discounts.",
+    "German rail workers and airport staff strike periodically, usually with a day or two's notice. Check Deutsche Bahn and Fraport news in the days before you travel and allow buffer time.",
+    "The Bahnhofsviertel, the blocks between the Hauptbahnhof and the center, has open drug use and feels rough at night. It is generally safe but stay alert and keep valuables secure.",
+    "Carry some cash: many taverns, bakeries and market stalls still prefer it, and some do not take cards at all.",
+    "Shops close on Sundays, including supermarkets, though bakeries open in the morning and the airport and Hauptbahnhof stores stay open."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Frankfurt?",
+      "a": "June and September are usually ideal, with highs in the 70s °F, outdoor dining and fewer trade fairs. December is cold but the Römerberg Christmas market is a highlight."
+    },
+    {
+      "q": "How do I get from Frankfurt Airport to the city center?",
+      "a": "Take S-Bahn S8 or S9 from the regional station under Terminal 1; trains run every 15 minutes and reach the Hauptbahnhof in about 11–15 minutes and Hauptwache a few minutes later. Taxis take 20–30 minutes and cost roughly €35–45."
+    },
+    {
+      "q": "Which US cities have nonstop flights to Frankfurt?",
+      "a": "Frankfurt is Lufthansa's main hub and has more US nonstops than any other German airport, including [New York](/flights/new-york-to-frankfurt/) and [Chicago](/flights/chicago-to-frankfurt/) as well as Atlanta, Boston, Dallas, Denver, Houston, Los Angeles, Miami, San Francisco, Seattle and Washington, DC, with United, Delta, American and Condor also flying. See [all flights](/flights/) and our [Lufthansa guide](/airlines/lufthansa/)."
+    },
+    {
+      "q": "How many days do you need in Frankfurt?",
+      "a": "One full day covers Römerberg, the cathedral, Main Tower and an evening in Sachsenhausen. Two days lets you add the Städel and other Museumsufer museums or a day trip to Heidelberg or the Rhine."
+    },
+    {
+      "q": "Do US citizens need a visa for Germany?",
+      "a": "No visa is required for tourist stays of up to 90 days in any 180-day period in the Schengen Area; your passport should be valid for at least three months beyond your planned departure. Confirm with the official source before you travel and see our [entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    },
+    {
+      "q": "Is Frankfurt worth visiting or just a transit stop?",
+      "a": "It is worth a day or two. The rebuilt Old Town, the Städel, the skyline views and the apple-wine taverns make a pleasant stop, and it is the best-connected rail hub in Germany for onward travel."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against DWD 1991–2020 normals for Frankfurt Airport (Flughafen).",
+    "TODO-VERIFY: RMV single fare and airport-to-city fare (zone 5000); S8/S9 frequency and journey time; taxi fare range.",
+    "TODO-VERIFY: Frankfurt city tax (Tourismusbeitrag) amount per night; Städel ticket price.",
+    "TODO-VERIFY: Christmas market dates; Museumsuferfest timing; Main Tower deck height and fee.",
+    "TODO-VERIFY: current list of US cities with nonstop FRA service and airlines (including Condor and Delta)."
+  ]
+}

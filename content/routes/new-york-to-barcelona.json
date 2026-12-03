@@ -1,0 +1,95 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-barcelona",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Barcelona (BCN) take about 7 hours 40 minutes eastbound and roughly 8 hours 50 minutes returning. Delta, American Airlines and LEVEL, the low-fare brand sold under Iberia's code, fly the route nonstop, mostly overnight from New York. United flies nonstop from Newark (EWR). Summer is the busiest season.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["DL", "AA", "IB"],
+    "typicalMinutes": { "outbound": 460, "return": 530 }
+  },
+  "connectingVia": ["MAD", "LIS", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book four to six months ahead for June to September, Easter week and the Christmas holidays, when Barcelona's beaches and cruise departures fill flights early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Barcelona?",
+      "body": "A nonstop flight from New York to Barcelona takes about **7 hours 30 minutes to 8 hours**. The return is longer, typically **8 hours 30 minutes to 9 hours 15 minutes**, because westbound flights fly against the jet stream over the Atlantic.\n\nBarcelona is **6 hours ahead** of New York for most of the year. Most departures leave JFK between about 5 pm and 11 pm and land at El Prat between roughly 7 am and 1 pm the next day. Flights home generally leave Barcelona between late morning and mid-afternoon and arrive at JFK in the afternoon or early evening, which makes the return gentler on your body clock than the outbound.\n\nTo arrive in better shape, eat before you board, skip the late-night meal service and sleep as soon as the lights dim. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has more ideas for the overnight pattern."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Barcelona?",
+      "body": "**[Delta](/airlines/delta-air-lines/)** and **[American Airlines](/airlines/american-airlines/)** both fly nonstop from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/); some of their departures are seasonal, with more flights from spring to fall. **LEVEL**, the Barcelona-based low-fare brand of the Iberia group, also flies the route; its flights are sold under Iberia's IB code and have a bare-bones base fare, so check what bags, meals and seat selection cost before you compare.\n\nFrom the New York area, **[United](/airlines/united-airlines/)** flies nonstop from **Newark (EWR)**. Compare JFK and Newark on the same dates, since fares often differ.\n\nIf you connect, the most common one-stop options are through **Madrid** with Iberia, **Lisbon** with TAP Air Portugal, or **London Heathrow** with British Airways; the Madrid connection adds only about an hour's flight. For Spain's capital, see our [New York to Madrid](/flights/new-york-to-madrid/) guide, and if you are starting in Florida, see [Miami to Madrid](/flights/miami-to-madrid/)."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Barcelona?",
+      "body": "New York nonstops use **JFK** and **Barcelona-El Prat Josep Tarradellas Airport (BCN)**, Spain's second-busiest airport. Long-haul airlines, including Delta, American and LEVEL, use the modern **Terminal 1**; Terminal 2 handles mostly low-cost European flights. The two terminals are a few miles apart and linked by a free shuttle bus.\n\nThe airport is about 8 miles southwest of the center. The **Aerobús** runs every few minutes from both terminals to Plaça de Catalunya in about 35 minutes. **Metro line L9 Sud** serves both terminals but requires a change to reach the center and takes longer, and the **R2 Nord commuter train** leaves from Terminal 2. Taxis take 20 to 35 minutes depending on traffic.\n\nPlan your stay with our [Barcelona city guide](/destinations/europe/spain/barcelona/), and if you are combining cities, Madrid is about 2 hours 30 minutes away by high-speed train; see our [Spain](/destinations/europe/spain/) page for more."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Barcelona?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Barcelona is mild but quiet, with highs in the upper 50s °F, and some beach-side businesses are closed. **June to September** is the most expensive period, when the city is hot, crowded and busy with cruise passengers. **Easter week** and the **Christmas holidays** also push prices up.\n\nThe sweet spot is **April to May** and **October**, when highs are in the 60s and 70s °F, the sea is warm enough for a swim by late spring and fares sit between the winter lows and the summer peak. Mobile World Congress in late February or early March fills hotels, so check the dates if you are traveling then.\n\nMidweek departures tend to be cheaper than Friday or Sunday flights, and fares change daily, so compare dates in the live search above. For more strategies, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What should first-time visitors to Barcelona know?",
+      "body": "Spain is in the **Schengen Area**, so US citizens enter visa-free for up to 90 days in any 180-day period. At passport control the EU's **Entry/Exit System (EES)** records your fingerprints and photo at your first entry, and the **ETIAS** pre-travel authorization is expected to become mandatory later. See the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nBarcelona's headline sights need advance planning: **Sagrada Família** and **Park Güell** sell timed tickets that often run out days ahead, and Casa Batlló and La Pedrera are easier with a booked slot too. Catalan is the local language alongside Spanish, and you will see both on signs.\n\nSpain uses the euro and Type C/F plugs. Dinner is late, usually after 9 pm, and lunch is the main meal around 2 pm. Pickpocketing is the main safety concern, especially on La Rambla, in the Metro and on the beach; keep valuables zipped away and never leave bags unattended."
+    }
+  ],
+  "tips": [
+    "Choose an evening departure and stay awake until local bedtime on arrival to adjust faster to the 6-hour time difference.",
+    "If you book a LEVEL fare, check what is included: the base fare often excludes checked bags, meals and seat selection.",
+    "Buy timed tickets for the Sagrada Família and Park Güell before you fly; popular slots sell out days ahead in high season.",
+    "The Aerobús from Terminal 1 to Plaça de Catalunya takes about 35 minutes and is usually simpler than the Metro for first-time visitors.",
+    "Compare JFK and Newark on the same dates, since United flies from Newark and prices between the two airports can differ.",
+    "Keep phones and wallets out of sight on La Rambla, the Metro and the beach, where pickpocketing is common.",
+    "Expect fingerprint and photo registration under the EU Entry/Exit System at your first Schengen entry; allow extra time at passport control."
+  ],
+  "entry": {
+    "summary": "Spain is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to become mandatory later. Your passport should be valid for at least three months beyond your planned departure from the Schengen Area. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Spain travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Spain.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Barcelona?",
+      "a": "About 7 hours 40 minutes from New York to Barcelona and roughly 8 hours 50 minutes from Barcelona back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Barcelona?",
+      "a": "Delta, American Airlines and LEVEL (sold under Iberia's IB code) fly nonstop from JFK, with more departures from spring to fall. United flies nonstop from Newark (EWR)."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Barcelona?",
+      "a": "January and February are usually the cheapest months, followed by March and November. June to September, Easter week and the Christmas holidays are the most expensive times to fly."
+    },
+    {
+      "q": "Which airport terminal do New York flights use in Barcelona?",
+      "a": "Nonstops from New York use Terminal 1 at Barcelona-El Prat (BCN). The Aerobús to Plaça de Catalunya takes about 35 minutes, and taxis take 20 to 35 minutes depending on traffic."
+    },
+    {
+      "q": "Do US citizens need a visa for Spain?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between New York and Barcelona?",
+      "a": "Barcelona is 6 hours ahead of New York for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-BCN nonstop operators: Delta (DL), American (AA) and LEVEL (sold as IB) listed; confirm current seasonality of each and that LEVEL's JFK flights carry Iberia (IB) flight numbers.",
+    "TODO-VERIFY: typical block times 460/530 minutes against current published schedules.",
+    "TODO-VERIFY: El Prat Terminal 1 assignment for all long-haul carriers and Aerobús journey time.",
+    "TODO-VERIFY: EES start date (October 2025) and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

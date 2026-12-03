@@ -1,0 +1,77 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "israel",
+  "updated": "2026-12-03",
+  "summary": "Ben Gurion Airport (TLV), near Tel Aviv, is Israel's main gateway, with nonstop flights from New York, Newark, Boston, Miami and other US cities, mainly on El Al, United and Delta. US citizens do not need a visa for short visits but must obtain an ETA-IL electronic travel authorization before flying. The currency is the Israeli new shekel.",
+  "overview": "Israel packs an extraordinary amount into a country the size of New Jersey. [Tel Aviv](/destinations/asia/israel/tel-aviv/) is the arrival city: a Mediterranean beach town with Bauhaus architecture, a famous food and nightlife scene, and the old port of Jaffa at its southern end. Jerusalem, less than an hour away by fast train, holds the Old City, the Western Wall, the Church of the Holy Sepulchre and the Dome of the Rock. Beyond them are the Dead Sea and Masada, the Galilee and Nazareth, the ancient port of Akko, the Negev desert and Eilat on the Red Sea.\n\nSecurity conditions have changed repeatedly since October 2023, and US airlines have suspended and restored their Tel Aviv flights more than once. Read the current US State Department advisory before you book, and check your airline's schedule again before you fly.",
+  "essentials": {
+    "currency": "Israeli new shekel (ILS, ₪). Cards are accepted almost everywhere, and contactless payment is standard",
+    "languages": "Hebrew is the official language and Arabic has special status; English is widely spoken and appears on road signs and transit",
+    "plugTypes": "Type H (three flat pins in a V) and Type C, 230 V; most European two-pin adapters fit Israeli sockets",
+    "timeZones": "Israel Standard Time (UTC+2, UTC+3 in summer), 7 hours ahead of US Eastern Time for most of the year; Israel's daylight-saving dates differ slightly from the US"
+  },
+  "entry": {
+    "summary": "US citizens do not need a visa for tourist visits of up to **90 days**, but since 2025 all visa-exempt visitors must obtain an **ETA-IL (Electronic Travel Authorization)** online before departure; airlines check for it at check-in. Apply at least a few days ahead, as approval can take up to 72 hours. Your passport should be valid for at least **six months** beyond your arrival. Israel no longer stamps passports; instead you receive a small **electronic entry card** at the airport, which you should keep until you leave as hotels and the West Bank checkpoints may ask for it. Security screening at Ben Gurion is thorough, so arrive three hours before departure. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Israel, the West Bank and Gaza travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/IsraeltheWestBankandGaza.html"
+      },
+      {
+        "label": "Government of Israel: official portal (Population and Immigration Authority)",
+        "url": "https://www.gov.il/en"
+      },
+      {
+        "label": "Israel ETA-IL application portal",
+        "url": "https://israel-entry.piba.gov.il/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Israeli airports have flights from the US?",
+      "body": "**Ben Gurion Airport (TLV)**, between Tel Aviv and Jerusalem, handles virtually all international traffic; Terminal 3 is the international terminal. **El Al**, Israel's flag carrier, has the most US nonstops, flying from New York JFK, Newark, Boston, Miami, Los Angeles and other cities depending on the season. [United](/airlines/united-airlines/) flies from Newark and [Delta](/airlines/delta-air-lines/) from New York JFK, although both carriers have paused and resumed Tel Aviv service several times since 2023, so confirm the current schedule when you book. Nonstop flights from New York take roughly 10.5 to 11 hours eastbound and about 12 hours back.\n\nIsrael Railways trains run from a station under Terminal 3 to Tel Aviv in about 15 to 20 minutes and to Jerusalem in under 30 minutes, but not between Friday afternoon and Saturday evening. Eilat's Ramon Airport (ETM) serves domestic and a few European flights only. See [New York to Tel Aviv](/flights/new-york-to-tel-aviv/) or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit Israel?",
+      "body": "**March to May** and **September to November** are the most comfortable, with Tel Aviv highs in the 70s and low 80s°F and Jerusalem a few degrees cooler. **Summer (June to August)** is hot and humid on the coast, with highs in the upper 80s and 90s°F, but the sea is warm and the beaches lively. **Winter (December to February)** is mild but brings most of the year's rain, and Jerusalem can be chilly; it is the best season for the Dead Sea, the Negev and Eilat, and the cheapest time to fly.\n\nFares and hotel prices spike around the Jewish holidays, especially **Passover** (March or April) and the **High Holidays** from Rosh Hashanah through Sukkot (September or October), when much of the country is on vacation, public transport stops on the holy days and many businesses close. Everything also shuts for **Shabbat** from Friday afternoon to Saturday night each week, which affects trains, buses and many restaurants."
+    },
+    {
+      "heading": "How do you get around Israel?",
+      "body": "Israel is compact and well connected. **Israel Railways** links Ben Gurion Airport, Tel Aviv, Jerusalem, Haifa and Be'er Sheva; the fast line reaches Jerusalem from Tel Aviv in about 35 minutes. **Buses** (Egged and others) reach almost everywhere, and the **Rav-Kav** card or a contactless phone app covers trains, buses and the Jerusalem light rail. Both stop from Friday afternoon until Saturday evening for **Shabbat**, when shared **sherut** minibuses and taxis (book through the Gett app) are the alternatives.\n\nA **rental car** is useful for the Galilee, the Dead Sea and the Negev; Israel drives on the right and roads are modern, with the Route 6 toll road billed automatically. Most Israeli rental agreements do not cover driving into the West Bank. In Tel Aviv, walk, cycle on the shared-bike system or use the new light rail. Before you fly, read our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Israel?",
+      "a": "No visa is needed for tourist stays of up to 90 days, but you must apply online for an ETA-IL electronic travel authorization before you fly. Airlines check for approval at check-in, so apply several days ahead."
+    },
+    {
+      "q": "What is the ETA-IL and how do I get it?",
+      "a": "ETA-IL is Israel's electronic travel authorization for visa-exempt visitors, including Americans. Apply on the official Israeli government portal with your passport details, pay the fee and wait for approval, which can take up to 72 hours. It is linked to your passport and is valid for multiple visits."
+    },
+    {
+      "q": "How long is the flight from New York to Tel Aviv?",
+      "a": "Nonstop flights take about 10.5 to 11 hours eastbound and roughly 12 hours back to New York. Most eastbound departures are overnight or early evening, landing in Tel Aviv the next morning or afternoon."
+    },
+    {
+      "q": "Will I get an Israeli stamp in my passport?",
+      "a": "No. Israel stopped stamping passports and instead issues a small printed entry card at the airport. Keep it with your passport until you leave; hotels and checkpoints may ask to see it."
+    },
+    {
+      "q": "Is it safe to travel to Israel right now?",
+      "a": "Conditions have changed often since October 2023. Check the current US State Department travel advisory for Israel, the West Bank and Gaza before booking, consider travel insurance that covers schedule changes, and reconfirm your flight close to departure."
+    },
+    {
+      "q": "What plug adapter do I need for Israel?",
+      "a": "Israel uses Type H and Type C sockets at 230 volts. A standard European two-pin adapter fits most sockets, and most US chargers handle the voltage automatically."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ETA-IL fee, validity period, processing time and the official application URL (israel-entry.piba.gov.il).",
+    "TODO-VERIFY: Passport validity requirement (6 months) and electronic entry card wording on travel.state.gov.",
+    "TODO-VERIFY: Current status of United EWR-TLV, Delta JFK-TLV and El Al US routes; which are operating this season.",
+    "TODO-VERIFY: JFK-TLV block times and Israel Railways journey times from TLV to Tel Aviv and Jerusalem.",
+    "TODO-VERIFY: Current State Department advisory level for Israel, the West Bank and Gaza."
+  ]
+}

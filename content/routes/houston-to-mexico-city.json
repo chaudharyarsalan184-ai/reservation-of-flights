@@ -1,0 +1,88 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "houston-to-mexico-city",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Houston (IAH) to Mexico City (MEX) take about 2 hours 15 minutes in each direction. United and Aeromexico fly the route nonstop many times a day from Bush Intercontinental, and Viva Aerobus has also served it. Houston is one of the closest major US gateways to the Mexican capital, with flights from early morning to late evening.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["UA", "AM", "VB"],
+    "typicalMinutes": { "outbound": 135, "return": 140 }
+  },
+  "connectingVia": ["DFW", "MTY", "ATL"],
+  "cheapestMonths": ["Jan", "Feb", "Sep", "Oct"],
+  "bestTimeToBook": "With many daily nonstops, booking three to eight weeks ahead usually finds good fares. Book three to four months ahead for Christmas and New Year, Holy Week and Easter, and the Day of the Dead period, when Texas families and tourists travel at the same time.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Houston to Mexico City?",
+      "body": "A nonstop flight from **George Bush Intercontinental Airport (IAH)** to **Mexico City International Airport (MEX)** takes about **2 hours 10 minutes to 2 hours 25 minutes**, roughly the same in both directions. It is one of the shortest international routes from a major US hub, and flights run from before 7 a.m. until late evening.\n\nHouston and Mexico City are both on Central time in winter, so the clocks match from **November to March**. Mexico stopped observing daylight saving time in 2022, so from **March to November Mexico City is 1 hour behind Houston**. A 7 a.m. departure lands around 9 a.m. local time in summer, leaving the whole day free.\n\nThe bigger adjustment is altitude: Mexico City is about **7,350 feet above sea level**, compared with near sea level in Houston. Headaches, tiredness and breathlessness on the first day are common and usually pass quickly. Our [Mexico City guide](/destinations/north-america/mexico/mexico-city/) has ideas for an easy first day."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Houston to Mexico City?",
+      "body": "[United Airlines](/airlines/united-airlines/) uses Bush Intercontinental as its gateway to Latin America and flies to Mexico City **several times a day**. **Aeromexico** also flies nonstop multiple times daily to its Mexico City hub. Low-cost **Viva Aerobus** has operated IAH to Mexico City as well; its fares are attractive but the base price excludes most extras, so compare the total. Check the live search to see which carriers fly on your dates.\n\nMexico City is a hub, so Houston to MEX is also the first leg for many onward trips to Oaxaca, Puerto Vallarta or Mérida; United and Aeromexico both sell through-tickets.\n\nFlights from Houston's other airport, **Hobby (HOU)**, do not currently go to Mexico City, so plan on IAH. Travelers elsewhere in the region can compare [Dallas to Cancún](/flights/dallas-to-cancun/), [Chicago to Mexico City](/flights/chicago-to-mexico-city/) and [Miami to Mexico City](/flights/miami-to-mexico-city/). Heading to Europe instead? See [Houston to London](/flights/houston-to-london/)."
+    },
+    {
+      "heading": "How do you get from Mexico City Airport into the city?",
+      "body": "**Benito Juárez International (MEX)** is about **5 miles east of the historic center**, so the ride to the Centro, Roma, Condesa or Polanco takes **30 to 60 minutes** depending on traffic. United and Viva Aerobus use **Terminal 1**; Aeromexico uses **Terminal 2**. A shuttle bus links the terminals (the Aerotrén is for connecting passengers only), and the ride between them can take 15 minutes or more.\n\nOptions from the airport:\n\n- **Authorized taxis**: pay at the counters inside the terminal for a fixed fare to your zone.\n- **Uber or DiDi**: follow signs to the designated pick-up areas outside each terminal.\n- **Metro Line 5** (Terminal Aérea station, beside Terminal 1) is cheap but not luggage-friendly.\n- **Metrobús Line 4** connects both terminals with the historic center.\n\nMexico City's newer **Felipe Ángeles airport (NLU)** is 30 miles north and has had only a few US flights; confirm the code before booking. Entry rules and country basics are on the [Mexico country page](/destinations/north-america/mexico/), and our [Houston guide](/destinations/north-america/united-states/houston/) covers getting to IAH."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Houston to Mexico City?",
+      "body": "Fares are generally lowest in **January and February**, after the holiday travel period, and in **September and October**. Those fall months are within the rainy season (roughly June to October), when late-afternoon showers are typical but mornings are clear and comfortable.\n\nThe most expensive dates are **Christmas and New Year**, **Holy Week and Easter**, and **late October to early November** for Day of the Dead, when Texans with family in Mexico and tourists compete for seats. US holiday weekends such as Thanksgiving also push fares up, because Houston to Mexico City is a popular long-weekend trip.\n\nFor weather, **November to April** is dry and sunny with highs in the low 70s °F and nights in the 40s °F, so pack a jacket. With so many daily flights, times of day matter: midday departures are often cheaper than the early-morning and evening peaks favored by business travelers. See our guide on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) for more."
+    }
+  ],
+  "tips": [
+    "Ease into the altitude: at about 7,350 feet, Mexico City can cause headaches and tiredness on day one, so drink water and avoid a heavy first night.",
+    "Fly from Bush Intercontinental (IAH), not Hobby; United and Aeromexico depart from IAH's Terminal E and Terminal D respectively, so check your terminal before you leave home.",
+    "At MEX, United uses Terminal 1 and Aeromexico Terminal 2; they are a shuttle ride apart, which matters if you are connecting or meeting someone.",
+    "Buy an authorized taxi voucher inside the terminal or use a ride app from the signposted pick-up area; do not accept rides offered in the arrivals hall.",
+    "Pack a light jacket and a compact umbrella; Mexico City evenings are cool all year and rainy-season storms arrive in the late afternoon.",
+    "Low-cost fares often exclude a full-size carry-on and seat selection, so compare the all-in price with United and Aeromexico before booking.",
+    "Mexico no longer changes its clocks, so Mexico City is 1 hour behind Houston during US daylight saving time and on the same time in winter."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Mexico (passport cards work only at land and sea crossings). No visa is required for tourism; on arrival you receive a tourist entry record (**FMM**), now usually digital or a passport stamp, and the officer sets your permitted stay (up to 180 days). Confirm current rules at the official sources below.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Mexico National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Houston to Mexico City?",
+      "a": "About 2 hours 15 minutes nonstop from Bush Intercontinental (IAH) to Mexico City (MEX), and roughly the same on the way back."
+    },
+    {
+      "q": "Which airlines fly nonstop from Houston to Mexico City?",
+      "a": "United and Aeromexico fly nonstop many times a day from IAH, and Viva Aerobus has also operated the route. Check the live search for the carriers flying on your dates."
+    },
+    {
+      "q": "Do I need a visa to fly from Houston to Mexico City?",
+      "a": "No. US citizens visiting Mexico as tourists need only a valid US passport book. You receive a tourist entry record (FMM) on arrival, usually issued digitally. Check travel.state.gov for current rules."
+    },
+    {
+      "q": "What is the cheapest month to fly from Houston to Mexico City?",
+      "a": "January, February, September and October usually have the lowest fares, outside the Christmas, Easter and Day of the Dead peaks. Compare dates in the live search, since prices change daily."
+    },
+    {
+      "q": "Which airports do flights from Houston to Mexico City use?",
+      "a": "Flights leave from George Bush Intercontinental (IAH), not Hobby, and land at Benito Juárez International (MEX), about 5 miles from Mexico City's historic center."
+    },
+    {
+      "q": "Is Houston in the same time zone as Mexico City?",
+      "a": "In winter, yes: both are on Central Standard Time. From March to November, Houston observes daylight saving time and Mexico City does not, so Mexico City is 1 hour behind."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: IAH-MEX nonstop operators: confirm United (UA) and Aeromexico (AM) frequencies and whether Viva Aerobus (VB) currently flies IAH-MEX (remove VB if not); check Volaris (Y4) service.",
+    "TODO-VERIFY: typical block times 135/140 minutes against current published schedules.",
+    "TODO-VERIFY: IAH terminals for United (E) and Aeromexico (D) and MEX terminals (United/Viva T1, Aeromexico T2); confirm Hobby (HOU) has no MEX service.",
+    "TODO-VERIFY: Mexico digital FMM/passport-stamp process and maximum tourist stay.",
+    "TODO-VERIFY: Mexico City altitude (about 7,350 ft), MEX distance to the center (about 5 miles) and Metrobús Line 4 airport service.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

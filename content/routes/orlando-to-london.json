@@ -1,0 +1,94 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "orlando-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Orlando (MCO) to London Heathrow (LHR) take about 8 hours 30 minutes eastbound and roughly 9 hours 30 minutes returning. Virgin Atlantic and British Airways fly the route nonstop, mostly as evening departures that land in London the next morning. British Airways also serves Orlando from London Gatwick, so compare all London airports.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["VS", "BA"],
+    "typicalMinutes": { "outbound": 510, "return": 570 }
+  },
+  "connectingVia": ["JFK", "ATL", "BOS", "DUB"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Sep"],
+  "bestTimeToBook": "Economy fares are usually best when booked two to five months ahead. For the UK school holidays in late July and August, the Christmas period and the February and Easter half-terms, book five to six months out; British families bound for the theme parks fill the planes in those weeks.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Orlando to London?",
+      "body": "A nonstop flight from Orlando to London Heathrow usually takes **8 hours 15 minutes to 8 hours 45 minutes**. The return is longer, typically **9 hours 15 minutes to 9 hours 45 minutes**, because westbound flights push against the jet stream over the Atlantic.\n\nLondon is **5 hours ahead** of Orlando for most of the year. Most flights leave Orlando between mid-afternoon and about 9 pm and land in London between 6 am and 10 am the next morning, so you have a full first day. Flights home mostly depart London around midday or early afternoon and land in Orlando in the late afternoon or evening of the same day, which is the easier direction for jet lag. Because the overnight crossing is short, eat before boarding and try to sleep right after takeoff. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has more tips for the short-night eastbound flight."
+    },
+    {
+      "heading": "Which Orlando and London airports do you use, and how do you reach each city?",
+      "body": "All London flights use **Orlando International Airport (MCO)**, about 13 miles southeast of downtown Orlando and roughly 20 to 30 minutes by car from the Walt Disney World and Universal resort areas. Virgin Atlantic and British Airways typically check in at Terminal A or B, with gates reached by the automated shuttles; the newer Terminal C is used by other airlines, so confirm your terminal before you arrive. There is no public rail link to downtown or the theme parks, so most visitors rely on rental cars, resort shuttles, taxis and ride-shares. Orlando Sanford (SFB), northeast of the city, has no London service.\n\nIn London you land at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), about 15 miles west of the center: Virgin Atlantic in **Terminal 3**, British Airways in **Terminal 5**. The Elizabeth line reaches Paddington in about 30 minutes and is far cheaper than Heathrow Express. British Airways also flies between Orlando and **London Gatwick (LGW)**, south of the city, which has a direct train to Victoria. See our [Orlando guide](/destinations/north-america/united-states/orlando/) and [London city guide](/destinations/europe/united-kingdom/london/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Orlando to London?",
+      "body": "This route is unusual because demand is driven by **British families traveling to the theme parks**, so fares follow the UK school calendar as much as US holidays. Fares are usually lowest from **January to February**, in **September** after the British summer break ends, and in **November**. The most expensive periods are **late July to August**, the **Christmas and New Year** weeks, and the UK half-term breaks in mid-February, around Easter and late October.\n\nLondon in the cheaper months is cool and damp, with highs in the 40s and 50s °F, a contrast to Orlando's mild winters, but the theaters, museums and pubs are at their best. **April to May** and **September to October** offer mild weather, highs mostly in the 60s °F, and reasonable fares outside the half-term weeks. Compare dates in the live search above and see our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Orlando to London, and when should you connect?",
+      "body": "Virgin Atlantic and [British Airways](/airlines/british-airways/) fly nonstop between Orlando and London Heathrow, and British Airways also flies Orlando–Gatwick. Virgin Atlantic's partner [Delta Air Lines](/airlines/delta-air-lines/) and British Airways' partner American Airlines may sell seats on those flights too. Low-cost carriers including Norse Atlantic Airways have also operated Orlando–Gatwick flights, so search London (all airports) to see every option for your dates. Frequencies are highest in the UK summer holidays.\n\nA one-stop itinerary can make sense when nonstop fares spike during British school breaks:\n\n- **Via New York (JFK) or Boston (BOS)**: many daily onward flights to London; see [New York to London](/flights/new-york-to-london/) and [Boston to London](/flights/boston-to-london/).\n- **Via Atlanta (ATL)**: Delta and Virgin Atlantic connections; see [Atlanta to London](/flights/atlanta-to-london/).\n- **Via Dublin (DUB)**: Aer Lingus, with US preclearance on the way home.\n\nSee our [Miami to London](/flights/miami-to-london/) guide if South Florida is an option."
+    },
+    {
+      "heading": "What should Orlando travelers know before a first trip to London?",
+      "body": "US citizens need a passport valid for the whole stay and an approved **UK Electronic Travel Authorisation (ETA)**, applied for online before travel; airlines check it at check-in. No visa is needed for short visits. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) lists what to confirm before you leave.\n\nLondon is a transit city: tap a contactless card or phone on the Tube, buses and the Elizabeth line, and daily fares are capped automatically, so you will not need a car. The currency is the pound, not the euro, and tipping is modest, usually 10 to 12.5 percent in restaurants if a service charge is not already included. Pack layers and a rain jacket in every season; London summers rarely top the 70s °F, and winter days hover in the 40s. With only a 5-hour time difference, most people adjust within a day. For Edinburgh, Bath or Stonehenge, see the [United Kingdom page](/destinations/europe/united-kingdom/)."
+    }
+  ],
+  "tips": [
+    "Decide between Heathrow and Gatwick based on where you are staying: Heathrow has the Elizabeth line to the West End and the City, Gatwick a direct train to Victoria.",
+    "Book outside the UK school holidays if you can; late July, August and the half-term weeks are when British families fill Orlando flights.",
+    "Confirm your terminal at Orlando International before you leave the resort; Virgin Atlantic and British Airways use the older A/B terminal complex, not Terminal C.",
+    "An 8-and-a-half-hour overnight flight gives you only five or six hours of possible sleep; eat before boarding and rest right after takeoff.",
+    "Apply for your UK ETA well before departure; it is linked to your passport and airlines check it before boarding.",
+    "Allow 20 to 30 minutes by car from the Disney and Universal areas to MCO, more at rush hour, and arrive three hours before an international departure.",
+    "On the way home, the daytime westbound flight lands in Orlando in the evening; stay awake on board so you sleep at a normal Florida hour."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the United Kingdom, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding, applied for online or through the official UK ETA app. Your passport should be valid for the whole stay. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Orlando to London?",
+      "a": "About 8 hours 30 minutes from Orlando to London Heathrow and about 9 hours 30 minutes on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Orlando to London?",
+      "a": "Virgin Atlantic and British Airways fly nonstop between Orlando (MCO) and London Heathrow, and British Airways also serves London Gatwick. Low-cost carriers have operated Orlando–Gatwick flights at times, so check the live search for all current options."
+    },
+    {
+      "q": "What is the cheapest month to fly from Orlando to London?",
+      "a": "January and February are usually the cheapest, followed by September and November. Late July to August, the Christmas holidays and the UK half-term breaks are the most expensive times because British families fill the theme-park flights."
+    },
+    {
+      "q": "Which London airport should you fly into from Orlando?",
+      "a": "Heathrow (LHR) is best for central London and the West End, with the Elizabeth line and Piccadilly line into town. Gatwick (LGW), served by British Airways from Orlando, has a direct train to Victoria and can be cheaper. Compare both in the search."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from Orlando to London?",
+      "a": "US citizens do not need a visa for short visits, but they must obtain a UK Electronic Travel Authorisation (ETA) online before travel. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) well ahead of your flight."
+    },
+    {
+      "q": "What is the time difference between Orlando and London?",
+      "a": "London is 5 hours ahead of Orlando for most of the year, and 4 hours ahead for a few weeks in March and late October or early November, when the US and UK change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: MCO-LHR nonstop operators (VS, BA) and the split of British Airways Orlando service between Heathrow and Gatwick, including seasonality.",
+    "TODO-VERIFY: Norse Atlantic Airways (N0) MCO-LGW service status before listing it as a current operator; left out of nonstop.airlines because it serves Gatwick, not Heathrow.",
+    "TODO-VERIFY: typical block times 510/570 minutes against current published schedules.",
+    "TODO-VERIFY: MCO terminal assignments for Virgin Atlantic and British Airways (Terminal A/B vs Terminal C).",
+    "TODO-VERIFY: Heathrow terminal assignments (VS T3, BA T5) and Gatwick train service to Victoria.",
+    "TODO-VERIFY: UK ETA requirement, cost and application channels for US citizens.",
+    "TODO-VERIFY: Dublin US preclearance still operating for Orlando-bound connections.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

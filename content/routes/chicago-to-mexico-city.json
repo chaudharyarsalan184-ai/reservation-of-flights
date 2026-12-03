@@ -1,0 +1,88 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "chicago-to-mexico-city",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Chicago O'Hare (ORD) to Mexico City (MEX) take about 4 hours 30 minutes southbound and roughly 4 hours 15 minutes back. Aeromexico and United fly the route nonstop, and American and Volaris have also served it. Chicago has one of the largest Mexican communities in the US, so flights are busiest around Christmas and Holy Week.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["AM", "UA"],
+    "typicalMinutes": { "outbound": 270, "return": 255 }
+  },
+  "connectingVia": ["IAH", "DFW", "ATL"],
+  "cheapestMonths": ["Jan", "Feb", "Sep", "Oct"],
+  "bestTimeToBook": "Book about one to three months ahead for most dates. Fares from Chicago climb sharply for Christmas and New Year, Holy Week and Easter, and the Day of the Dead period, when many families travel; book three to five months ahead for those weeks.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Chicago to Mexico City?",
+      "body": "A nonstop flight from [Chicago O'Hare (ORD)](/airports/chicago-ohare-international-airport-ord/) to **Mexico City International Airport (MEX)** takes about **4 hours 15 minutes to 4 hours 45 minutes**, and the return to Chicago is usually around **4 hours 15 minutes**. Flights leave throughout the day, with early-morning departures landing in Mexico City before noon.\n\nMexico City uses Central Standard Time all year and no longer observes daylight saving time. Because Chicago is also on Central time, the two cities are on **the same time from November to March**, and Mexico City is **1 hour behind Chicago from March to November**.\n\nThe city sits at roughly **7,350 feet above sea level**, higher than Denver, so some visitors feel tired or slightly breathless on the first day. Plan a relaxed arrival, drink plenty of water and leave the big walking tour for day two. Our [Mexico City guide](/destinations/north-america/mexico/mexico-city/) covers neighborhoods, food and day trips."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Chicago to Mexico City?",
+      "body": "**Aeromexico** flies nonstop from O'Hare to its Mexico City hub several times a day, and [United Airlines](/airlines/united-airlines/) operates nonstops from its O'Hare hub. [American Airlines](/airlines/american-airlines/) and low-cost **Volaris** have also flown Chicago to Mexico City at various times, so check the live search to see which carriers operate on your dates. Volaris and other Mexican airlines also use **Midway (MDW)** for some routes to Mexico, so it is worth comparing both Chicago airports.\n\nIf nonstop fares are high, common one-stop routings include **United via Houston (IAH)**, **American via Dallas/Fort Worth (DFW)** and **Delta via Atlanta (ATL)**; these add two to three hours of travel time.\n\nFrom other US cities, compare [New York to Mexico City](/flights/new-york-to-mexico-city/), [Houston to Mexico City](/flights/houston-to-mexico-city/) and [Los Angeles to Mexico City](/flights/los-angeles-to-mexico-city/). For beaches instead of the capital, see [Chicago to Cancún](/flights/chicago-to-cancun/)."
+    },
+    {
+      "heading": "How do you get from Mexico City Airport into the city?",
+      "body": "**Benito Juárez International (MEX)** is only about **5 miles east of the historic center**, so the ride into town is short by capital-city standards: typically **30 to 60 minutes** to the Centro Histórico, Roma, Condesa or Polanco, depending on traffic. Aeromexico uses **Terminal 2**; United, American and Volaris use **Terminal 1**. The terminals are a few minutes apart by shuttle bus or the Aerotrén (for connecting passengers only).\n\nOptions into the city:\n\n- **Authorized taxis**: buy a fixed-price voucher at the counters inside the terminal before you exit.\n- **Uber or DiDi**: pick-up zones are signposted outside each terminal.\n- **Metro Line 5** from Terminal Aérea station, next to Terminal 1, is the cheapest route but hard with suitcases.\n\nMexico City's second airport, **Felipe Ángeles (NLU)**, is about 30 miles north and has had limited US service; double-check the airport code when you book. Entry rules and travel basics are on our [Mexico country page](/destinations/north-america/mexico/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Chicago to Mexico City?",
+      "body": "Fares from Chicago tend to be lowest in **January and February**, once the holiday travel wave ends, and in **September and October**. Those fall months are in the rainy season, when afternoon showers are common but mornings are usually bright, and the city is at its greenest.\n\nThe priciest periods are **Christmas and New Year**, **Holy Week and Easter**, **Mexican Independence Day week (mid-September)** on some dates, and **late October to early November** for Day of the Dead. Chicago's large Mexican and Mexican-American community means family travel drives these peaks more than tourism does, so even mid-week flights sell out.\n\nFor weather, **November to April** is dry and sunny with highs in the 70s °F and cool nights in the 40s °F, a welcome contrast to Chicago's winter. See our [Chicago city guide](/destinations/north-america/united-states/chicago/) for getting to O'Hare, and our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) for timing tips."
+    }
+  ],
+  "tips": [
+    "Take it easy on arrival: Mexico City's altitude of about 7,350 feet can cause mild headaches and fatigue, so drink water and keep the first day light.",
+    "Check your terminal before heading to MEX for the flight home; Aeromexico uses Terminal 2, while United and most other airlines use Terminal 1.",
+    "Compare O'Hare and Midway when searching, since Mexican low-cost carriers sometimes use Midway for Mexico flights.",
+    "Use the authorized taxi counters inside the terminal or a ride app from the designated pick-up zone instead of accepting offers in the arrivals hall.",
+    "Pack layers: days are warm but evenings in Mexico City are cool all year, and the rainy season (roughly June to October) brings late-afternoon downpours.",
+    "Remember that Mexico no longer changes its clocks, so Mexico City is an hour behind Chicago during US daylight saving time.",
+    "Reserve timed tickets for popular sights such as the Frida Kahlo Museum and Teotihuacán tours in advance during holiday weeks."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to Mexico (a passport card is valid only for land and sea crossings). No visa is required for tourism; on arrival, immigration issues a tourist entry record (**FMM**), now usually digital or a passport stamp, and the officer decides how long you may stay (up to 180 days). Confirm current rules at the official sources below before you fly.",
+    "sources": [
+      {
+        "label": "US Department of State: Mexico travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mexico.html"
+      },
+      {
+        "label": "Mexico National Migration Institute (INM)",
+        "url": "https://www.gob.mx/inm"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from Chicago to Mexico City?",
+      "a": "About 4 hours 30 minutes nonstop from O'Hare to Mexico City (MEX), and roughly 4 hours 15 minutes on the way back to Chicago."
+    },
+    {
+      "q": "Which airlines fly nonstop from Chicago to Mexico City?",
+      "a": "Aeromexico and United fly nonstop from O'Hare. American and Volaris have also served the route at times, and Volaris sometimes uses Midway. Check the live search for current carriers on your dates."
+    },
+    {
+      "q": "Do I need a visa to fly from Chicago to Mexico City?",
+      "a": "No visa is needed for US citizens visiting Mexico as tourists, but you must carry a valid US passport book. You receive a tourist entry record (FMM) on arrival, usually issued digitally."
+    },
+    {
+      "q": "What is the cheapest month to fly from Chicago to Mexico City?",
+      "a": "January, February, September and October usually have the lowest fares, avoiding the Christmas, Easter and Day of the Dead peaks. Prices move daily, so compare several dates in the live search."
+    },
+    {
+      "q": "Which airport should I fly into in Mexico City?",
+      "a": "Benito Juárez International (MEX), about 5 miles from the historic center, handles almost all flights from Chicago. Avoid confusing it with Felipe Ángeles (NLU), 30 miles north, unless you have a reason to use it."
+    },
+    {
+      "q": "Is Chicago in the same time zone as Mexico City?",
+      "a": "In winter, yes: both are on Central Standard Time. From March to November, when Chicago observes daylight saving time and Mexico City does not, Mexico City is 1 hour behind Chicago."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ORD-MEX nonstop operators: confirm Aeromexico (AM) and United (UA) frequencies; check whether American (AA) and Volaris (Y4) currently fly ORD-MEX or MDW-MEX nonstop and add codes if so.",
+    "TODO-VERIFY: typical block times 270/255 minutes against current published schedules.",
+    "TODO-VERIFY: MEX terminal assignments for Aeromexico (T2) and United/American/Volaris (T1) and current US service at Felipe Ángeles (NLU).",
+    "TODO-VERIFY: Mexico digital FMM/passport-stamp process and maximum tourist stay.",
+    "TODO-VERIFY: Mexico City altitude (about 7,350 ft) and MEX distance to the historic center (about 5 miles).",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

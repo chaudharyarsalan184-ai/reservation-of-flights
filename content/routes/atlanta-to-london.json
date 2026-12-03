@@ -1,0 +1,92 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "atlanta-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Atlanta (ATL) to London Heathrow (LHR) take about 8 hours 15 minutes eastbound and roughly 9 hours 15 minutes returning. Delta, Virgin Atlantic and British Airways fly the route nonstop, mostly as evening departures that land in London early the next morning, with the most daily flights from spring through fall.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["DL", "VS", "BA"],
+    "typicalMinutes": { "outbound": 495, "return": 555 }
+  },
+  "connectingVia": ["JFK", "BOS", "DUB", "KEF"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually best when booked two to four months ahead; several daily nonstops keep this route competitive. For mid-June to August and the Christmas period, book four to six months out, since Delta and Virgin Atlantic sell seats on each other's flights and peak-date inventory goes quickly.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Atlanta to London?",
+      "body": "A nonstop flight from Atlanta to London Heathrow usually takes **8 to 8 hours 30 minutes**. The return is longer, typically **9 to 9 hours 30 minutes**, because westbound flights push against the jet stream over the Atlantic.\n\nLondon is **5 hours ahead** of Atlanta for most of the year. Most flights leave Hartsfield-Jackson between late afternoon and about 11 pm and land in London between 6 am and noon the next morning, giving you a full first day. Delta and British Airways also run daytime departures on many days that land in London around 10 pm, useful if you prefer a normal night's sleep in a hotel bed. Flights home usually depart London between late morning and early evening and arrive in Atlanta in the afternoon or evening of the same day. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has tips for the short overnight crossing."
+    },
+    {
+      "heading": "Which terminals do you use at ATL and Heathrow, and how do you get into each city?",
+      "body": "International departures from [Hartsfield-Jackson Atlanta International Airport (ATL)](/airports/hartsfield-jackson-atlanta-international-airport-atl/) use the **Maynard H. Jackson Jr. International Terminal** on the east side of the airport, with gates on Concourses E and F. It has its own entrance, parking and curbside off I-75, separate from the domestic terminal. If you arrive by **MARTA**, the station is at the domestic terminal; a free shuttle runs to the international terminal every few minutes, and the trip from downtown takes about 20 minutes. Arriving passengers from London clear customs in the international terminal and can collect bags there even when connecting onward.\n\nIn London you arrive at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/), about 15 miles west of the center. Delta and Virgin Atlantic use **Terminal 3**, British Airways **Terminal 5**. The Elizabeth line is the best value into central London, reaching Paddington in about 30 minutes; the Piccadilly line is cheaper but slower. Plan your stay with our [London city guide](/destinations/europe/united-kingdom/london/)."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Atlanta to London?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** is the most expensive period, followed by **mid-December to early January**; spring break weeks in March and April can also be pricey because Atlanta is a major family market.\n\nLondon in the cheaper months is cool and gray, with highs in the 40s and 50s °F, but it rarely snows and museums, theater and pubs are at their best. **April to May** and **September to October** offer mild weather, highs mostly in the 60s °F, and fares that sit between the extremes. Compare dates in the live search above, and read our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/) before you commit. For Paris on the same trip, see [Atlanta to Paris](/flights/atlanta-to-paris/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from Atlanta to London, and when should you connect?",
+      "body": "Three airlines fly nonstop between Atlanta and Heathrow: [Delta Air Lines](/airlines/delta-air-lines/), Virgin Atlantic and [British Airways](/airlines/british-airways/). Atlanta is Delta's home hub, and Delta and Virgin Atlantic are joint-venture partners, so the same flight is often sold under either name. British Airways' partner American Airlines may also sell seats on the BA flight. Between them there are several departures a day, more in summer.\n\nA one-stop itinerary makes sense mainly when nonstop fares are high or you want a different London airport:\n\n- **Via New York (JFK) or Boston (BOS)**: dozens of onward flights to London daily; see [New York to London](/flights/new-york-to-london/) and [Boston to London](/flights/boston-to-london/).\n- **Via Dublin (DUB)**: Aer Lingus, with US preclearance on the way home.\n- **Via Reykjavík (KEF)**: Icelandair, with an optional stopover in Iceland.\n\nA connection adds three to five hours to an eight-hour trip, so the nonstop is usually worth a modest premium."
+    },
+    {
+      "heading": "What should Atlanta travelers know before a first trip to London?",
+      "body": "US citizens need a passport valid for the whole stay and an approved **UK Electronic Travel Authorisation (ETA)**, applied for online before travel; airlines check it at check-in. No visa is needed for short visits. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) covers everything to confirm before you leave.\n\nLondon's transit is far denser than MARTA: tap a contactless card or phone on the Tube, buses and the Elizabeth line, and daily fares are capped automatically, so you will rarely need a car. The currency is the pound, not the euro, and tipping is modest, usually 10 to 12.5 percent in restaurants if a service charge is not already added. Pack layers and a light rain jacket in every season; London summers rarely top the 70s °F, a relief after Atlanta humidity. With only a 5-hour time difference, most people adjust within a day. For Edinburgh, Bath or the Cotswolds, see the [United Kingdom page](/destinations/europe/united-kingdom/)."
+    }
+  ],
+  "tips": [
+    "Use the Maynard H. Jackson Jr. International Terminal entrance off I-75, not the domestic terminal, if someone is dropping you off or you are parking.",
+    "Taking MARTA? Get off at the Airport station in the domestic terminal and ride the free shuttle to the international terminal; allow 15 to 20 minutes.",
+    "Check whether your flight is operated by Delta or Virgin Atlantic; the same ATL–Heathrow departure is often sold under both names at different fares.",
+    "An 8-hour overnight flight gives you five or six hours of possible sleep; eat before boarding and rest right after takeoff.",
+    "From Heathrow, the Elizabeth line is far cheaper than Heathrow Express and runs directly to Paddington, Bond Street and Liverpool Street.",
+    "Apply for your UK ETA well before departure; it is linked to your passport and airlines check it before boarding.",
+    "Consider the daytime departure if you sleep poorly on planes: you land around 10 pm London time, go straight to bed and wake up on local time."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the United Kingdom, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding, applied for online or through the official UK ETA app. Your passport should be valid for the whole stay. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Atlanta to London?",
+      "a": "About 8 hours 15 minutes from Atlanta to London Heathrow and about 9 hours 15 minutes on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Atlanta to London?",
+      "a": "Delta Air Lines, Virgin Atlantic and British Airways fly nonstop between Atlanta and London Heathrow. Delta and Virgin Atlantic are partners and often sell the same flight. Frequencies are highest from spring through fall."
+    },
+    {
+      "q": "What is the cheapest month to fly from Atlanta to London?",
+      "a": "January and February are usually the cheapest months, with November and early March close behind. Mid-June to August and the Christmas holidays are the most expensive times on this route."
+    },
+    {
+      "q": "Which terminal do London flights use at Atlanta airport?",
+      "a": "London flights depart from the Maynard H. Jackson Jr. International Terminal at Hartsfield-Jackson (ATL), with gates on Concourses E and F. It has a separate entrance off I-75; MARTA riders take a free shuttle from the domestic terminal."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly from Atlanta to London?",
+      "a": "US citizens do not need a visa for short visits, but they must obtain a UK Electronic Travel Authorisation (ETA) online before travel. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) well ahead of your flight."
+    },
+    {
+      "q": "What is the time difference between Atlanta and London?",
+      "a": "London is 5 hours ahead of Atlanta for most of the year, and 4 hours ahead for a few weeks in March and late October or early November, when the US and UK change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ATL-LHR nonstop operators (DL, VS, BA), current daily frequencies and whether the Delta/BA daytime departures still operate.",
+    "TODO-VERIFY: typical block times 495/555 minutes against current published schedules.",
+    "TODO-VERIFY: ATL international terminal concourses (E and F) and MARTA shuttle frequency; Heathrow terminals (DL and VS T3, BA T5).",
+    "TODO-VERIFY: UK ETA requirement, cost and application channels for US citizens.",
+    "TODO-VERIFY: Dublin US preclearance still operating for Atlanta-bound connections.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

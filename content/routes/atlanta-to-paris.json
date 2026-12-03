@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "atlanta-to-paris",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Atlanta (ATL) to Paris Charles de Gaulle (CDG) take about 8 hours 45 minutes eastbound and roughly 9 hours 45 minutes returning. Delta and its partner Air France fly the route nonstop, mostly as evening departures that land in Paris the next morning, with the most daily flights from spring through early fall.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["DL", "AF"],
+    "typicalMinutes": { "outbound": 525, "return": 585 }
+  },
+  "connectingVia": ["JFK", "BOS", "AMS", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually best when booked two to four months ahead. For mid-June to August, Easter week and the Christmas holidays, book four to six months out; Delta and Air France are joint-venture partners, so compare both for the same departure since fares can differ.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Atlanta to Paris?",
+      "body": "A nonstop flight from Atlanta to Paris Charles de Gaulle usually takes **8 hours 30 minutes to 9 hours**. The return is longer, typically **9 hours 30 minutes to 10 hours**, because westbound flights push against the jet stream over the Atlantic.\n\nParis is **6 hours ahead** of Atlanta for most of the year. Most flights leave Hartsfield-Jackson between late afternoon and about 10 pm and land at Charles de Gaulle between 7 am and noon the next day, which gives you a full first day in Paris. Flights home typically depart Paris between late morning and mid-afternoon and arrive in Atlanta in the afternoon or evening of the same day, the easier direction for jet lag. With five or six hours of possible sleep eastbound, eat before boarding and rest soon after takeoff. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has more on seats, hydration and sleep."
+    },
+    {
+      "heading": "Which terminals do you use, and how do you get from CDG into Paris?",
+      "body": "Paris flights leave from the **Maynard H. Jackson Jr. International Terminal** at [Hartsfield-Jackson Atlanta International Airport (ATL)](/airports/hartsfield-jackson-atlanta-international-airport-atl/), with gates on Concourses E and F. It has its own entrance and parking off I-75; MARTA riders get off at the domestic terminal and take the free shuttle, which runs every few minutes. The trip from downtown Atlanta by MARTA is about 20 minutes.\n\nYou land at [Paris Charles de Gaulle (CDG)](/airports/paris-charles-de-gaulle-airport-cdg/), about 16 miles northeast of the city. Delta and Air France both use **Terminal 2**, mostly **2E** for arrivals from the US, which makes connections onward within Europe simple. The **RER B** train runs from Terminal 2 to Gare du Nord, Châtelet–Les Halles and Saint-Michel in about 35 to 45 minutes; the Roissybus goes to Opéra, and taxis charge a flat fare to the Right Bank or Left Bank. See our [Paris city guide](/destinations/europe/france/paris/) for neighborhoods and the [Atlanta guide](/destinations/north-america/united-states/atlanta/) for more on ATL."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Atlanta to Paris?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** is the most expensive stretch, and the **Christmas and New Year** period is also high. Spring break weeks in March and April and the Easter holiday can push fares up too.\n\nWinter in Paris means highs in the 40s °F and short days, but museum lines shrink, the Christmas markets are on and the January sales are a draw; hotel rates fall as well. **April to early June** and **September to October** bring highs in the 60s and low 70s °F with fares between the extremes. Many Parisians leave the city in August, when some neighborhood shops close. Compare dates in the live search above, and read our advice on the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/). For London on the same trip, see [Atlanta to London](/flights/atlanta-to-london/)."
+    },
+    {
+      "heading": "Should you fly nonstop or connect to Paris?",
+      "body": "[Delta Air Lines](/airlines/delta-air-lines/) and [Air France](/airlines/air-france/) fly nonstop between Atlanta and Paris. Atlanta is Delta's home hub and Paris is Air France's, and the two airlines operate a joint venture with KLM and Virgin Atlantic, so the same flight is often sold under either name and you can mix airlines on one ticket. Between them there are several departures a day in summer and fewer in winter.\n\nA one-stop itinerary makes sense mainly when nonstop fares are high:\n\n- **Via New York (JFK) or Boston (BOS)**: many daily flights onward to Paris; see [New York to Paris](/flights/new-york-to-paris/) and [Boston to Paris](/flights/boston-to-paris/).\n- **Via Amsterdam (AMS)**: KLM, with a one-hour hop onward to Paris.\n- **Via London Heathrow (LHR)**: more nonstop choice from Atlanta, then a short flight; see [Atlanta to London](/flights/atlanta-to-london/).\n\nA connection adds three to five hours, so the nonstop is usually worth a modest premium on a trip this long."
+    },
+    {
+      "heading": "What should first-time visitors from Atlanta know about Paris?",
+      "body": "US citizens need a passport valid for at least **three months beyond** their planned departure from the Schengen Area; many airlines prefer six months. No visa is required for stays of up to 90 days, but the EU's **Entry/Exit System** records your fingerprints and photo at the border, and the **ETIAS** pre-travel authorization is expected to become mandatory. Our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) covers the details.\n\nParis uses the euro, and cards are accepted almost everywhere. Buy a Navigo Easy card or use contactless tickets on the Métro and RER, which are far denser than MARTA. Pickpockets work the RER B from the airport and the crowds around major sights, so keep bags zipped and in front of you. Say \"bonjour\" when entering shops; it matters. The 6-hour time difference is manageable: stay awake until at least 9 pm on arrival day and most people feel normal by day two. For the Loire Valley, Normandy or the Riviera, see the [France page](/destinations/europe/france/)."
+    }
+  ],
+  "tips": [
+    "Use the Maynard H. Jackson Jr. International Terminal entrance off I-75 for drop-off and parking; it is separate from the domestic terminal.",
+    "Check whether your flight is operated by Delta or Air France; the same ATL–Paris departure is often sold under both names, sometimes at different fares.",
+    "Eat before boarding and sleep right after takeoff on the evening flight; you have only five or six hours before breakfast is served over Ireland.",
+    "At CDG, tap a contactless card at the RER B gates or buy from the machines; ignore anyone offering to help with tickets, a common scam.",
+    "Keep your passport valid at least six months past your return date to avoid problems at check-in, even though France's official minimum is three months.",
+    "Paris is 6 hours ahead of Atlanta; plan a light first afternoon with a walk in daylight and an early night.",
+    "If your dates are flexible, compare one-stop fares via Amsterdam or London; in peak summer the savings can be substantial."
+  ],
+  "entry": {
+    "summary": "France is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business, with a passport valid at least three months beyond the planned departure date. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began rolling out in October 2025, and the **ETIAS** pre-travel authorization is expected to follow. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: France travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/France.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Atlanta to Paris?",
+      "a": "About 8 hours 45 minutes from Atlanta to Paris Charles de Gaulle and about 9 hours 45 minutes on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Atlanta to Paris?",
+      "a": "Delta Air Lines and Air France fly nonstop between Atlanta and Paris Charles de Gaulle. They are joint-venture partners, so the same flight is often sold by both. Frequencies are highest from spring through early fall."
+    },
+    {
+      "q": "What is the cheapest month to fly from Atlanta to Paris?",
+      "a": "January and February are usually the cheapest months, with November and early March close behind. Mid-June to August and the Christmas holidays are the most expensive times on this route."
+    },
+    {
+      "q": "Which Paris airport do flights from Atlanta use?",
+      "a": "Nonstop flights from Atlanta land at Paris Charles de Gaulle (CDG), Terminal 2. Orly (ORY), south of the city, is reached only with a connection. The RER B train links CDG with central Paris in about 35 to 45 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa for France?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and the ETIAS authorization is expected to become mandatory in the future."
+    },
+    {
+      "q": "What is the time difference between Atlanta and Paris?",
+      "a": "Paris is 6 hours ahead of Atlanta for most of the year, and 5 hours ahead for a few weeks in March and late October or early November, when the US and Europe change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: ATL-CDG nonstop operators (DL, AF), current daily frequencies and winter reductions.",
+    "TODO-VERIFY: typical block times 525/585 minutes against current published schedules.",
+    "TODO-VERIFY: ATL international terminal concourses (E and F) and MARTA shuttle frequency; CDG Terminal 2E for Delta and Air France arrivals.",
+    "TODO-VERIFY: RER B journey time (35-45 minutes) and current Roissybus route.",
+    "TODO-VERIFY: EES rollout status and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

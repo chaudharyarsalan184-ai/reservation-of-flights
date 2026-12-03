@@ -1,0 +1,127 @@
+{
+  "$schema": "../schemas/cities.schema.json",
+  "slug": "milan",
+  "updated": "2026-12-03",
+  "summary": "Milan is best visited from April to June and September to October, when highs range from the 60s to low 80s °F. Transatlantic flights land at Malpensa (MXP), linked to Centrale and Cadorna stations by the Malpensa Express train in about 50 minutes, while Linate (LIN) handles European routes close to the center. The Metro covers most sights.",
+  "overview": "Milan is Italy's financial and fashion capital, a fast-paced northern city of elegant arcades, designer boutiques and Europe's largest Gothic cathedral. It feels more businesslike than Rome or Florence, but it rewards visitors with Leonardo da Vinci's Last Supper, world-class opera at La Scala and some of the country's best aperitivo culture.\n\nThe historic center radiates from the **Duomo**, with the Galleria, La Scala and Sforza Castle all within a 15-minute walk. Bohemian **Brera**, the canals of **Navigli** and the modern towers of Porta Nuova each merit an evening. Two days covers the highlights; add day trips to Lake Como, Bergamo or Turin, all about an hour away by train. See our [Italy guide](/destinations/europe/italy/) and our [Rome guide](/destinations/europe/italy/rome/) if you are combining cities.",
+  "bestTimeToVisit": "**April to June** and **September to October** are the most comfortable months, with highs from the mid-60s to low 80s °F and the city's parks and canal-side terraces in full use. These months also host **Milan Design Week** (April) and the two **Fashion Weeks** (late February and late September), when hotels fill and prices spike.\n\n**July and August** are hot and humid, often around 85–90 °F, and many shops and restaurants close for a week or two around **Ferragosto** on August 15, though museums stay open and the city is quieter.\n\n**November to February** is cool and often foggy, with highs in the 40s °F, but it brings the opera season opening at La Scala on December 7, Christmas markets and the January sales. Air quality can be poor on still winter days.",
+  "climate": {
+    "source": "Approximate averages based on Italian Air Force Meteorological Service (Servizio Meteorologico) and ARPA Lombardia 1991–2020 climate normals for Milan Linate",
+    "months": [
+      { "month": "Jan", "highF": 44, "lowF": 31, "rainyDays": 6 },
+      { "month": "Feb", "highF": 49, "lowF": 33, "rainyDays": 5 },
+      { "month": "Mar", "highF": 58, "lowF": 40, "rainyDays": 7 },
+      { "month": "Apr", "highF": 65, "lowF": 47, "rainyDays": 9 },
+      { "month": "May", "highF": 74, "lowF": 55, "rainyDays": 9 },
+      { "month": "Jun", "highF": 82, "lowF": 62, "rainyDays": 7 },
+      { "month": "Jul", "highF": 86, "lowF": 66, "rainyDays": 5 },
+      { "month": "Aug", "highF": 85, "lowF": 65, "rainyDays": 6 },
+      { "month": "Sep", "highF": 77, "lowF": 58, "rainyDays": 6 },
+      { "month": "Oct", "highF": 65, "lowF": 50, "rainyDays": 8 },
+      { "month": "Nov", "highF": 53, "lowF": 41, "rainyDays": 8 },
+      { "month": "Dec", "highF": 45, "lowF": 32, "rainyDays": 6 }
+    ]
+  },
+  "attractions": [
+    {
+      "name": "Duomo di Milano",
+      "description": "The vast marble Gothic cathedral took nearly six centuries to complete. Walk among the spires on the rooftop terraces, reached by stairs or elevator, for close-up views of the statues and the Alps on clear days."
+    },
+    {
+      "name": "Galleria Vittorio Emanuele II",
+      "description": "The glass-roofed 19th-century shopping arcade beside the Duomo, lined with Prada, historic cafés and mosaics. Spinning on the bull mosaic's heel is said to bring luck."
+    },
+    {
+      "name": "The Last Supper (Cenacolo Vinciano)",
+      "description": "Leonardo da Vinci's mural in the refectory of Santa Maria delle Grazie, viewed in small groups for 15 minutes. Tickets are released months in advance and sell out almost immediately; book the moment they open."
+    },
+    {
+      "name": "Sforza Castle (Castello Sforzesco)",
+      "description": "The fortress of Milan's Renaissance dukes, now housing several museums including Michelangelo's unfinished Rondanini Pietà, with Parco Sempione and the Arco della Pace behind it."
+    },
+    {
+      "name": "Teatro alla Scala",
+      "description": "One of the world's great opera houses, opened in 1778. Attend a performance, or visit the museum and peek into the gilded auditorium from a box when rehearsals allow."
+    },
+    {
+      "name": "Brera and the Pinacoteca di Brera",
+      "description": "A cobbled district of galleries, boutiques and trattorias centered on one of Italy's major art collections, with works by Raphael, Caravaggio, Mantegna and Hayez's The Kiss."
+    },
+    {
+      "name": "Navigli canals",
+      "description": "The surviving canals southwest of the center, designed in part by Leonardo, lined with bars and restaurants that fill up for aperitivo every evening and host an antiques market on the last Sunday of the month."
+    },
+    {
+      "name": "Fondazione Prada",
+      "description": "A contemporary art complex in a former distillery south of the center, with a gold-leaf-clad tower, rotating exhibitions and the Wes Anderson-designed Bar Luce."
+    }
+  ],
+  "gettingAround": "Milan's **ATM Metro** has five lines (M1 red, M2 green, M3 yellow, M4 blue and M5 lilac) and reaches nearly every sight; trams and buses fill the gaps. Tap a contactless bank card at the gates or buy tickets in the ATM app or at machines. The center inside the old city walls is walkable.\n\n- **From MXP:** the **Malpensa Express** train runs from Terminal 1 (and Terminal 2) to Milano Cadorna in about 37–45 minutes and to Milano Centrale in about 50–55 minutes, every 15–30 minutes. Coaches to Centrale take about 50–60 minutes and are cheaper. Taxis charge a fixed fare to the center, roughly €110–115, and take 45–60 minutes.\n- **From LIN:** Linate is only about 5 miles east of the Duomo. **Metro M4** links the terminal to San Babila in the center in about 12–15 minutes; bus 73 and taxis (around €20–30) are alternatives.\n- **Bergamo Orio al Serio (BGY)**, used by low-cost carriers, is about an hour away by coach.\n- **Trams** are a scenic way to cross the center; the vintage 1920s cars on line 1 are a Milan icon.\n- **Regional and high-speed trains** from Centrale reach Como in 40 minutes, Turin and Bologna in about an hour, and Rome in about 3 hours.",
+  "costs": [
+    {
+      "item": "ATM Metro, tram or bus single ticket (90 minutes)",
+      "cost": "About €2.20 ($2.40) (estimate)"
+    },
+    {
+      "item": "Malpensa Express train to the center, one way",
+      "cost": "About €13 ($14) (estimate)"
+    },
+    {
+      "item": "Duomo rooftop terraces by elevator",
+      "cost": "About €16–20 ($17–22) (estimate)"
+    },
+    {
+      "item": "Aperitivo (cocktail with buffet or snacks)",
+      "cost": "About €10–15 ($11–16) (estimate)"
+    },
+    {
+      "item": "Trattoria dinner for one with wine",
+      "cost": "About €30–50 ($33–55) (estimate)"
+    },
+    {
+      "item": "Mid-range hotel, per night outside fashion and design weeks",
+      "cost": "About €150–280 ($165–310) plus city tourist tax of roughly €4–5 per person per night (estimate)"
+    }
+  ],
+  "tips": [
+    "Book The Last Supper the day tickets are released, typically a few months ahead, or reserve a guided tour that includes entry. Walk-up tickets are essentially nonexistent.",
+    "Check the dates of Fashion Week (late February and late September), Design Week (April) and major trade fairs before booking; hotel rates can triple and rooms sell out.",
+    "Watch for pickpockets and friendship-bracelet or petition scams around the Duomo, in Centrale station and on Metro lines to the airport. Keep bags zipped and in front of you.",
+    "Confirm which airport you are flying from: Malpensa (MXP), Linate (LIN) and Bergamo (BGY) are far apart, and Malpensa is about an hour from the center.",
+    "Italian transport strikes (sciopero) are announced in advance and often fall on Fridays, affecting Metro, trains and sometimes airports. Check the news a few days before you travel.",
+    "Milan charges a tourist tax per person per night, collected at the hotel, and many restaurants add a cover charge (coperto). Tipping beyond that is optional."
+  ],
+  "faqs": [
+    {
+      "q": "What is the best month to visit Milan?",
+      "a": "May, June, September and October are best, with highs in the 70s °F and lively outdoor life. Avoid the fashion and design weeks unless you are attending, and expect closures around August 15."
+    },
+    {
+      "q": "How do I get from Malpensa Airport to central Milan?",
+      "a": "Take the Malpensa Express train from Terminal 1 to Cadorna (about 40 minutes) or Centrale (about 50 minutes). Coaches to Centrale are cheaper but slower, and taxis charge a fixed fare of roughly €110–115."
+    },
+    {
+      "q": "Which US cities have nonstop flights to Milan?",
+      "a": "Nonstop flights to Malpensa operate from [New York](/flights/new-york-to-milan/) area airports year-round, and from cities including Atlanta, Boston, Chicago, Los Angeles, Miami, Newark, Philadelphia and San Francisco, several of them seasonal. Airlines include Delta, United, American, ITA Airways and Emirates. See [all flights](/flights/)."
+    },
+    {
+      "q": "Should I fly into Malpensa or Linate?",
+      "a": "Transatlantic flights use Malpensa (MXP); Linate (LIN) is the close-in airport for European and domestic routes and is now on Metro line M4. If you connect within Europe, Linate saves about 45 minutes of travel to the center."
+    },
+    {
+      "q": "How many days do you need in Milan?",
+      "a": "Two days covers the Duomo, the Galleria, The Last Supper, Sforza Castle and an evening in Brera or Navigli. A third day allows a trip to Lake Como or Bergamo."
+    },
+    {
+      "q": "Do US citizens need a visa for Italy?",
+      "a": "No visa is needed for tourist stays of up to 90 days in any 180-day period in the Schengen Area; your passport should be valid for at least three months beyond your departure. Check the official source before you travel and see our [entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: climate table against Servizio Meteorologico / ARPA Lombardia normals for Milano Linate.",
+    "TODO-VERIFY: Malpensa Express fare, frequency and journey times to Cadorna and Centrale; MXP fixed taxi fare; Linate M4 journey time.",
+    "TODO-VERIFY: ATM single ticket price; Milan tourist tax rates by hotel category.",
+    "TODO-VERIFY: Duomo rooftop ticket price; Last Supper ticket release schedule and price.",
+    "TODO-VERIFY: current list of US cities with nonstop MXP service and airlines (including Emirates JFK–MXP and ITA Airways)."
+  ]
+}

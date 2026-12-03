@@ -1,0 +1,95 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-madrid",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Madrid (MAD) take about 7 hours 15 minutes eastbound and roughly 8 hours 30 minutes returning. Iberia, American Airlines, Delta and Air Europa fly the route nonstop, almost all overnight from New York, landing at Madrid-Barajas the next morning. United flies nonstop from Newark (EWR).",
+  "nonstop": {
+    "available": true,
+    "airlines": ["IB", "AA", "DL", "UX"],
+    "typicalMinutes": { "outbound": 435, "return": 510 }
+  },
+  "connectingVia": ["LIS", "BCN", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. For June to August, Holy Week (Semana Santa) in March or April and the Christmas season, book four to six months ahead, as this is one of the busiest US routes to Spain.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Madrid?",
+      "body": "A nonstop flight from New York to Madrid takes about **7 hours to 7 hours 30 minutes**. The return is longer, usually **8 hours 15 minutes to 8 hours 45 minutes**, because westbound flights fly against the jet stream over the Atlantic.\n\nMadrid is **6 hours ahead** of New York for most of the year. Nearly all departures from JFK leave between about 5 pm and 11 pm and land in Madrid between roughly 6 am and noon the next day. Flights home typically leave Madrid late morning to early afternoon and arrive at JFK in the afternoon, so the return is gentler on your body clock than the outbound.\n\nIf you want to arrive rested, choose a later evening departure, eat before you board and try to sleep for the middle of the flight. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has more ideas for the overnight pattern."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Madrid?",
+      "body": "**Iberia** has the most departures from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/), usually two or more a day in summer. **[American Airlines](/airlines/american-airlines/)**, Iberia's oneworld partner, **[Delta](/airlines/delta-air-lines/)** and Spain's **Air Europa** also fly the route nonstop; some of these flights are seasonal, so check the live search for your dates. **[United](/airlines/united-airlines/)** flies nonstop from **Newark (EWR)**, which can be the better choice if you live in New Jersey.\n\nFlights sold by Iberia and American often share the same aircraft under different flight numbers, so compare both when you search. If you connect, the most common one-stop options are through **Lisbon** with TAP Air Portugal, **Barcelona**, or **London Heathrow** with British Airways.\n\nIf you are flying from South Florida instead, see our [Miami to Madrid](/flights/miami-to-madrid/) guide; for Spain's second city, see [New York to Barcelona](/flights/new-york-to-barcelona/)."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Madrid?",
+      "body": "New York nonstops use **JFK** and [Adolfo Suárez Madrid-Barajas Airport (MAD)](/airports/madrid-barajas-airport-mad/), Spain's largest airport and the hub of Iberia and Air Europa. Barajas has two terminal areas: **Terminal 4 and its satellite T4S** serve Iberia, American Airlines and other oneworld carriers, while **Terminals 1 to 3** handle Delta, Air Europa and most other airlines. The two areas are a bus or Metro ride apart, so check your terminal before you leave.\n\nThe airport is about 8 miles from the center. **Metro Line 8** reaches Nuevos Ministerios in roughly 15 to 20 minutes, **Cercanías commuter trains** from Terminal 4 go to Atocha and Chamartín, and the yellow **Airport Express bus** runs around the clock to Atocha. Taxis charge a flat fare to the city center.\n\nPlan your days with our [Madrid city guide](/destinations/europe/spain/madrid/), and consider adding Barcelona, Seville or Valencia by high-speed train; see our [Spain](/destinations/europe/spain/) page for ideas."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Madrid?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Madrid is cool, with highs in the 50s °F, and tourism is quiet. **June to August** is the most expensive period, and Madrid is also very hot then, with afternoons often in the 90s °F; many locals leave the city in August. **Holy Week** and the **Christmas holidays** are also busy.\n\nThe sweet spot is **April to May** and **late September to October**, with highs mostly in the 60s and 70s °F, outdoor dining in full swing and fares between the winter lows and the summer peak.\n\nMidweek departures tend to cost less than Friday or Sunday flights, and fares change daily, so compare dates in the live search above. For more strategies, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What should first-time visitors to Madrid know?",
+      "body": "Madrid runs late. Lunch is often around 2 pm and dinner after 9 pm, and many shops and museums have reduced hours on Sundays. On arrival day, a late dinner actually helps you stay awake until a sensible local bedtime.\n\nSpain is in the **Schengen Area**, so US citizens enter visa-free for up to 90 days in any 180-day period. At the border the EU's **Entry/Exit System (EES)** records your fingerprints and photo at your first entry, which can add time at passport control on busy mornings, and the **ETIAS** pre-travel authorization is expected to become mandatory later; see the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nOther practical points: Spain uses the euro and Type C/F plugs, so bring an adapter; tipping is modest; and pickpocketing is common around Puerta del Sol, Gran Vía and on the Metro, so keep valuables in a front pocket or zipped bag. Most places accept contactless cards."
+    }
+  ],
+  "tips": [
+    "Choose an evening departure and stay awake until local bedtime on your first day to adjust faster to the 6-hour time difference.",
+    "Iberia and American use Terminal 4 at Barajas, which is separate from Terminals 1 to 3 used by Delta and Air Europa; confirm your terminal before you leave for the airport.",
+    "Compare JFK and Newark on the same dates: United's Newark nonstop is sometimes cheaper than the JFK flights.",
+    "Book Renfe high-speed trains to Barcelona, Seville or Valencia in advance for the best fares and seat choice.",
+    "Expect fingerprint and photo registration under the EU Entry/Exit System at your first Schengen entry; allow extra time at passport control.",
+    "Madrid is at about 2,100 feet of elevation and very dry in summer; drink more water than usual, especially after an overnight flight.",
+    "Check whether your fare includes a checked bag, since basic economy fares on transatlantic routes often charge extra."
+  ],
+  "entry": {
+    "summary": "Spain is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to become mandatory later. Your passport should be valid for at least three months beyond your planned departure from the Schengen Area. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Spain travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Spain.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Madrid?",
+      "a": "About 7 hours 15 minutes from New York to Madrid and roughly 8 hours 30 minutes from Madrid back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Madrid?",
+      "a": "Iberia, American Airlines, Delta and Air Europa fly nonstop from JFK, and United flies nonstop from Newark (EWR). Some flights are seasonal, so frequencies vary through the year."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Madrid?",
+      "a": "January and February are usually the cheapest months, followed by March and November. Summer, Holy Week and the Christmas holidays are the most expensive times to fly."
+    },
+    {
+      "q": "Which Madrid airport terminal will I use?",
+      "a": "Iberia and American Airlines use Terminal 4 (and its satellite T4S) at Madrid-Barajas; Delta and Air Europa use Terminals 1 to 3. The two areas are linked by shuttle bus and Metro, so check your terminal before you travel."
+    },
+    {
+      "q": "Do US citizens need a visa for Spain?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between New York and Madrid?",
+      "a": "Madrid is 6 hours ahead of New York for most of the year, and 5 hours ahead for a few weeks in spring and fall when the US and Europe change their clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-MAD nonstop operators (IB, AA, DL, UX) and which of them are seasonal; confirm United flies only from Newark, not JFK.",
+    "TODO-VERIFY: typical block times 435/510 minutes against current published schedules.",
+    "TODO-VERIFY: Madrid-Barajas terminal assignments (Delta and Air Europa in T1-T3) and Airport Express bus hours.",
+    "TODO-VERIFY: EES start date (October 2025) and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

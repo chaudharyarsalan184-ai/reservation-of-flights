@@ -1,0 +1,94 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "washington-dc-to-london",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from Washington Dulles (IAD) to London Heathrow (LHR) take about 7 hours eastbound and roughly 8 hours returning. British Airways, Virgin Atlantic and United fly the route nonstop, mostly as evening departures that land in London early the next morning. Flights use Dulles, not Reagan National, which has no transatlantic service.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["BA", "VS", "UA"],
+    "typicalMinutes": { "outbound": 420, "return": 480 }
+  },
+  "connectingVia": ["JFK", "BOS", "DUB", "KEF"],
+  "cheapestMonths": ["Jan", "Feb", "Nov", "Mar"],
+  "bestTimeToBook": "Economy fares are usually best when booked one to four months ahead, because this is a busy route with several daily nonstops. For summer and the Christmas period, book four to six months out; government and business travel keeps weekday demand high year-round.",
+  "sections": [
+    {
+      "heading": "How long is the flight from Washington, DC to London?",
+      "body": "A nonstop flight from Washington Dulles to London Heathrow usually takes **6 hours 50 minutes to 7 hours 20 minutes**. The return is longer, typically **7 hours 50 minutes to 8 hours 30 minutes**, because westbound flights face the jet stream.\n\nLondon is **5 hours ahead** of Washington for most of the year. Most flights leave Dulles between about 6 pm and 11 pm and land in London between 6 am and 11 am the next morning, which gives you a full first day. British Airways and United also operate a daytime departure on many days, landing in London late in the evening, a good option if you struggle to sleep on planes. Flights home mostly leave London between late morning and early evening and land at Dulles in the afternoon or evening of the same day. Our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) explains how to make the short overnight crossing easier."
+    },
+    {
+      "heading": "Which Washington airport do you fly from, and how do you get there?",
+      "body": "Nonstops to London use **Washington Dulles International (IAD)**, about **26 miles** west of downtown in Northern Virginia. Reagan National (DCA), the close-in airport, has no transatlantic flights because of its runway length and federal perimeter rule, so do not book a separate ticket to DCA expecting a London connection there.\n\nThe **Silver Line Metro** now stops at Dulles, with a short walk from the station to the main terminal; the trip from downtown takes about 50 to 55 minutes. Taxis and ride-shares take 40 to 60 minutes depending on traffic on the Dulles Access Road. All passengers check in at the main terminal and ride the AeroTrain or a mobile lounge to the concourses. British Airways also flies to Heathrow from Baltimore (BWI), which can be convenient for travelers in Maryland.\n\nIn London you land at [Heathrow (LHR)](/airports/london-heathrow-airport-lhr/): British Airways in Terminal 5, Virgin Atlantic in Terminal 3 and United in Terminal 2. See our [Washington, DC city guide](/destinations/north-america/united-states/washington-dc/) for more on the capital's airports."
+    },
+    {
+      "heading": "When is the cheapest time to fly from Washington, DC to London?",
+      "body": "Fares are usually lowest from **January to early March** and in **November**, outside the holiday weeks. **Mid-June to August** and **mid-December to early January** are the most expensive periods, and the week around Easter can be pricey too. Because Dulles is a hub for government, military and NGO travel, weekday business fares stay firm, so leisure travelers often find the best deals on Tuesday, Wednesday and Saturday departures.\n\nLondon in winter is damp and gray, with highs in the 40s and 50s °F, but it rarely snows and the theaters, museums and pubs are at their best. **April to May** and **September to October** combine mild weather with moderate fares. Compare dates in the live search above, and see our [London city guide](/destinations/europe/united-kingdom/london/) for what each season feels like on the ground."
+    },
+    {
+      "heading": "Which airlines fly nonstop, and when does a connection make sense?",
+      "body": "Three airlines fly nonstop between Dulles and Heathrow: [British Airways](/airlines/british-airways/), Virgin Atlantic and [United Airlines](/airlines/united-airlines/). British Airways and American Airlines cooperate across the Atlantic, as do Virgin Atlantic and Delta, so you may see those partners selling seats on the same planes. With several daily departures, the nonstop is almost always the right choice for a seven-hour flight.\n\nA one-stop itinerary can still pay off when fares are high or you want a different London airport:\n\n- **Via New York (JFK) or Boston (BOS)**: dozens of daily flights onward to London; see [New York to London](/flights/new-york-to-london/) and [Boston to London](/flights/boston-to-london/).\n- **Via Dublin (DUB)**: Aer Lingus connections, with US preclearance on the way home.\n- **Via Reykjavík (KEF)**: Icelandair, with an optional stopover in Iceland.\n\nFor Paris on the same trip, see [Washington, DC to Paris](/flights/washington-dc-to-paris/)."
+    },
+    {
+      "heading": "What should Washington travelers know before a first trip to London?",
+      "body": "US citizens need a passport valid for the whole stay and an approved **UK Electronic Travel Authorisation (ETA)**, applied for online before travel; airlines check it at check-in. No visa is needed for short visits. Run through our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/) a few weeks before you fly.\n\nLondon's transit will feel familiar to Metro riders: tap a contactless card or phone on the Tube, buses and the Elizabeth line, and daily fares are capped automatically. From Heathrow, the Elizabeth line reaches Paddington and the West End in about 30 to 40 minutes and is far cheaper than Heathrow Express. The pound, not the euro, is the currency, and tipping is modest, usually 10 to 12.5 percent in restaurants if service is not already included. With only a 5-hour time difference, most people adjust within a day. For Edinburgh, Bath or the countryside, see the [United Kingdom page](/destinations/europe/united-kingdom/)."
+    }
+  ],
+  "tips": [
+    "Book Dulles (IAD), not Reagan National (DCA): no airline flies nonstop from DCA to London, and a connection through another airport adds hours.",
+    "Take the Silver Line Metro to Dulles if you are traveling light; it avoids Dulles Access Road traffic and costs a fraction of a ride-share.",
+    "Allow extra time at Dulles for the AeroTrain or mobile-lounge ride from the main terminal to the gates, especially for United flights from Concourse C or D.",
+    "A 7-hour overnight flight gives you only four or five hours of possible sleep; eat before boarding and skip the meal if you want to maximize rest.",
+    "Consider the daytime departure if you sleep poorly on planes: you land in London late evening, go straight to bed and wake up on local time.",
+    "Apply for your UK ETA well before departure; it is linked to your passport and airlines check it before boarding.",
+    "If you are coming from Maryland, compare British Airways from Baltimore (BWI) to Heathrow as well as the Dulles flights."
+  ],
+  "entry": {
+    "summary": "US citizens do not need a visa for short tourist or business visits to the United Kingdom, but they **must hold an approved Electronic Travel Authorisation (ETA)** before boarding, applied for online or through the official UK ETA app. Your passport should be valid for the whole stay. Rules can change, so check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "UK government: apply for an Electronic Travel Authorisation (ETA)",
+        "url": "https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta"
+      },
+      {
+        "label": "US Department of State: United Kingdom travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/UnitedKingdom.html"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from Washington, DC to London?",
+      "a": "About 7 hours from Washington Dulles to London Heathrow and about 8 hours on the return, which is longer because westbound flights face the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from Washington, DC to London?",
+      "a": "British Airways, Virgin Atlantic and United Airlines fly nonstop from Washington Dulles (IAD) to London Heathrow. Between them there are several departures a day, most in the evening, so check the live search for exact times."
+    },
+    {
+      "q": "What is the cheapest month to fly from Washington, DC to London?",
+      "a": "January and February are usually the cheapest months, with November and early March close behind. Mid-June to August and the Christmas holidays are the most expensive periods on this route."
+    },
+    {
+      "q": "Which Washington airport has flights to London?",
+      "a": "Washington Dulles International (IAD), about 26 miles west of downtown, handles all nonstop London flights. Reagan National (DCA) has no transatlantic service. The Silver Line Metro connects Dulles to the city in about 50 to 55 minutes."
+    },
+    {
+      "q": "Do US citizens need a visa or ETA to fly to London?",
+      "a": "US citizens do not need a visa for short visits, but they must obtain a UK Electronic Travel Authorisation (ETA) online before travel. Apply through the [UK government website](https://www.gov.uk/guidance/apply-for-an-electronic-travel-authorisation-eta) well ahead of your flight."
+    },
+    {
+      "q": "What is the time difference between Washington, DC and London?",
+      "a": "London is 5 hours ahead of Washington for most of the year, and 4 hours ahead for a few weeks in March and late October or early November, when the US and UK change clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: IAD-LHR nonstop operators (BA, VS, UA), current daily frequencies and whether BA/UA daytime departures still operate.",
+    "TODO-VERIFY: typical block times 420/480 minutes against current published schedules.",
+    "TODO-VERIFY: Silver Line Metro journey time from downtown DC to Dulles (about 50-55 minutes) and station-to-terminal walking distance.",
+    "TODO-VERIFY: British Airways BWI-LHR service still operating.",
+    "TODO-VERIFY: Heathrow terminal assignments (BA T5, VS T3, UA T2) and Dulles concourses used by United (C/D).",
+    "TODO-VERIFY: UK ETA requirement, cost and application channels for US citizens.",
+    "TODO-VERIFY: Dublin US preclearance still operating for IAD-bound flights.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

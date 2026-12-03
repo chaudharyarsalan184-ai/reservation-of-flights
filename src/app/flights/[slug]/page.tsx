@@ -12,7 +12,7 @@ import {
   SectionTitle,
   TipList,
 } from '@/components/content/blocks';
-import { FromPrice, RouteFares, RouteFaresSkeleton } from '@/components/fares/route-fares';
+import { RouteFares, RouteFaresSkeleton } from '@/components/fares/route-fares';
 import { SearchWidget } from '@/components/search/search-widget';
 import { ButtonLink } from '@/components/ui/button';
 import { Icon } from '@/components/ui/icon';
@@ -66,22 +66,13 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
   const page = resolveFlightsSlug(slug);
   if (!page) return {};
-  const path = urls.route(slug);
-  if (page.kind === 'route') {
-    const c = content.route(slug);
-    return pageMetadata({
-      title: `${page.from.name} to ${page.to.name} Flights (${page.route.fromIata}–${page.route.toIata})`,
-      description: c
-        ? `${c.summary.split('. ')[0]}. Compare fares and book with a real travel agent.`
-        : `Compare flights from ${page.from.name} to ${page.to.name} and book with a real travel agent.`,
-      path,
-    });
-  }
-  const verb = page.kind === 'from' ? 'from' : 'to';
+  const c = content.route(slug);
   return pageMetadata({
-    title: `Cheap Flights ${verb} ${page.city.name}`,
-    description: `Compare flights ${verb} ${page.city.name}: popular routes, flight times and airlines. Search live fares and book with support from real travel agents.`,
-    path,
+    title: `${page.from.name} to ${page.to.name} Flights (${page.route.fromIata}–${page.route.toIata}): Deals, Times & Airlines`,
+    description: c
+      ? `${c.summary.split('. ')[0]}. See today's checked fares, nonstop airlines and tips, then book with a real travel agent.`
+      : `Compare flights from ${page.from.name} to ${page.to.name} and book with a real travel agent.`,
+    path: urls.route(slug),
   });
 }
 
@@ -89,12 +80,12 @@ export default async function FlightsSlugPage({ params }: Props) {
   const { slug } = await params;
   const page = resolveFlightsSlug(slug);
   if (!page) notFound();
-  return page.kind === 'route' ? <RoutePage page={page} /> : <CityFlightsPage page={page} />;
+  return <RoutePage page={page} />;
 }
 
 /* ------------------------------------------------------------- Route page */
 
-function RoutePage({ page }: { page: Extract<FlightsPage, { kind: 'route' }> }) {
+function RoutePage({ page }: { page: FlightsPage }) {
   const { route, from, to } = page;
   const c = content.route(route.slug);
   if (!c) notFound();
@@ -226,14 +217,6 @@ function RoutePage({ page }: { page: Extract<FlightsPage, { kind: 'route' }> }) 
                     </a>
                   </li>
                 ) : null}
-                <li>
-                  <a
-                    className="inline-flex min-h-10 items-center text-link hover:underline"
-                    href={urls.toCity(to.slug)}
-                  >
-                    All flights to {to.name}
-                  </a>
-                </li>
                 {toCountry ? (
                   <li>
                     <a
@@ -260,10 +243,15 @@ function RoutePage({ page }: { page: Extract<FlightsPage, { kind: 'route' }> }) 
           </p>
         </section>
 
-        <section aria-labelledby="fares">
-          <SectionTitle id="fares">
-            How much do flights from {from.name} to {to.name} cost?
+        <section aria-labelledby="deals">
+          <SectionTitle id="deals">
+            {from.name} to {to.name} flight deals
           </SectionTitle>
+          <p className="mt-3 max-w-[68ch] text-fg-muted">
+            The lowest round-trip economy fares our live search returned for three upcoming
+            7-night trips. Each deal opens a live search for the same dates, and an agent confirms
+            your booking by phone.
+          </p>
           <div className="mt-6">
             <Suspense fallback={<RouteFaresSkeleton />}>
               <RouteFares route={route} fromName={from.name} toName={to.name} />
@@ -388,113 +376,5 @@ function AirportPair({
         })}
       </div>
     </section>
-  );
-}
-
-/* --------------------------------------------- Flights from / to a city */
-
-function CityFlightsPage({ page }: { page: Extract<FlightsPage, { kind: 'from' | 'to' }> }) {
-  const { city, routes } = page;
-  const isFrom = page.kind === 'from';
-  const country = getCountry(city.country);
-  const cityContent = content.city(city.slug);
-  const summary = isFrom
-    ? `Find cheap flights from ${city.name} to ${routes.length} popular destination${routes.length > 1 ? 's' : ''}, including ${routes
-        .slice(0, 3)
-        .map((r) => routeLabel(r).split(' to ')[1])
-        .join(
-          ', ',
-        )}. Flights depart from ${city.airports.join(', ')}. Compare flight times, nonstop airlines and current fares, then book with help from a real travel agent who confirms every detail by phone.`
-    : `Find cheap flights to ${city.name} from ${routes.length} US cit${routes.length > 1 ? 'ies' : 'y'}, including ${routes
-        .slice(0, 3)
-        .map((r) => routeLabel(r).split(' to ')[0])
-        .join(
-          ', ',
-        )}. ${city.name} is served by ${city.airports.join(', ')}. Compare flight times, nonstop airlines and current fares, then book with help from a real travel agent who confirms every detail.`;
-
-  return (
-    <>
-      <PageHero
-        crumbs={[
-          { label: 'Home', href: urls.home() },
-          { label: 'Flights', href: urls.flights() },
-          {
-            label: `Flights ${isFrom ? 'from' : 'to'} ${city.name}`,
-            href: isFrom ? urls.fromCity(city.slug) : urls.toCity(city.slug),
-          },
-        ]}
-        eyebrow={city.airports.join(' · ')}
-        title={`Cheap flights ${isFrom ? 'from' : 'to'} ${city.name}`}
-        summary={summary}
-        aside={
-          <SearchWidget initial={isFrom ? { from: city.airports[0] } : { to: city.airports[0] }} />
-        }
-      />
-      <ContentLayout>
-        <section aria-labelledby="routes">
-          <SectionTitle id="routes">
-            Popular routes {isFrom ? 'from' : 'to'} {city.name}
-          </SectionTitle>
-          <ul className="mt-6 grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-            {routes.map((r) => {
-              const rc = content.route(r.slug);
-              return (
-                <li key={r.slug}>
-                  <Card interactive className="relative flex h-full flex-col p-5">
-                    <p className="text-sm font-semibold text-link">
-                      {r.fromIata} → {r.toIata}
-                    </p>
-                    <a
-                      href={urls.route(r.slug)}
-                      className="mt-1 font-display text-lg font-bold after:absolute after:inset-0 hover:text-link"
-                    >
-                      {routeLabel(r)}
-                    </a>
-                    <p className="mt-2 flex-1 text-sm text-fg-muted">
-                      {rc?.nonstop.available && rc.nonstop.typicalMinutes
-                        ? `Nonstop about ${formatDuration(rc.nonstop.typicalMinutes.outbound)} · ${rc.nonstop.airlines.slice(0, 3).map(airlineName).join(', ')}`
-                        : 'Connecting flights'}
-                    </p>
-                    <Suspense fallback={null}>
-                      <FromPrice route={r.slug} className="mt-3 block" />
-                    </Suspense>
-                  </Card>
-                </li>
-              );
-            })}
-          </ul>
-        </section>
-        {cityContent ? (
-          <section aria-labelledby="about-city">
-            <SectionTitle id="about-city">About {city.name}</SectionTitle>
-            <p className="mt-4 max-w-[72ch] leading-relaxed">{cityContent.summary}</p>
-            <a
-              href={urls.city(city.slug)}
-              className="mt-4 inline-flex min-h-11 items-center gap-1 font-semibold text-link hover:underline"
-            >
-              Read our {city.name} travel guide <Icon name="arrow-right" size={16} />
-            </a>
-          </section>
-        ) : null}
-        <RelatedLinks
-          id="more"
-          title="Explore more"
-          links={[
-            ...(country
-              ? [
-                  {
-                    label: country.name,
-                    href: urls.country(country.slug),
-                    icon: 'globe' as const,
-                    meta: 'Country guide',
-                  },
-                ]
-              : []),
-            { label: 'All flight routes', href: urls.flights(), icon: 'plane' as const },
-            { label: 'Flight deals', href: urls.deals(), icon: 'tag' as const },
-          ]}
-        />
-      </ContentLayout>
-    </>
   );
 }

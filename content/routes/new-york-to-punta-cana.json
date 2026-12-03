@@ -1,0 +1,87 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-punta-cana",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Punta Cana (PUJ) take about 4 hours in each direction. JetBlue is the main nonstop carrier from JFK, with several daily flights in winter, and Delta has also served the route. The Dominican Republic stays on Atlantic Standard Time all year, so it is an hour ahead of New York in winter.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["B6", "DL"],
+    "typicalMinutes": { "outbound": 240, "return": 245 }
+  },
+  "connectingVia": ["FLL", "MIA", "ATL", "CLT"],
+  "cheapestMonths": ["May", "Jun", "Sep", "Oct"],
+  "bestTimeToBook": "Book one to three months ahead for most dates. For Christmas and New Year, Presidents' Day week, spring break (March and April) and the weeks around Easter, book three to five months ahead, as Punta Cana is one of the most popular all-inclusive destinations from New York.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Punta Cana?",
+      "body": "A nonstop flight from [JFK](/airports/john-f-kennedy-international-airport-jfk/) to **Punta Cana International Airport (PUJ)** takes about **3 hours 50 minutes to 4 hours 10 minutes**, and the return to New York is roughly the same. Most departures leave JFK in the morning and land in Punta Cana in the early afternoon, so you can check in to your resort the same afternoon.\n\nThe Dominican Republic uses **Atlantic Standard Time all year** and does not observe daylight saving time. It is **1 hour ahead of New York from November to March** and on **the same time as New York from March to November**.\n\nPunta Cana's airport is unusual: it is privately built, open-air and thatched-roofed, and it sits only **15 to 25 minutes** from most Bávaro and Cap Cana resorts, so the whole door-to-door trip is often under seven hours. For other short-haul Caribbean options from JFK, see [New York to Montego Bay](/flights/new-york-to-montego-bay/) and [New York to San Juan](/flights/new-york-to-san-juan/)."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Punta Cana?",
+      "body": "[JetBlue](/airlines/jetblue/) dominates the route, with **several daily nonstops** from JFK in the winter high season and at least daily service the rest of the year. [Delta Air Lines](/airlines/delta-air-lines/) has also flown JFK to Punta Cana, often seasonally, so check the live search for your dates. From Newark, [United Airlines](/airlines/united-airlines/) flies nonstop, and other carriers have served Punta Cana from Newark at times.\n\nIf nonstop fares are high, the most common one-stop options are:\n\n- **JetBlue or Spirit via Fort Lauderdale (FLL)**, usually the cheapest.\n- [American Airlines](/airlines/american-airlines/) via **Miami (MIA)** or **Charlotte (CLT)**.\n- **Delta via Atlanta (ATL)**.\n\nConnections add two to four hours. Note that most New York flights go to Punta Cana (PUJ), not Santo Domingo (SDQ) or La Romana (LRM), which are two to three hours away by road; make sure the airport code matches your resort. If you are comparing beach destinations, see [New York to Cancún](/flights/new-york-to-cancun/)."
+    },
+    {
+      "heading": "What should you know about arriving at Punta Cana Airport?",
+      "body": "**Punta Cana International (PUJ)** has two terminals; JetBlue and most US carriers use **Terminal B**, the newer one. Before you travel, complete the Dominican Republic's free online **e-ticket** (electronic entry and exit form) and save the QR code; immigration officers may ask for it, and the same form covers both arrival and departure. The former paper tourist card is now included in your airfare, so there is nothing to pay on arrival.\n\nFrom the airport:\n\n- **Bávaro and Punta Cana resorts**: 15 to 25 minutes.\n- **Cap Cana**: about 15 minutes.\n- **Uvero Alto**: 45 minutes to 1 hour north.\n- **Bayahibe and La Romana**: 1 hour 15 minutes or more west.\n\nNearly every resort sells or includes transfers, and pre-booked shuttles are the simplest option; licensed taxis have fixed rates posted outside the terminal. Read our [Punta Cana guide](/destinations/north-america/dominican-republic/punta-cana/) for beaches, excursions and the resort areas, and the [Dominican Republic country page](/destinations/north-america/dominican-republic/) for entry rules and travel basics."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Punta Cana?",
+      "body": "Fares are usually lowest in **May and June** and from **September to October**, when demand from the Northeast drops and resorts offer their best rates. These months fall in the Atlantic **hurricane season (June 1 to November 30)**, most active from August to October, so consider travel insurance and flexible tickets. Showers are usually short and heavy rather than all-day.\n\nThe priciest times are **mid-December to early January**, **Presidents' Day week** and **March to mid-April**, when spring break and Easter overlap with Punta Cana's dry, breezy high season and highs in the mid-80s °F. Thanksgiving week is also busy.\n\nPunta Cana is warm all year, with water temperatures in the 80s °F even in January, so the trade-off is purely between price and rain risk. For broader timing advice, read our post on [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/), and double-check your documents with our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/)."
+    }
+  ],
+  "tips": [
+    "Fill in the Dominican Republic's free e-ticket form online before you fly and save the QR code; one form covers both arrival and departure.",
+    "Confirm the airport code when booking a resort transfer: Punta Cana (PUJ), not Santo Domingo (SDQ) or La Romana (LRM), which are hours away by road.",
+    "Book transfers through your resort or a licensed shuttle company; taxis have fixed posted fares, but pre-booking avoids haggling after a long flight.",
+    "US dollars are accepted almost everywhere in the resort zone, but carry small bills for tips and pay in Dominican pesos at local shops for better value.",
+    "Most resorts are all-inclusive; check whether excursions such as Saona Island or Hoyo Azul are included or booked through outside operators.",
+    "Pack reef-safe sunscreen and repellent, and bring a light cover-up for breezy evenings in winter.",
+    "Travelling between June and November? Buy insurance that covers hurricane disruption and watch the forecast the week before you depart."
+  ],
+  "entry": {
+    "summary": "US citizens need a **valid US passport book** to fly to the Dominican Republic (a passport card is not accepted for air travel). No visa is required for tourist stays of up to 30 days; the former tourist card fee is included in airfare. All travelers should complete the free online **e-ticket** entry and exit form before arrival. Check the official sources below for current rules.",
+    "sources": [
+      {
+        "label": "US Department of State: Dominican Republic travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/DominicanRepublic.html"
+      },
+      {
+        "label": "Dominican Republic e-Ticket (Dirección General de Migración)",
+        "url": "https://eticket.migracion.gob.do/"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is the flight from New York to Punta Cana?",
+      "a": "About 4 hours nonstop in each direction between JFK and Punta Cana International Airport (PUJ). Most flights leave New York in the morning and land in the early afternoon."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Punta Cana?",
+      "a": "JetBlue flies nonstop from JFK several times a day in winter, and Delta has also served the route. United flies nonstop from Newark. Check the live search to see who operates on your dates."
+    },
+    {
+      "q": "Do US citizens need a visa for the Dominican Republic?",
+      "a": "No. US citizens need only a valid US passport book for tourist stays of up to 30 days. Complete the free online e-ticket form before you travel. Check travel.state.gov for current requirements."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Punta Cana?",
+      "a": "May, June, September and October usually have the lowest fares, outside the winter high season and spring break. These months overlap with hurricane season, so consider flexible tickets. Compare dates in the live search."
+    },
+    {
+      "q": "Which airport should I use for Punta Cana resorts?",
+      "a": "Punta Cana International (PUJ), 15 to 25 minutes from most Bávaro and Cap Cana resorts. Santo Domingo (SDQ) and La Romana (LRM) are two hours or more away by road."
+    },
+    {
+      "q": "What is the time difference between New York and Punta Cana?",
+      "a": "Punta Cana is 1 hour ahead of New York from November to March and on the same time from March to November, because the Dominican Republic does not observe daylight saving time."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-PUJ nonstop operators: confirm JetBlue (B6) frequencies and whether Delta (DL) currently operates JFK-PUJ (remove DL if not); confirm United EWR-PUJ and any other Newark carriers.",
+    "TODO-VERIFY: typical block times 240/245 minutes against current published schedules.",
+    "TODO-VERIFY: Dominican Republic e-ticket requirement and official URL (eticket.migracion.gob.do), visa-free stay length for US citizens (30 days) and the tourist card being included in airfare.",
+    "TODO-VERIFY: PUJ terminal used by JetBlue and other US carriers (Terminal B) and resort transfer times.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "$schema": "../schemas/routes.schema.json",
+  "slug": "new-york-to-lisbon",
+  "updated": "2026-12-03",
+  "summary": "Nonstop flights from New York (JFK) to Lisbon (LIS) take about 6 hours 50 minutes eastbound and roughly 7 hours 50 minutes returning, making Lisbon one of the shortest transatlantic trips from New York. TAP Air Portugal and Delta fly the route nonstop, mostly overnight, and United flies nonstop from Newark (EWR). Lisbon is only 5 hours ahead.",
+  "nonstop": {
+    "available": true,
+    "airlines": ["TP", "DL"],
+    "typicalMinutes": { "outbound": 410, "return": 470 }
+  },
+  "connectingVia": ["MAD", "DUB", "LHR"],
+  "cheapestMonths": ["Jan", "Feb", "Mar", "Nov"],
+  "bestTimeToBook": "For economy, fares are usually best when booked two to four months ahead. Book four to six months ahead for June to September, Easter week and the Christmas holidays; Lisbon's popularity has grown fast and summer flights now sell out early.",
+  "sections": [
+    {
+      "heading": "How long is the flight from New York to Lisbon?",
+      "body": "A nonstop flight from New York to Lisbon takes about **6 hours 40 minutes to 7 hours**. The return is longer, usually **7 hours 30 minutes to 8 hours 10 minutes**, because westbound flights fly against the jet stream. Lisbon sits on the western edge of Europe, which makes this one of the shortest transatlantic routes from New York.\n\nPortugal keeps the same time as the UK, so Lisbon is only **5 hours ahead** of New York for most of the year, an hour less than Spain, France or Germany. Most departures leave JFK between about 6 pm and 11 pm and land in Lisbon between roughly 6 am and 11 am the next day. Flights home generally leave Lisbon late morning to early afternoon and arrive at JFK in the afternoon.\n\nBecause the flight is short for an overnight, you may get only four or five hours of sleep; our guide to [surviving a long-haul flight](/travel-guides/how-to-survive-a-long-haul-flight/) has tips for making the most of them."
+    },
+    {
+      "heading": "Which airlines fly nonstop from New York to Lisbon?",
+      "body": "**TAP Air Portugal**, the Portuguese flag carrier, operates the most flights from [John F. Kennedy International Airport (JFK)](/airports/john-f-kennedy-international-airport-jfk/), usually daily and sometimes twice daily in summer. **[Delta](/airlines/delta-air-lines/)** also flies JFK to Lisbon nonstop, though its schedule has been seasonal in some years, so check the live search for your dates.\n\nFrom the New York area, **[United](/airlines/united-airlines/)** flies nonstop from **Newark (EWR)**, and TAP serves Newark as well. Compare the two airports on the same dates, since fares can differ considerably.\n\nIf you connect, the most common one-stop options are through **Madrid** with Iberia, **Dublin** with Aer Lingus, or **London Heathrow** with British Airways. TAP also offers a free or low-cost **stopover program** that lets you break your journey in Lisbon or Porto on the way to other European cities. For Spain's capital on the same side of the Atlantic, see [New York to Madrid](/flights/new-york-to-madrid/)."
+    },
+    {
+      "heading": "Which airports should you use, and how do you get into Lisbon?",
+      "body": "New York nonstops use **JFK** and **Lisbon Humberto Delgado Airport (LIS)**, Portugal's main airport and TAP's hub. TAP, Delta and most other long-haul airlines use **Terminal 1**; Terminal 2 is a smaller building for some low-cost carriers, reached by shuttle bus. Immigration lines at Lisbon can be long on summer mornings when several US flights land together, so build in a buffer if you have onward plans.\n\nThe airport is unusually close to the city, about 4 miles from the center. The **Metro red line** stops right outside Terminal 1 and reaches the center in roughly 20 to 30 minutes with one change. Taxis and ride-hailing apps such as Uber and Bolt are inexpensive by US standards and take 15 to 25 minutes depending on traffic.\n\nPlan your days with our [Lisbon city guide](/destinations/europe/portugal/lisbon/), and consider adding Sintra, Porto or the Algarve: see our [Portugal](/destinations/europe/portugal/) page for ideas on getting around the country."
+    },
+    {
+      "heading": "When is the cheapest time to fly from New York to Lisbon?",
+      "body": "Fares are usually lowest from **January to March** and in **November**, when Lisbon is mild but rainy, with highs in the upper 50s °F. **June to September** is the most expensive period, when the city is hot, sunny and packed, and the **Santo António** festivities in mid-June are especially busy. **Easter week** and the **Christmas holidays** also push prices up.\n\nThe sweet spot is **April to May** and **October**, when highs are in the upper 60s and 70s °F, the light is beautiful and fares sit between the winter lows and the summer peak. Winter in Lisbon is one of the mildest in Europe, so a cheap January trip is a good option if you do not mind some rain.\n\nMidweek departures tend to be cheaper than Friday or Sunday flights, and fares change daily, so compare dates in the live search above. For more strategies, read [how to find cheap flights](/travel-guides/how-to-find-cheap-flights/) and our guide to the [best time to book international flights](/travel-guides/best-time-to-book-international-flights/)."
+    },
+    {
+      "heading": "What should first-time visitors to Lisbon know?",
+      "body": "Portugal is in the **Schengen Area**, so US citizens enter visa-free for up to 90 days in any 180-day period. At passport control the EU's **Entry/Exit System (EES)** records your fingerprints and photo at your first entry, and the **ETIAS** pre-travel authorization is expected to become mandatory later. See the entry section below and our [US passport and entry requirements checklist](/travel-guides/us-passport-and-entry-requirements-checklist/).\n\nLisbon is built on steep hills and paved with slippery limestone cobbles, so bring comfortable shoes with good grip and expect a workout; the historic trams, funiculars and elevators are part of the fun. Watch your belongings on the famous **Tram 28**, where pickpockets target tourists.\n\nPortugal uses the euro and Type C/F plugs. Cards are widely accepted, though small cafes and some taxis prefer cash. Dinner starts late, often after 8 pm, and many restaurants bring unrequested bread, olives and cheese to the table; you pay for them only if you eat them."
+    }
+  ],
+  "tips": [
+    "The overnight flight is short, so eat before boarding and sleep as soon as the cabin lights dim to maximize rest.",
+    "The Metro red line stops outside Terminal 1 and is the cheapest way into Lisbon; ride-hailing apps such as Uber and Bolt are also inexpensive.",
+    "Compare JFK and Newark on the same dates, since United and TAP both fly from Newark and one airport is often cheaper.",
+    "Ask about TAP's stopover program if you are continuing to another European city; it lets you spend a few days in Lisbon or Porto at little or no extra airfare.",
+    "Wear shoes with good grip: Lisbon's hills and polished cobblestones are slippery, especially after rain.",
+    "Expect fingerprint and photo registration under the EU Entry/Exit System at your first Schengen entry; allow extra time at passport control.",
+    "Check whether your fare includes a checked bag, since basic economy fares on transatlantic routes often charge extra."
+  ],
+  "entry": {
+    "summary": "Portugal is in the **Schengen Area**. US citizens can usually visit **without a visa for up to 90 days in any 180-day period** for tourism or business. The EU's **Entry/Exit System (EES)**, which registers non-EU travelers' fingerprints and facial images at the border, began in October 2025, and a separate pre-travel authorization, **ETIAS**, is expected to become mandatory later. Your passport should be valid for at least three months beyond your planned departure from the Schengen Area. Check the official sources below before you book.",
+    "sources": [
+      {
+        "label": "US Department of State: Portugal travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Portugal.html"
+      },
+      {
+        "label": "European Union: Entry/Exit System (EES)",
+        "url": "https://travel-europe.europa.eu/ees_en"
+      },
+      {
+        "label": "European Union: ETIAS travel authorization",
+        "url": "https://travel-europe.europa.eu/etias_en"
+      }
+    ]
+  },
+  "faqs": [
+    {
+      "q": "How long is a nonstop flight from New York to Lisbon?",
+      "a": "About 6 hours 50 minutes from New York to Lisbon and roughly 7 hours 50 minutes from Lisbon back to New York. Westbound flights take longer because they fly against the jet stream."
+    },
+    {
+      "q": "Which airlines fly nonstop from New York to Lisbon?",
+      "a": "TAP Air Portugal and Delta fly nonstop from JFK, and United and TAP fly nonstop from Newark (EWR). Some flights are seasonal, so frequencies vary through the year."
+    },
+    {
+      "q": "What is the cheapest month to fly from New York to Lisbon?",
+      "a": "January and February are usually the cheapest months, followed by March and November. June to September, Easter week and the Christmas holidays are the most expensive times to fly."
+    },
+    {
+      "q": "Which airport do flights from New York to Lisbon use?",
+      "a": "All nonstops land at Lisbon Humberto Delgado Airport (LIS), about 4 miles from the city center. TAP and Delta use Terminal 1, which has a Metro station outside the door and plenty of taxis."
+    },
+    {
+      "q": "Do US citizens need a visa for Portugal?",
+      "a": "Not for short visits. US citizens can stay in the Schengen Area for up to 90 days in any 180-day period without a visa. The EU Entry/Exit System applies at the border, and ETIAS is expected to be required in the future."
+    },
+    {
+      "q": "What is the time difference between New York and Lisbon?",
+      "a": "Lisbon is 5 hours ahead of New York for most of the year, an hour less than Madrid or Paris, because Portugal shares its time zone with the UK. The gap briefly changes when the US and Europe switch clocks on different dates."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: JFK-LIS nonstop operators (TP, DL) and whether Delta's flight is seasonal or year-round; check whether any other carrier (e.g. Azores Airlines S4) flies JFK-LIS.",
+    "TODO-VERIFY: typical block times 410/470 minutes against current published schedules.",
+    "TODO-VERIFY: Lisbon airport terminal use (TAP and Delta in Terminal 1) and Metro red line journey time to the center.",
+    "TODO-VERIFY: current terms of TAP's stopover program.",
+    "TODO-VERIFY: EES start date (October 2025) and current ETIAS launch timeline.",
+    "TODO-VERIFY: cheapest months and booking-window guidance are general guidance, not derived from our own fare data yet."
+  ]
+}

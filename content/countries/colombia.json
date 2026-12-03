@@ -1,0 +1,73 @@
+{
+  "$schema": "../schemas/countries.schema.json",
+  "slug": "colombia",
+  "updated": "2026-12-03",
+  "summary": "Bogotá's El Dorado Airport (BOG) is Colombia's gateway from the US, with nonstop flights from Miami, New York, Fort Lauderdale and Houston on Avianca, American, JetBlue and others; Medellín and Cartagena also have US nonstops. US citizens can visit visa-free for up to 90 days but must complete the online Check-Mig form. The currency is the Colombian peso.",
+  "overview": "Colombia offers three very different cities within a short flight of each other. [Bogotá](/destinations/south-america/colombia/bogota/), the capital, sits at about 8,600 feet in the Andes and has the colonial La Candelaria district, the Gold Museum, the Botero collection and the cable car up Monserrate. Medellín, in a warm valley to the northwest, is known for its metro and cable cars, the Comuna 13 street art and year-round spring weather. Cartagena, on the Caribbean coast, is a walled colonial city of colorful balconies and rooftop bars, with the Rosario Islands offshore.\n\nBeyond the cities are the coffee region around Salento, the Tayrona National Park beaches near Santa Marta, the Amazon at Leticia and the Pacific coast's whale watching. Colombia's security situation varies a lot by region, so read the US State Department advisory, which covers individual departments, before you plan your route.",
+  "essentials": {
+    "currency": "Colombian peso (COP, $). Cards are widely accepted in cities; carry cash for taxis, small shops and rural areas, and watch the extra zeros when paying",
+    "languages": "Spanish; English is limited outside hotels, tour operators and upscale restaurants, so a few Spanish phrases help",
+    "plugTypes": "Types A and B, 110 V, the same as the US, so no adapter is needed",
+    "timeZones": "Colombia Time (UTC-5) year-round with no daylight saving time, the same as US Eastern Standard Time and one hour behind New York during US daylight saving time"
+  },
+  "entry": {
+    "summary": "US citizens can visit Colombia **without a visa for up to 90 days**, extendable in-country to a maximum of 180 days per calendar year. Your passport should be valid on arrival, and at least six months of validity is recommended. All travelers must complete the free online **Check-Mig** immigration form from Migración Colombia **before both arrival and departure**, typically within 72 hours of each flight; airlines may ask for the confirmation at check-in. A yellow fever vaccination is recommended for some regions, including the Amazon and several national parks, and some onward countries require proof of it after a visit to Colombia. Check the official sources below before you travel.",
+    "sources": [
+      {
+        "label": "US Department of State: Colombia travel information",
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Colombia.html"
+      },
+      {
+        "label": "Migración Colombia: Check-Mig pre-registration form",
+        "url": "https://apps.migracioncolombia.gov.co/pre-registro/"
+      },
+      {
+        "label": "Colombian Ministry of Foreign Affairs (Cancillería)",
+        "url": "https://www.cancilleria.gov.co/en"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Which Colombian airports have flights from the US?",
+      "body": "**Bogotá El Dorado (BOG)** is Avianca's hub and the busiest airport in the country, with nonstops from Miami, Fort Lauderdale, Orlando, New York JFK, Newark, Houston, Atlanta and Dallas on Avianca, [American Airlines](/airlines/american-airlines/), [JetBlue](/airlines/jetblue/), [United](/airlines/united-airlines/), [Delta](/airlines/delta-air-lines/), Spirit and LATAM. Miami is the single biggest gateway, with the flight taking about 3.5 hours; New York to Bogotá is roughly 5.5 to 6 hours.\n\n**Medellín (MDE, José María Córdova)** has nonstops from Miami, Fort Lauderdale, New York and Orlando, and **Cartagena (CTG)** from Miami, Fort Lauderdale, New York, Atlanta and Orlando, many on budget carriers. Cali (CLO) and Barranquilla (BAQ) have a handful of Miami flights. Compare [Miami to Bogotá](/flights/miami-to-bogota/), read our guide to [Miami International Airport (MIA)](/airports/miami-international-airport-mia/), or browse all [flights](/flights/)."
+    },
+    {
+      "heading": "When is the best time to visit Colombia?",
+      "body": "Colombia sits near the equator, so temperatures depend on altitude rather than season: Bogotá is cool year-round with highs in the mid-60s°F, Medellín stays in the upper 70s, and Cartagena is hot and humid at around 88°F every month. What changes is the rain. The driest months are **December to March** and, to a lesser extent, **July and August**; **April to May** and **October to November** are the wettest, especially in the Andes.\n\nThe busiest and most expensive times are mid-December to mid-January, **Semana Santa** (Easter week) and the June to July school holidays, when Colombians travel and domestic flights fill up. February to March and September to November usually bring the lowest fares from the US. Cartagena's dry season (December to April) is its peak, and the Caribbean coast sees few hurricanes."
+    },
+    {
+      "heading": "How do you get around Colombia?",
+      "body": "**Domestic flights** are the practical way to cover distances: mountains make bus journeys long (Bogotá to Medellín is about 9 hours by road but under an hour by air), and Avianca, LATAM and the low-cost carrier Wingo fly frequently between the main cities. For shorter hops, intercity buses are comfortable and inexpensive.\n\nIn **Bogotá**, use the TransMilenio bus network for the main corridors and ride-hailing apps or hotel-booked taxis rather than hailing cabs on the street. **Medellín** has a clean, safe metro with cable cars (Metrocable) climbing into the hillside neighborhoods, and **Cartagena**'s walled city is best explored on foot. Give yourself a day to adjust to Bogotá's altitude, drink plenty of water and go easy on alcohol at first. Renting a car is rarely worthwhile for visitors."
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Do US citizens need a visa for Colombia?",
+      "a": "No. US citizens can visit for up to 90 days visa-free, extendable to 180 days in a calendar year. You must complete the free online Check-Mig form before arriving and again before leaving."
+    },
+    {
+      "q": "What is Check-Mig?",
+      "a": "Check-Mig is Migración Colombia's free online pre-registration form. Fill it in on the official site within the window before each international flight into and out of Colombia (typically 72 hours before), and keep the confirmation email or QR code for the airline and immigration."
+    },
+    {
+      "q": "How long is the flight from Miami to Bogotá?",
+      "a": "Nonstop flights take about 3.5 hours each way. From New York, nonstops take roughly 5.5 to 6 hours."
+    },
+    {
+      "q": "Is Colombia safe for US tourists?",
+      "a": "It depends on where you go. The US State Department advisory covers Colombia department by department, with the main tourist cities rated differently from border and rural areas. Read it before booking, use registered taxis or apps, and avoid displaying valuables."
+    },
+    {
+      "q": "Do I need a plug adapter for Colombia?",
+      "a": "No. Colombia uses the same Type A and B plugs as the US at 110 volts, so your chargers work without an adapter."
+    }
+  ],
+  "todo": [
+    "TODO-VERIFY: Check-Mig time window (72 hours to 1 hour before departure) and whether it is still required for both entry and exit.",
+    "TODO-VERIFY: Passport-validity wording and yellow fever recommendation on travel.state.gov for Colombia.",
+    "TODO-VERIFY: Current list of US cities with nonstop service to Bogotá, Medellín and Cartagena.",
+    "TODO-VERIFY: MIA-BOG and JFK-BOG block times; Bogotá-Medellín road time.",
+    "TODO-VERIFY: Current State Department advisory levels for Colombia and its departments."
+  ]
+}
