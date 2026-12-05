@@ -92,7 +92,7 @@ function Card({ data }: { data: OgData }) {
         style={{ display: 'flex', alignItems: 'center', gap: 12, fontSize: 26, color: '#b3c5e2' }}
       >
         <div style={{ width: 12, height: 12, borderRadius: 12, background: '#ff5b3a' }} />
-        Real travel agents · No card details online
+        Real travel agents · Live fares
       </div>
     </div>
   );

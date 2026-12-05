@@ -28,7 +28,7 @@ export function Breadcrumbs({
     <nav aria-label="Breadcrumb" className="text-sm">
       <JsonLd data={withContext(breadcrumbList(items))} />
       {/* Phones: one scrollable line with the current page truncated; wider: wraps. */}
-      <ol className="flex items-center gap-x-1.5 max-sm:-mx-1 max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-1 max-sm:whitespace-nowrap max-sm:[scrollbar-width:none] sm:flex-wrap sm:gap-y-1">
+      <ol className="flex items-center gap-x-1.5 max-sm:-mx-1 max-sm:[scrollbar-width:none] max-sm:flex-nowrap max-sm:overflow-x-auto max-sm:px-1 max-sm:whitespace-nowrap sm:flex-wrap sm:gap-y-1">
         {items.map((c, i) => {
           const last = i === items.length - 1;
           return (
@@ -182,10 +182,10 @@ export function ContentSections({ sections, idPrefix }: { sections: Section[]; i
     <>
       {sections.map((s, i) => (
         <section key={s.heading} aria-labelledby={`${idPrefix}-${i}`} className="scroll-mt-28">
-          <h2 id={`${idPrefix}-${i}`} className="text-h2">
+          <h2 id={`${idPrefix}-${i}`} className="heading-accent text-h2">
             {s.heading}
           </h2>
-          <Markdown text={s.body} className="mt-4 max-w-[72ch] text-[1.0625rem] leading-[1.7]" />
+          <Markdown text={s.body} className="mt-5 max-w-[70ch] text-[1.0625rem] leading-[1.75]" />
         </section>
       ))}
     </>
@@ -202,7 +202,7 @@ export function SectionTitle({
   className?: string;
 }) {
   return (
-    <h2 id={id} className={cn('text-h2', className)}>
+    <h2 id={id} className={cn('heading-accent text-h2', className)}>
       {children}
     </h2>
   );

@@ -1,18 +1,24 @@
-import { Inter, Plus_Jakarta_Sans } from 'next/font/google';
+import localFont from 'next/font/local';
 
-// Downloaded at build time and self-hosted from /_next/static (no runtime Google requests).
-// size-adjusted fallbacks prevent layout shift while the font loads.
+// Variable fonts vendored in assets/fonts (SIL Open Font License, see the LICENSE files there),
+// so builds never depend on reaching Google Fonts. next/font self-hosts them from /_next/static
+// and generates size-adjusted fallbacks, which prevents layout shift while the font loads.
 // Preloaded: tested without preloading (Phase 7) and the late swap re-wrapped headings on mobile
 // (CLS 0.15) without improving LCP, so preloading stays.
-export const inter = Inter({
-  subsets: ['latin'],
+export const inter = localFont({
+  src: '../../assets/fonts/inter-latin-wght-normal.woff2',
+  weight: '100 900',
+  style: 'normal',
   display: 'swap',
   variable: '--font-inter',
+  adjustFontFallback: 'Arial',
 });
 
-export const jakarta = Plus_Jakarta_Sans({
-  subsets: ['latin'],
+export const jakarta = localFont({
+  src: '../../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2',
+  weight: '200 800',
+  style: 'normal',
   display: 'swap',
-  weight: ['600', '700', '800'],
   variable: '--font-jakarta',
+  adjustFontFallback: 'Arial',
 });

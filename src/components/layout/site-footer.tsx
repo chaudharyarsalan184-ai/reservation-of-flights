@@ -20,9 +20,9 @@ const TRUST: { icon: IconName; title: string; body: string }[] = [
     body: 'A person confirms every booking with you by phone.',
   },
   {
-    icon: 'lock',
-    title: 'No card details online',
-    body: 'We never ask for payment details on this website.',
+    icon: 'globe',
+    title: 'Worldwide flights',
+    body: 'Fares from hundreds of airlines, worldwide.',
   },
   {
     icon: 'tag',

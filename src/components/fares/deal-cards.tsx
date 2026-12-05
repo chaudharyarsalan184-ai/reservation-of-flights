@@ -230,7 +230,7 @@ export function DealSidebar({ current }: { current?: string }) {
       <Card className="overflow-hidden">
         <div className="bg-band p-6 text-band-fg">
           <p className="font-display text-lg font-bold text-white">How our deals work</p>
-          <p className="mt-1 text-sm text-navy-100">No card details are taken on this website.</p>
+          <p className="mt-1 text-sm text-navy-100">From deal to booking in three steps.</p>
         </div>
         <ol className="flex flex-col gap-4 p-6">
           {STEPS.map((s, i) => (

@@ -5,7 +5,8 @@ import { airlineName } from '@content/airline-index';
 import { FaqList } from '@/components/content/blocks';
 import { AIRPORT_INDEX } from '@content/airport-index';
 import { DestinationMosaic } from '@/components/home/destination-mosaic';
-import { HeroSky, PlaneGlyph } from '@/components/home/hero-sky';
+import { HeroMap } from '@/components/home/hero-map';
+import { PlaneGlyph } from '@/components/home/hero-sky';
 import { TripStyles } from '@/components/home/trip-styles';
 import { FromPrice } from '@/components/fares/route-fares';
 import { SearchWidget } from '@/components/search/search-widget';
@@ -34,9 +35,9 @@ const WHY: { icon: IconName; title: string; body: string }[] = [
     body: 'Choose a flight online and a travel agent calls you to confirm the fare, seats and details before anything is booked.',
   },
   {
-    icon: 'lock',
-    title: 'No card details on this website',
-    body: 'We never ask for payment details online. Your agent explains how to pay once the fare is confirmed.',
+    icon: 'globe',
+    title: 'Search airports worldwide',
+    body: 'From the biggest hubs to small regional airports, compare fares from hundreds of airlines in one search.',
   },
   {
     icon: 'tag',
@@ -62,7 +63,7 @@ const FACTS: { icon: IconName; title: string; body: string }[] = [
     body: 'In our airport search',
   },
   { icon: 'headset', title: 'Real agents', body: 'Confirm every booking' },
-  { icon: 'lock', title: 'No card details', body: 'Ever entered online' },
+  { icon: 'globe', title: 'Worldwide', body: 'Destinations around the world' },
 ];
 
 const STEPS: { icon: IconName; title: string; body: string }[] = [
@@ -113,13 +114,13 @@ export default function HomePage() {
 
   return (
     <>
-      {/* Hero: animated sky; the whole search form fits on the first screen (phone and desktop). */}
+      {/* Hero: 3D world map with flight routes; the whole search form fits on the first screen. */}
       <section className="hero-sky relative isolate w-full overflow-hidden text-white">
-        <HeroSky />
+        <HeroMap />
         <div className="container-page pt-5 pb-[clamp(3rem,2rem+5vw,7rem)] sm:pt-10 lg:pt-[clamp(2.5rem,1rem+3vw,4.5rem)]">
           <div className="max-w-[46rem]">
             <Badge tone="inverse" icon="headset" className="hidden sm:inline-flex">
-              Real agents · No card details online
+              Real travel agents · Live fares
             </Badge>
             <h1 className="text-[clamp(1.75rem,1.1rem+2.9vw,3.75rem)] leading-[1.06] tracking-[-0.02em] text-white sm:mt-5">
               Cheap flights, booked with a{' '}
@@ -129,7 +130,7 @@ export default function HomePage() {
             </h1>
             <p className="mt-4 hidden max-w-2xl text-lead text-navy-100 sm:block">
               Compare live fares from hundreds of airlines. Pick your flight and an agent calls you
-              to confirm the price and seats. No card details online.
+              to confirm the price and seats.
             </p>
           </div>
           <SearchWidget

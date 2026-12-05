@@ -53,7 +53,12 @@ export default function FlightsHubPage() {
           </ul>
         </nav>
         {byOrigin.map(({ city, routes }) => (
-          <section key={city.slug} id={`from-${city.slug}`} aria-labelledby={`h-${city.slug}`} className="scroll-mt-28">
+          <section
+            key={city.slug}
+            id={`from-${city.slug}`}
+            aria-labelledby={`h-${city.slug}`}
+            className="scroll-mt-28"
+          >
             <div className="flex flex-wrap items-end justify-between gap-3">
               <SectionTitle id={`h-${city.slug}`}>Flights from {city.name}</SectionTitle>
               <Link
