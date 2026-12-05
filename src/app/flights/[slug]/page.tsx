@@ -185,8 +185,7 @@ function RoutePage({ page }: { page: FlightsPage }) {
             <Card className="p-6">
               <p className="font-display text-lg font-bold">Book with a real agent</p>
               <p className="mt-2 text-[0.9375rem] text-fg-muted">
-                Pick a flight online and a travel agent calls you to confirm the fare and seats. No
-                card details are taken on this website.
+                Pick a flight online and a travel agent calls you to confirm the fare and seats.
               </p>
               <ButtonLink
                 href={buildSearchUrl({ from: route.fromIata, to: route.toIata })}
@@ -248,9 +247,9 @@ function RoutePage({ page }: { page: FlightsPage }) {
             {from.name} to {to.name} flight deals
           </SectionTitle>
           <p className="mt-3 max-w-[68ch] text-fg-muted">
-            The lowest round-trip economy fares our live search returned for three upcoming
-            7-night trips. Each deal opens a live search for the same dates, and an agent confirms
-            your booking by phone.
+            The lowest round-trip economy fares our live search returned for three upcoming 7-night
+            trips. Each deal opens a live search for the same dates, and an agent confirms your
+            booking by phone.
           </p>
           <div className="mt-6">
             <Suspense fallback={<RouteFaresSkeleton />}>

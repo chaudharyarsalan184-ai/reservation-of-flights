@@ -28,6 +28,7 @@
     "images": "node scripts/images.ts",
     "images:check": "node scripts/images.ts --check",
     "images:todo": "node scripts/images-todo.ts",
+    "world:dots": "node scripts/world-dots.ts",
     "qa:lighthouse": "node scripts/lighthouse.ts",
     "todo:report": "node scripts/todo-report.ts",
     "qa": "npm run typecheck && npm run lint && npm test && npm run content:check && npm run check:contrast && npm run images:check"

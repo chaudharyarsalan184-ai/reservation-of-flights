@@ -39,7 +39,7 @@ function inline(text: string, keyPrefix: string): ReactNode[] {
 
 export function Markdown({ text, className }: { text: string; className?: string }) {
   return (
-    <div className={cn('flex flex-col gap-4 leading-relaxed text-fg', className)}>
+    <div className={cn('flex flex-col gap-4 leading-relaxed text-fg-body', className)}>
       {groupMarkdown(text).map((g, b) => {
         if (g.kind === 'ul') {
           return (
@@ -64,7 +64,7 @@ export function Markdown({ text, className }: { text: string; className?: string
         }
         if (g.kind === 'h3') {
           return (
-            <h3 key={b} className="mt-2 text-h3">
+            <h3 key={b} className="mt-3 text-h3">
               {g.lines[0]!.slice(4)}
             </h3>
           );

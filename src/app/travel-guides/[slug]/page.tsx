@@ -168,7 +168,7 @@ export default async function GuidePage({ params }: Props) {
 
       {/* Body */}
       <div className="container-page grid gap-10 py-[clamp(2rem,1.5rem+3vw,4rem)] lg:grid-cols-[minmax(0,1fr)_17rem] lg:gap-14 xl:grid-cols-[minmax(0,1fr)_19rem]">
-        <div className="mx-auto flex w-full min-w-0 max-w-[72ch] flex-col gap-11 lg:mx-0 lg:gap-14">
+        <div className="mx-auto flex w-full max-w-[72ch] min-w-0 flex-col gap-11 lg:mx-0 lg:gap-14">
           <div className="flex flex-col gap-6">
             <p className="border-l-4 border-primary bg-primary-soft/50 py-4 pr-5 pl-5 text-[1.0625rem] leading-relaxed font-medium text-fg">
               <span className="mb-1 block text-xs font-bold tracking-wide text-link uppercase">
@@ -193,11 +193,7 @@ export default async function GuidePage({ params }: Props) {
           </div>
 
           {g.sections.map((s, i) => (
-            <section
-              key={s.heading}
-              aria-labelledby={slugify(s.heading)}
-              className="scroll-mt-28"
-            >
+            <section key={s.heading} aria-labelledby={slugify(s.heading)} className="scroll-mt-28">
               <p className="font-mono text-xs font-bold text-link tabular-nums">
                 {String(i + 1).padStart(2, '0')}
               </p>
@@ -245,7 +241,7 @@ export default async function GuidePage({ params }: Props) {
               <p className="font-display text-xl font-extrabold sm:text-2xl">Ready to book?</p>
               <p className="mt-2 max-w-[50ch] text-[0.9375rem] text-navy-100">
                 Compare live fares from hundreds of airlines, then let a real agent confirm every
-                detail by phone. No card details are entered online.
+                detail by phone.
               </p>
               <div className="mt-5 flex flex-wrap gap-3">
                 <Link href="/#flight-search" className={buttonClasses('cta', 'md')}>
@@ -253,7 +249,11 @@ export default async function GuidePage({ params }: Props) {
                 </Link>
                 <Link
                   href={urls.contact()}
-                  className={buttonClasses('secondary', 'md', 'border-white/30 bg-white/10 text-white hover:bg-white/20')}
+                  className={buttonClasses(
+                    'secondary',
+                    'md',
+                    'border-white/30 bg-white/10 text-white hover:bg-white/20',
+                  )}
                 >
                   Talk to an agent
                 </Link>
@@ -295,7 +295,10 @@ export default async function GuidePage({ params }: Props) {
         {/* Sticky table of contents (desktop) */}
         <aside className="hidden min-w-0 lg:block" aria-labelledby="toc">
           <div className="sticky top-[calc(var(--header-h)+1.5rem)] rounded-[var(--radius-card)] border border-border bg-surface p-3">
-            <p id="toc" className="px-2 pt-1 pb-2 text-xs font-bold tracking-wide text-fg-subtle uppercase">
+            <p
+              id="toc"
+              className="px-2 pt-1 pb-2 text-xs font-bold tracking-wide text-fg-subtle uppercase"
+            >
               In this guide
             </p>
             {tocLinks}
