@@ -22,7 +22,7 @@ Work through this in order. Items marked **blocker** must be done before the dom
 
 ## B. Launch day
 
-- [ ] In Dokploy, set build argument `ALLOW_INDEXING=true` and runtime `BOOKING_MODE=live`; rebuild and deploy.
+- [ ] In Dokploy, make sure the build argument `ALLOW_INDEXING` is not `false` (the Dockerfile default is `true`) and set runtime `BOOKING_MODE=live`; rebuild and deploy.
 - [ ] Mount the `/app/.data` volume (keeps fare snapshots across deploys).
 - [ ] Point `www.reservationofflights.com` **and** `reservationofflights.com` at the app with HTTPS.
 - [ ] Verify the redirects (each should be a single 301):
@@ -34,7 +34,7 @@ Work through this in order. Items marked **blocker** must be done before the dom
   - [ ] `/flights?from=JFK&to=LHR&departureDate=…&passengers=1&tripType=one-way` → `/search/?…`
   - [ ] `/Flights/New-York-To-London` → `/flights/new-york-to-london/` (lowercase + slash)
 - [ ] `https://www.reservationofflights.com/robots.txt` allows crawling and lists the sitemap
-      (if it says `Disallow: /`, the build was made without `ALLOW_INDEXING=true`).
+      (if it says `Disallow: /`, the build was made with `ALLOW_INDEXING=false`).
 - [ ] View source of a few pages: `<meta name="robots" content="index, follow">`.
 - [ ] Open `/sitemap.xml`, `/llms.txt` and a share image (e.g. `/og/home.jpg`).
 - [ ] After about 30 minutes, check that route pages and deals show "Prices last checked on" (the daily fare

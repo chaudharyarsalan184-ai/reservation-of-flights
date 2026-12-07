@@ -40,7 +40,7 @@ All are **server-only**: none is ever sent to the browser (never prefix them wit
 | `FARE_STORE_PATH`        | runtime        | Where fare snapshots are stored (default `.data/fares.json`)                                                            |
 | `CONTACT_WEBHOOK_URL`    | runtime        | Contact form messages are POSTed here as JSON                                                                           |
 | `NEWSLETTER_WEBHOOK_URL` | runtime        | Newsletter sign-ups are POSTed here as JSON                                                                             |
-| `ALLOW_INDEXING`         | **build time** | `true` only for the production launch build. Anything else makes every page `noindex` and robots.txt block all crawlers |
+| `ALLOW_INDEXING`         | **build time** | Docker default `true` (production). Set `false` for staging: every page becomes `noindex` and robots.txt blocks all crawlers |
 
 ## Scripts
 
@@ -132,7 +132,7 @@ Only use photos you own or have licensed. `docs/IMAGES.md` lists every photo slo
 
 1. Create a Docker application from this repository (branch `rebuild/nextjs` until merged); the
    `Dockerfile` builds the standalone server.
-2. **Build argument**: `ALLOW_INDEXING=true` for the production launch (leave `false` for staging).
+2. **Build argument**: `ALLOW_INDEXING` defaults to `true` in the Dockerfile. Do not set it to `false` on production (that blocks all search engines and SEO tools); use `false` only for a staging app.
 3. **Runtime variables**: `SKYFARES_API_URL`, `SKYFARES_WEBSITE_ID`, `BOOKING_MODE=live` (after the
    test booking is confirmed), `CONTACT_WEBHOOK_URL`, `NEWSLETTER_WEBHOOK_URL`.
 4. **Volume**: mount a persistent volume at `/app/.data` so fare snapshots survive redeploys.
