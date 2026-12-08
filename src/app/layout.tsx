@@ -10,6 +10,8 @@ import { SITE } from '@/lib/site';
 import { inter, jakarta } from './fonts';
 import '@/styles/globals.css';
 
+const GTM_ID = 'GTM-PJZDGB6R';
+
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
   title: {
@@ -33,6 +35,16 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="en-US" className={`${inter.variable} ${jakarta.variable}`}>
+      <head>
+        {/* Google Tag Manager (also used for Google Search Console verification) */}
+        <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
+        <script
+          dangerouslySetInnerHTML={{
+            __html:
+              "window.dataLayer = window.dataLayer || [];function gtag(){dataLayer.push(arguments);}gtag('js', new Date());",
+          }}
+        />
+      </head>
       <body className="flex min-h-dvh flex-col">
         <IconSprite />
         <JsonLd data={[organization(), website()]} />
