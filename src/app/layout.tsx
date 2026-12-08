@@ -10,7 +10,7 @@ import { SITE } from '@/lib/site';
 import { inter, jakarta } from './fonts';
 import '@/styles/globals.css';
 
-const GTM_IDS = ['GTM-PJZDGB6R', 'GTM-W7FPPV6B'];
+const GTM_IDS = ['GTM-PJZDGB6R'];
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
