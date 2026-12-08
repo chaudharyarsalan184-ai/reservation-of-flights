@@ -10,7 +10,7 @@ import { SITE } from '@/lib/site';
 import { inter, jakarta } from './fonts';
 import '@/styles/globals.css';
 
-const GTM_ID = 'GTM-PJZDGB6R';
+const GTM_IDS = ['GTM-PJZDGB6R', 'GTM-W7FPPV6B'];
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE.url),
@@ -37,7 +37,9 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en-US" className={`${inter.variable} ${jakarta.variable}`}>
       <head>
         {/* Google Tag Manager (also used for Google Search Console verification) */}
-        <script async src={`https://www.googletagmanager.com/gtm.js?id=${GTM_ID}`} />
+        {GTM_IDS.map((id) => (
+          <script key={id} async src={`https://www.googletagmanager.com/gtm.js?id=${id}`} />
+        ))}
         <script
           dangerouslySetInnerHTML={{
             __html:
