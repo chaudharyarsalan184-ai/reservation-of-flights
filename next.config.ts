@@ -13,6 +13,10 @@ const nextConfig: NextConfig = {
   output: 'standalone',
   reactStrictMode: true,
   poweredByHeader: false,
+  // Freeze ALLOW_INDEXING at build time. Pages that revalidate on the running server would
+  // otherwise re-read it from the runtime environment and turn "noindex" whenever the host
+  // does not pass the variable (or passes a different value) to the container.
+  env: { ALLOW_INDEXING: process.env.ALLOW_INDEXING === 'true' ? 'true' : 'false' },
   // Every indexable URL ends in "/". The proxy performs the redirect itself
   // (together with host, https, lowercase and legacy-URL fixes) so that every
   // wrong URL reaches its canonical form in a single 301 hop.
